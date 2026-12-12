@@ -139,11 +139,11 @@ EDITORIAL = {
             "id": "bw6",
             "tone": "teal",
             "badge": "#1 One-Roof San Diego Vibe House · Open 6 or 7 Nights",
-            "tagline": "Your heart pick is **still open Dec 12** and dropped to **~$26.8k** (6 nts) on Airbnb: **6 closed bedrooms, 2 living rooms, game room, private pool**, 2 flat minutes from Hollywood Broadwalk & 66 walkable restaurants.",
+            "tagline": "Your heart pick is **still open Dec 12** and dropped to **~$26.8k** (6 nts) on Airbnb: **6 closed bedrooms, 2 living rooms, game room, private pool**, 2 flat minutes from Hollywood Broadwalk & 56 walkable restaurants.",
             "pros": [
                 "**All 10 under one roof** with **6 closed bedrooms** (zero sofa beds needed!) plus 2 sitting areas and a pool-table game room for WFH separation.",
                 "**2-minute flat residential walk** (130 m, no highway, no drawbridge) straight onto Hollywood Broadwalk & wide sand.",
-                "**66 restaurants & 12 cafes within 10 min** (Broadwalk cafes & beachfront eateries steps away).",
+                "**56 restaurants & 6 cafes within 10 min** (Broadwalk cafes & beachfront eateries steps away).",
                 "Airbnb **beats KFE Management Direct by ~$1,800** ($23,695 pre-tax 6nt / $26,761 pre-tax 7nt vs $32,045 Direct)."
             ],
             "catches": [
@@ -457,12 +457,12 @@ EDITORIAL = {
             "id": "bw6",
             "tone": "teal",
             "badge": "#1 Overall One-Roof Beach House · 2 Min to Sand",
-            "tagline": "Closest thing to your San Diego beach-house dream with real cafes: **6 closed bedrooms, 2 living rooms, game room, private pool**, 2 flat minutes from Hollywood Broadwalk & **66 walkable dining spots**.",
+            "tagline": "Closest thing to your San Diego beach-house dream with real cafes: **6 closed bedrooms, 2 living rooms, game room, private pool**, 2 flat minutes from Hollywood Broadwalk & **56 walkable dining spots**.",
             "pros": [
                 "**Still OPEN Dec 12 across all 5 flex windows** — Airbnb dropped to **$23,695 pre-tax (~$26.8k w/ tax, 6nt)** / **$26,761 pre-tax (7nt)**, beating KFE Direct by ~$1,800.",
                 "**6 true closed bedrooms** (everyone gets a real bed!) + 2 sitting areas + pool-table game room for WFH separation.",
                 "**2-minute flat walk (130 m)** to wide Hollywood Beach — zero A1A crossing, zero drawbridge!",
-                {"text": "**66 restaurants & 12 cafes within 10 min** right on the Broadwalk.", "photoIdx": 21, "photoLabel": "See Broadwalk dining"}
+                {"text": "**56 restaurants & 6 cafes within 10 min** right on the Broadwalk.", "photoIdx": 21, "photoLabel": "See Broadwalk dining"}
             ],
             "catches": [
                 {"text": "**Unfenced backyard pool & raised spa** straight off the living-room glass doors — requires door alarms / constant supervision for a 1-year-old.", "photoIdx": 1, "photoLabel": "See unfenced pool"},
