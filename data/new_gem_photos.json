@@ -221,8 +221,8 @@
       "creditUrl": "https://pix8.agoda.net/hotelImages/83196217/0/4d57b57ae4c271af3fb108040dc69d83.jpeg?ce=3&s=1024x768"
     },
     {
-      "src": "photos/carillon/05.webp",
-      "thumb": "photos/carillon/05_t.webp",
+      "src": "photos/carillon/04.webp",
+      "thumb": "photos/carillon/04_t.webp",
       "w": 1024,
       "h": 768,
       "tw": 400,
@@ -242,7 +242,7 @@
       "tw": 400,
       "th": 267,
       "cat": "Living and kitchen",
-      "cap": "W Rescue Unit A (2BR/2BA) \u2014 bright living space & balcony",
+      "cap": "W Rescue Unit A (ONLY open 2BR/2BA on Airbnb) \u2014 bright living space & balcony",
       "credit": "Live Dec 12 Listing",
       "creditUrl": "https://a0.muscache.com/im/pictures/hosting/Hosting-1643612657924138214/original/95732a1e-9d97-495b-ae56-5c1f0eb69276.jpeg?im_w=720"
     },
@@ -254,7 +254,7 @@
       "tw": 400,
       "th": 267,
       "cat": "Living and kitchen",
-      "cap": "Unit A (2BR/2BA) \u2014 full kitchen & dining",
+      "cap": "Unit A (2BR/2BA) \u2014 full kitchen & dining (note: 24h cancel only)",
       "credit": "Live Dec 12 Listing",
       "creditUrl": "https://a0.muscache.com/im/pictures/hosting/Hosting-1643612657924138214/original/85140ecb-20da-4919-afa6-8305af8d0f92.jpeg?im_w=720"
     },
@@ -278,7 +278,7 @@
       "tw": 400,
       "th": 267,
       "cat": "Bedrooms",
-      "cap": "Unit A \u2014 Second bedroom",
+      "cap": "Unit A \u2014 Second queen bedroom",
       "credit": "Live Dec 12 Listing",
       "creditUrl": "https://a0.muscache.com/im/pictures/hosting/Hosting-1643612657924138214/original/b968253a-f9de-4da7-a8a9-2a9d9cdef121.jpeg?im_w=720"
     },
@@ -297,38 +297,38 @@
     {
       "src": "photos/w_rescue/05.webp",
       "thumb": "photos/w_rescue/05_t.webp",
-      "w": 585,
-      "h": 780,
-      "tw": 225,
-      "th": 300,
-      "cat": "Beach and location",
-      "cap": "Unit B1 (17th Fl Unit 1703, 5.0\u2605 Superhost) \u2014 ocean balcony view",
+      "w": 1024,
+      "h": 683,
+      "tw": 400,
+      "th": 267,
+      "cat": "Pool and outdoor",
+      "cap": "W Hotel WET East pool deck \u2014 INCLUDED with Booking.com Superior 1BR Residential suites (Free cancel Dec 23!)",
       "credit": "Live Dec 12 Listing",
-      "creditUrl": "https://a0.muscache.com/im/pictures/hosting/Hosting-1542191486032917586/original/81a9a980-2342-4c19-ae6b-0d565e07d669.jpeg?im_w=720"
+      "creditUrl": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/906295908.jpg?k=40819376a9988452cbfa17a0621b1ea4485771ed455eecc752cef9974f565c1e&o="
     },
     {
       "src": "photos/w_rescue/06.webp",
       "thumb": "photos/w_rescue/06_t.webp",
-      "w": 585,
-      "h": 780,
-      "tw": 225,
-      "th": 300,
+      "w": 500,
+      "h": 333,
+      "tw": 400,
+      "th": 266,
       "cat": "Living and kitchen",
-      "cap": "Unit B1 (1703) \u2014 full kitchen, sofa bed & ocean light",
+      "cap": "Hotel-Managed Superior 1BR Residential (804 sq ft, full kitchen, $0 prepayment, Free cancel Dec 23)",
       "credit": "Live Dec 12 Listing",
-      "creditUrl": "https://a0.muscache.com/im/pictures/hosting/Hosting-1542191486032917586/original/b103ca63-3450-4e1d-9de1-f540d2c354a4.jpeg?im_w=720"
+      "creditUrl": "https://cf.bstatic.com/xdata/images/hotel/max500/629799659.jpg?k=c7ab95b3450fd79dc81c32a6c0d3d8781d1afc25ad5dd477f3686de8d9757f14&o="
     },
     {
       "src": "photos/w_rescue/07.webp",
       "thumb": "photos/w_rescue/07_t.webp",
-      "w": 585,
-      "h": 780,
-      "tw": 225,
-      "th": 300,
+      "w": 500,
+      "h": 333,
+      "tw": 400,
+      "th": 266,
       "cat": "Bedrooms",
-      "cap": "Unit B1 (1703) \u2014 King bedroom",
+      "cap": "Hotel-Managed 1BR Residential King Suite (5 left on Booking.com & Agoda)",
       "credit": "Live Dec 12 Listing",
-      "creditUrl": "https://a0.muscache.com/im/pictures/hosting/Hosting-1542191486032917586/original/3eece5ad-ff76-4fa9-979e-da0780088ba2.jpeg?im_w=720"
+      "creditUrl": "https://cf.bstatic.com/xdata/images/hotel/max500/604401165.jpg?k=2632035ad72a309165d14175388bb3acd535c5b1fd59039c8b3867d9e5d9e86f&o="
     },
     {
       "src": "photos/w_rescue/08.webp",
@@ -338,21 +338,21 @@
       "tw": 400,
       "th": 267,
       "cat": "Beach and location",
-      "cap": "Optional 3rd unit (18th Fl 1BR, 5.0\u2605) to make 4 full BRs at W",
+      "cap": "Private 18th Fl 1BR #1803 (Airbnb $5,055 24h-only; Booking disallows children)",
       "credit": "Live Dec 12 Listing",
       "creditUrl": "https://a0.muscache.com/im/pictures/hosting/Hosting-1678518207803044871/original/230f89ea-a992-48da-81ff-478d4b56cb08.jpeg?im_w=720"
     },
     {
       "src": "photos/w_rescue/09.webp",
       "thumb": "photos/w_rescue/09_t.webp",
-      "w": 1024,
-      "h": 683,
+      "w": 720,
+      "h": 481,
       "tw": 400,
       "th": 267,
-      "cat": "Pool and outdoor",
-      "cap": "W Fort Lauderdale pool deck (Booking.com Hotel-Managed 1BR also available)",
+      "cat": "Living and kitchen",
+      "cap": "Private 18th Fl 1BR #1803 \u2014 ocean, Intracoastal & city views",
       "credit": "Live Dec 12 Listing",
-      "creditUrl": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/906295908.jpg?k=40819376a9988452cbfa17a0621b1ea4485771ed455eecc752cef9974f565c1e&o="
+      "creditUrl": "https://a0.muscache.com/im/pictures/hosting/Hosting-1678518207803044871/original/229b1417-a9ae-4a98-b33c-b5779e41931f.jpeg?im_w=720"
     }
   ],
   "alexander": [
@@ -713,6 +713,80 @@
       "cap": "On-site BALEENkitchen + walkable Collins Ave cafes",
       "credit": "Live Dec 12 Listing",
       "creditUrl": "https://pix8.agoda.net/hotelImages/4532491/0/a8cbd7bbd59bb88612197a7256bee572.jpeg?ce=3&s=1024x768"
+    }
+  ],
+  "lt_palms": [
+    {
+      "src": "photos/lt_palms/00.webp",
+      "thumb": "photos/lt_palms/00_t.webp",
+      "w": 1040,
+      "h": 265,
+      "tw": 400,
+      "th": 102,
+      "cat": "Beach and location",
+      "cap": "The Palms Hotel & Spa (3025 Collins Ave) \u2014 directly on Mid-Beach sand & boardwalk",
+      "credit": "Live Dec 12 Listing",
+      "creditUrl": "https://symphony.cdn.tambourine.com/the-palms-hotel-and-spa-redesi/media/palmshotelandspa-experience-overview-header-6a99a178bb7a8.webp"
+    },
+    {
+      "src": "photos/lt_palms/01.webp",
+      "thumb": "photos/lt_palms/01_t.webp",
+      "w": 1040,
+      "h": 585,
+      "tw": 400,
+      "th": 225,
+      "cat": "Beach and location",
+      "cap": "Oceanfront balcony overlooking Mid-Beach & tropical palms",
+      "credit": "Live Dec 12 Listing",
+      "creditUrl": "https://symphony.cdn.tambourine.com/the-palms-hotel-and-spa-redesi/media/palmshotelandspa-stay-overview-gallery-1-6a443703905a7.webp"
+    },
+    {
+      "src": "photos/lt_palms/02.webp",
+      "thumb": "photos/lt_palms/02_t.webp",
+      "w": 1040,
+      "h": 726,
+      "tw": 400,
+      "th": 279,
+      "cat": "Pool and outdoor",
+      "cap": "Heated tropical resort pool with shaded umbrellas & loungers",
+      "credit": "Live Dec 12 Listing",
+      "creditUrl": "https://symphony.cdn.tambourine.com/the-palms-hotel-and-spa-redesi/media/palmshotelandspa-homepage-whatsetsusapart-02-greenbydesign-6a347b614fbcd.webp"
+    },
+    {
+      "src": "photos/lt_palms/03.webp",
+      "thumb": "photos/lt_palms/03_t.webp",
+      "w": 1040,
+      "h": 726,
+      "tw": 400,
+      "th": 279,
+      "cat": "Pool and outdoor",
+      "cap": "Lush family-friendly tropical gardens leading straight to the sand",
+      "credit": "Live Dec 12 Listing",
+      "creditUrl": "https://symphony.cdn.tambourine.com/the-palms-hotel-and-spa-redesi/media/palmshotelandspa-homepage-whatsetsusapart-03-rootedinfamilyshapedovertime-69a0822095293.webp"
+    },
+    {
+      "src": "photos/lt_palms/04.webp",
+      "thumb": "photos/lt_palms/04_t.webp",
+      "w": 1040,
+      "h": 693,
+      "tw": 400,
+      "th": 267,
+      "cat": "Bedrooms",
+      "cap": "Renovated Superior Oceanfront King room with sleeper sofa",
+      "credit": "Live Dec 12 Listing",
+      "creditUrl": "https://symphony.cdn.tambourine.com/the-palms-hotel-and-spa-redesi/media/the-palms-hotel-nov-2025-superior-ocean-front-king-with-sofa_04-resized-6adf76edcf463.jpg"
+    },
+    {
+      "src": "photos/lt_palms/05.webp",
+      "thumb": "photos/lt_palms/05_t.webp",
+      "w": 1040,
+      "h": 585,
+      "tw": 400,
+      "th": 225,
+      "cat": "Dining and amenities",
+      "cap": "Essensia farm-to-table tropical veranda dining on site",
+      "credit": "Live Dec 12 Listing",
+      "creditUrl": "https://symphony.cdn.tambourine.com/the-palms-hotel-and-spa-redesi/media/palmshotelandspa-essensia-gallery-3-6a44383cd3d5d.webp"
     }
   ]
 }

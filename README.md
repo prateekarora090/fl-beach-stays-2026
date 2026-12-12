@@ -14,13 +14,14 @@ Interactive family trip planner & live availability/arbitrage tracker for **9 ad
 - **Budget:** Group target roughly **\$10k–\$27k all-in** (6–7 nights).
 
 ## Repository Structure
-- `public/` — Full deployable static web application (`index.html`, `styles.css`, `app.js`, `vendor/maplibre-gl.*`, `data/site_data.json`, and all **461 verified local WebP photos** in `public/photos/`).
+- `public/` — Full deployable static web application with **5 top-level tabs** (`Family Shortlist`, `Best Resorts & Condos`, `One-Roof Houses`, `W Rescue & Holds`, and `Full Explorer & Map`), single-source-of-truth in-place categorized photo modal, floating return-to-guide pill (`index.html`, `styles.css`, `app.js`, `editorial.js`, `vendor/maplibre-gl.*`, `data/site_data.json`, and all **467 verified local WebP photos** in `public/photos/`).
+- `editorial_content.py` — Curated editorial definitions (paths, refundable holds, pros/photo-verified catches with direct photo indices, baby-safety matrix, exhaustive W Fort Lauderdale playbook, and visual arbitrage cards) referencing `DATA.options` without duplicating photos or data.
 - `data/ref/` — Structured baseline dataset extracted from `fl-beach-stays-2026.pplx.app` (`options.json` [49 stays], `food_pois.json` [1,200 POIs], `beach_polygons.json` [35 sand polygons], `notes.json`).
-- `data/new_gem_photos.json` — Local WebP photo metadata for the 10 live Dec 12 gems.
+- `data/new_gem_photos.json` — Local WebP photo metadata for the live Dec 12 gems + newly profiled The Palms Hotel & Spa.
 - `fetch_new_photos.py` — Downloads & converts new property photo URLs into local full-res (1040px `.webp`) + thumbnail (400px `_t.webp`) pairs.
-- `build_master_data.py` — Merges baseline 49 stays + Dec 12 live status/arbitrage updates + new live gems into `public/data/site_data.json`.
+- `build_master_data.py` — Merges baseline 49 stays + Dec 12 live status/arbitrage updates + new live gems + `EDITORIAL` guides into `public/data/site_data.json`.
 - `build_shareable.py` — Generates a single offline-shareable HTML bundle (`shareable/fl-beach-stays-2026-complete.html`, all WebP thumbnails base64-inlined).
-- `HANDOFF.md` — Exact list of bot-gated URLs & local-browser arbitrage checks for a non-remote conversation to run next.
+- `HANDOFF.md` — Exact list of bot-gated URLs & local-browser arbitrage checks (including Marriott.com W `Deluxe 2BR Residential` lead!) for a non-remote conversation to run next.
 
 ## Quick Local Run & Rebuild
 ```bash

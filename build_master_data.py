@@ -6,6 +6,7 @@ captions, categories, walking routes, food counts, and Notes) + live Dec 12 upda
 """
 import json
 from pathlib import Path
+from editorial_content import EDITORIAL
 
 ROOT = Path("/home/antigravity/fl-beach-stays")
 REF = ROOT / "data" / "ref"
@@ -31,10 +32,10 @@ def main():
         "w": {
             "liveStatus": "booked",
             "liveLabel": "Confirmed Booked Dec 12 → See W Rescue!",
-            "liveNote": "CONFIRMED UNAVAILABLE Dec 12: Unit 709 blocked Dec 26–31; Unit 602 blocked Dec 26–29. All 12 other Google-indexed W 2BRs also blocked — HOWEVER we rescued W Fort Lauderdale with a live available 2BR + 1BR (or 3-unit 4BR) combo: see 'W Fort Lauderdale Rescued' in New Dec 12 Gems!",
+            "liveNote": "CONFIRMED UNAVAILABLE Dec 12: Unit 709 blocked Dec 26–31; Unit 602 blocked Dec 26–29. All 16+ other private W 2BRs on Airbnb, Booking.com, Agoda, LVS & Suiteness are also booked — HOWEVER Official W Hotel on Booking.com has 5 full-kitchen Superior 1BR Residential suites left with $0 prepayment & FREE CANCEL DEC 23 (WET East Pool included!): see 'W Fort Lauderdale Rescued'!",
             "sdVibe": 5.5, "wfh": 8.5, "baby": 6.5,
-            "flags": ["Wife's Original Pick", "Booked Dec 12", "Rescued via Sibling Units!"],
-            "visualSummary": "Why your wife loved it: spotless modern navy-lacquer kitchens, floor-to-ceiling ocean glass, marble soaking tubs, sunlit WFH tables, in-unit W/D. Caveats: split on floors 6 & 7, across 4-lane A1A, $125/pp/day WET East pool surcharge for private-residence guests."
+            "flags": ["Wife's Original Pick", "Booked Dec 12", "Rescued via Official Hotel Suites!"],
+            "visualSummary": "Why your wife loved it: spotless modern navy-lacquer kitchens, floor-to-ceiling ocean glass, marble soaking tubs, sunlit WFH tables, in-unit W/D. Caveats: split on floors 6 & 7, across 4-lane A1A, $125/pp/day WET East pool surcharge for private-residence guests (waived for official hotel-managed suites!)."
         },
         "ocean": {
             "liveStatus": "partial",
@@ -46,11 +47,11 @@ def main():
         },
         "conrad": {
             "liveStatus": "open",
-            "liveLabel": "Live Dec 12 · 2BR+1BR $25.3k (Booking)",
-            "liveNote": "Live Dec 12 on Booking.com (Hilton.com Akamai-gated): 2x 2BR Oceanfront Residences jumped to ~$33.6k–$33.9k, but 1x 2BR Oceanfront Residence (1,200 sqft) + 1x 1BR Suite = ~$25,279 all-in (free cancel before Dec 24!).",
+            "liveLabel": "Live Dec 12 · Free Cancel Dec 24 ($0 Down!)",
+            "liveNote": "LIVE DEC 12 VERIFIED (Booking.com & Agoda): 2BR Oceanfront Residence (1,200 sqft, $15,000 + 13% tax) + 1BR Residence (920 sqft, $8,862 + 13% tax) = ~$26,878 all-in with $0 PREPAYMENT & FREE CANCEL BEFORE DEC 24 (Dec 25 if Dec 27–Jan 2)! Agoda also has a LARGER 1,496 sqft 2BR Intra/Ocean (last room!) at $2,285/nt ($215/nt less) w/ Free cancel Dec 24 & $0 due until Dec 22!",
             "sdVibe": 6.0, "wfh": 8.0, "baby": 6.5,
-            "flags": ["Luxury Cousin to W", "Free Cancel Dec 24 (Booking)", "Across A1A", "2x2BR Now $33.6k"],
-            "visualSummary": "Warm cream/taupe 5-star coastal luxury with waterfall kitchen islands, sunlit ocean dining alcoves, and 9.2/10 service. Across A1A; 2BR+1BR keeps it under $27k with free cancellation until Dec 24."
+            "flags": ["Luxury Cousin to W", "$0 Down · Free Cancel Dec 24", "Agoda 1,496 sqft 2BR Deal", "Across A1A"],
+            "visualSummary": "Warm cream/taupe 5-star coastal luxury 1 block north of W with waterfall kitchen islands, sunlit ocean dining alcoves, and 9.2/10 service. Across A1A; Booking.com 2BR+1BR (~$26.9k) or Agoda's 1,496 sqft 2BR give zero-prepayment free cancellation until Dec 24."
         },
         "bpA": {
             "liveStatus": "open",
@@ -149,8 +150,11 @@ def main():
         },
         "lt_palms": {
             "liveStatus": "open",
-            "liveLabel": "Live Dec 12 · $698/nt Hotels.com (Free Cancel Dec 12)",
-            "liveNote": "Live Dec 12 Google Hotels arbitrage (2 guests/nt w/ fees): Hotels.com $698/nt (Free cancel Dec 12) | Official $722/nt | Expedia/Super $740/nt | Agoda/Booking $764/nt."
+            "liveLabel": "Live Dec 12 · $698/nt Hotels.com (6 Photos Added!)",
+            "liveNote": "LIVE DEC 12 VERIFIED (6 official photos added!): Hotels.com $698/nt | Official $719/nt | Booking.com $712/nt ($4,582 + 14% tax/rm) | Agoda $738/nt. IMPORTANT CANCELLATION CATCH: Booking.com & Agoda charge 1st-night penalty immediately (NO free cancellation); Hotels.com free-cancel cutoff was Dec 12.",
+            "sdVibe": 6.5, "wfh": 5.5, "baby": 7.5,
+            "flags": ["On the Sand", "Tropical Gardens", "6 Official Photos Added", "Booking/Agoda: 1st-Night Penalty!", "No Kitchen"],
+            "visualSummary": "Lush, family-owned boutique resort directly on Mid-Beach sand & boardwalk (3025 Collins Ave) with shaded tropical gardens, Essensia farm-to-table dining, and renovated rooms — calmer than mega-towers, though separate hotel rooms with no kitchen and strict immediate cancellation penalties on Booking/Agoda."
         },
         "trump": {
             "liveStatus": "limited",
@@ -197,6 +201,26 @@ def main():
         if o["id"] == "w":
             o["available"] = False
             o["availNote"] = "Confirmed booked Dec 12 (709 blocked Dec 26–31; 602 blocked Dec 26–29) — see 'W Fort Lauderdale Rescued' in New Dec 12 Gems!"
+        elif o["id"] == "lt_palms":
+            o["profiled"] = True
+            o["photos"] = new_photos.get("lt_palms", [])
+            o["pool"] = "shared"
+            o["hotTub"] = True
+            o["tier"] = "fallback"
+            o["tierLabel"] = "Resort fallback (Photos added!)"
+            o["links"] = [
+                {"label": "Google Hotels ($698 Hotels.com)", "url": "https://www.google.com/travel/hotels?q=The+Palms+Hotel+and+Spa+Miami+Beach"},
+                {"label": "Booking.com ($712/nt · 1st-nt penalty)", "url": "https://www.booking.com/hotel/us/the-palms-south-beach.html?checkin=2026-12-26&checkout=2027-01-01"}
+            ]
+        elif o["id"] == "conrad":
+            o["quotes"][0]["total"] = 26878
+            o["quotes"][0]["cmp"] = 26878
+            o["quotes"][0]["cmpEst"] = True
+            o["quotes"][0]["label"] = "Booking 2BR+1BR ($0 down, Free Dec 24)"
+            o["quotes"][0]["cancel"] = {"kind": "date", "label": "Free before Dec 24 ($0 down)", "date": "2026-12-24"}
+            o["quotes"][0]["note"] = "Live Dec 12 Booking.com: 2BR Oceanfront (1,200 sqft, $15,000+tax) + 1BR Residence (920 sqft, $8,862+tax) = ~$26,878 all-in ($0 prepayment, Free cancel Dec 24; Dec 25 if Dec 27–Jan 2). Agoda also has a 1,496 sqft 2BR Intra/Ocean at $2,285/nt (Free cancel Dec 24)."
+            o["links"].insert(0, {"label": "Booking.com 2BR+1BR (Free Dec 24)", "url": "https://www.booking.com/hotel/us/conrad-fort-lauderdale-beach.html?checkin=2026-12-26&checkout=2027-01-01&group_adults=4&no_rooms=1"})
+            o["links"].insert(1, {"label": "Agoda 1,496 sqft 2BR ($2,285/nt)", "url": "https://www.agoda.com/conrad-fortlauderdale-beach/hotel/fort-lauderdale-fl-us.html?checkIn=2026-12-26&los=6&rooms=1&adults=4"})
         elif o["id"] == "bpA":
             # Keep original quote AND add live Dec 12 price update note
             o["quotes"][0]["total"] = 10010
@@ -260,47 +284,47 @@ def main():
         },
         {
             "id": "w_rescue",
-            "name": "W Fort Lauderdale RESCUED — 2BR + 1BR Pair (or 3-Unit 4BR)",
-            "short": "W FLL Rescued (2BR+1BR)",
+            "name": "W Fort Lauderdale RESCUED — Safe $0-Down Dec 23 Hold (3× Hotel 1BRs or 2BR+1BR)",
+            "short": "W FLL Rescued (Free Dec 23!)",
             "tier": "new_gem", "tierLabel": "New Dec 12 Gem",
             "region": "Fort Lauderdale", "area": "Fort Lauderdale Beach (401 N FLL Beach Blvd)",
-            "type": "condo", "typeLabel": "2–3 W condos",
+            "type": "condo", "typeLabel": "2–3 W kitchen suites",
             "lat": 26.128536, "lng": -80.104156,
             "pin": "Building location (401 N Fort Lauderdale Beach Blvd)",
             "pinApprox": False, "inDoc": True, "docRef": "Rescues Doc #2: W Fort Lauderdale", "available": True, "profiled": True,
-            "liveStatus": "open", "liveLabel": "W RESCUED DEC 12 · 6 & 7 Nights Open!",
-            "liveNote": "WE RESCUED W FOR YOUR WIFE! Live Dec 12 on Airbnb + Booking.com: Unit A (2BR/2BA, max 6, $9,345 6-nt / $11,380 7-nt) + Unit B1 (17th Fl 1BR Unit 1703, 5.0★ Superhost, FREE CANCEL DEC 21, $3,570 6-nt / $3,745 7-nt) = ~$13,661 all-in (6 nts) / ~$15,995 (7 nts) across 2 units! Want 4 FULL bedrooms? Add 18th Fl 1BR ($5,054) OR Booking.com Hotel-Managed 1BR (~$5,926–$6,468, free cancel Dec 23, includes hotel pool!) = ~$18.8k–$19.6k for 4BR/4BA!",
+            "liveStatus": "open", "liveLabel": "W RESCUED DEC 12 · $0 Down · Free Cancel Dec 23!",
+            "liveNote": "EXHAUSTIVE DEC 12 W AUDIT (23+ listings checked): Unit 1703 just got booked (Dec 25–Jan 4) and NO second W 2BR exists online (the lone Airbnb 2BR #1643612657924138214 at $9,345 is 24h-cancel ONLY). HOWEVER Official W Hotel on Booking.com has 5 left of Superior 1BR Residential (804 sqft, full kitchen + W/D, WET East Hotel Pool INCLUDED!) with $0 PREPAYMENT & FREE CANCEL DEC 23: 3× 1BRs = ~$19,000 all-in (or 2× 1BR + 1 King = ~$17,050; or 1× Airbnb 2BR non-ref + 1× Booking 1BR = ~$15,804). HOT PHONE/LOCAL LEAD: Google Hotels showed Marriott Direct offering Deluxe 2BR Residential ($909–$1,004/nt, Free Dec 27) — call W at (954) 414-8200!",
             "sdVibe": 6.0, "wfh": 8.5, "baby": 6.5,
-            "flags": ["W RESCUED!", "Wife's Dream Saved", "6 or 7 Nights Open", "Option for 4BR (3 Units)", "43 Food · 9 Cafes", "East Pool $125/pp/day Note"],
-            "visualSummary": "Exact same iconic W Fort Lauderdale residence tower your wife loved — modern bright kitchens, ocean balconies, walkable to Steak 954, El Vez, SoBe Vegan, Le Marche Gourmet, and 9 cafes! Unit 1703 has 5.0★ Superhost reviews & free cancel before Dec 21. Important verified disclosure: private-residence guests get Wet West Pool + 2 beach chairs/umbrella in the $62.15/nt resort fee, while WET East Pool charges $125/person/day (unless booked via the Booking.com hotel-managed 1BR!).",
+            "flags": ["W RESCUED!", "$0 Down · Free Cancel Dec 23", "WET East Pool Included!", "No 2nd 2BR Online", "Call Marriott Direct Lead!", "43 Food · 9 Cafes"],
+            "visualSummary": "Exact same iconic W Fort Lauderdale tower your wife loved (43 walkable restaurants & 9 cafes: Steak 954, El Vez, Le Marche Gourmet, SoBe Vegan). Booking.com official hotel Superior 1BR Residential suites (804 sqft, full kitchen, washer/dryer, balcony, infants free) INCLUDE the main WET East Hotel Pool deck (saving $125/person/day vs private Airbnb units!) with $0 prepayment and free cancellation before Dec 23 (Agoda: free before Dec 24; Trip.com Spectacular Suite: $5,553 all-in!).",
             "quotes": [{
-                "key": "main", "label": "Airbnb 2BR + 1BR (Dec 26–Jan 1)", "total": 13660.5, "cmp": 13660.5, "cmpEst": True,
-                "basis": "all-in est. ($12,915 Airbnb + $746 resort fees)", "bedrooms": 3, "units": 2, "sqft": 2300,
-                "cancel": {"kind": "24h", "label": "2BR: 24h cancel | 1BR 1703: Free Dec 21"},
-                "src": "Airbnb live Dec 12",
-                "url": "https://www.airbnb.com/rooms/1643612657924138214",
-                "note": "6 nts Dec 26–Jan 1: $13,661 (2 units, 3BR) | 7 nts Dec 26–Jan 2: $15,995 | 3-unit 4BR upgrade: ~$18,805–$19,600 w/ 18th Fl 1BR or Booking.com hotel-managed 1BR.",
-                "nightly": 2277, "perBedNight": 759, "perSqft": 5.94
+                "key": "main", "label": "Booking 3× Hotel 1BR Res (Free Dec 23)", "total": 19000, "cmp": 19000, "cmpEst": True,
+                "basis": "all-in est. ($0 prepayment · WET East Pool incl.)", "bedrooms": 3, "units": 3, "sqft": 2412,
+                "cancel": {"kind": "date", "label": "Free before Dec 23 ($0 today)", "date": "2026-12-23"},
+                "src": "Booking.com Official W Hotel live Dec 12 (5 left)",
+                "url": "https://www.booking.com/hotel/us/w-fort-lauderdale.html?checkin=2026-12-26&checkout=2027-01-01&group_adults=4&no_rooms=1",
+                "note": "3× Booking Superior 1BR Residential ($5,724 + 13% tax for 4 adults; $5,424 + 13% tax for 3 adults + infant) = ~$19,000 all-in ($0 down, Free Dec 23). Alternatives: 2× 1BR + 1 King = ~$17,050 (Free Dec 23) | 1× Airbnb lone 2BR ($9,345, 24h ONLY!) + 1× Booking 1BR = ~$15,804 (2 units) | Trip.com Spectacular Suite $5,553 all-in | Call W (954) 414-8200 re Marriott Direct 2BR ($909–$1,004/nt)!",
+                "nightly": 3167, "perBedNight": 1056, "perSqft": 7.88
             }],
-            "baths": 3, "sleeps": 10, "beds": ["Unit A (2BR): King, Queen (max 6)", "Unit 1703 (1BR): King + Queen sofa bed (max 4)", "+ Optional 3rd unit (1BR): King + sofa bed for 4BR total"], "bedCount": 5,
-            "sqftStatus": "estimated (~1,500 + ~800 sq ft)",
-            "together": {"units": 2, "label": "2 condos in W Tower (or 3 units for 4 full BRs)"},
-            "living": "2–3 living rooms, full kitchens, ocean balconies", "kitchen": "full", "pool": "shared", "hotTub": True, "laundry": True,
-            "parking": "Valet $67.41/nt", "crib": "Request via host/hotel",
+            "baths": 3, "sleeps": 12, "beds": ["3× Superior 1BR Residential: 1 King + 1 Sofa Bed + full kitchen + W/D each (2,412 sq ft total)", "OR 1× Airbnb 2BR (King + Queen, max 6, non-ref) + 1× Booking 1BR (King + sofa, max 4)"], "bedCount": 6,
+            "sqftStatus": "official Booking spec (804 sq ft x 3 = 2,412 sq ft)",
+            "together": {"units": 3, "label": "3 hotel-managed kitchen suites (or 2 units w/ non-ref Airbnb 2BR)"},
+            "living": "3 ocean-view living rooms, full kitchens, balconies & W/D", "kitchen": "full", "pool": "shared", "hotTub": True, "laundry": True,
+            "parking": "Valet $67.41/nt", "crib": "Free stay for infant; request crib via W Hotel",
             "beach": {"cat": "road", "catLabel": "Across A1A (3 min)", "catDesc": "Crosswalk over A1A", "mins": 3, "walkEquiv": 3, "routedM": 239, "edgeM": 81, "crossing": "North Fort Lauderdale Beach Blvd (A1A, main road)", "route": [[-80.104156, 26.128536], [-80.1033, 26.128536]]},
             "food": {"n5": 23, "n10": 43, "cafes10": 9, "cafe": {"n": "Le Marche Gourmet Market & Starbucks", "m": 248}, "grocery": {"n": "Publix", "m": 2199}, "walkScore": 57, "walkScoreDesc": "Walkable (Steak 954, El Vez, Lona, SoBe Vegan, 9 cafes in 10 min)"},
-            "rating": {"score": 5.0, "scale": 5, "count": 16, "src": "Airbnb (Unit 1703 5.0★/16; 18th Fl 5.0★/3)"},
-            "verdict": "W IS NOT LOST! Pair Unit A (2BR) + Unit 1703 (1BR, 5.0★) for ~$13,661 (6 nts) / ~$15,995 (7 nts) — OR add a 3rd 1BR unit (~$18.8k–$19.6k total) so every couple gets a closed bedroom at W!",
+            "rating": {"score": 8.2, "scale": 10, "count": 5065, "src": "Google / Booking Official W Hotel"},
+            "verdict": "SAFE $0-DOWN W HOLD FOUND: No second 2BR is open online, but Booking.com official W Hotel has 5 full-kitchen 1BR Residential suites left ($0 prepayment, Free cancel Dec 23, WET East Pool INCLUDED!) — plus call W (954-414-8200) re Marriott Direct's $909–$1,004/nt 2BR feed!",
             "links": [
-                {"label": "Unit A: W 2BR/2BA ($9,345 6nt)", "url": "https://www.airbnb.com/rooms/1643612657924138214"},
-                {"label": "Unit B1: W 1703 1BR ($3,570 · Free Dec 21)", "url": "https://www.airbnb.com/rooms/1542191486032917586"},
-                {"label": "Unit B2: W 18th Fl 1BR ($5,054)", "url": "https://www.airbnb.com/rooms/1678518207803044871"},
-                {"label": "Unit B3: Booking Hotel-Managed 1BR (~$5.9k)", "url": "https://www.booking.com/hotel/us/w-fort-lauderdale.html?checkin=2026-12-26&checkout=2027-01-01"}
+                {"label": "Booking.com Hotel 1BR Res (Free Dec 23)", "url": "https://www.booking.com/hotel/us/w-fort-lauderdale.html?checkin=2026-12-26&checkout=2027-01-01&group_adults=4&no_rooms=1"},
+                {"label": "Agoda Hotel 1BR Res (Free Dec 24)", "url": "https://www.agoda.com/w-fort-lauderdale_7/hotel/fort-lauderdale-fl-us.html?checkIn=2026-12-26&los=6&rooms=1&adults=4"},
+                {"label": "Airbnb Lone 2BR ($9,345 · 24h ONLY!)", "url": "https://www.airbnb.com/rooms/1643612657924138214?check_in=2026-12-26&check_out=2027-01-01&adults=6"},
+                {"label": "Trip.com Suite ($5,553 All-In)", "url": "https://www.trip.com/hotels/fort-lauderdale-hotel-detail-2382540/w-fort-lauderdale/"}
             ],
             "sections": {
-                "fit": "Direct live rescue of your wife's favorite W Fort Lauderdale Residences after Jeffrey's 709 & 602 were booked. Open for BOTH 6 nights (Dec 26–Jan 1) and 7 nights (Dec 26–Jan 2), with 43 restaurants and 9 cafes within a 10-minute walk.",
-                "tradeoffs": "2-unit combo is 3 closed bedrooms + queen sofa bed (sleeps 10); adding a 3rd 1BR unit gives 4 full bedrooms for ~$18.8k–$19.6k. Still crosses A1A; private-residence guests pay $125/person/day if they want WET East Pool (West Pool + beach chairs included in $62.15/nt resort fee).",
-                "booking": "Unit A (2BR) has 24h free cancellation, so confirm alignment before booking; Unit 1703 has free cancellation before Dec 21 and Booking.com's hotel-managed 1BR has free cancellation before Dec 23."
+                "fit": "Direct live rescue of W Fort Lauderdale with ZERO cancellation risk: Booking.com official W Hotel Superior 1BR Residential suites (804 sqft, full kitchen, washer/dryer, balcony, max 4) include the main WET East Oceanfront Pool deck and require $0 prepayment with free cancellation until Dec 23 (Dec 24 on Agoda).",
+                "tradeoffs": "No 2× 2BR pair is available online across Airbnb, Booking, Agoda, LVS, or Suiteness (Unit 1703 also just booked Dec 25–Jan 4). The lone Airbnb 2BR ($9,345, 0 reviews) is non-refundable after 24h and only includes WET West Pool ($125/pp/day extra for WET East). Official 3× 1BRs split into 3 separate units and still cross 4-lane A1A.",
+                "booking": "Hold 2 or 3 Superior 1BR Residential suites on Booking.com ($0 today, free cancel before Dec 23) as a risk-free safety net, AND call W Fort Lauderdale directly at (954) 414-8200 (or check marriott.com locally) to ask about the Deluxe 2BR Residential Suite ($909–$1,004/nt) surfaced on Google Hotels!"
             },
             "photos": new_photos.get("w_rescue", [])
         },
@@ -669,7 +693,9 @@ def main():
     # Enrich Notes with Live Dec 12 Arbitrage Ledger & Bot-Gate Log
     notes["dec12Arbitrage"] = [
         {"stay": "Lyfe Resort 4111 (2× 2BR ON SAND)", "best": "Agoda: $13,273 all-in (+ ~$480 resort fees, Free cancel Dec 19)", "alt": "Airbnb & Direct: Sold out Dec 26–Jan 1", "delta": "Exclusive 4-unit inventory"},
-        {"stay": "W Fort Lauderdale Rescued", "best": "Airbnb 2BR + 1703 1BR: ~$13,661 (6nt) / ~$15,995 (7nt)", "alt": "W Hotel Rooms (Hotels.com): $23,154–$27,778", "delta": "Save $9.5k–$14k"},
+        {"stay": "W Fort Lauderdale Rescued (Official Hotel)", "best": "Trip.com Suite: $5,553 all-in Free Cancel | Booking 1BR Res: ~$6,086–$6,425 ($0 down, Free Dec 23, WET East Pool incl.)", "alt": "Hotels.com 5 standard rooms: $23,154+ | Airbnb lone 2BR: $9,345 (24h ONLY)", "delta": "Save ~$870/suite (Trip) + $125/pp/d East Pool"},
+        {"stay": "W Fort Lauderdale Marriott Direct Lead", "best": "Google Hotels Marriott Sponsored: Deluxe 2BR Residential $909–$1,004/nt (Free Dec 27)", "alt": "Booking/Agoda/Airbnb: 0 second 2BRs available online", "delta": "Call W (954) 414-8200 / check locally!"},
+        {"stay": "Conrad Fort Lauderdale Beach", "best": "Agoda 1,496 sqft 2BR Intra/Ocean: $2,285/nt (Free Dec 24) | Booking 2BR+1BR: ~$26,878 ($0 down, Free Dec 24)", "alt": "Oceanfront 2BR (1,200 sqft): $2,445–$2,500/nt", "delta": "Save $215/nt for +296 sqft!"},
         {"stay": "Seacoast Suites (2× 2BR ON SAND)", "best": "Agoda: $10,352 all-in (last 2 rooms)", "alt": "Direct: $10,733 all-in (book Partial Ocean View for infant)", "delta": "Save $381 (and $16k vs 6BR house)"},
         {"stay": "Carillon Miami (2BR+1BR ON SAND)", "best": "Direct Dec 27–Jan 2: $19,528 (I Prefer) / $23,437 (Free cancel Dec 20)", "alt": "Dec 26–Jan 1: 2BR Sold Out", "delta": "±1 day unlocks resort"},
         {"stay": "Marlin Key 5BR (7 nts Dec 26–Jan 2)", "best": "Latitude Key Direct: $15,440 all-in", "alt": "Airbnb ~$16,196 / Vrbo ~$16,243 / Booking ~$15,980", "delta": "Save $540–$803"},
@@ -678,12 +704,12 @@ def main():
         {"stay": "BeachPlace Towers (Construction Note)", "best": "RedWeek Dec 26–Jan 2 (2BR+1BR): $5,124 pre-tax | Airbnb 2×2BR: $10,010", "alt": "Agoda 3×1BR: $14,709", "delta": "Save $4.7k–$9.6k"},
         {"stay": "Marriott Harbor Beach (Google Hotels)", "best": "Super.com: $569/nt | KAYAK: $591/nt", "alt": "Official/Booking: $630/nt | Agoda: $641/nt", "delta": "Save ~10% (~$1.8k on 5 rms)"},
         {"stay": "Margaritaville Hollywood (Google Hotels)", "best": "Super.com: $583/nt | Vio: $599/nt", "alt": "Official Site: $661/nt", "delta": "Save ~12% (~$2.3k on 5 rms)"},
-        {"stay": "The Palms Mid-Beach (Google Hotels)", "best": "Hotels.com: $698/nt (Free cancel Dec 12)", "alt": "Agoda/Booking/Priceline: $764/nt", "delta": "Save ~9%"},
+        {"stay": "The Palms Mid-Beach (6 Photos Added!)", "best": "Hotels.com: $698/nt | Official: $719/nt", "alt": "Booking $712/nt & Agoda $738/nt (NO free cancel — 1st-nt penalty!)", "delta": "Save ~9% (watch cancel!)"},
         {"stay": "Hollywood Beach Marriott (Google Hotels)", "best": "KAYAK & momondo: $419/nt", "alt": "Official: $448/nt | Super.com: $453/nt", "delta": "Save ~7%"},
     ]
     notes["botGateLog"] = [
-        "Verified live on Dec 12, 2026 via Airbnb, Booking.com, Agoda, Google Hotels / Google Vacation Rentals, RedWeek, Koala, Latitude Key Direct, KFE Management Direct, Carillon Synxis Direct, Seacoast Direct, Marenas Direct, Atlantic Hotel Direct, By The Sea Vacation Villas, Florida Luxury Rentals, and Vacasa.",
-        "Anti-bot / CAPTCHA gates encountered (strictly never bypassed): Vrbo ('Bot or Not?' HTTP 429), Expedia ('Show us your human side' HTTP 429), TripAdvisor (DataDome CAPTCHA HTTP 403), Marriott.com & Hilton.com (Akamai Access Denied), and Synxis WAF on Fontainebleau/Solé direct portals. Cross-platform arbitrage for hotels was captured via Google Hotels live feeds (which include Expedia, Hotels.com, Super.com, Vio, KAYAK, Booking, Agoda, and Official direct rates side-by-side)."
+        "Verified live on Dec 12, 2026 via Airbnb, Booking.com (official hotels + 8 private W 2BRs), Agoda, Trip.com list feeds, Google Hotels / Google Vacation Rentals, Suiteness, Bluepillow, RedWeek, Koala, Latitude Key Direct, Luxury Vacation Stays Direct, KFE Management Direct, Carillon Synxis Direct, Seacoast Direct, Marenas Direct, Atlantic Hotel Direct, By The Sea Vacation Villas, Florida Luxury Rentals, Vacasa, and The Palms Official.",
+        "Anti-bot / CAPTCHA gates encountered (strictly never bypassed — cataloged verbatim in HANDOFF.md for local/non-remote browser follow-up): Vrbo ('Bot or Not?' HTTP 429), Expedia ('Show us your human side' HTTP 429), TripAdvisor (DataDome CAPTCHA HTTP 403), Priceline (PerimeterX HTTP 403), Whimstay (HTTP 403), e-domizil.de & hometogo.com (Cloudflare 403), Marriott.com & Hilton.com (Akamai Access Denied), and Synxis WAF on Fontainebleau/Solé direct portals."
     ]
 
     all_opts = NEW_GEMS + base_opts
@@ -703,7 +729,8 @@ def main():
         "options": all_opts,
         "foodPois": food_pois_all,
         "beachPolygons": beach_polys,
-        "notes": notes
+        "notes": notes,
+        "editorial": EDITORIAL
     }
     out_file = out_dir / "site_data.json"
     out_file.write_text(json.dumps(payload, ensure_ascii=False))

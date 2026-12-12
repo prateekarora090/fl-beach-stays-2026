@@ -35,6 +35,7 @@ def main():
     ml_css = (PUBLIC / "vendor" / "maplibre-gl.css").read_text()
     ml_js = (PUBLIC / "vendor" / "maplibre-gl.js").read_text()
     app_js = (PUBLIC / "app.js").read_text()
+    editorial_js = (PUBLIC / "editorial.js").read_text()
     html = (PUBLIC / "index.html").read_text()
 
     # Inline CSS and MapLibre CSS
@@ -46,9 +47,10 @@ def main():
         f"<script>window.__EMBEDDED_DATA__ = {json.dumps(data, ensure_ascii=False)};</script>\n"
         f"<script>window.__EMBEDDED_THUMBS__ = {json.dumps(b64_map, ensure_ascii=False)};</script>\n"
         f"<script>{ml_js}</script>\n"
-        f"<script>{app_js}</script>"
+        f"<script>{app_js}</script>\n"
+        f"<script>{editorial_js}</script>"
     )
-    html = html.replace('<script src="./vendor/maplibre-gl.js"></script>\n  <script src="./app.js"></script>', payload_script)
+    html = html.replace('<script src="./vendor/maplibre-gl.js"></script>\n  <script src="./app.js"></script>\n  <script src="./editorial.js"></script>', payload_script)
 
     out_path = SHARE / "fl-beach-stays-2026-complete.html"
     out_path.write_text(html, encoding="utf-8")

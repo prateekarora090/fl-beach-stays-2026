@@ -35,14 +35,16 @@ Check across **Dec 26–Jan 1 (6 nts)**, **Dec 26–Jan 2 (7 nts Sat–Sat)**, *
    - Lauderdale-by-the-Sea, Hollywood Beach Broadwalk, and Surfside 4–6BR houses (Dec 26–Jan 1 & Dec 26–Jan 2)
 2. Cross-check **TripAdvisor Hotel Metasearch** for price arbitrage on: `Lyfe Resort`, `Seacoast Suites`, `Carillon Miami`, `Conrad FLL`, `Marriott Harbor Beach`, `Margaritaville Hollywood`, `The Palms`, `Hollywood Beach Marriott`, `Solé Miami`.
 
-### D. Direct Brand Portals Blocked by Akamai / WAF
-1. **Hilton.com (`Conrad Fort Lauderdale Beach`):** Re-check Hilton Honors member rate for `2 × 2BR Oceanfront Residences` (was `\$26,154` on Dec 7 with Dec 12 11:59 PM deadline; Booking.com jumped to ~`\$33.6k` on Dec 12, while Booking.com `2BR + 1BR` is ~`\$25,279` free cancel Dec 24).
-2. **Marriott.com (`W Fort Lauderdale` & `Marriott Homes & Villas`):** Check Marriott Bonvoy member rates for W `2BR Residential Suites` and `https://homes-and-villas.marriott.com/en/vacation-rentals/united-states/florida/lauderdalebythesea` (and Fort Lauderdale / Hollywood / Miami Beach).
-3. **By The Sea Realty (`bythesearealty.com`):** Cloudflare-gated; check for additional LBTS oceanfront 4–5BR listings.
-4. **Fontainebleau (`be.synxis.com?Hotel=12476`) & Solé Miami (`be.synxis.com?hotel=76620`):** Direct Synxis engines WAF-blocked in remote sandbox.
+### D. Direct Brand Portals & Meta-OTAs Blocked by Akamai / Cloudflare / PerimeterX
+1. **TOP PRIORITY — Marriott.com (`W Fort Lauderdale` 2BR Residential Suite!):** On Dec 12, Google Hotels' sponsored Marriott Official Site feed showed **`Deluxe, 2 Bedroom Residential Suite`** at **`$909/nt` (2g) / `$959/nt` (3g) / `$1,004/nt` (`Free cancellation until Dec 27`)**, even though Booking.com and Agoda showed 0 2BRs! Check `marriott.com` locally (or call W Fort Lauderdale directly at `(954) 414-8200`) to see if **1 or 2 hotel-managed 2BR Residential Suites** can be booked directly with Marriott free cancellation + WET East Pool! Also check `https://homes-and-villas.marriott.com/en/vacation-rentals/united-states/florida/lauderdalebythesea` (and Fort Lauderdale / Hollywood / Miami Beach).
+2. **W Residences 18th Fl 2BR (`$495/nt` Google Travel VR feed — Cloudflare-gated):** Check `https://www.vrbo.com/pdp/lo/134865001`, `e-domizil.de`, and `hometogo.com` for *"W Residences 18th Flr | Ocean + Int Coastal Views"* (Bluepillow showed booked, so confirm whether e-domizil/Vrbo still has real inventory).
+3. **Hilton.com (`Conrad Fort Lauderdale Beach`):** Re-check Hilton Honors member rate for `2 × 2BR Oceanfront Residences` (Booking.com live Dec 12: `2BR Oceanfront + 1BR Residence` = ~`\$26,878` all-in w/ `$0` down & Free Cancel Dec 24; Agoda has a `1,496 sq ft` 2BR Intra/Ocean at `$2,285/nt`, Free Cancel Dec 24).
+4. **Whimstay (`whimstay.com` — HTTP 403) & Priceline (`priceline.com` — PerimeterX HTTP 403):** Whimstay indexes HomeStakes W Residences 2BRs (though Booking.com showed HomeStakes 805/2108/2302/604 booked); Priceline showed `$874/nt` on Google Hotels for W 4-adult rooms.
+5. **By The Sea Realty (`bythesearealty.com`):** Cloudflare-gated; check for additional LBTS oceanfront 4–5BR listings.
+6. **Fontainebleau (`be.synxis.com?Hotel=12476`) & Solé Miami (`be.synxis.com?hotel=76620`):** Direct Synxis engines WAF-blocked in remote sandbox.
 
 ## 2. How to Update the Site After Local Checks
 1. Add any new verified property's photo URLs to `fetch_new_photos.py` and run `python3 fetch_new_photos.py`.
-2. Add/update its entry and arbitrage rows in `build_master_data.py` and run `python3 build_master_data.py`.
+2. Add/update its entry, arbitrage rows, and editorial card in `build_master_data.py` / `editorial_content.py` and run `python3 build_master_data.py`.
 3. Run `python3 build_shareable.py` to refresh the offline single-file HTML.
 4. Commit & push `main`, then sync `public/` to `gh-pages` so the live GitHub Pages site updates automatically.
