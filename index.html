@@ -112,7 +112,7 @@
           <strong>Walkable food &amp; cafes built in:</strong> Food on foot is weighted <strong>4/5</strong> by default (second only to Beach at 5/5). Toggle <strong>Places to eat and drink</strong> on the map below to inspect all <strong>1,213 restaurants, cafes/bakeries, and bars</strong> along the coast.
         </div>
         <div class="callout warn">
-          <strong>Doc correction &amp; Dec 12 status:</strong> "Luxury beach villa" and "Hollywood VRBO" are the same house (11 min over the Intracoastal bridge, 0 cafes in 10 min). W units 709 &amp; 602 are confirmed booked Dec 26–31/29 — use <strong>W FLL Rescued</strong> or <strong>Lyfe 4111 (on sand!)</strong> instead.
+          <strong>Doc correction &amp; Dec 12 status:</strong> "Luxury beach villa" and "Hollywood VRBO" are the same house (11 min over the Intracoastal bridge, 0 cafes in 10 min) <button class="btn btn-sm" style="margin-left:4px;padding:1px 7px;" onclick="jumpToStay('bwv')">See it</button>. W units 709 &amp; 602 are confirmed booked Dec 26–31/29 — use <button class="btn btn-sm" style="padding:1px 7px;" onclick="jumpToStay('w_rescue')">W FLL Rescued</button> or <button class="btn btn-sm" style="padding:1px 7px;" onclick="jumpToStay('lyfe4111')">Lyfe 4111 (on sand)</button>.
         </div>
       </div>
     </div>
@@ -123,7 +123,7 @@
         <div class="chip-group" id="quickChips">
           <button class="chip active" data-preset="all" onclick="applyPreset('all')">All (59)</button>
           <button class="chip" data-preset="new_gems" onclick="applyPreset('new_gems')">New Dec 12 Gems (10)</button>
-          <button class="chip" data-preset="onsand" onclick="applyPreset('onsand')">On the sand (≤1 min)</button>
+          <button class="chip" data-preset="onsand" onclick="applyPreset('onsand')">1 min or less to sand</button>
           <button class="chip" data-preset="one_home_5m" onclick="applyPreset('one_home_5m')">One home, ≤5 min</button>
           <button class="chip" data-preset="w_style" onclick="applyPreset('w_style')">W-Style (≤2 units + kitchen)</button>
           <button class="chip" data-preset="food_30" onclick="applyPreset('food_30')">Walkable food (30+ places)</button>
@@ -134,7 +134,7 @@
         </div>
         <div style="display:flex;gap:8px;align-items:center;">
           <button class="btn btn-sm" id="toggleFiltersBtn" onclick="toggleFilters()">Hide filters</button>
-          <button class="btn btn-sm" onclick="resetFilters()">Reset</button>
+          <button class="btn btn-sm" onclick="resetFilters()">Reset filters</button>
         </div>
       </div>
 
@@ -226,19 +226,24 @@
           <label><input id="swPriced" type="checkbox" checked onchange="renderAll()" /> Include 24 price-check hotels</label>
           <label><input id="swKitchen" type="checkbox" onchange="renderAll()" /> Full kitchen</label>
           <label><input id="swPool" type="checkbox" onchange="renderAll()" /> Pool on site</label>
-          <label><input id="swCancel" type="checkbox" onchange="renderAll()" /> Free cancel &gt;24h</label>
+          <label><input id="swCancel" type="checkbox" onchange="renderAll()" /> Free to cancel past 24 hours</label>
+          <label><input id="swDoc" type="checkbox" onchange="renderAll()" /> From your doc</label>
+          <label><input id="swPricedOnly" type="checkbox" onchange="renderAll()" /> Priced for all six nights</label>
           <label><input id="swAvail" type="checkbox" onchange="renderAll()" /> Hide booked / unavailable</label>
         </div>
         <div style="display:flex;align-items:center;gap:8px;">
-          <span style="color:var(--muted);">Sort:</span>
+          <span style="color:var(--muted);">Sort by:</span>
           <select id="fSort" onchange="renderAll()" style="border:1px solid var(--border);border-radius:8px;padding:4px 8px;background:var(--bg);font-size:12px;">
-            <option value="list">Grouped by list (New Gems first)</option>
+            <option value="list">List, then priority fit</option>
             <option value="fit">Priority Fit Score (high → low)</option>
-            <option value="priceAsc">Price (low → high)</option>
-            <option value="priceDesc">Price (high → low)</option>
-            <option value="beach">Closest to sand</option>
+            <option value="priceAsc">Price, low to high</option>
+            <option value="priceDesc">Price, high to low</option>
+            <option value="space">Space, large to small</option>
+            <option value="together">Most together first</option>
             <option value="food">Most food &amp; cafes on foot</option>
-            <option value="together">Most together (fewest units)</option>
+            <option value="beach">Closest to the sand</option>
+            <option value="cancel">Latest free cancellation</option>
+            <option value="rating">Highest rating</option>
           </select>
         </div>
       </div>
@@ -249,12 +254,13 @@
       <div class="sec-head">
         <div>
           <h2>All options on five measures</h2>
-          <p class="sec-sub">Hover or click any dot to trace one stay across Price, Space, Together, Food on foot, and Beach — then compare in the table below.</p>
+          <p class="sec-sub">Hover or click any dot to trace one stay across Price, Space, Together, Food on foot, and Beach. <span id="fadedLegend" style="color:var(--teal);font-weight:500;"></span></p>
         </div>
         <div style="display:flex;gap:12px;font-size:12px;color:var(--muted);flex-wrap:wrap;">
           <span><span class="shape shape-house" style="background:var(--emerald)"></span> New Gem / House</span>
           <span><span class="shape shape-condo" style="background:var(--teal)"></span> Condos / Villas</span>
           <span><span class="shape shape-hotel" style="background:var(--blue)"></span> Hotel Rooms</span>
+          <span><span class="shape shape-hotel" style="background:transparent;border:1.5px solid var(--grey)"></span> Not open / Booked</span>
         </div>
       </div>
 
@@ -273,14 +279,14 @@
             <thead>
               <tr>
                 <th style="width:36px;">Cmp</th>
-                <th>Stay &amp; photo</th>
+                <th class="sortable" data-sort="list" onclick="sortByCol('list')">Stay &amp; photo</th>
                 <th>Live Dec 12 status</th>
-                <th>Fit</th>
-                <th>Total</th>
-                <th>Together &amp; space</th>
-                <th>Beach &amp; crossing</th>
-                <th>Food &amp; cafes (10m)</th>
-                <th>Vibe / WFH / Baby</th>
+                <th class="sortable" data-sort="fit" onclick="sortByCol('fit')">Fit</th>
+                <th class="sortable" data-sort="priceAsc" onclick="sortByCol('priceAsc')">Total</th>
+                <th class="sortable" data-sort="together" onclick="sortByCol('together')">Together &amp; space</th>
+                <th class="sortable" data-sort="beach" onclick="sortByCol('beach')">Beach &amp; crossing</th>
+                <th class="sortable" data-sort="food" onclick="sortByCol('food')">Food &amp; cafes (10m)</th>
+                <th class="sortable" data-sort="cancel" onclick="sortByCol('cancel')">Vibe / Cancel</th>
               </tr>
             </thead>
             <tbody id="staysTbody"></tbody>
@@ -293,7 +299,7 @@
     <section id="map-section" class="report-section">
       <div class="sec-head">
         <div>
-          <h2>Map &amp; walkable food / cafes</h2>
+          <h2>Every option on one map &amp; walkable food / cafes</h2>
           <p class="sec-sub">Real street-level map with 35 sand polygons, dashed walking routes to the beach, and 1,213 real restaurants, cafes/bakeries, and bars.</p>
         </div>
       </div>
@@ -332,7 +338,7 @@
       <div class="sec-head">
         <div>
           <h2>Trade-offs across six pairs</h2>
-          <p class="sec-sub">Shaded band marks your $10k–$27k group range. Click any point to jump straight to its full photo gallery.</p>
+          <p class="sec-sub">Top-right corner is always <strong>Better on both ↗</strong> (cheaper price is plotted further right). Shaded band marks your $10k–$27k group range; faded marks show filtered-out options for context.</p>
         </div>
         <div id="scatterTip" style="font-size:13px;color:var(--teal);font-weight:600;">Hover any point to identify it.</div>
       </div>
@@ -340,14 +346,19 @@
 
       <div class="weights-layout">
         <div class="card">
-          <h3 style="margin:0 0 4px;font-size:16px;">Rank by your priorities</h3>
-          <p style="margin:0 0 12px;font-size:12.5px;color:var(--muted);">Adjust weights (0–5) to re-rank every available stay live.</p>
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:4px;">
+            <h3 style="margin:0;font-size:16px;">Rank by your priorities</h3>
+            <button class="btn btn-sm" onclick="setWeights(5,4,4,4,3,2)">Back to your brief</button>
+          </div>
+          <p style="margin:0 0 12px;font-size:12.5px;color:var(--muted);">Move the sliders and the ranking re-sorts. Set any slider to 0 to ignore it.</p>
           <div class="chip-group" style="margin-bottom:14px;">
             <button class="chip" onclick="setWeights(5,4,4,4,3,2)">Your brief</button>
             <button class="chip" onclick="setWeights(5,4,5,5,2,2)">San Diego Vibe</button>
+            <button class="chip" onclick="setWeights(5,2,2,2,2,1)">Beach above all</button>
             <button class="chip" onclick="setWeights(5,5,3,3,2,1)">Beach + Food</button>
             <button class="chip" onclick="setWeights(4,3,5,4,2,3)">One roof</button>
-            <button class="chip" onclick="setWeights(3,3,3,2,5,2)">Lowest cost</button>
+            <button class="chip" onclick="setWeights(2,2,2,2,5,2)">Lowest cost</button>
+            <button class="chip" onclick="setWeights(3,3,3,3,3,3)">All equal</button>
           </div>
           <div class="slider-row"><div class="s-head"><span>Beach / On the sand</span><span id="wvBeach">5/5</span></div><input id="wBeach" type="range" min="0" max="5" value="5" oninput="onWeights()" /></div>
           <div class="slider-row"><div class="s-head"><span>Food &amp; cafes on foot</span><span id="wvFood">4/5</span></div><input id="wFood" type="range" min="0" max="5" value="4" oninput="onWeights()" /></div>
@@ -355,10 +366,16 @@
           <div class="slider-row"><div class="s-head"><span>WFH &amp; 1-year-old baby</span><span id="wvFamily">4/5</span></div><input id="wFamily" type="range" min="0" max="5" value="4" oninput="onWeights()" /></div>
           <div class="slider-row"><div class="s-head"><span>Price value</span><span id="wvPrice">3/5</span></div><input id="wPrice" type="range" min="0" max="5" value="3" oninput="onWeights()" /></div>
           <div class="slider-row"><div class="s-head"><span>Space (sq ft)</span><span id="wvSpace">2/5</span></div><input id="wSpace" type="range" min="0" max="5" value="2" oninput="onWeights()" /></div>
+          <details class="acc" style="margin-top:8px;">
+            <summary style="font-size:12.5px;">How the fit score is built</summary>
+            <div class="acc-body" style="font-size:12px;">
+              Each measure scores 0–100: <strong>Beach</strong> = 100 on the sand, 84–96 across a quiet lane, declining with walk minutes, 0 if drive; <strong>Food on foot</strong> = diminishing log scale up to 313 places within 10 min; <strong>Together</strong> = 100 one home, 72–80 two condos, 18–38 three units, 5 separate hotel rooms; <strong>WFH &amp; Baby</strong> = visual audit blend of San Diego beach vibe (38%), WFH workspace (30%), and 1yo safety/convenience (32%); <strong>Price</strong> = linear 100 at $5.5k to 0 at $38.5k; <strong>Space</strong> = sq ft / 5,318 (omitted &amp; re-weighted when unpublished).
+            </div>
+          </details>
         </div>
         <div class="card">
           <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
-            <h3 style="margin:0;font-size:16px;">Ranked options (live available)</h3>
+            <h3 style="margin:0;font-size:16px;">Best fit for these priorities</h3>
             <button id="rankShowAllBtn" class="btn btn-sm" onclick="toggleRankAll()">Show all</button>
           </div>
           <div id="rankedGrid" class="rank-grid"></div>
@@ -371,7 +388,7 @@
       <div class="sec-head">
         <div>
           <h2>Head to head</h2>
-          <p class="sec-sub">Compare any three stays side-by-side (use checkboxes in the table above or pick from the dropdowns). Green tags highlight the best value on each line.</p>
+          <p class="sec-sub">Two or three options side by side on the same measures (tick checkboxes in the table or pick below). Green tags highlight the best of these.</p>
         </div>
       </div>
       <div class="h2h-selectors">
@@ -382,12 +399,12 @@
       <div id="h2hGrid" class="h2h-grid"></div>
     </section>
 
-    <!-- SECTION 5: PHOTOS & DETAILS (ALL 35 PROFILED STAYS × 463 PHOTOS + 24 HOTELS) -->
+    <!-- SECTION 5: PHOTOS & DETAILS (ALL 35 PROFILED STAYS × 461 PHOTOS + 24 HOTELS) -->
     <section id="photos-section" class="report-section">
       <div class="sec-head">
         <div>
-          <h2>Photos and details</h2>
-          <p class="sec-sub">Full categorized photo galleries across all 35 profiled stays (463 photos — click any image to open full-resolution lightbox carousel), followed by the 24 price-check hotels.</p>
+          <h2>Each option, with photos</h2>
+          <p class="sec-sub">Full categorized photo galleries across all 35 profiled stays (461 photos — click any image to open the full-resolution lightbox carousel), followed by the 24 price-check hotels.</p>
         </div>
       </div>
       <div id="profilesStack" class="profile-stack"></div>
@@ -409,6 +426,11 @@
       </div>
       <div class="card" id="notesContainer"></div>
     </section>
+
+    <footer class="site-footer">
+      <div>Walks, road crossings and food counts are measured from open map data: <a href="https://overturemaps.org/" target="_blank" rel="noopener">Overture Maps</a>, <a href="https://routing.openstreetmap.de/" target="_blank" rel="noopener">OpenStreetMap foot-routing</a>, <a href="https://www.walkscore.com/" target="_blank" rel="noopener">Walk Score</a>, and Florida statewide parcel records.</div>
+      <div>Live Dec 12 verification via Airbnb, Booking.com, Agoda, Google Hotels, RedWeek &amp; direct booking engines · <a href="https://github.com/prateekarora090/fl-beach-stays-2026" target="_blank" rel="noopener">GitHub Repo ↗</a></div>
+    </footer>
   </main>
 
   <!-- Full-Screen Photo Lightbox Carousel -->
