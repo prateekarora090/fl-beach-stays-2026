@@ -3,42 +3,69 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Florida Beach Stays · Dec 26 – Jan 1 (Live Dec 12 Edition · 461 Photos)</title>
-  <meta name="description" content="59 houses, condos & resorts from Fort Lauderdale to South Beach with 461 real photos, 1,213 walkable food/cafe POIs, W Fort Lauderdale rescue, on-the-sand gems, and cross-platform arbitrage." />
+  <title>Florida Beach Stays · Dec 26 – Jan 1 (Curated Family Guide + 467 Photos)</title>
+  <meta name="description" content="59 houses, condos & resorts from Fort Lauderdale to South Beach with 4 curated family guides, 467 real photos, 1,213 walkable food/cafe POIs, W Fort Lauderdale rescue & refundable holds, and cross-platform arbitrage." />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230F6E6E'/><circle cx='16' cy='12' r='5' fill='%23E8D7A7'/><path d='M4 22 Q10 18 16 22 T28 22 L28 28 L4 28 Z' fill='%23FFFFFF' opacity='0.9'/></svg>" />
   <link rel="stylesheet" href="./vendor/maplibre-gl.css" />
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
-  <!-- Sticky Navigation -->
+  <!-- Sticky Primary Navigation Tabs -->
   <header class="topbar">
     <div class="topbar-inner">
-      <nav class="nav-links" aria-label="Report sections">
-        <a href="#all-options" class="active">All options</a>
-        <a href="#map-section">Map &amp; food POIs</a>
-        <a href="#tradeoffs-section">Trade-offs</a>
-        <a href="#h2h-section">Head to head</a>
-        <a href="#photos-section">Photos &amp; details (461)</a>
-        <a href="#notes-section">Notes &amp; arbitrage</a>
+      <nav class="view-tabs" aria-label="Primary guides" role="tablist">
+        <button class="view-tab active" data-view="shortlist" role="tab" aria-selected="true" onclick="switchView('shortlist')">Family Shortlist <span class="tab-badge">Start here</span></button>
+        <button class="view-tab" data-view="resorts" role="tab" aria-selected="false" onclick="switchView('resorts')">Best Resorts &amp; Condos</button>
+        <button class="view-tab" data-view="houses" role="tab" aria-selected="false" onclick="switchView('houses')">One-Roof Houses</button>
+        <button class="view-tab" data-view="w_rescue" role="tab" aria-selected="false" onclick="switchView('w_rescue')">W Rescue &amp; Holds</button>
+        <button class="view-tab" data-view="explorer" role="tab" aria-selected="false" onclick="switchView('explorer')">Full Explorer &amp; Map <span id="explorerCountBadge" class="tab-badge">59</span></button>
       </nav>
       <div class="topbar-right">
         <div class="seg-toggle" title="How separate hotel rooms are priced">
           <button id="hotelMode5" class="active" onclick="setHotelMode('five')">Hotels: 5 rms</button>
           <button id="hotelMode3" onclick="setHotelMode('three')">3 rms</button>
         </div>
-        <span id="shownCount" class="count-pill">59 of 59 shown</span>
         <button class="btn" onclick="copyFamilyVotes()">Copy shortlist</button>
       </div>
     </div>
   </header>
 
+  <!-- Secondary Section Sub-Nav (visible in Full Explorer & Map) -->
+  <div id="explorerSubnav" class="explorer-subnav hidden">
+    <div class="explorer-subnav-inner">
+      <nav class="subnav-links" aria-label="Full explorer sections">
+        <a href="#all-options" class="active">All options</a>
+        <a href="#map-section">Map &amp; food POIs</a>
+        <a href="#tradeoffs-section">Trade-offs &amp; sliders</a>
+        <a href="#h2h-section">Head to head</a>
+        <a href="#photos-section">All galleries</a>
+        <a href="#notes-section">Notes &amp; arbitrage</a>
+      </nav>
+      <span id="shownCount" class="count-pill">59 of 59 shown</span>
+    </div>
+  </div>
+
   <main class="container">
+    <!-- TAB 1: FAMILY SHORTLIST (Editorial Start-Here Guide) -->
+    <div id="view-shortlist" class="view-panel"></div>
+
+    <!-- TAB 2: BEST RESORTS & CONDOS (On-Sand & W-Style <=2 Units + Hotel Fallbacks) -->
+    <div id="view-resorts" class="view-panel hidden"></div>
+
+    <!-- TAB 3: ONE-ROOF HOUSES (All 10 Together + Baby-Safety Matrix) -->
+    <div id="view-houses" class="view-panel hidden"></div>
+
+    <!-- TAB 4: W FORT LAUDERDALE RESCUE, CANCELLATION HOLDS & ARBITRAGE -->
+    <div id="view-w_rescue" class="view-panel hidden"></div>
+
+    <!-- TAB 5: FULL EXPLORER & MAP (100% Full Parity — All 59+ Stays, Street Map, Charts, Galleries, Notes) -->
+    <div id="view-explorer" class="view-panel hidden">
     <!-- Hero & What to Do Banner -->
     <div class="hero-header">
       <p class="eyebrow">Fort Lauderdale · Hollywood · Sunny Isles &amp; Surfside · Miami Beach · Updated Live Dec 12, 2026</p>
       <h1>Florida beach stays, Dec 26 to Jan 1 <span style="font-weight:400;color:var(--muted);font-size:0.72em;">(+ Dec 25–Jan 3 flex unlocks)</span></h1>
-      <p class="subtitle">
-        <strong>59 houses, condos &amp; resorts</strong> (all 49 baseline stays + <strong>10 brand-new live Dec 12 gems</strong>) priced for <strong>9 adults and 1 infant (1 yo)</strong>, featuring <strong>461 full-resolution photos</strong>, <strong>1,213 walkable restaurants/cafes/bars</strong>, walking routes to the sand, a <strong>W Fort Lauderdale rescue</strong>, and cross-platform price arbitrage.
+      <p class="subtitle" id="explorerSubtitle">
+        <strong>59+ houses, condos &amp; resorts</strong> priced for <strong>9 adults and 1 infant (1 yo)</strong>, featuring full-resolution categorized photo galleries, <strong>1,213 walkable restaurants/cafes/bars</strong>, walking routes to the sand, a <strong>W Fort Lauderdale rescue</strong>, and cross-platform price arbitrage.
       </p>
 
       <!-- Live Dec 12 Action Cards -->
@@ -61,15 +88,15 @@
         <article class="action-card">
           <div>
             <div class="action-card-top">
-              <span class="action-step step-teal">2. W Rescued! · 6 or 7 Nights</span>
-              <span class="action-price">~$13,661</span>
+              <span class="action-step step-teal">2. W Safe Hold · $0 Down · Free Dec 23</span>
+              <span class="action-price">~$17k–$19k</span>
             </div>
-            <div class="action-title">W Fort Lauderdale (2BR + 1BR Pair)</div>
-            <p class="action-body">709 &amp; 602 are booked, <strong>but W is NOT lost</strong>: live 2BR/2BA + 5.0★ Superhost Unit 1703 1BR (~$13.7k 6nt / ~$16k 7nt), or add a 3rd 1BR for <strong>4 closed BRs (~$18.8k–$19.6k)</strong>!</p>
+            <div class="action-title">W Fort Lauderdale (Official 1BR Kitchen Suites)</div>
+            <p class="action-body">Unit 1703 booked &amp; no 2nd 2BR online — <strong>but Booking.com official W Hotel has 5 full-kitchen 1BR Residential suites left ($0 down, Free Dec 23, WET East Pool incl.!)</strong> + call W re Marriott Direct 2BR!</p>
           </div>
           <div class="action-links">
-            <a class="btn btn-primary btn-sm" href="https://www.airbnb.com/rooms/1643612657924138214" target="_blank" rel="noopener">Unit A 2BR ↗</a>
-            <a class="btn btn-sm" href="https://www.airbnb.com/rooms/1542191486032917586" target="_blank" rel="noopener">Unit 1703 ↗</a>
+            <a class="btn btn-primary btn-sm" href="https://www.booking.com/hotel/us/w-fort-lauderdale.html?checkin=2026-12-26&checkout=2027-01-01&group_adults=4&no_rooms=1" target="_blank" rel="noopener">Booking W ↗</a>
+            <button class="btn btn-sm" onclick="switchView('w_rescue')">W Rescue tab</button>
             <button class="btn btn-sm" onclick="jumpToStay('w_rescue')">Photos &amp; details</button>
           </div>
         </article>
@@ -223,7 +250,7 @@
 
       <div class="switch-row">
         <div class="switches">
-          <label><input id="swPriced" type="checkbox" checked onchange="renderAll()" /> Include 24 price-check hotels</label>
+          <label><input id="swPriced" type="checkbox" checked onchange="renderAll()" /> Include 23 price-check hotels</label>
           <label><input id="swKitchen" type="checkbox" onchange="renderAll()" /> Full kitchen</label>
           <label><input id="swPool" type="checkbox" onchange="renderAll()" /> Pool on site</label>
           <label><input id="swCancel" type="checkbox" onchange="renderAll()" /> Free to cancel past 24 hours</label>
@@ -399,18 +426,18 @@
       <div id="h2hGrid" class="h2h-grid"></div>
     </section>
 
-    <!-- SECTION 5: PHOTOS & DETAILS (ALL 35 PROFILED STAYS × 461 PHOTOS + 24 HOTELS) -->
+    <!-- SECTION 5: PHOTOS & DETAILS (ALL 36 PROFILED STAYS × 467 PHOTOS + 23 HOTELS) -->
     <section id="photos-section" class="report-section">
       <div class="sec-head">
         <div>
           <h2>Each option, with photos</h2>
-          <p class="sec-sub">Full categorized photo galleries across all 35 profiled stays (461 photos — click any image to open the full-resolution lightbox carousel), followed by the 24 price-check hotels.</p>
+          <p class="sec-sub">Full categorized photo galleries across all 36 profiled stays (467 photos — click any image to open the full-resolution lightbox carousel), followed by the 23 price-check hotels.</p>
         </div>
       </div>
       <div id="profilesStack" class="profile-stack"></div>
 
       <div id="miniHotelsWrap" style="margin-top:32px;">
-        <h3 style="margin:0 0 4px;font-size:18px;">Price-check hotels (24)</h3>
+        <h3 style="margin:0 0 4px;font-size:18px;">Price-check hotels (23)</h3>
         <p style="margin:0 0 12px;font-size:13px;color:var(--muted);">Hotels priced on Hotels.com / Google Hotels (5 rooms or 3 rooms) without full photo profiles — updated with live Dec 12 Google Hotels arbitrage where checked.</p>
         <div id="miniHotelsGrid" class="mini-hotel-grid"></div>
       </div>
@@ -426,6 +453,7 @@
       </div>
       <div class="card" id="notesContainer"></div>
     </section>
+    </div><!-- /#view-explorer -->
 
     <footer class="site-footer">
       <div>Walks, road crossings and food counts are measured from open map data: <a href="https://overturemaps.org/" target="_blank" rel="noopener">Overture Maps</a>, <a href="https://routing.openstreetmap.de/" target="_blank" rel="noopener">OpenStreetMap foot-routing</a>, <a href="https://www.walkscore.com/" target="_blank" rel="noopener">Walk Score</a>, and Florida statewide parcel records.</div>
@@ -433,25 +461,37 @@
     </footer>
   </main>
 
-  <!-- Full-Screen Photo Lightbox Carousel -->
+  <!-- Floating Return-to-Editorial-Guide Pill -->
+  <div id="returnPill" class="return-pill hidden" role="region" aria-label="Return to previous guide">
+    <button class="ret-go" onclick="returnToGuide()">← <span id="returnPillLabel">Back to guide</span></button>
+    <button class="ret-x" onclick="clearReturnPill()" aria-label="Dismiss">✕</button>
+  </div>
+
+  <!-- Full-Screen Photo Lightbox & In-Place Categorized Gallery Modal -->
   <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true" onclick="if(event.target===this) closeLightbox()">
     <div class="lb-top">
       <div><strong id="lbStayName"></strong> · <span id="lbCounter"></span> <span id="lbCatBadge" class="pill" style="background:rgba(255,255,255,0.16);color:#fff;border-color:rgba(255,255,255,0.28);margin-left:6px;"></span></div>
-      <button class="btn btn-sm" onclick="closeLightbox()" style="background:rgba(255,255,255,0.15);color:#fff;border-color:rgba(255,255,255,0.3);">Close (Esc) ✕</button>
+      <div style="display:flex;gap:8px;align-items:center;">
+        <button id="lbModeBtn" class="btn btn-sm" onclick="toggleLightboxMode()" style="background:rgba(255,255,255,0.15);color:#fff;border-color:rgba(255,255,255,0.3);">All photos grid</button>
+        <button class="btn btn-sm" onclick="closeLightbox()" style="background:rgba(255,255,255,0.15);color:#fff;border-color:rgba(255,255,255,0.3);">Close (Esc) ✕</button>
+      </div>
     </div>
-    <div class="lb-stage">
+    <div id="lbCats" class="lb-cats"></div>
+    <div id="lbStageWrap" class="lb-stage">
       <button class="lb-nav lb-prev" onclick="stepLightbox(-1)" aria-label="Previous photo">‹</button>
       <img id="lbImg" src="" alt="" />
       <button class="lb-nav lb-next" onclick="stepLightbox(1)" aria-label="Next photo">›</button>
     </div>
-    <div class="lb-caption">
+    <div id="lbCaptionWrap" class="lb-caption">
       <span id="lbCaptionText"></span>
       <a id="lbCreditLink" href="#" target="_blank" rel="noopener" style="color:#8FE3E0;font-size:12px;">Source listing ↗</a>
     </div>
     <div id="lbThumbs" class="lb-thumbs"></div>
+    <div id="lbGridView" class="lb-grid-view hidden"></div>
   </div>
 
   <script src="./vendor/maplibre-gl.js"></script>
   <script src="./app.js"></script>
+  <script src="./editorial.js"></script>
 </body>
 </html>

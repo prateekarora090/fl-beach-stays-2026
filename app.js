@@ -89,6 +89,7 @@ function mdInline(s) {
   let out = esc(s);
   out = out.replace(/\[([^\]]+)\]\((https?:\/\/[^)]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1 ↗</a>');
   out = out.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+  out = out.replace(/`([^`]+)`/g, '<span class="inline-tag">$1</span>');
   return out;
 }
 function tierColor(o) {
@@ -568,6 +569,10 @@ function selectMapStay(id, zoomTo, fitWalk = false) {
 }
 
 function showOnMap(id) {
+  if (typeof STATE.view !== 'undefined' && STATE.view !== 'explorer' && typeof jumpFromGuide === 'function') {
+    jumpFromGuide(id, 'map');
+    return;
+  }
   document.getElementById('map-section')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   setTimeout(() => selectMapStay(id, true, true), 250);
 }
@@ -1117,6 +1122,10 @@ function setVote(stayId, v) {
   renderAll();
 }
 function jumpToStay(id) {
+  if (typeof STATE.view !== 'undefined' && STATE.view !== 'explorer' && typeof jumpFromGuide === 'function') {
+    jumpFromGuide(id, 'details');
+    return;
+  }
   const el = document.getElementById('stay-' + id);
   if (el) { el.scrollIntoView({ behavior: 'smooth', block: 'start' }); return; }
   resetFilters(false);
@@ -1126,7 +1135,7 @@ function copyFamilyVotes() {
   const entries = Object.entries(STATE.votes);
   const lines = ['Florida Beach Stays (Dec 26–Jan 1) — Family Shortlist:'];
   if (!entries.length) {
-    lines.push('Top Dec 12 Picks: Lyfe 4111 (2x2BR ON SAND, ~$13.8k Free Dec 19), W FLL Rescued (~$13.7k 2BR+1BR), Carillon Miami (Dec 27–Jan 2 ON SAND, $19.5k–$23.4k), Seacoast 4BR ON SAND ($10.4k), Marlin Key 5BR 5.0★ ($15.4k 7nt Direct), 6BR Broadwalk ($26.8k Airbnb).');
+    lines.push('Top Dec 12 Picks: Lyfe 4111 (2x2BR ON SAND, ~$13.8k Free Dec 19), W FLL Rescued, Carillon Miami (Dec 27–Jan 2 ON SAND, $19.5k–$23.4k), Seacoast 4BR ON SAND ($10.4k), Marlin Key 5BR 5.0★ ($15.4k 7nt Direct), 6BR Broadwalk ($26.8k Airbnb).');
   } else {
     entries.forEach(([id, v]) => {
       const o = DATA.options.find(x => x.id === id);
@@ -1138,7 +1147,8 @@ function copyFamilyVotes() {
 
 function renderAll() {
   const items = getFiltered();
-  document.getElementById('shownCount').textContent = `${items.length} of ${DATA.options.length} shown`;
+  const scEl = document.getElementById('shownCount');
+  if (scEl) scEl.textContent = `${items.length} of ${DATA.options.length} shown`;
   document.querySelectorAll('#quickChips .chip').forEach(c => c.classList.toggle('active', c.dataset.preset === STATE.preset));
   renderDotPlot(items);
   renderTable(items);
@@ -1146,6 +1156,7 @@ function renderAll() {
   renderTradeoffs(items);
   renderH2H();
   renderProfiles(items);
+  if (typeof renderEditorialViews === 'function') renderEditorialViews();
 }
 
 async function boot() {
@@ -1157,6 +1168,8 @@ async function boot() {
   }
   try { renderNotes(); } catch (e) { console.error('renderNotes error:', e); }
   try { renderAll(); } catch (e) { console.error('renderAll error:', e); }
-  try { initMap(); } catch (e) { console.error('initMap error:', e); }
+  if (STATE.view === 'explorer') {
+    try { initMap(); } catch (e) { console.error('initMap error:', e); }
+  }
 }
 boot();
