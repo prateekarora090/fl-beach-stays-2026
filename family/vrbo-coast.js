@@ -109,7 +109,7 @@ export function vrboReview(stays,screened){
     <div class="kicker">Vrbo · Dec 13, 2026 ET · 9 adults + 1 infant · $25,000 limit</div>
     <h1>A lively beach near Miami?</h1>
     <p class="coast-lede">No single home we could verify near Miami for $25,000 or less offered beachfront living, a lively café strip within walking distance and separate bedrooms for four couples. <b>Highland Beach</b> has the frontage but serious review concerns. <b>Hollywood</b> has the walk, and arriving Dec 27 saves $4,587.95 on Vrbo while keeping New Year’s Eve.</p>
-    <div class="coast-nav"><a href="#research/shore">Lively beachfront homes statewide →</a><a href="#research">All research →</a></div>
+    <div class="coast-nav"><a href="#research/waterfront">Waterfront near Miami · 12 properties →</a><a href="#research/shore">Lively beachfront homes statewide →</a><a href="#research">All research →</a></div>
     <div class="coast-list">${checks.map(c=>panel(c,stays,screened)).join('')}</div>
     <p class="fine">All three are research comparisons. Vrbo checkout previews for ten, subject to availability and host acceptance. Photos are from the linked listings. Dec 26–Jan 1 is the six-night baseline. DoorDash menu checks use approximate pins. Holiday delivery and stroller routes remain unconfirmed. Miami times are estimates before holiday traffic.</p>
     <details class="paper coast-log"><summary>What turned up in the five date searches?</summary>
