@@ -4,7 +4,7 @@ import {delivery,menus,foodScore} from './food-check.js?v=porch3'
 import {deliveryChipHtml} from './delivery.js?v=deliv1'
 import {poolChipHtml,poolInfo} from './pools.js?v=lively6'
 import {dimensions} from './rankings.js?v=lively6'
-import {pending} from './shortlist.js?v=gulf4'
+import {pending,listed} from './shortlist.js?v=picks2'
 
 // Same scene order across homes. Each number refers to the credited photo ID.
 export const scenes=['Outside','Beach access','Living room','Beds','Dining']
@@ -172,7 +172,7 @@ const dateLabel=q=>[q.checkin,q.checkout].map(d=>new Date(d+'T12:00:00Z').toLoca
 // Use the same registered homes as the Research gallery. Never add an unapproved
 // split to the main selector. A Perfect View keeps its research-only annex note.
 export function comparisons(stays,uber={}){
-  return stays.filter(s=>referenceIds.has(s.id)||pending(s)&&(s.units===1||s.joined||s.id==='perfect-view')).map(s=>{
+  return stays.filter(s=>referenceIds.has(s.id)||listed(s)||pending(s)&&(s.units===1||s.joined||s.id==='perfect-view')).map(s=>{
     const [beach,room,dining,bed,outside]=s.compare
     const base=[outside,beach,room,bed,dining]
     const r=notes.find(n=>n.id===s.id)||{
@@ -184,7 +184,7 @@ export function comparisons(stays,uber={}){
     const close=s.local.food.filter(f=>f.m<=400).length
     const walk=d.foodUnknown&&!count?'Food walk unclear':close+' in 5 min · '+count+' in 10 min'
     const access=r.access||s.sand
-    const isRef=referenceIds.has(s.id)
+    const isRef=referenceIds.has(s.id)||listed(s)
     const dates=s.evidence?.checkin?dateLabel(s.evidence):s.date
     const tests=['all']
     if(newIds.has(s.id))tests.push('latest')
@@ -378,7 +378,7 @@ export function photoReview(stays,uber={},offline=false){
       <p class="porch-disclosure">Group totals include tax for the dates shown. Checked Dec 13, 2026. Walks use approximate pins and 400 m or 800 m at 80 m/min. Food counts include cafés, snacks and sometimes two menus at one address. Allow more time with a stroller. Lively walks lead to a village, live music or a dining strip within about 10 minutes. Drives to downtown Miami assume light traffic. Events can change and crowds vary. Allow extra time over the holidays. DoorDash counts sampled Indian menus with vegetarian dishes. Uber Eats counts delivering Indian restaurants (open now plus schedule-ahead/dinner spots, excluding pickup-only). Vegetarian filter results can include mixed menus. The platforms cover different locations and times. Holiday delivery, availability, safe crossings and neighborhood conditions need confirmation.</p>
     </div>
     <div class="porch-grid">${items.map(item=>card(item,offline)).join('')}</div>
-    <p class="porch-disclosure">These are comparison notes. ${benchmarks.length} homes are on Stays. The other ${items.length-benchmarks.length} are under review. The detached bedroom and the two-villa layout are research notes only.</p>
+    <p class="porch-disclosure">These are comparison notes. ${items.filter(x=>x.isRef).length} homes are on Stays. The other ${items.filter(x=>!x.isRef).length} are under review. The detached bedroom and the two-villa layout are research notes only.</p>
   </section>`
 }
 

@@ -1,5 +1,5 @@
 import {source,warning,label} from './evidence.js?v=coast1'
-import {shortlist,highlights,topPick} from './shortlist.js?v=gulf4'
+import {shortlist,highlights,topPick} from './shortlist.js?v=picks2'
 import {deliveryChipHtml} from './delivery.js?v=deliv1'
 import {poolChipHtml} from './pools.js?v=deliv1'
 // Family-only personalization can travel in the fragment of an invitation.
