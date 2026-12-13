@@ -1845,8 +1845,14 @@ table.stays-table th.sorted { color: var(--teal); }
 .family-entry .entry-title {font:600 24px/1.18 Georgia,serif;letter-spacing:-.025em;color:#133d3b}
 .family-entry p {margin:4px 0 0;font-size:14px;color:#355552}
 .family-entry .entry-compare {margin-left:auto;background:#14635f;border-radius:8px;color:white;font-size:14px;padding:11px 15px;font-weight:600;text-align:center}
-.family-coverage {margin:10px 0 17px;color:#804032;font-size:13px}
+.family-coverage {margin:10px 0 8px;color:#804032;font-size:13px}
 .family-coverage summary {cursor:pointer}
+.scope-brief {margin:0 0 17px;color:#1b4d4a;font-size:13px}
+.scope-brief summary {cursor:pointer;font-weight:600}
+.scope-brief-body {margin-top:8px;padding:12px 15px;background:#f3f8f6;border:1px solid #c7ddd6;border-radius:10px;color:#223836;line-height:1.55}
+.scope-brief-body p {margin:0 0 6px}
+.scope-brief-links {font-size:12.5px;color:#415b58}
+.scope-brief-links a {font-weight:600;color:#0f6e6e}
 @media(max-width:940px){
   .family-entry {display:grid;grid-template-columns:auto 1fr;padding:12px;gap:10px 14px}
   .family-entry .entry-compare {margin:0;grid-column:1/-1;padding:8px}
