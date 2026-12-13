@@ -1,6 +1,6 @@
 import {shortlist,topPick,pending} from './shortlist.js?v=tide1'
-import {label,source} from './evidence.js?v=tide2'
-import {locator,mapRow} from './locator.js?v=tide1'
+import {label,source} from './evidence.js?v=tide3'
+import {locator,mapRow} from './locator.js?v=tide3'
 import {trace} from './trace.js'
 // Direct measurements for the reader. Keep these independent of editorial scores.
 // Area in square feet. Beach time in minutes, zero denotes direct frontage.
@@ -13,6 +13,13 @@ export const measures = [
   {id:'beach',name:'Beach',help:'Minutes to the sand',dir:1}
 ]
 export const dimensions = {
+  'double-jack':{space:3399,source:'Southern Holiday Homes lists 3,399 ft².',beach:0,beachNote:'Wooden walkway with beach steps.',foodUnknown:true,foodNote:'No named stops verified inside the ten-minute sample. Expedia puts Fonville Press at 16 minutes.'},
+  'whale-rested':{space:2515,estimated:true,source:'Expedia lists 2,515 ft² for Whale Rested in the Delos row. Confirm the figure excludes decks.',beach:0,beachNote:'Living room one level up, wooden stairs from the lower terrace to sand.'},
+  stargazer:{space:2500,estimated:true,source:'Expedia lists 2,500 ft² for the five-bedroom Stargazer at Delos. Verify interior area.',beach:0,beachNote:'A furnished balcony overlooks a lower splash pool and steps to the Gulf.'},
+  'little-house':{space:2230,estimated:true,source:'Booking.com lists 2,230 ft² for the matching RealJoy layout. Confirm the specific unit and interior size.',beach:0,beachNote:'Beach stairs and a sandy dune path.'},
+  'rendon-house':{spaceNote:'Interior area unknown. Ask for a floor plan excluding the lawn and gym if it is separate.',beach:0,beachNote:'Host shows a private walkover. Vrbo lists three minutes to the beach landmark.'},
+  'flagler-patio':{spaceNote:'Interior area unknown. Request the heated floor area including the bonus room.',beach:0,beachNote:'Grass and dunes can obscure the beach from the patio.'},
+  'ocean-vistas-502':{space:3000,source:'Vrbo lists 3,000 ft² indoors, excluding the 500 ft² balcony.',beach:0,beachNote:'The building fronts the beach. Getting to sand takes an elevator ride and a walk through shared grounds.'},
   'happy-ours':{space:3800,estimated:true,source:'The manager estimates 3,800 ft² in the listing Q&A.',beach:0,beachNote:'Direct path across the dunes with steps.'},
   bungalow:{space:1249,estimated:true,source:'Likely 1,249 sq ft for the combined duplex, matching the manager’s property number and the local duplex record. Verify with the host.',beach:3},
   'surfside-house':{space:1440,source:'Travelocity lists 1,440 sq ft for this house.',beach:1},
@@ -91,6 +98,7 @@ export function meaning(r,i){
     const full=dollars(r.total)+' for the group · '+r.date+' · '+(r.nights||'?')+' nights. '
     return (r.nightly&&v!=null?dollars(v)+' per night for the group. ':'')+full+r.kind+'. '+(r.uncertain?'Estimate. Check taxes and fees.':'Includes tax.')+(v==null?' Excluded from this price comparison.':'')
   }
+  if(v==null&&i===3&&r.notes?.foodUnknown)return r.notes.foodNote
   if(v==null)return measures[i].name+' is unknown and excluded from the ranking.'
   if(i===0)return amount+' for the entire group · '+r.date+'. '+(r.uncertain?'Estimate. Taxes or fees may be extra.':'Includes tax. Refundable deposits are separate.')
   if(i===1)return amount+' of interior space'+(r.values[2]===4?'':' across the group’s units')+'.'+(r.notes.estimated?' Estimated.':'')
@@ -119,7 +127,7 @@ export function overview(stays,id,detail=false){
     const r=measuredStay(stay,0)
     return `<section class="at-a-glance"><div><b>${pending(stay)?'Awaiting review':'Separate units'}</b><button type="button" class="map-jump" data-locate="${id}">Map ↗</button></div>
       <div class="rank-strip">${join(measures.map((m,i)=>`<button class="measured" type="button" data-hint="${text(meaning(r,i))}" aria-label="${text(m.name+' · '+meaning(r,i))}"><span><small>${m.name}</small><em>${value(r,i,true)}${i===1&&r.values[i]!=null?' ft²':''}</em></span></button>`))}</div>
-      ${detail?`<p class="fine">${text(r.notes.source||'')} ${text(r.notes.beachNote||'')} Excluded from the main rankings.</p>`:''}</section>`
+      ${detail?`<p class="fine">${text(r.notes.source||r.notes.spaceNote||'')} ${text(r.notes.beachNote||'')} Excluded from the main rankings.</p>`:''}</section>`
   }
   return `<section class="at-a-glance"><div><b>How it ranks</b><button type="button" class="map-jump" data-locate="${id}">Map ↗</button><a href="#rankings/${id}">See all ${rows.length} stays →</a></div>${familyRanks(rows,id)}
   ${detail?`<p class="fine">${text(row.notes.source||row.notes.spaceNote||'Floor area is unconfirmed.')} ${text(row.notes.beachNote||'')} T denotes a tie. Price ranks use tax-inclusive totals for the same number of nights. A dash means no comparable rank. Food counts are samples.</p>`:''}</section>`

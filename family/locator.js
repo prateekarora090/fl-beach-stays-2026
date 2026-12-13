@@ -12,7 +12,7 @@ function loadMap(){
   return mapReady
 }
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;')
-export const mapRow=s=>({id:s.id,name:s.name,town:s.town,origin:s.local.origin,local:s.local,gulf:!!s.drive})
+export const mapRow=s=>({id:s.id,name:s.name,town:s.town,origin:s.local.origin,local:s.local,region:s.region,gulf:s.region?s.region.startsWith('Gulf'):!!s.drive})
 function sketch(r){
   const path=lines=>lines.map(l=>'M'+l.map(pt=>pt.join(',')).join(' ')).join(' ')
   if(!r.local)return ''
@@ -62,7 +62,7 @@ export function locator(el,large=false,overview=null){
     el.dataset.location=r.id
     el.toggleAttribute('data-food',!!r.local?.food.length)
     el.querySelector('.loc-head b').textContent=r.town||r.name
-    el.querySelector('.loc-head small').textContent=r.gulf?'Gulf Coast · west Florida':'Atlantic Coast · southeast Florida'
+    el.querySelector('.loc-head small').textContent=r.region||(r.gulf?'Gulf Coast · west Florida':'Atlantic Coast · southeast Florida')
     el.querySelector('.loc-tail a').href='https://www.google.com/maps/search/?api=1&query='+r.origin.join(',')
     canvas.setAttribute('aria-label',view==='all'?'All shortlisted stays':'Approximate location of '+r.name)
     if(!map||!canvas.classList.contains('loaded'))fallback.innerHTML=view==='all'?'<span>Locating stays on both coasts…</span>':sketch(r)
