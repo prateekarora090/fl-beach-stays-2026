@@ -16,7 +16,7 @@ def _ipv4(*args, **kwargs):
     return [r for r in _orig_getaddrinfo(*args, **kwargs) if r[0] == socket.AF_INET]
 socket.getaddrinfo = _ipv4
 
-ROOT = Path("/home/antigravity/fl-beach-stays")
+ROOT = Path(__file__).resolve().parent
 PUBLIC = ROOT / "public"
 REF = ROOT / "data" / "ref"
 
@@ -106,6 +106,40 @@ NEW_GEM_PHOTOS = {
         ("https://symphony.cdn.tambourine.com/the-palms-hotel-and-spa-redesi/media/palmshotelandspa-homepage-whatsetsusapart-03-rootedinfamilyshapedovertime-69a0822095293.webp", "Pool and outdoor", "Lush family-friendly tropical gardens leading straight to the sand"),
         ("https://symphony.cdn.tambourine.com/the-palms-hotel-and-spa-redesi/media/the-palms-hotel-nov-2025-superior-ocean-front-king-with-sofa_04-resized-6adf76edcf463.jpg", "Bedrooms", "Renovated Superior Oceanfront King room with sleeper sofa"),
         ("https://symphony.cdn.tambourine.com/the-palms-hotel-and-spa-redesi/media/palmshotelandspa-essensia-gallery-3-6a44383cd3d5d.webp", "Dining and amenities", "Essensia farm-to-table tropical veranda dining on site"),
+    ],
+    "roami250": [
+        ("https://images.casago.com/unit-images/pal/1043106/6857a57e2347190012e57bd5.jpg", "Living and kitchen", "Roami at 250 Collins (South of Fifth) — modern 3BR/2BA living & dining space"),
+        ("https://images.casago.com/unit-images/pal/1043106/6857a57e2347190012e57bd6.jpg", "Living and kitchen", "3BR/2BA full kitchen & dining area (0.2 mi flat walk to South Pointe Beach)"),
+        ("https://images.casago.com/unit-images/pal/1043106/692d1e870fe9060012e888c1.jpg", "Pool and outdoor", "Building rooftop pool & sunny lounge deck ($0 resort fee)"),
+        ("https://images.casago.com/unit-images/pal/1043106/6857a57e2347190012e57bd8.jpg", "Bedrooms", "3BR unit bedroom suite (King + 2 Queens + sofa bed; Pack-N-Play included)"),
+        ("https://images.casago.com/unit-images/pal/1043055/685797868949550012a1203c.jpg", "Living and kitchen", "Paired 2BR/2BA unit in same building — bright modern living room"),
+        ("https://images.casago.com/unit-images/pal/1043055/692d1e5f9339d50010d6a884.jpg", "Bedrooms", "Paired 2BR/2BA unit bedroom (2 Queens + sofa bed — 5BR/4BA combined)"),
+    ],
+    "vrbo1939329": [
+        ("https://media.vrbo.com/lodging/50000000/49020000/49010100/49010023/9a050d85.jpg?impolicy=resizecrop&ra=fit&rw=1920&rh=1080", "Beach and location", "Vrbo 1939329 aerial view (2nd row off sand — NOTE: arrow shows pool though none listed; confirm w/ host!)"),
+        ("https://media.vrbo.com/lodging/50000000/49020000/49010100/49010023/ca22ce01.jpg?impolicy=resizecrop&ra=fit&rw=1920&rh=1080", "Beach and location", "Public beach access path & shower <100 yards away (NOTE: 2019 MLS photo watermark)"),
+        ("https://media.vrbo.com/lodging/50000000/49020000/49010100/49010023/6ff7f24b.jpg?impolicy=resizecrop&ra=fit&rw=1920&rh=1080", "Beach and location", "Fort Lauderdale Beach shoreline steps from NE 30th St / Galt Ocean Mile"),
+        ("https://media.vrbo.com/lodging/50000000/49020000/49010100/49010023/eb66e95a.jpg?impolicy=resizecrop&ra=fit&rw=1920&rh=1080", "Living and kitchen", "Main living area (5BR/3BA, 0 reviews on Vrbo — confirm current condition)"),
+        ("https://media.vrbo.com/lodging/50000000/49020000/49010100/49010023/e7511f2d.jpg?impolicy=resizecrop&ra=fit&rw=1920&rh=1080", "Living and kitchen", "Dining area"),
+        ("https://media.vrbo.com/lodging/50000000/49020000/49010100/49010023/31697831.jpg?impolicy=resizecrop&ra=fit&rw=1920&rh=1080", "Living and kitchen", "Full kitchen stocked for 14"),
+        ("https://media.vrbo.com/lodging/50000000/49020000/49010100/49010023/1e6dee89.jpg?impolicy=resizecrop&ra=fit&rw=1920&rh=1080", "Bedrooms", "King master bedroom (3 King masters + 2 double bunk-bed rooms; upstairs master #3)"),
+        ("https://media.vrbo.com/lodging/50000000/49020000/49010100/49010023/be81a1e7.jpg?impolicy=resizecrop&ra=fit&rw=1920&rh=1080", "Bathrooms", "Bathroom (3 full baths total)"),
+    ],
+    "saltaire": [
+        ("https://as.wemaste.com/a68ghi/578950/1efe7645798247cda6022cf6d4fdfa76-0_webfull", "Pool and outdoor", "SaltAire Key (Coral Ridge waterfront) — heated pool, cabanas & open canal dock (CAUTION: unfenced water!)"),
+        ("https://as.wemaste.com/a68ghi/578950/9e1bc3384d8d7250c0427e6ab757762c-1_webcard", "Pool and outdoor", "Waterfront deck, dock access & al fresco dining (Whimstay $16,554 7nt Free Cancel Dec 19)"),
+        ("https://as.wemaste.com/a68ghi/578950/cfb4704a28e2f6850bb17db1f7c3c1cd-3_webcard", "Living and kitchen", "Interior living & eat-in kitchen across 4 separate suites (6BR/5BA)"),
+        ("https://as.wemaste.com/a68ghi/578950/7cb46eb6e0c3692a198a8c4f934d4126-0_webcard", "Living and kitchen", "Suite dining & WFH workspace"),
+        ("https://as.wemaste.com/a68ghi/578950/55cbfdf6a5125060b9ebbbcbda0f9a09-4_webcard", "Bedrooms", "Primary bedroom suite (4 separate suites aid baby nap separation)"),
+        ("https://as.wemaste.com/a68ghi/578950/cd47d506da5d0ef3b13f2a508fecc6e7-4_webcard", "Bathrooms", "Modern bathroom (5 baths total)"),
+    ],
+    "roami_sunny": [
+        ("https://images.casago.com/unit-images/pal/1043254/68582cc1c33dc2002e01dd78.jpg", "Living and kitchen", "Roami at Sunny Isles — modern 3BR/2BA living & kitchen (paired w/ 2BR = 5BR/4BA)"),
+        ("https://images.casago.com/unit-images/pal/1043254/68582cc1c33dc2002e01dd79.jpg", "Living and kitchen", "3BR full kitchen & dining space ($0 resort fee)"),
+        ("https://images.casago.com/unit-images/pal/1043254/692d272afbd4580013a255ea.jpg", "Pool and outdoor", "Rooftop pool with ocean views (0.2 mi to Sunny Isles Beach & Heritage Park playground)"),
+        ("https://images.casago.com/unit-images/pal/1043233/6ae31ef25e5e3c0012e9c312.jpg", "Living and kitchen", "Paired 2BR/2BA unit in same building — living area"),
+        ("https://images.casago.com/unit-images/pal/1043233/6ae31ef25e5e3c0012e9c313.jpg", "Bedrooms", "Paired 2BR unit bedroom suite (King + Queen + sofa)"),
+        ("https://images.casago.com/unit-images/pal/1043233/692d26f69af408001340702c.jpg", "Bedrooms", "Second bedroom suite (sleeps 14 across both units)"),
     ],
 }
 

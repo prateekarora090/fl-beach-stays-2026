@@ -10,7 +10,7 @@ import base64, io, json
 from pathlib import Path
 from PIL import Image
 
-ROOT = Path("/home/antigravity/fl-beach-stays")
+ROOT = Path(__file__).resolve().parent
 PUBLIC = ROOT / "public"
 SHARE = ROOT / "shareable"
 SHARE.mkdir(parents=True, exist_ok=True)

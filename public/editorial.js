@@ -776,7 +776,7 @@ function renderWRescueTab() {
 
   host.innerHTML = `
     <div class="ed-hero">
-      <p class="eyebrow">W Fort Lauderdale Deep Dive · Live Dec 12 Exhaustive Sweep</p>
+      <p class="eyebrow">W Fort Lauderdale Deep Dive · Live Dec 13 Exhaustive Marriott + OTA Sweep</p>
       <h2>${esc(wp.headline || 'W Fort Lauderdale: 2BR+2BR availability & refundable hold audit')}</h2>
       <p class="ed-hero-lead">${mdInline(wp.lead || '')}</p>
       <div class="ed-jump-bar">
@@ -796,8 +796,8 @@ function renderWRescueTab() {
 
     <div id="w-ledger" class="ed-section-head">
       <div>
-        <h2>Exhaustive W Fort Lauderdale 2BR &amp; 1BR unit-by-unit audit (Live Dec 12)</h2>
-        <p>Every private-residence listing (Airbnb, Booking.com, HomeStakes, Luxury Vacation Stays, Whimstay, WVR) and official W Hotel-managed suite checked across Dec 25 – Jan 3.</p>
+        <h2>Exhaustive W Fort Lauderdale 2BR &amp; 1BR unit-by-unit audit (Live Dec 13)</h2>
+        <p>Every private-residence listing (Airbnb, Vrbo, Booking.com, HomeStakes, Short Stay, Walker, LVS, Whimstay, HomeToGo/e-domizil) and official W Hotel-managed suite (Marriott.com, Expedia, Hotels.com, Booking, Agoda) checked across Dec 25 – Jan 3.</p>
       </div>
     </div>
     <div class="matrix-wrap">
@@ -856,7 +856,7 @@ function renderEditorialViews() {
   if (badge) badge.textContent = String(DATA.options.length);
   const sub = document.getElementById('explorerSubtitle');
   if (sub && DATA.meta) {
-    sub.innerHTML = `<strong>${DATA.meta.totalOptions} houses, condos &amp; resorts</strong> (49 baseline + <strong>${DATA.meta.newGemCount} live Dec 12 gems</strong>) priced for <strong>9 adults and 1 infant (1 yo)</strong>, featuring <strong>${DATA.meta.totalPhotos} full-resolution photos</strong>, <strong>${DATA.foodPois.length.toLocaleString()} walkable restaurants/cafes/bars</strong>, walking routes to the sand, a <strong>W Fort Lauderdale rescue</strong>, and cross-platform price arbitrage.`;
+    sub.innerHTML = `<strong>${DATA.meta.totalOptions} houses, condos &amp; resorts</strong> (49 baseline + <strong>${DATA.meta.newGemCount} live Dec 12–13 gems</strong>) priced for <strong>9 adults and 1 infant (1 yo)</strong>, featuring <strong>${DATA.meta.totalPhotos} full-resolution photos</strong>, <strong>${DATA.foodPois.length.toLocaleString()} walkable restaurants/cafes/bars</strong>, walking routes to the sand, a <strong>Marriott Direct W rescue</strong>, and cross-platform price arbitrage.`;
   }
 }
 
