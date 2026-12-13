@@ -133,7 +133,17 @@ assert.equal(place(rows,row('happy-ours'),4).rank,1)
 assert.equal(place(rows,row('happy-ours'),0),null)
 assert.equal(place(rows,row('bungalow'),0),null)
 const six=priceRows(rows,'6'),nightly=priceRows(rows,'nightly')
-assert.equal(six.filter(r=>r.values[0]!=null).length,16)
+assert.equal(six.filter(r=>r.values[0]!=null).length,14)
+const fiveNightPrices=priceRows(rows,'5')
+for(const id of ['bw6','hollywood-broadwalk-pool']){
+  const stay=populated.find(s=>s.id===id)
+  assert.deepEqual([stay.price,stay.date,stay.nights,stay.evidence.channel],[21931.83,'Dec 27 – Jan 1',5,'Vrbo'])
+  assert.equal(stay.evidence.url,'https://www.vrbo.com/3003845?chkin=2026-12-27&chkout=2027-01-01&adults=9&children=1_1')
+  assert.equal(stay.evidence.usd_deposit_refundable,500)
+  assert(stay.evidence.short_stay&&stay.taxIncluded&&stay.quotes.some(q=>q.nights===6&&q.usd_total>25000))
+  assert.equal(six.find(r=>r.id===id).values[0],null)
+  assert.equal(fiveNightPrices.find(r=>r.id===id).values[0],21931.83)
+}
 assert(six.filter(r=>r.id==='happy-ours'||r.id==='bungalow').every(r=>r.values[0]==null))
 assert.deepEqual(six.map(r=>r.values.slice(1)),nightly.map(r=>r.values.slice(1)))
 assert.equal(nightly.find(r=>r.id===happy.id).values[0],happy.price/5)
@@ -262,7 +272,7 @@ for(const tab of ['stays','home','map','rankings','compare','vote']){
 }
 assert.deepEqual(rows.map(r=>r.id),mainIds)
 assert.deepEqual(shortlist(stays,'beach').map(s=>s.id),['happy-ours','gritz-carlton','five-oclock','esmeralda','dunes-205','double-jack','sea-winds-9','toast-to-the-coast'])
-assert.equal(shortlist(populated,'new').length,14)
+assert.equal(shortlist(populated,'new').length,15)
 for(const [width,height] of [[275,255],[357,329],[397,272],[745,423]]){
   const points=rows.map(r=>r.gulf?{x:60,y:50}:{x:width-73,y:height-86})
   const pins=spread(points,width,height)

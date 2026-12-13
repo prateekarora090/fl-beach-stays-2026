@@ -22,7 +22,16 @@ const names=html=>Array.from(html.matchAll(/<article class="card" id="card-([^"]
 const main=names(page.innerHTML)
 assert.equal(main.length,18,'Stays failed to load')
 assert.deepEqual(names(open('#stays/picks')),['bw6','villa-del-sol','gritz-carlton','feeling-good-seaside','selah-seaside','toast-to-the-coast','winston-at-rosemary','hollywood-broadwalk-pool'])
-assert.match(page.innerHTML,/\$1,203 over \$25k/)
+const topPicks=page.innerHTML
+for(const [id,old] of [['bw6','$26,203.12'],['hollywood-broadwalk-pool','$26,519.78']]){
+  const card=topPicks.split('id="card-'+id+'"')[1].split('</article>')[0]
+  for(const text of ['$21,932','Dec 27 – Jan 1','Vrbo','5 nights','Nonrefundable','$500 refundable deposit'])assert(card.includes(text),id+' missing '+text)
+  assert.doesNotMatch(card,/24h free cancel|Over \$25k|over \$25k/)
+  const detail=open('#stay/'+id)
+  assert(detail.includes('$21,931.83')&&detail.includes('$22,431.83')&&detail.includes(old))
+  assert.doesNotMatch(detail,/24h free cancel|Airbnb showed full payment/)
+}
+open('#stays/picks')
 assert.match(page.innerHTML,/SkyRun.*Checked Dec 13/)
 assert.equal(names(open('#stays/pairs')).length,4)
 assert.match(page.innerHTML,/What happened to the W/)

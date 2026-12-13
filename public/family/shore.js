@@ -63,6 +63,5 @@ export function outing(s){
   let route=''
   if(name==='Pier Park')route=s.id==='perfect-view'?' Check crossing closures and bedroom noise. Visibility from the deck is uncertain.':' Plan a separate trip to the pier.'
   if(name==='Flagler Avenue')route=s.id==='flagler-patio'?' Allow more than 10 minutes on foot to the avenue.':' Plan a ride north.'
-  if(s.id==='bw6')route=' Also Dec 26.'
   return `<p class="porch-outing"><strong>Trip week</strong> · <a href="${url.replaceAll('&','&amp;')}" target="_blank" rel="noreferrer">${name} ↗</a> · ${description}${route}</p>`
 }

@@ -1,5 +1,5 @@
 import {source,warning,label} from './evidence.js?v=lively6'
-import {shortlist,highlights,topPick} from './shortlist.js?v=picks3'
+import {shortlist,highlights,topPick} from './shortlist.js?v=bw5a'
 import {deliveryChipHtml} from './delivery.js?v=deliv1'
 import {poolChipHtml} from './pools.js?v=lively6'
 import {ROSTER,MAX_VOTES,getActiveVoter,getAllVotes,getVoterPicks,getStayVoters,clearVoterPicks,tallyByStay,voterPillsHtml,voterStatusBarHtml,myraArtwork,shareVoteUrl,formatMemberVoteMessage,importVotesFromText,showVoteToast} from './votes.js?v=vote2'

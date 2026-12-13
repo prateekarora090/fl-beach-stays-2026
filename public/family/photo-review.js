@@ -1,4 +1,4 @@
-import {outlook,outing} from './shore.js?v=lively6'
+import {outlook,outing} from './shore.js?v=bw5a'
 import {neighborhoods,locationLine,neighborhoodNote} from './neighborhoods.js?v=lively6'
 import {delivery,menus,foodScore} from './food-check.js?v=porch3'
 import {deliveryChipHtml} from './delivery.js?v=deliv1'
@@ -41,7 +41,7 @@ const doorDashNotes=[
     stops:[0,1]}
 ]
 const benchmarks=[
-  {id:'bw6',shots:[17,0,3,10,6,21],tag:'Six bedrooms above budget',extra:'Street',access:'2 min to sand',short:'Broadwalk House'},
+  {id:'bw6',shots:[17,0,3,10,6,21],tag:'Five nights including New Year’s Eve',extra:'Street',access:'2 min to sand',short:'Broadwalk House'},
   {id:'surfside-house',shots:[9,34,3,4,10,2],tag:'Three bedrooms by the Broadwalk',extra:'Patio',access:'1 min to sand',short:'Surf Side House'},
   {id:'bungalow',shots:[0,10,3,2,20,47],tag:'Connected duplex',extra:'Yard',access:'3 min to sand'},
   {id:'southern-exposure',shots:[2,13,1,34,36,3],tag:'Village dining',extra:'Pool',access:'Check 2 min walk'},
@@ -122,9 +122,9 @@ const additions=[
     beds:'Two kings and two queens across four bedrooms — verify sleeper sofa comfort for adult nine.',
     caveat:'Zero Vrbo reviews yet, nonrefundable Request to book, all shower-only bathrooms (no tub for infant), and confirm whether 1,902 or 3,804 ft² applies.'},
   {id:'hollywood-broadwalk-pool',shots:[3,2,0,20,8,10],tag:'Warm 77°F · Broadwalk + heated pool',short:'Broadwalk Pool Villa',extra:'Game room',access:'1 min to sand',
-    take:'Just $317 over approved Broadwalk House while adding a private heated pool, hot tub, billiards room and 6 real bedrooms literally half a block off the Broadwalk (21 walkable stops, 20 Indian UE).',
+    take:'Same home and five-night quote as The Broadwalk House. A private pool and game room sit half a block from the Broadwalk.',
     beds:'Three kings and four queens across six real bedrooms under one roof — every couple and adult nine get a private room.',
-    caveat:'$1,520 over $25k (+$500 refundable deposit), nonrefundable, half a block behind the Broadwalk (no ocean-view dining porch), indoor table seats ~7 (split with poolside table), and check unfenced pool alarms.',stops:[0,1,2]},
+    caveat:'Separate $500 refundable deposit. The indoor table seats about seven. The pool patio has no direct ocean view. Verify pool barriers.',stops:[0,1,2]},
   {id:'toast-to-the-coast',shots:[0,6,4,14,5,3],tag:'5,239 ft² direct Gulf + oceanfront pool',short:'Toast to the Coast',extra:'Pool',
     take:'Massive four-story direct Gulf-front home right next to Rosemary Beach with a covered beach-view porch swing & table, private oceanfront swimming pool, and direct wooden boardwalk onto white sand.',
     beds:'Five private King en-suites plus a 4-bunk room — all four couples and adult nine each get their own King suite.',
@@ -256,14 +256,14 @@ const warnings={
   'summer-house':'The second photo shows the patio. It does not establish a beach path.'
 }
 const flags={
-  bw6:'$1,203 over $25k','surfside-house':'3 bedrooms · Dec 27','happy-ours':'Misses New Year’s Eve',
+  bw6:'5 nights · Dec 27 arrival','surfside-house':'3 bedrooms · Dec 27','happy-ours':'Misses New Year’s Eve',
   'sea-winds-9':'Check deck repairs',bungalow:'2 baths · sofa bed','summer-house':'Beach route unclear',
   'southern-exposure':'Dec 27 arrival',
   'perfect-view':'Detached fourth room','pugsys-paradise':'Check child policy','grand-pelican':'Second row',
   'turquoise-turtle':'Two villas off sand','villa-del-sol':'1 min to sand','astral-weeks':'30-day minimum listed',
   'winston-224':'Review concerns','blue-mountain':'Separate entrance','flagler-patio':'Only three bedrooms',
   'el-dorado-clearwater':'Across street · older home','modern-oceana':'0 reviews · 2 joined units',
-  'hollywood-broadwalk-pool':'$1,520 over $25k','toast-to-the-coast':'0 reviews · elevator check',
+  'hollywood-broadwalk-pool':'Same Broadwalk home · 5 nights','toast-to-the-coast':'0 reviews · elevator check',
   'winston-at-rosemary':'2–5 min walk · carriage house','white-haven-rosemary':'Not beachfront · spiral stair',
   'feeling-good-seaside':'1 Indian (Holi) · 3 min walk','selah-seaside':'1 Indian (Holi) · 3 main BR + carriage'
 }
@@ -365,7 +365,7 @@ export function photoReview(stays,uber={},offline=false){
       <details data-miami-check>
         <summary>Can $12k–$15k get all ten on the beach near Miami?</summary>
         <p><strong>No confirmed match in this search.</strong> On Booking.com across five date windows, 25 of 134 properties showed a price in range. At 24, the largest unit returned slept just two to five. The one home for ten was inland in Hollywood, about a mile from the Broadwalk even in a straight line.</p>
-        <p>Among the 13 tagged beachfront, the largest unit shown slept four. Both Hollywood houses in the photo guide sit one row back. Surf Side has three bedrooms and the six-bedroom Broadwalk House exceeds $25k.</p>
+        <p>Among the 13 tagged beachfront, the largest unit shown slept four. Both Hollywood houses in the photo guide sit one row back. Surf Side has three bedrooms and the six-bedroom Broadwalk House comes in under $25k for Dec 27–Jan 1 only.</p>
         <small>Booking.com · Dec 13, 2026 · Hollywood, Fort Lauderdale, Sunny Isles and South Beach. We checked all 51 matching prices against room capacity. Search totals can cover multiple rooms. Availability and final charges can change.${offline?'':' <a href="data/miami-room-check.json" target="_blank" rel="noreferrer">See the search records ↗</a>'}</small>
         <p><strong>Airbnb</strong> · Across 14 coastal areas, four of 58 results fell in range for Dec 26–Jan 1. One was Villa Del Sol again. Two faced sheltered water and one required a drive to the beach.</p>
         <p><strong>Vrbo</strong> · The 13 statewide results in range included Gritz and 224 Winston. The other listings offered no clear gain on both beach access and local activity. Even the $21,762 listing at 408 Blue Mountain warned that its private beach access was closed for repairs.</p>
@@ -396,7 +396,7 @@ export function wireReview(root){
     budget:'Group totals from $12,000 through $15,000 · Includes homes set back from the beach',
     upgrade:'Direct beach · one unit · 4+ food stops in 10 min · includes New Year’s Eve · up to $15k. Check beds and child policies.',
     close:'At least 3 mapped food stops within about 5 minutes (400 m). Counts include cafés and snacks.',
-    miami:'Hollywood Beach · about 35 min to downtown Miami in light traffic. All three homes sit just behind the Broadwalk.',
+    miami:'Hollywood Beach · about 35 min to downtown Miami in light traffic. Both homes sit behind the Broadwalk. Two cards show the same six-bedroom house.',
     lively:'About 10 min to a village, music or a busy dining strip · Check crossings and holiday hours',
     both:'One unit on the beach · 4+ food stops in 10 min · 2+ Indian delivery options',
     indian:'4+ Indian delivery options at the time of the check',

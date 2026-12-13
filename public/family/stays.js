@@ -6,17 +6,17 @@ export const stays = [
   {
     id:'bw6', name:'The Broadwalk House', town:'Hollywood Beach', tag:'Near Miami', rooms:'6 bedrooms · 4 baths', units:1,
     extraQuote:{channel:'Vrbo',usd_total:25001,checked_local_date:'2026-12-12',url:'https://www.vrbo.com/3003845',note:'Dec 26 – Jan 1. Fees included, tax unverified. Two ads appear to show this same home.'},
-    price:26203.12, kind:'Airbnb checkout', date:'Dec 26 – Jan 1', review:'4.71 / 5 · 56 Airbnb reviews',
+    price:21931.83, kind:'Vrbo checkout', date:'Dec 27 – Jan 1', restriction:'5 nights · Dec 27 arrival', warning:'Nonrefundable · $500 refundable deposit', review:'4.71 / 5 · 56 Airbnb reviews',
     sand:'2 min to sand', walk:'118 m via North Surf Road. Cross a residential lane and the Broadwalk. The house sits behind the oceanfront row.',
     meal:'Taco Beach Shack', coffee:'El Aleph Coffee Haus', table:'Seven at the table. Two living areas, a kitchen island and a game room give everyone space.',
     beds:'Two kings, three queen rooms (one with two queens), plus a double and single in room six. Nobody needs the sofa.',
     baby:'Check the pool barrier and stair gates. A nap upstairs leaves the living rooms free.',
     work:'Six bedrooms and two sitting areas give calls some privacy. Check upload speed and desks.',
     note:'The easiest way to keep everyone near Miami. People can leave for the sand, coffee or a walk along the Broadwalk without arranging rides.',
-    catch:'$1,203 over target for New Year’s. Arrive Dec 25 and leave Dec 31 for $25,045, missing New Year’s Eve.',
+    catch:'Five nights including New Year’s Eve. Same home as Hollywood Broadwalk Pool Villa. The six-night Dec 26–Jan 1 Airbnb quote was over budget.',
     risk:'Separate $500 security deposit. A September guest reported leaks and appliance issues. Ask what was fixed and how much late-night noise reaches the bedrooms.',
     scores:[9,9.5,9,5,7,5,8], hero:[0,2,1], compare:[20,3,6,11,17],
-    links:[['Floor area','https://www.realtor.com/rentals/details/320-Polk-St_Hollywood_FL_33019_M61218-17224'],['Vrbo cross-listing','https://www.vrbo.com/3003845']]
+    links:[['Floor area','https://www.realtor.com/rentals/details/320-Polk-St_Hollywood_FL_33019_M61218-17224'],['Vrbo · five nights','https://www.vrbo.com/3003845?chkin=2026-12-27&chkout=2027-01-01&adults=9&children=1_1']]
   },
   {
     id:'villa-del-sol', folder:'villa', name:'Villa Del Sol', town:'Anna Maria', tag:'Gulf getaway', drive:'~4½ h', rooms:'5 bedrooms · 4½ baths', units:1,
@@ -1345,20 +1345,20 @@ stays.push(
   },
   {
     id:'hollywood-broadwalk-pool',folder:'hollywood-broadwalk-pool',name:'Hollywood Broadwalk Pool Villa',town:'Hollywood Beach · Broadwalk',region:'Atlantic Coast · South Florida',tag:'1 min to Broadwalk & sand',units:1,
-    rooms:'6 bedrooms · 4 baths',price:26519.78,kind:'Vrbo checkout',date:'Dec 26 – Jan 1',review:'9.2/10 · 24 Vrbo reviews',photoCredit:'Vrbo',
+    rooms:'6 bedrooms · 4 baths',price:21931.83,kind:'Vrbo checkout',date:'Dec 27 – Jan 1',restriction:'5 nights · Dec 27 arrival',review:'9.2/10 · 24 Vrbo reviews',photoCredit:'Vrbo',
     warning:'$500 refundable deposit · Nonrefundable',
     sand:'Half block to Broadwalk & sand',coffee:'Hollywood Broadwalk cafés',meal:'Taco Beach Shack & Taverna Opa',
     walk:'Aerial confirms a detached house literally half a block (~1 min flat walk) off the Hollywood Beach Broadwalk and turquoise Atlantic sand. 21 mapped OSM food stops within 800 m (8 within 5 min: Logan’s Beach Bar 146 m, Hollywood Brewery 195 m, Taco Beach Shack 274 m, Bonny & Read’s 317 m, Billy’s Stone Crab 320 m, Taverna Opa 357 m). Live Uber Eats: 20 open Indian restaurants + 73 veg results.',
-    note:'Warm ~77°F South Florida city-beach contender just $317 above The Broadwalk House ($26,519.78 vs $26,203.12): 2,992 ft², 6 real bedrooms (3 Kings + 4 Queens), private heated backyard pool, hot tub, billiards/ping-pong game room, 21 Broadwalk dining stops on foot, 20 Indian Uber Eats restaurants, and 15 min from FLL / 35 min from Miami.',
-    catch:'$1,520 over the $25,000 ceiling (plus $500 refundable deposit), nonrefundable, half a block back from the Broadwalk (not direct ocean-view porch), indoor round dining table seats ~7 (split with poolside table for 9), and unfenced backyard pool.',
+    note:'Same home and five-night Vrbo rate as The Broadwalk House. Six bedrooms, a heated pool, a hot tub and a game room half a block from the Broadwalk.',
+    catch:'The five-night rate includes New Year’s Eve. The six-night Dec 26–Jan 1 rate was over budget. The patio faces the unfenced pool. The indoor table seats about seven.',
     beds:'Six real bedrooms sleeping 12 under one roof: BR1 King, BR2 King, BR3 2 Queens, BR4 Queen, BR5 Queen, BR6 King. Every couple + Adult #9 gets a private King/Queen room with one bedroom to spare.',
     table:'Indoor round dining table seating ~7 plus poolside patio dining table and outdoor BBQ grill.',
     baby:'Two-story home with private heated pool and hot tub (no elevator — confirm pool door alarms/barriers and crib/high chair; listing flags baby-gear friendly). Pool heater turns off if outside temp drops below 65°F (rare in 77°F Hollywood).',
     work:'2,992 ft² with 6 closed bedrooms and a separate billiards/game room for quiet calls.',
     travel:'Fort Lauderdale (FLL) ~15 min drive; Miami (MIA) ~35 min. Warm ~77°F late-Dec South Florida highs.',
-    risk:'Vrbo checkout preview verified Dec 13, 2026 ET ($23,560.52 + $2,959.26 tax = $26,519.78; +$500 refundable deposit = $27,019.78, nonrefundable). Not submitted. Confirm pool safety alarms, dining seating for 9, and holiday parking.',
+    risk:'The five-night rate is nonrefundable. Check pool barriers and alarms, seating for nine and holiday parking.',
     scores:[9.0,8.5,10.0,10.0,9.2,7.5,9.5],hero:[2,3,0],compare:[2,0,8,20,3],
-    links:[['Vrbo 3003845','https://www.vrbo.com/3003845?chkin=2026-12-26&chkout=2027-01-01&adults=9&children=1_1'],['Broadwalk info','https://www.hollywoodfl.org/Facilities/Facility/Details/Hollywood-Beach-amp-Broadwalk-109']]
+    links:[['Vrbo 3003845','https://www.vrbo.com/3003845?chkin=2026-12-27&chkout=2027-01-01&adults=9&children=1_1'],['Broadwalk info','https://www.hollywoodfl.org/Facilities/Facility/Details/Hollywood-Beach-amp-Broadwalk-109']]
   },
   {
     id:'toast-to-the-coast',folder:'toast-to-the-coast',name:'Toast to the Coast',town:'Inlet Beach · Edge of Rosemary',region:'Gulf Coast · Florida Panhandle',drive:'~10¼ h',tag:'Gulf front · Ocean pool',units:1,

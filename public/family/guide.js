@@ -1,16 +1,16 @@
 import {locationLine,neighborhoodNote} from './neighborhoods.js?v=lively6'
 import {dining,delivery} from './food-check.js?v=porch3'
 import {pricing,source,checked,warning,overage,approaches} from './evidence.js?v=lively6'
-import {shortlist,filters,highlights,listed,pending,topPick,placement,together} from './shortlist.js?v=picks3'
+import {shortlist,filters,highlights,listed,pending,topPick,placement,together} from './shortlist.js?v=bw5a'
 import {showMap} from './explore.js?v=picks3'
-import {welcome,ballot,invitation} from './welcome.js?v=picks3'
+import {welcome,ballot,invitation} from './welcome.js?v=bw5a'
 import {MAX_VOTES,getActiveVoter,toggleVote,stayVoteStripHtml,voterStatusBarHtml,syncVotesFromHash,openVoterDialog,shareVoteUrl,formatMemberVoteMessage,onVotesChange,showVoteToast} from './votes.js?v=vote2'
 import {mapRow,openLocator,metricHints,registerFoodHints} from './locator.js?v=deliv1'
 import {overview,showRankings,dimensions} from './rankings.js?v=picks3'
 import {deliveryChipHtml,deliveryChipInfo,deliveryPlain,deliveryShort,deliveryTier,foodHoverHtml,deliverySectionHtml,deliveryCompareHtml} from './delivery.js?v=deliv1'
 import {poolChipHtml,poolInfo} from './pools.js?v=lively6'
-import {stays, axes, weights} from './stays.js?v=seaside1'
-import {research} from './research.js?v=picks3'
+import {stays, axes, weights} from './stays.js?v=bw5a'
+import {research} from './research.js?v=bw5a'
 
 const page = document.querySelector('#page')
 const dialog = document.querySelector('#gallery')
@@ -30,7 +30,7 @@ const isPair=s=>placement(s)?.view==='pairs'
 const homeHref=s=>isPair(s)?'#stays/pairs/'+s.id:'#stay/'+s.id
 const categories = {'Beach and location':'Beach & area','Living and kitchen':'Living','Pool and outdoor':'Outdoors','Dining and amenities':'Meals'}
 async function start(){
-  ;[site,quotes,walks,photos,coverage,screened,uberDelivery]=await Promise.all(['../data/site_data.json','data/quotes.json?v=lively6','data/walks.json?v=lively6','data/photos.json?v=lively6','data/coverage.json','data/screened-photos.json?v=south1','data/delivery.json?v=seaside1'].map(file))
+  ;[site,quotes,walks,photos,coverage,screened,uberDelivery]=await Promise.all(['../data/site_data.json','data/quotes.json?v=bw5a','data/walks.json?v=lively6','data/photos.json?v=lively6','data/coverage.json','data/screened-photos.json?v=south1','data/delivery.json?v=seaside1'].map(file))
   for(const s of stays){
     s.pics = s.folder ? photos[s.folder].map(p=>{
       const path = 'photos/'+s.folder+'/'+String(p.id).padStart(2,'0')
@@ -109,10 +109,13 @@ function chips(s){
   if(/elevator/.test(bedsTxt)&&!/no elevator|without elevator|elevator.*extra|extra fee.*elevator/.test(bedsTxt+' '+meta))add('good','🛗 Elevator')
   if(/spiral stair/.test(bedsTxt+' '+meta))add('bad','⚠️ Spiral stairs')
   if(/2-car|two-car/.test(bedsTxt+' '+meta))add('warn','🚗 2-car cap')
+  // A nonrefundable selected rate takes precedence over a different channel's refund window.
+  const nonrefundable=/^nonrefundable\b/i.test(s.evidence?.refund||'')
+  const hasAirbnb=!nonrefundable&&s.quotes?.some(q=>q.channel==='Airbnb')
   if(s.price>25000)add('bad','💸 Over $25k')
-  else if(s.quotes?.some(q=>q.channel==='Airbnb'))add('good','✅ 24h free cancel')
+  else if(hasAirbnb)add('good','✅ 24h free cancel')
   else if(s.taxIncluded&&s.price<=10000)add('good','💰 Under $10k')
-  if(/nonrefundable/i.test(meta)&&!s.quotes?.some(q=>q.channel==='Airbnb'))add('warn','🔒 Nonrefundable')
+  if(nonrefundable||(/nonrefundable/i.test(meta)&&!hasAirbnb))add('warn','🔒 Nonrefundable')
   else if(/request to book/i.test(meta))add('warn','📩 Request to book')
   return `<div class="chips" aria-label="Key tradeoffs">${join(list)}</div>`
 }
@@ -234,7 +237,7 @@ function costs(s){
   return `<section class="prices"${pending(s)?' id="page-costs"':''}><h3>Dates &amp; group totals</h3>${join(s.quotes.map(q=>`<div class="quote"><div class="split"><b>Dec ${+q.checkin.slice(-2)} – ${q.checkout.endsWith('31')?'Dec 31':'Jan '+Number(q.checkout.slice(-2))}</b><b>${dollars(q.usd_total,true)}</b></div>
     <small>${link(q.url,q.channel)} · ${checked(q)} ET · ${q.nights} nights · ${q.usd_tax!=null?dollars(q.usd_tax,true)+' tax included':'Tax unverified'}</small>
     ${overage(q.usd_total)||q.checkout==='2026-12-31'?`<small class="warn">${[overage(q.usd_total),q.checkout==='2026-12-31'?'No New Year’s Eve':''].filter(Boolean).join(' · ')}</small>`:''}
-    ${(pending(s)||s.region)&&q.stage?`<small>${escape(q.stage)} ${escape(q.deposit||'')}</small>`:''}
+    ${(pending(s)||s.region||q.short_stay)&&q.stage?`<small>${escape(q.stage)} ${escape(q.deposit||'')}</small>`:''}
     ${q.refund?`<small>${escape(q.refund)}</small>`:''}
     ${q.channel==='SkyRun'?`<small>${dollars(q.usd_rent)} rent + ${dollars(q.usd_reservation_fees+q.usd_processing_fee+q.usd_linen_fee,true)} fees. Refund terms unresolved.</small>`:''}</div>`))}
     ${s.vrbo?`<div class="quote"><div class="split"><b>Vrbo · ${checked(s.vrbo)} · two bookings</b><b>${dollars(s.vrbo.sum)}</b></div>
@@ -245,7 +248,7 @@ function costs(s){
     ${s.extraQuote?`<div class="quote"><b>${link(s.extraQuote.url,s.extraQuote.channel)} · ${dollars(s.extraQuote.usd_total)} shown</b><small>${checked(s.extraQuote)} · ${s.extraQuote.note}</small><small class="warn">${overage(s.extraQuote.usd_total)}</small></div>`:''}
     <p>${s.risk}</p>
     ${s.travel?`<p>${s.travel}</p>`:''}
-    ${s.quotes.some(q=>q.channel==='Airbnb')?'<small>Airbnb showed full payment now and a 24-hour full-refund window. Recheck the deadline.</small>':''}
+    ${s.quotes.some(q=>q.channel==='Airbnb')&&!/^nonrefundable\b/i.test(s.evidence?.refund||'')?'<small>Airbnb showed full payment now and a 24-hour full-refund window. Recheck the deadline.</small>':''}
     <div class="links">${join(s.links.map(([name,url])=>link(url,name)))}</div></section>`
 }
 function area(s){
