@@ -1274,5 +1274,73 @@ stays.push(
         "https://www.visitpanamacitybeach.com/plan-your-trip/weather/"
       ]
     ]
+  },
+  {
+    id:'kokomo-30a',folder:'kokomo-30a',name:'Kokomo · 30A Gulf Front',town:'Old Florida Beach · Santa Rosa Beach',region:'Gulf Coast · Florida Panhandle',drive:'~10½ h',tag:'Gulf front',units:1,
+    rooms:'5 bedrooms · 4 baths',price:5674.94,kind:'Vrbo request preview · 6 nights',date:'Dec 26 – Jan 1',review:'9.2/10 · 25 Vrbo reviews',photoCredit:'Vrbo',
+    warning:'Nonrefundable · Request to book',
+    sand:'Direct beach',coffee:'Cafe Tango',meal:'Goatfeather’s',
+    walk:'Gated private wooden boardwalk runs straight from the house over the dune onto sugar-white 30A sand. Three mapped OSM dining stops lie within 634 m (Goatfeather’s 429 m, Cafe Tango 612 m, Local Catch Bar & Grill 634 m). Heated community pool and coastal dune lake dock inside Old Florida Beach.',
+    note:'Standout sub-$6k standalone Gulf-front 30A house: 2,351 ft², 5 real bedrooms (1 King + 6 Queens — reviewed as “perfect for 5 couples”), 4 ocean-facing porches with outdoor dining table, gated boardwalk to sand, and 3 walkable restaurants — less than half the price of Gritz Carlton and Great Expectations.',
+    catch:'Request to book, nonrefundable, no private pool (heated community pool in neighborhood), no elevator, and late-Dec Panhandle temps (~64°F) with sparse Indian Uber Eats delivery (1 restaurant).',
+    beds:'Five real bedrooms sleeping 14: 2F Master (1 King), two 2F Guest BRs (1 Queen each), and two 1F Guest BRs (2 Queens each). All four couples + Adult #9 get dedicated beds with room to spare.',
+    table:'Indoor dining table plus covered porch dining/picnic table overlooking the Gulf; four separate ocean-view porches.',
+    baby:'Gated boardwalk entry and gated Old Florida Beach neighborhood; two stories with no elevator — verify stair gates and upper porch railings for a 1-year-old.',
+    work:'2,351 ft² across two floors with four separate porches and five bedrooms for quiet call spaces.',
+    travel:'VPS (Fort Walton Beach) ~54 min drive; ECP (Panama City) ~55 min. Late-Dec Panhandle averages ~64°F high / ~46°F low.',
+    risk:'Vrbo checkout preview verified Dec 13, 2026 ET ($5,127.24 + $547.70 tax = $5,674.94, Request to book, nonrefundable). Not submitted. Confirm host acceptance, community pool heating in Dec, and stair gates.',
+    scores:[8.4,9.5,6.2,9.8,9.0,7.5,8.0],hero:[18,0,3],compare:[18,8,10,5,0],
+    links:[['Vrbo 1416884','https://www.vrbo.com/1416884?chkin=2026-12-26&chkout=2027-01-01&adults=9&children=1_1']]
+  },
+  {
+    id:'le-fortune',folder:'le-fortune',name:'Le Fortune · Beachfront Elevator',town:'Frangista · Miramar Beach',region:'Gulf Coast · Florida Panhandle',drive:'~10¾ h',tag:'Gulf front',units:1,
+    rooms:'5 bedrooms · 4 baths',price:6238.54,kind:'Vrbo checkout · 6 nights',date:'Dec 26 – Jan 1',review:'9.6/10 · 7 Vrbo reviews',photoCredit:'Vrbo',
+    warning:'Nonrefundable · Instant Book',
+    sand:'Direct beach',coffee:'Bad Ass Coffee of Hawaii',meal:'Pascalli Kitchen',
+    walk:'Direct beachfront townhouse row right beside The Brookie (~24 m west) with boardwalk straight onto Miramar Beach sand. Four mapped OSM food stops within 764 m (Bad Ass Coffee 251 m, Pascalli Kitchen 497 m, Pompano Joe’s 757 m, Whale’s Tail 764 m).',
+    note:'Sister beachfront townhouse right next to The Brookie for $257 less ($6,238.54 all-in, Instant Book): 2,500 ft², 4 private King bedrooms + a 4-Queen room, private elevator, private Gulf-front splash pool, covered sunset dining porch overlooking the sand, and 4 open Indian Uber Eats options.',
+    catch:'Attached beachfront townhouse (shared wall), nonrefundable Instant Book, fewer reviews (7 vs 26 on The Brookie), and Scenic Gulf Drive crossing for walkable restaurants.',
+    beds:'Five bedrooms sleeping 16: four private King bedrooms (one per couple) plus BR1 with 4 Queen beds for Adult #9 and flexible family overflow.',
+    table:'Covered sunset oceanfront dining table on the porch plus indoor dining area and kitchen island.',
+    baby:'Private elevator serves the floors (huge win with stroller & grandparents); verify pool barrier/gate, balcony railings, and crib availability.',
+    work:'2,500 ft² across three levels with private bedrooms and multiple balconies.',
+    travel:'VPS ~45 min drive; ECP ~55 min. Late-Dec Panhandle averages ~64°F high / ~46°F low.',
+    risk:'Vrbo checkout preview verified Dec 13, 2026 ET ($6,034.26 − $390.00 discount = $5,644.26 + $594.28 tax = $6,238.54, Instant Book, nonrefundable). Not submitted. Confirm pool heat fee and parking cap.',
+    scores:[8.8,9.5,8.0,9.8,9.0,8.5,8.2],hero:[0,21,1],compare:[0,2,20,6,21],
+    links:[['Vrbo 20217459ha','https://www.vrbo.com/20217459ha?chkin=2026-12-26&chkout=2027-01-01&adults=9&children=1_1']]
+  },
+  {
+    id:'el-dorado-clearwater',folder:'el-dorado-clearwater',name:'El Dorado by the Sea',town:'North Clearwater Beach · Pinellas',region:'Gulf Coast · Central Florida',drive:'~4¼ h',tag:'1 min across street',units:1,
+    rooms:'5 bedrooms · 3½ baths',price:6726.55,kind:'Vrbo request preview · 7 nights',date:'Dec 26 – Jan 2',review:'9.4/10 · 60 Vrbo reviews',photoCredit:'Vrbo',
+    warning:'7 nights Sat–Sat · Partial refund before Dec 19',
+    sand:'Across quiet street (1–2 min)',coffee:'Clearwater Beach cafés (~3m drive)',meal:'Mandalay Ave dining (~3m drive)',
+    walk:'Walk straight across a quiet residential North Clearwater Beach street onto the Clearwater Beach boardwalk (1–2 min to sand). No OSM restaurants mapped within 800 m; Pier 60 and Mandalay Ave restaurants are ~3 min drive (~15–20 min walk) south.',
+    note:'Warm ~72°F Central Gulf 3,300 ft² standalone Mediterranean home for $6,726.55 all-in for 7 nights Sat–Sat (half the price of Villa Del Sol!), private backyard heated pool, 9.4/10 across 60 reviews, partial refund before Dec 19, and 10 local Indian Uber Eats restaurants (including pure-veg Kamat Vegetarian).',
+    catch:'Older classic home (cleanliness 8.6/10; Mar 2026 6/10 review noted it could use updating/decluttering inside and yard upkeep), across a residential street from the beach (not direct on sand), 0 walkable stops under 800 m, and BR5 uses a Queen Futon. Confirm host availability (stale Dec 2024 out-of-country note still in listing).',
+    beds:'Five bedrooms sleeping 10: Primary BR1 (1 King), Primary BR2 (1 Queen), Main Floor BR3 (1 Queen), Main Floor BR4 (1 Queen), and BR5 (1 Queen Futon for Adult #9).',
+    table:'Indoor wooden dining room table plus poolside patio seating and barbecue grill.',
+    baby:'Private backyard heated pool (confirm pool fence/door alarms) and two-story stairs without elevator; bathtubs in 3 of 4 bathrooms.',
+    work:'Generous 3,300 ft² across two stories with sunroom overlooking the pool.',
+    travel:'TPA (Tampa Intl.) ~42 min drive; PIE ~30 min. Warm ~72°F late-Dec Central Gulf highs.',
+    risk:'Vrbo checkout preview verified Dec 13, 2026 ET ($6,721.00 − $714.00 discount = $6,007.00 + $719.55 tax = $6,726.55 for 7 nights, Request to book, partial refund if cancelled by Dec 19, 2026, up to $1,000 damage clause). Not submitted.',
+    scores:[7.8,8.0,7.2,9.5,8.2,7.2,7.8],hero:[3,14,9],compare:[3,12,2,4,9],
+    links:[['Vrbo 291228','https://www.vrbo.com/291228?chkin=2026-12-26&chkout=2027-01-02&adults=9&children=1_1']]
+  },
+  {
+    id:'modern-oceana',folder:'modern-oceana',name:'Modern Oceana · Connected Units',town:'Treasure Island · Pinellas',region:'Gulf Coast · Central Florida',drive:'~4 h',tag:'Gulf front · Joined units',units:2,joined:true,
+    rooms:'4 bedrooms · 4 baths',price:7165.41,kind:'Vrbo request preview · 7 nights',date:'Dec 26 – Jan 2',review:'0 Vrbo reviews yet',photoCredit:'Vrbo',
+    warning:'7 nights Sat–Sat · Nonrefundable · 0 reviews',
+    sand:'Direct beach',coffee:'Gulf Blvd cafés',meal:'Subway (566 m)',
+    walk:'Direct Treasure Island beachfront condo building on wide white sand with a shared beachfront sun deck, pool and hot tub. Only 1 OSM food stop within 800 m (Subway 566 m); Gulf Blvd restaurants sit just south. Five local Indian Uber Eats restaurants deliver (including Indian Bistro on Gulf Blvd).',
+    note:'Warm ~72°F direct Treasure Island beachfront rental at $7,165.41 all-in for 7 nights Sat–Sat combining two side-by-side units via an internal pass-through door (3,804 ft² on checkout), shared beachfront sun deck and pool, and 5 local Indian Uber Eats options.',
+    catch:'Zero Vrbo reviews, nonrefundable Request to book, only 4 bedrooms (2K + 2Q — verify sleeper sofa for Adult #9), all 4 bathrooms are shower-only (no tub for infant), and two joined condo units rather than a standalone private house.',
+    beds:'Four bedrooms across two internally connected side-by-side units (2 Kings + 2 Queens for the four couples; sleeps 12 via living-room sleeper sofas — verify Adult #9 bed).',
+    table:'Two open kitchens/dining spaces plus shared sunset beachfront sun deck with tables and chairs.',
+    baby:'All four bathrooms are shower-only (no bathtub); verify crib, balcony locks, pass-through door layout, and shared pool gating.',
+    work:'Two separate living areas across the pass-through door make quiet calls easy.',
+    travel:'TPA ~40 min drive; PIE ~30 min. Warm ~72°F late-Dec Central Gulf highs.',
+    risk:'Vrbo checkout preview verified Dec 13, 2026 ET ($7,737.37 − $1,338.44 discount = $6,398.93 + $766.48 tax = $7,165.41 for 7 nights, Request to book, nonrefundable, up to $750 damage clause). Not submitted. Confirm zero-review history and exact sq ft (1,902 vs 3,804 ft²).',
+    scores:[8.4,7.0,6.5,8.5,6.8,6.5,7.5],hero:[0,8,1],compare:[0,7,23,5,8],
+    links:[['Vrbo 1286128','https://www.vrbo.com/1286128?chkin=2026-12-26&chkout=2027-01-02&adults=9&children=1_1']]
   }
 )

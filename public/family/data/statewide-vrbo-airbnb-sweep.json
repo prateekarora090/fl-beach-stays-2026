@@ -345,8 +345,10 @@
       "vrbo_card_pretax": 15481,
       "airbnb_url": "https://www.airbnb.com/rooms/1421089690721766842",
       "airbnb_total": 12461.17,
-      "savings_note": "$3,000+ cheaper all-in on Airbnb vs Vrbo pre-tax card ($15,481)",
-      "dates": "2026-12-27..2027-01-02"
+      "savings_note": "Verified checkout: $4,954.19 cheaper all-in on Airbnb ($12,461.17) vs Vrbo 20092779ha ($17,415.36).",
+      "dates": "2026-12-27..2027-01-02",
+      "vrbo_total": 17415.36,
+      "savings_usd": 4954.19
     },
     {
       "stay_id": "dune-allen-4kings",
@@ -354,8 +356,10 @@
       "vrbo_card_pretax": 9121,
       "airbnb_url": "https://www.airbnb.com/rooms/45013458",
       "airbnb_total": 6654.33,
-      "savings_note": "$2,902 cheaper pre-tax ($3,500+ est. after tax) on Airbnb vs Vrbo twin 4574616",
-      "dates": "2026-12-26..2027-01-02"
+      "savings_note": "Verified checkout: $3,449.47 cheaper all-in on Airbnb ($6,654.33) vs Vrbo 4574616 ($10,103.80).",
+      "dates": "2026-12-26..2027-01-02",
+      "vrbo_total": 10103.8,
+      "savings_usd": 3449.47
     },
     {
       "stay_id": "quiet-tide",
@@ -363,8 +367,10 @@
       "vrbo_card_pretax": 11802,
       "airbnb_url": "https://www.airbnb.com/rooms/1605053788144705918",
       "airbnb_total": 11965.17,
-      "savings_note": "$1,260 cheaper pre-tax on Airbnb ($10,542) vs Vrbo ($11,802)",
-      "dates": "2026-12-26..2027-01-01"
+      "savings_note": "Verified checkout: $2,984.74 cheaper all-in on Airbnb ($11,965.17) vs Vrbo 5080002 ($14,949.91).",
+      "dates": "2026-12-26..2027-01-01",
+      "vrbo_total": 14949.91,
+      "savings_usd": 2984.74
     }
   ],
   "notable_non_registered_audits": [
@@ -389,6 +395,36 @@
       "card_price": 6399,
       "dates": "2026-12-26..2027-01-02",
       "note": "Direct shoreline 4BR/4BA (2K+2Q, 1,902 sq ft, 0 rev, Sat-Sat only). Verify 9th adult bed & checkout after Vrbo DataDome clears."
+    }
+  ],
+  "chrome_devtools_vrbo_followup": [
+    {
+      "stay_id": "kokomo-30a",
+      "vrbo_id": "1416884",
+      "all_in": 5674.94,
+      "nights": 6,
+      "note": "Standalone Gulf-front 30A 5BR/4BA (1K+6Q), private boardwalk, 4 porches, 3 OSM stops."
+    },
+    {
+      "stay_id": "le-fortune",
+      "vrbo_id": "20217459ha",
+      "all_in": 6238.54,
+      "nights": 6,
+      "note": "Sister Miramar Beach beachfront townhouse right next to The Brookie, $257 cheaper, elevator, pool, 4 Kings + 4Q room, 4 OSM stops, 4 Indian UE."
+    },
+    {
+      "stay_id": "el-dorado-clearwater",
+      "vrbo_id": "291228",
+      "all_in": 6726.55,
+      "nights": 7,
+      "note": "Warm ~72F North Clearwater Beach 3,300 ft2 5BR w/ heated pool, 1-2 min across quiet street to sand, partial refund before Dec 19, 10 Indian UE incl. pure-veg Kamat."
+    },
+    {
+      "stay_id": "modern-oceana",
+      "vrbo_id": "1286128",
+      "all_in": 7165.41,
+      "nights": 7,
+      "note": "Warm ~72F Treasure Island direct beachfront 2 side-by-side connected units via pass-through door (4BR/4BA, 2K+2Q, 0 rev, 5 Indian UE)."
     }
   ]
 }

@@ -33,12 +33,16 @@ statewide={
     'quiet-tide':('1605053788144705918',30.25617,-81.38108),
     'astral-weeks':('1267419447600237016',28.0634,-80.555372),
     'turquoise-turtle':('18999287',29.0249,-80.8887),
+    'kokomo-30a':('1416884',30.34348,-86.22062),
+    'le-fortune':('20217459ha',30.37699,-86.37852),
+    'el-dorado-clearwater':('291228',27.99495,-82.82753),
+    'modern-oceana':('1286128',27.76139,-82.76649),
 }
 # Independently named businesses at mapped addresses. See links on the records.
 miramar={('node',8616138218):[('Bad Ass Coffee of Hawaii','cafe')],
          ('way',929424821):[('Pascalli Kitchen','restaurant')],
          ('way',929218304):[('Whale’s Tail','restaurant')]}
-supplement={'whale-rested':miramar,'stargazer':miramar,'little-house':miramar,'the-brookie':miramar,
+supplement={'whale-rested':miramar,'stargazer':miramar,'little-house':miramar,'the-brookie':miramar,'le-fortune':miramar,
             'rendon-house':{('way',911139046):[('The Shores Marketplace','cafe'),('Azure Oceanfront Dining','restaurant')]},
             'ocean-vistas-502':{('node',8641434097):[('Venn Bar','restaurant')],
                                 ('node',8641403317):[('Daytona Diner','restaurant')]}}
