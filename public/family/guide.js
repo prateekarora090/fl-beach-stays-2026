@@ -1,11 +1,12 @@
-import {pricing,source,checked,warning,overage,approaches} from './evidence.js?v=sweep5'
+import {dining,delivery} from './food-check.js?v=coast2'
+import {pricing,source,checked,warning,overage,approaches} from './evidence.js?v=coast2'
 import {shortlist,filters,highlights,listed,pending,topPick,placement,together} from './shortlist.js?v=gulf4'
-import {showMap} from './explore.js?v=gulf4'
-import {welcome,ballot,invitation} from './welcome.js?v=gulf4'
+import {showMap} from './explore.js?v=coast2'
+import {welcome,ballot,invitation} from './welcome.js?v=coast2'
 import {mapRow,openLocator,metricHints} from './locator.js?v=tide3'
-import {overview,showRankings,dimensions} from './rankings.js?v=sweep5'
-import {stays, axes, weights} from './stays.js?v=sweep5'
-import {research} from './research.js?v=sweep5'
+import {overview,showRankings,dimensions} from './rankings.js?v=coast2'
+import {stays, axes, weights} from './stays.js?v=coast2'
+import {research} from './research.js?v=coast2'
 
 const page = document.querySelector('#page')
 const dialog = document.querySelector('#gallery')
@@ -25,7 +26,7 @@ const isPair=s=>placement(s)?.view==='pairs'
 const homeHref=s=>isPair(s)?'#stays/pairs/'+s.id:'#stay/'+s.id
 const categories = {'Beach and location':'Beach & area','Living and kitchen':'Living','Pool and outdoor':'Outdoors','Dining and amenities':'Meals'}
 async function start(){
-  ;[site,quotes,walks,photos,coverage,screened]=await Promise.all(['../data/site_data.json','data/quotes.json?v=sweep5','data/walks.json?v=sweep5','data/photos.json?v=sweep5','data/coverage.json','data/screened-photos.json'].map(file))
+  ;[site,quotes,walks,photos,coverage,screened]=await Promise.all(['../data/site_data.json','data/quotes.json?v=coast2','data/walks.json?v=coast2','data/photos.json?v=coast2','data/coverage.json','data/screened-photos.json'].map(file))
   for(const s of stays){
     s.pics = s.folder ? photos[s.folder].map(p=>{
       const path = 'photos/'+s.folder+'/'+String(p.id).padStart(2,'0')
@@ -85,6 +86,7 @@ function researchLink(s){
       <div><span class="kicker">${s.town} · ${approaches[s.id].label} · ${s.date}</span>
       <div class="split"><h3><a href="#stay/${s.id}">${s.name}</a></h3><b>${dollars(s.price,true)}</b></div>
       <small>${source(s)} · ${s.nights} nights · ${s.taxIncluded?'includes tax':'tax unverified'} · ${s.units===1?'One home':'Multiple units'} · ${s.rooms} · ${size} · ${d.foodUnknown?'Food walk unconfirmed':s.local.food.length+' food stops within 10 min'}</small>
+      ${delivery[s.id]?`<p><b>Food fit ${s.scores[2]}/10</b> · ${delivery[s.id].indian.length} Indian kitchens with vegetarian mains at the map pin. Confirm the exact address.</p>`:''}
       <p>${s.note}</p><p><b>Tradeoff</b> · ${s.catch}</p>
       <div class="links"><a href="#stay/${s.id}">See ${s.pics.length} photos, beds and walks →</a>${link(s.evidence.url,'Check '+s.evidence.channel)}</div></div></article>`
   }
@@ -203,7 +205,7 @@ function detail(s){
       ${s.banner||home?'':`<p class="caution">${s.catch}</p>`}
       <div class="life">${join([['Sleeping',s.beds,s.compare[3]],['Meals together',s.table,s.compare[2]],['With the baby',s.baby,s.compare[4]],['Working remotely',s.work,s.compare[1]]].map(([label,note,n])=>`<div>${photosButton(s,n,'mini')}<div><h3>${label}</h3><p>${note}</p></div></div>`))}</div>
     </div><aside>${costs(s)}${ratings(s)}</aside></div>
-    ${join(alternatives.map(researchLink))}${area(s)}
+    ${join(alternatives.map(researchLink))}${area(s)}${dining(s,link)}
     <section class="allpics"><div class="line"><h2>All ${s.pics.length} photos</h2><small>${s.photoCredit||(s.folder==='villa'?'SkyRun':(s.vrbo||s.quotes.some(q=>q.channel==='Vrbo'))?'Vrbo':s.folder?'Airbnb':'Original planner')} · Listing photos</small></div>
     <div class="filters">${join(['All',...new Set(s.pics.map(p=>p.cat))].map(c=>`<button data-category="${escape(c)}" aria-pressed="${c==='All'}">${escape(c)}</button>`))}</div>
     <div id="album"></div></section>`

@@ -769,3 +769,510 @@ stays.push(
     links:[['Airbnb 18999287','https://www.airbnb.com/rooms/18999287?adults=9&infants=1&check_in=2026-12-26&check_out=2027-01-01'],['Vrbo twin 4193839ha (10/10 · 30 rev)','https://www.vrbo.com/4193839ha?chkin=2026-12-26&chkout=2027-01-01&adults=9&children=1_1'],['December weather · Daytona/NSB','https://plainclimate.com/city/daytona-beach-fl/december']]
   }
 )
+
+// Panama City Beach research, pending review.
+stays.push(
+  {
+    "id": "reel-lucky",
+    "folder": "reel-lucky",
+    "name": "Reel Lucky",
+    "town": "Panama City Beach",
+    "region": "Gulf Coast · Florida Panhandle",
+    "drive": "~10¼ h",
+    "tag": "Gulf front",
+    "price": 7998.12,
+    "kind": "Vrbo checkout",
+    "date": "Dec 26 – Jan 1",
+    "review": "10/10 · 10 Vrbo reviews",
+    "photoCredit": "Vrbo",
+    "warning": "Nonrefundable",
+    "sand": "Direct beach",
+    "travel": "Northwest Florida Beaches International (ECP) serves this stretch. Allow about 10 hours 10 minutes to Miami by car before stops. Winter afternoons can be cool and the sand quieter. Check the flag and surf conditions daily.",
+    "scores": [
+      9,
+      10,
+      4,
+      10,
+      9,
+      7,
+      8
+    ],
+    "hero": [
+      4,
+      12,
+      16
+    ],
+    "compare": [
+      4,
+      16,
+      12,
+      38,
+      18
+    ],
+    "foodCheck": {
+      "indianMiles": [
+        2.4,
+        5.9
+      ],
+      "foot": 1
+    },
+    "units": 1,
+    "rooms": "6 bedrooms · 6 baths",
+    "coffee": "In Cahoots · route unverified",
+    "meal": "Pineapple Willy’s",
+    "walk": "Pineapple Willy’s is about 651 m away, around nine minutes at the guide’s walking pace. Pineapple Willy’s posts a Dec 26 reopening at 11 am after its winter break. In Cahoots serves coffee and breakfast at 9860 S Thomas. The route to its door is uncertain, so it is extra. Check the Thomas Drive sidewalk and crossing with a stroller.",
+    "beds": "One house for up to 18. Four couples can take four separate king rooms. Adult nine can have the lower queen in a separate bunk room. A second bunk room is spare.",
+    "table": "The second-floor living room opens to a Gulf-facing dining balcony. The round table looks best for a few people. Eat together indoors using the table and island. Ask how many dining chairs are there now. A second lounge sits by the pool.",
+    "baby": "The elevator goes from the ground floor to the living floor only. One king room is on that level. Confirm crib space, balcony locks and a gate between the lower lounge and pool.",
+    "work": "Use a spare bedroom for calls or work downstairs during naps. Confirm a desk and measured Wi-Fi speed.",
+    "note": "Open the living room to breakfast above the beach. The small balcony table overlooks the Gulf, and the pool deck below connects to a private boardwalk. Four separate king rooms make the sleeping plan easy.",
+    "catch": "One mapped food stop in ten minutes. Indian delivery looks promising, but confirm the house address. The table sits above beach traffic. Nonrefundable.",
+    "risk": "Confirm licensed occupancy for ten, current pool alarms, steps to the beach, heat activation, fees and Wi-Fi speed. The primary renter must be at least 25 and stay on site. Check lighting and late-night noise before committing.",
+    "links": [
+      [
+        "Manager",
+        "https://www.holidaybeachrentals.com/vacation-rentals/rental/reel-lucky/"
+      ],
+      [
+        "Floor area",
+        "https://ownerdirect.com/property/reel-lucky-brand-new-luxury-beachfront-in-pcb/HA-3213650692"
+      ],
+      [
+        "Pineapple Willy’s · beach camera and dates",
+        "https://pwillys.com/current-conditions/"
+      ],
+      [
+        "In Cahoots · breakfast",
+        "https://incahootspcb.com/"
+      ],
+      [
+        "Airport",
+        "https://www.iflybeaches.com/airport-info/directions"
+      ],
+      [
+        "Miami drive",
+        "https://www.rome2rio.com/s/Panama-City-Beach/Miami"
+      ],
+      [
+        "Beach conditions",
+        "https://www.visitpanamacitybeach.com/plan-your-trip/weather/"
+      ]
+    ]
+  },
+  {
+    "id": "french-kiss",
+    "folder": "french-kiss",
+    "name": "French Kiss",
+    "town": "Panama City Beach",
+    "region": "Gulf Coast · Florida Panhandle",
+    "drive": "~10¼ h",
+    "tag": "Gulf front",
+    "price": 7825.62,
+    "kind": "Vrbo checkout",
+    "date": "Dec 26 – Jan 1",
+    "review": "9.4/10 · 45 Vrbo reviews",
+    "photoCredit": "Vrbo",
+    "warning": "Nonrefundable",
+    "sand": "Direct beach",
+    "travel": "Northwest Florida Beaches International (ECP) serves this stretch. Allow about 10 hours 10 minutes to Miami by car before stops. Winter afternoons can be cool and the sand quieter. Check the flag and surf conditions daily.",
+    "scores": [
+      9,
+      10,
+      5,
+      10,
+      8,
+      5,
+      8
+    ],
+    "hero": [
+      18,
+      0,
+      28
+    ],
+    "compare": [
+      18,
+      4,
+      30,
+      25,
+      11
+    ],
+    "foodCheck": {
+      "indianMiles": [
+        2.5,
+        6.0
+      ],
+      "foot": 2
+    },
+    "units": 1,
+    "rooms": "6 bedrooms · 6 full + 2 half baths",
+    "coffee": "Waffle House",
+    "meal": "Pineapple Willy’s",
+    "walk": "Pineapple Willy’s is about 579 m away and Waffle House is just inside the ten-minute limit at 783 m. Pineapple Willy’s posts a Dec 26 reopening at 11 am after its winter break. In Cahoots serves coffee and breakfast at 9860 S Thomas. The route to its door is uncertain, so it is extra. Check the Thomas Drive sidewalk and crossing with a stroller.",
+    "beds": "The manager advertises 20 guests. Four separate rooms have three kings and a queen. Adult nine gets a lower king in one of the other two bedrooms, both with a queen bunk above.",
+    "table": "The indoor round table seats ten, plus four at the island. Sliding doors open from the second-floor living area to the pool. A separate kitchenette and outdoor dining table are one flight below.",
+    "baby": "The pool immediately outside the main room needs special attention. Confirm barrier, sliding door locks, alarms, stair gates, crib space and whether a lift is available.",
+    "work": "An upstairs sitting room offers another place to work. Check upload speed and whether a bedroom has a desk.",
+    "note": "The whole group fits around one indoor table. You can see the Gulf from the living room and step out to the pool. Two restaurants are mapped nearby, with two Indian kitchens showing delivery at the pin.",
+    "catch": "Outdoor meals are downstairs. Pool access directly from the living area could be hard with a toddler. Nonrefundable.",
+    "risk": "Confirm licensed occupancy for ten, current pool alarms, steps to the beach, heat activation, fees and Wi-Fi speed. The primary renter must be at least 25 and stay on site. Check lighting and late-night noise before committing.",
+    "links": [
+      [
+        "Manager",
+        "https://www.holidaybeachrentals.com/vacation-rentals/rental/french-kiss/"
+      ],
+      [
+        "Floor area",
+        "https://www.expedia.com/Panama-City-Beach-Hotels-French-Kiss-Beachfront-Private-Pool.h20255626.Hotel-Information"
+      ],
+      [
+        "Pineapple Willy’s · beach camera and dates",
+        "https://pwillys.com/current-conditions/"
+      ],
+      [
+        "In Cahoots · breakfast",
+        "https://incahootspcb.com/"
+      ],
+      [
+        "Airport",
+        "https://www.iflybeaches.com/airport-info/directions"
+      ],
+      [
+        "Miami drive",
+        "https://www.rome2rio.com/s/Panama-City-Beach/Miami"
+      ],
+      [
+        "Beach conditions",
+        "https://www.visitpanamacitybeach.com/plan-your-trip/weather/"
+      ]
+    ]
+  },
+  {
+    "id": "perfect-view",
+    "folder": "perfect-view",
+    "name": "A Perfect View",
+    "town": "Panama City Beach",
+    "region": "Gulf Coast · Florida Panhandle",
+    "drive": "~10¼ h",
+    "tag": "Gulf front",
+    "price": 4851,
+    "kind": "Vrbo checkout",
+    "date": "Dec 26 – Jan 1",
+    "review": "9.8/10 · 45 Vrbo reviews",
+    "photoCredit": "Vrbo",
+    "warning": "Nonrefundable",
+    "sand": "Direct beach",
+    "travel": "Northwest Florida Beaches International (ECP) serves this stretch. Allow about 10 hours 10 minutes to Miami by car before stops. Winter afternoons can be cool and the sand quieter. Check the flag and surf conditions daily.",
+    "scores": [
+      10,
+      6,
+      8,
+      10,
+      8,
+      6,
+      7
+    ],
+    "hero": [
+      28,
+      31,
+      6
+    ],
+    "compare": [
+      28,
+      20,
+      0,
+      38,
+      6
+    ],
+    "foodCheck": {
+      "indianMiles": [
+        7.6,
+        10.6
+      ],
+      "foot": 5
+    },
+    "units": 2,
+    "rooms": "3 bedrooms + detached 4th · 3 baths",
+    "coffee": "Cinnabon",
+    "meal": "Great White Pizza",
+    "walk": "Pier Park is across Front Beach Road. Great White Pizza is about 385 m away and Cinnabon about 560 m. Check crossing lights, curb cuts, traffic and holiday hours. The mapped sample includes snacks and dessert shops.",
+    "beds": "One booking for up to 11, with three bedrooms in the house and one across the carport. Two kings, two queens and bunks. Adult nine would share a room with a couple. Confirm bunk dimensions and the listing’s conflicting bed counts.",
+    "table": "A small round table and sofas sit under the covered deck. The open portion adds a picnic table. Check seats for ten, steps and the route through the living room.",
+    "baby": "Keep the crib in the main house. Check space, deck gates, exterior access and beach steps. Confirm any mobility needs across the carport.",
+    "work": "The cottage offers separation for calls. Check the reach of the Wi-Fi and desk availability.",
+    "note": "A low, covered deck close to the sand and pier activity, plus the deepest walking selection of the three. The fourth bedroom opens across the carport.",
+    "catch": "Two doors. Adult nine shares a bedroom. Indian kitchens are farther away. Nonrefundable.",
+    "risk": "Confirm occupancy, doors, alarms, indoor area, noise, actual bed sizes and crossing safety. The price covers both spaces.",
+    "links": [
+      [
+        "Pier Park dining",
+        "https://www.simon.com/mall/pier-park/dining"
+      ],
+      [
+        "Cinnabon",
+        "https://www.simon.com/mall/pier-park/stores/cinnabon"
+      ],
+      [
+        "Airport",
+        "https://www.iflybeaches.com/airport-info/directions"
+      ],
+      [
+        "Miami drive",
+        "https://www.rome2rio.com/s/Panama-City-Beach/Miami"
+      ],
+      [
+        "Beach conditions",
+        "https://www.visitpanamacitybeach.com/plan-your-trip/weather/"
+      ]
+    ]
+  },
+  {
+    "id": "burnt-bottom",
+    "folder": "burnt-bottom",
+    "name": "Burnt Bottom",
+    "town": "Panama City Beach",
+    "region": "Gulf Coast · Florida Panhandle",
+    "drive": "~10¼ h",
+    "tag": "Gulf front",
+    "price": 7443.12,
+    "kind": "Airbnb checkout",
+    "date": "Dec 26 – Jan 1",
+    "review": "4.86/5 · 7 Airbnb reviews",
+    "photoCredit": "Airbnb",
+    "warning": "24-hour refund window",
+    "sand": "Direct beach",
+    "travel": "Northwest Florida Beaches International (ECP) serves this stretch. Allow about 10 hours 10 minutes to Miami by car before stops. Winter afternoons can be cool and the sand quieter. Check the flag and surf conditions daily.",
+    "scores": [
+      10,
+      10,
+      5,
+      10,
+      8,
+      6,
+      8
+    ],
+    "hero": [
+      33,
+      6,
+      16
+    ],
+    "compare": [
+      33,
+      3,
+      6,
+      8,
+      15
+    ],
+    "foodCheck": {
+      "indianMiles": [
+        2.5,
+        6.0
+      ],
+      "foot": 2
+    },
+    "units": 1,
+    "rooms": "6 bedrooms · 6 baths",
+    "coffee": "Waffle House",
+    "meal": "Pineapple Willy’s",
+    "walk": "Pineapple Willy’s is about 518 m from the approximate pin. Waffle House is about 722 m away. Pineapple Willy’s posts a Dec 26 reopening at 11 am after its winter break. In Cahoots serves coffee and breakfast at 9860 S Thomas. The route to its door is uncertain, so it is extra. Check the Thomas Drive sidewalk and crossing with a stroller.",
+    "beds": "The description gives two king suites downstairs, a king and a queen upstairs and two separate queen bunk rooms. Four couples get their own rooms and adult nine gets a lower queen. Airbnb’s bed icons disagree with the captions. Confirm the layout before paying.",
+    "table": "The kitchen opens directly to a covered counter with high seats, looking across the pool and boardwalk to the beach. The dune may hide people closest to the house. Plan to combine the indoor table and counter for ten. Verify seating and the view from a chair.",
+    "baby": "Two king rooms on the living floor allow naps close by. Check crib space, slider locks, pool isolation, the boardwalk gate and stairs. The outside counter uses tall chairs.",
+    "work": "An upstairs loft offers a second lounge, and a spare bedroom could take calls. Confirm a work surface and upload speed.",
+    "note": "The kitchen opens straight to covered seating by the pool. The private walkover starts on that same level, so someone can stay home during a nap and still be part of the afternoon outside.",
+    "catch": "Two food stops on foot. The outdoor seats are at a counter and the pool is right there. Check the inconsistent bed labels. Full refund only within 24 hours.",
+    "risk": "Recheck cancellation time and the manager’s pool heat charge. Confirm permitted occupancy, access, locks, lighting and noise after dark. The sample is only seven reviews.",
+    "links": [
+      [
+        "Manager",
+        "https://www.holidaybeachrentals.com/vacation-rentals/rental/burnt-bottom/"
+      ],
+      [
+        "Floor area",
+        "https://www.expedia.com/Panama-City-Beach-Hotels-Burnt-Bottom-Private-Beach-Boardwalk-Pool.h20255585.Hotel-Information"
+      ],
+      [
+        "Pineapple Willy’s · beach camera and dates",
+        "https://pwillys.com/current-conditions/"
+      ],
+      [
+        "In Cahoots · breakfast",
+        "https://incahootspcb.com/"
+      ],
+      [
+        "Airport",
+        "https://www.iflybeaches.com/airport-info/directions"
+      ],
+      [
+        "Miami drive",
+        "https://www.rome2rio.com/s/Panama-City-Beach/Miami"
+      ],
+      [
+        "Beach conditions",
+        "https://www.visitpanamacitybeach.com/plan-your-trip/weather/"
+      ]
+    ]
+  },
+  {
+    "id": "azure-201",
+    "folder": "azure-201",
+    "name": "Azure 201",
+    "town": "Okaloosa Island · Fort Walton Beach",
+    "region": "Gulf Coast · Florida Panhandle",
+    "drive": "~11¼ h",
+    "tag": "Gulf front",
+    "price": 2711.9,
+    "kind": "Vrbo checkout",
+    "date": "Dec 26 – Jan 1",
+    "review": "9.6/10 · 77 Vrbo reviews",
+    "photoCredit": "Vrbo",
+    "warning": "Nonrefundable",
+    "sand": "Direct beach",
+    "travel": "Destin–Fort Walton Beach Airport (VPS) serves the area. Allow roughly 11 hours 10 minutes to Miami by road before stops. Expect cooler Gulf evenings and less predictable beach activity in December.",
+    "scores": [
+      8,
+      7,
+      9,
+      10,
+      8,
+      6,
+      6
+    ],
+    "hero": [
+      43,
+      26,
+      33
+    ],
+    "compare": [
+      43,
+      0,
+      26,
+      13,
+      33
+    ],
+    "foodCheck": {
+      "indianMiles": [
+        1.6,
+        2.6,
+        6
+      ],
+      "foot": 5
+    },
+    "units": 1,
+    "rooms": "4 bedrooms · 3 baths",
+    "coffee": "Asiago’s Skillet",
+    "meal": "FUBAR Pizza Bar",
+    "walk": "Stewby’s is about 202 m away. Asiago’s Skillet serves breakfast at about 370 m and FUBAR Pizza Bar is about 451 m away. Several routes cross Santa Rosa Boulevard. Check signals and curb cuts. The map omits one unidentified business.",
+    "beds": "Three king rooms and two full beds in room four. The fourth couple would share that room with adult nine. The host lists 12 guests, but verify mattress widths, occupancy for ten and crib space.",
+    "table": "The living room and primary bedroom open to a long balcony with a small table. Eight fit at the indoor table and the breakfast bar adds stools. The balcony overlooks the dune. Rejoining the beach means going downstairs and through the resort.",
+    "baby": "Check sliding door locks, the balcony railing, pool gates, lift availability and any steps at the end of the shared boardwalk.",
+    "work": "No spare bedroom under this sleeping plan. Confirm Wi-Fi and a desk if anyone needs to take calls during naps.",
+    "note": "An unusually low total for a second-floor corner condo on the Gulf. Six mapped food stops and three Indian delivery options, two within three miles of the pin. The shared boardwalk leads down to the beach.",
+    "catch": "The fourth couple shares a room with adult nine. The balcony sits above the sand. Check the road crossing and confirm the nonrefundable rate.",
+    "risk": "Confirm the five-bed configuration, building work, winter pool and beach service, occupancy, entrance lighting and any damage deposit. Minimum booking age 25.",
+    "links": [
+      [
+        "Breakfast",
+        "https://asiagoskillet.com/"
+      ],
+      [
+        "Pizza menu",
+        "https://fubarfwb.com/food-drink/food-menu/"
+      ],
+      [
+        "Old Bay Steamer",
+        "https://oldbaysteamerfwb.com/"
+      ],
+      [
+        "Floor area",
+        "https://www.expedia.com/Fort-Walton-Beach-Hotels-Azure-201-4-Bed3-Bath-Direct-Beach-Front-Condo-With-Beach-Service-VIEWS.h71602910.Hotel-Information"
+      ],
+      [
+        "Airport",
+        "https://flyvps.com/about/"
+      ],
+      [
+        "Miami drive",
+        "https://www.rome2rio.com/s/Fort-Walton-Beach/Miami"
+      ]
+    ]
+  },
+  {
+    "id": "pugsys-paradise",
+    "folder": "pugsys-paradise",
+    "name": "Pugsy’s Paradise",
+    "town": "Panama City Beach",
+    "region": "Gulf Coast · Florida Panhandle",
+    "drive": "~10¼ h",
+    "tag": "Gulf front",
+    "price": 3369.37,
+    "kind": "Vrbo checkout",
+    "date": "Dec 26 – Jan 1",
+    "review": "8.4/10 · 51 Vrbo reviews",
+    "photoCredit": "Vrbo",
+    "warning": "Nonrefundable",
+    "sand": "Direct beach",
+    "travel": "Northwest Florida Beaches International (ECP) serves this stretch. Allow about 10 hours 10 minutes to Miami by car before stops. Winter afternoons can be cool and the sand quieter. Check the flag and surf conditions daily.",
+    "scores": [
+      9,
+      7,
+      8,
+      10,
+      6,
+      6,
+      6
+    ],
+    "hero": [
+      8,
+      0,
+      10
+    ],
+    "compare": [
+      8,
+      10,
+      0,
+      32,
+      2
+    ],
+    "foodCheck": {
+      "indianMiles": [
+        8.4,
+        11.4
+      ],
+      "foot": 5
+    },
+    "units": 1,
+    "rooms": "4 bedrooms · 3 baths",
+    "coffee": "McDonald’s",
+    "meal": "Sandbar Seafood and Deli",
+    "walk": "The British Eatery and Sandbar Seafood are under 400 m by the street model. Coffee choices look more limited. Confirm the crossings along Front Beach Road, which businesses still operate and holiday schedules. Pier Park itself is outside the ten-minute count.",
+    "beds": "The manager lists three rooms with king beds and a fourth with four queens. There are singles in one king room. The fourth couple gets a bunk room and adult nine shares a room. Confirm lower bed sizes, the bunk ratings and the posted 25+ rule for families with a child.",
+    "table": "Broad glass doors face a raised deck with high chairs and a small round table. The dune is visible below. Great for a few people to sit out. Verify the current indoor seating plan for ten and any changes from the older pictures.",
+    "baby": "Ask whether a one-year-old is allowed under the age wording. Check room for a crib, deck gaps and locks, stairs, dune route and road access. The zero-step claim needs confirmation.",
+    "work": "All bedrooms are occupied. Check whether a door closes off the game area and ask for recent Wi-Fi speeds.",
+    "note": "A round table on the beach deck and big living room windows bring the outside in. Six food stops mapped in ten minutes. The two Indian kitchens are over eight miles away.",
+    "catch": "Request to book. Nonrefundable. Confirm child eligibility, shared sleeping, the current furniture and deck access. The photos show more than one arrangement.",
+    "risk": "Vrbo shows a ten-person price, subject to host acceptance. Verify the age policy for a family, permitted occupancy, current condition, lighting, locks, construction and damage terms. Review score 8.4/10.",
+    "links": [
+      [
+        "Manager and bed plan",
+        "https://bensbeachhomes.com/vacation-rentals/pugsys-paradise/"
+      ],
+      [
+        "Second listing",
+        "https://www.floridarentals.com/30060/"
+      ],
+      [
+        "Airport",
+        "https://www.iflybeaches.com/airport-info/directions"
+      ],
+      [
+        "Miami drive",
+        "https://www.rome2rio.com/s/Panama-City-Beach/Miami"
+      ],
+      [
+        "Beach conditions",
+        "https://www.visitpanamacitybeach.com/plan-your-trip/weather/"
+      ]
+    ]
+  }
+)
