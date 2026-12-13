@@ -1,5 +1,5 @@
-import {source,warning,label} from './evidence.js?v=tide3'
-import {shortlist,highlights,topPick} from './shortlist.js?v=tide1'
+import {source,warning,label} from './evidence.js?v=gulf4'
+import {shortlist,highlights,topPick} from './shortlist.js?v=gulf4'
 // Family-only personalization can travel in the fragment of an invitation.
 // No names or ballots are committed, sent to an API, or added to outbound URLs.
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')

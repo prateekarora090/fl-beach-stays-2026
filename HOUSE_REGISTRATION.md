@@ -2,7 +2,7 @@
 
 **Owner decisions · December 13, 2026**
 
-The owner approved the seven main entries in the order below, four separate-unit alternatives in their own view and only two [Top Picks](https://prateekarora090.github.io/fl-beach-stays-2026/family/#stays/picks) — **The Broadwalk House** and **Villa Del Sol**. Keep Broadwalk’s over-budget warning. Southern Exposure is an ordinary Candidate at position five. There is no separate pinned homepage endorsement.
+The owner approved the thirteen main entries in the order below, four separate-unit alternatives in their own view and three [Top Picks](https://prateekarora090.github.io/fl-beach-stays-2026/family/#stays/picks) — **The Broadwalk House**, **Villa Del Sol** and **Gritz Carlton**. Keep Broadwalk’s over-budget warning. Southern Exposure is an ordinary Candidate at position five. There is no separate pinned homepage endorsement.
 
 ## Approval boundaries
 
@@ -14,7 +14,7 @@ Any agent may research or stage a property. **Ask the owner before adding or upd
 - **Separate units** require explicit permission for each exception beyond their dedicated section, even for a highly rated or inexpensive home. There are zero such exceptions. Beachside Bungalow has a specific approval as a connected duplex. No other duplex inherits that decision. Older shared comparison links that include separate units reopen inside the Two units section. Preserve original search evidence and the historical explorer.
 - **Archive** keeps the detail URL, evidence and historical ballot recognition. Flag closures or material changes immediately for review. Obtain approval to change the displayed record and its placement. A reopened property goes through review again.
 
-### Main list of seven stays
+### Main list of thirteen stays
 
 Saved quotes are for nine adults and one child. Dates in the source column are price checks in December 2026. Rounded amounts are for browsing. An availability check is separate from a page or photo review.
 
@@ -27,6 +27,14 @@ Saved quotes are for nine adults and one child. Dates in the source column are p
 | 5 | [Southern Exposure](https://prateekarora090.github.io/fl-beach-stays-2026/family/#stay/southern-exposure) | $18,413 · Dec 27 – Jan 2 | [Airbnb](https://www.airbnb.com/rooms/1547799614557075231?check_in=2026-12-27&check_out=2027-01-02&adults=9&infants=1) · Dec 12 | About two minutes per Vrbo. Shifted dates, conflicting bedroom counts and no verified route from the door. |
 | 6 | [Summer House](https://prateekarora090.github.io/fl-beach-stays-2026/family/#stay/summer-house) | $23,683 · Dec 26 – Jan 1 | [Airbnb](https://www.airbnb.com/rooms/1656157346769137239?check_in=2026-12-26&check_out=2027-01-01&adults=9&infants=1) · Dec 12 | Six private bathrooms in one house. Beach estimates range from two to twelve minutes. Verify the route and bunk. |
 | 7 | [Happy Ours](https://prateekarora090.github.io/fl-beach-stays-2026/family/#stay/happy-ours) | $17,768 · Dec 26 – 31 | [Once Upon a Beach](https://www.onceuponabeachami.com/rentals/happy-ours) · Dec 13 | Direct Gulf frontage, porch and eight mapped food stops. Five nights, checkout before New Year’s Eve, two bunk rooms. Confirm permitted occupancy. |
+| 8 | [Gritz Carlton](https://prateekarora090.github.io/fl-beach-stays-2026/family/#stay/gritz-carlton) | $13,567.00 · Dec 26 – Jan 1 | [Vrbo](https://www.vrbo.com/1502681?chkin=2026-12-26&chkout=2027-01-01&adults=9&children=1_1) · Dec 13 | Top Pick. Covered dining porch with elevated beach view, five food stops. $1,500 refundable deposit or $59 waiver. Cooler winter weather. |
+| 9 | [It’s 5 O’Clock Somewhere](https://prateekarora090.github.io/fl-beach-stays-2026/family/#stay/five-oclock) | $14,659.03 · Dec 26 – Jan 1 | [Vrbo](https://www.vrbo.com/2504962?chkin=2026-12-26&chkout=2027-01-01&adults=9&children=1_1) · Dec 13 | Table for 16 on the third floor. Food walk and interior size unknown. |
+| 10 | [Esmeralda](https://prateekarora090.github.io/fl-beach-stays-2026/family/#stay/esmeralda) | $5,349.29 · Dec 26 – Jan 1 | [Vrbo](https://www.vrbo.com/1991956?chkin=2026-12-26&chkout=2027-01-01&adults=9&children=1_1) · Dec 13 | Low terrace. Verify bed grid and reported A/C problems. |
+| 11 | [Dunes of Crystal Beach 205](https://prateekarora090.github.io/fl-beach-stays-2026/family/#stay/dunes-205) | $9,019.92 · Dec 26 – Jan 1 | [Vrbo](https://www.vrbo.com/9665114ha?chkin=2026-12-26&chkout=2027-01-01&adults=9&children=1_1) · Dec 13 | Shared access. Check the adult bunk. Two food stops at one address. |
+| 12 | [The Double Jack](https://prateekarora090.github.io/fl-beach-stays-2026/family/#stay/double-jack) | $8,393.22 · Dec 26 – Jan 1 | [Vrbo](https://www.vrbo.com/3846255?chkin=2026-12-26&chkout=2027-01-01&adults=9&children=1_1) · Dec 13 | Existing research promoted. Café about 16 minutes away. |
+| 13 | [Sea Winds 9](https://prateekarora090.github.io/fl-beach-stays-2026/family/#stay/sea-winds-9) | $6,662.66 · Dec 26 – Jan 1 | [Vrbo](https://www.vrbo.com/4028573?chkin=2026-12-26&chkout=2027-01-01&adults=9&children=1_1) · Dec 13 | Low deck. Sharing or bunks required. |
+
+Dec 13 approval covers the six added placements above and the third Top Pick. All six Vrbo previews were nonrefundable. Sunchase 1, Oceanfront Getaway and Beachside Paradise remain in Research.
 
 ### Candidates restricted to Stays → Two units
 
@@ -50,7 +58,7 @@ Separate dwellings get a **Separate units** warning and appear only in this dedi
 |---|---|---|
 | Home | Preserve the existing layout, navigation and neutral carousel of qualifying stays. | Only approved homes can carry a recommendation. A pinned lead requires separate approval. |
 | Stays | Whole homes and internally connected stays in stable browsing order, even if their dates or prices need a warning. Keep the same card layout. | Top Picks require explicit approval. Two units has its own isolated list. |
-| Map | Show the same seven main stays, plot newly approved homes automatically and highlight the selected stay. | Label approximate pins. Separate apartments retain their own location detail inside Two units. |
+| Map | Show the same thirteen main stays, plot newly approved homes automatically and highlight the selected stay. | Label approximate pins. Separate apartments retain their own location detail inside Two units. |
 | Rankings | Use the same main stays for the five measures. Omit an unknown only from the affected measure. Keep hover and tap explanations and the linked trace. | Compare tax-inclusive group totals of equal duration by default. Keep five- and seven-night options visible on the other axes. Offer explicit per-night and duration controls. |
 | Compare | Main stays get standard side-by-side photos, price evidence, sleeping plans and beach routes. Preserve saved links. | Optional comparison shortcuts are independent of recommendations. No separate-unit suggestions in the main selector. |
 | Research | Preserve all evidence, rejected leads, date searches, archives and price histories. | Keep the historical index separate. Link to Two units for split accommodation. |

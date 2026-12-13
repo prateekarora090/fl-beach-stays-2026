@@ -1,11 +1,11 @@
-import {pricing,source,checked,warning,overage,approaches} from './evidence.js?v=tide3'
-import {shortlist,filters,highlights,listed,pending,topPick,placement,together} from './shortlist.js?v=tide1'
-import {showMap} from './explore.js?v=tide3'
-import {welcome,ballot,invitation} from './welcome.js?v=tide3'
+import {pricing,source,checked,warning,overage,approaches} from './evidence.js?v=gulf4'
+import {shortlist,filters,highlights,listed,pending,topPick,placement,together} from './shortlist.js?v=gulf4'
+import {showMap} from './explore.js?v=gulf4'
+import {welcome,ballot,invitation} from './welcome.js?v=gulf4'
 import {mapRow,openLocator,metricHints} from './locator.js?v=tide3'
-import {overview,showRankings,dimensions} from './rankings.js?v=tide3'
-import {stays, axes, weights} from './stays.js?v=tide3'
-import {research} from './research.js?v=tide3'
+import {overview,showRankings,dimensions} from './rankings.js?v=gulf4'
+import {stays, axes, weights} from './stays.js?v=gulf4'
+import {research} from './research.js?v=gulf4'
 
 const page = document.querySelector('#page')
 const dialog = document.querySelector('#gallery')
@@ -25,7 +25,7 @@ const isPair=s=>placement(s)?.view==='pairs'
 const homeHref=s=>isPair(s)?'#stays/pairs/'+s.id:'#stay/'+s.id
 const categories = {'Beach and location':'Beach & area','Living and kitchen':'Living','Pool and outdoor':'Outdoors','Dining and amenities':'Meals'}
 async function start(){
-  ;[site,quotes,walks,photos,coverage,screened]=await Promise.all(['../data/site_data.json','data/quotes.json?v=tide3','data/walks.json?v=tide3','data/photos.json?v=tide3','data/coverage.json','data/screened-photos.json'].map(file))
+  ;[site,quotes,walks,photos,coverage,screened]=await Promise.all(['../data/site_data.json','data/quotes.json?v=gulf4','data/walks.json?v=gulf4','data/photos.json?v=gulf4','data/coverage.json','data/screened-photos.json'].map(file))
   for(const s of stays){
     s.pics = s.folder ? photos[s.folder].map(p=>{
       const path = 'photos/'+s.folder+'/'+String(p.id).padStart(2,'0')
@@ -63,7 +63,7 @@ const score=s=>`<span class="score" title="Weighted family fit out of 100">${fit
 function facts(s){
   return `<div class="facts"><span>${s.joined?'Two joined':s.units===1?'One home':'Two units'}</span><span>${s.rooms}</span><span>${s.date}</span></div>`
 }
-const metrics=s=>`<div class="metrics"><div><small>Beach</small><strong>${s.sand}</strong></div><div><small>Coffee</small><strong>${s.coffee}</strong></div><div><small>Food within 10 min*</small><strong>${s.local.food.length} ${s.id==='alexander'?'on site':'mapped'}</strong></div></div>`
+const metrics=s=>`<div class="metrics"><div><small>Beach</small><strong>${s.sand}</strong></div><div><small>Coffee</small><strong>${s.coffee}</strong></div><div><small>Food within 10 min*</small><strong>${dimensions[s.id]?.foodUnknown?'Unconfirmed':s.local.food.length+(s.id==='alexander'?' on site':' mapped')}</strong></div></div>`
 function mosaic(s,more=false){
   const order=[...new Set([...s.hero,...s.compare.filter(n=>n!=null),...s.pics.map(p=>p.id)])].slice(0,more?5:3)
   return `<div class="mosaic ${more?'large':''}">${join(order.map((n,i)=>photosButton(s,n,i?'mini':'lead',i===order.length-1?'▦ &nbsp;'+s.pics.length+' photos':'',true)))}
@@ -143,7 +143,7 @@ function costs(s){
   return `<section class="prices"${pending(s)?' id="page-costs"':''}><h3>Dates &amp; group totals</h3>${join(s.quotes.map(q=>`<div class="quote"><div class="split"><b>Dec ${+q.checkin.slice(-2)} – ${q.checkout.endsWith('31')?'Dec 31':'Jan '+Number(q.checkout.slice(-2))}</b><b>${dollars(q.usd_total,true)}</b></div>
     <small>${link(q.url,q.channel)} · ${checked(q)} ET · ${q.nights} nights · ${q.usd_tax!=null?dollars(q.usd_tax,true)+' tax included':'Tax unverified'}</small>
     ${overage(q.usd_total)||q.checkout==='2026-12-31'?`<small class="warn">${[overage(q.usd_total),q.checkout==='2026-12-31'?'No New Year’s Eve':''].filter(Boolean).join(' · ')}</small>`:''}
-    ${pending(s)&&q.stage?`<small>${escape(q.stage)} ${escape(q.deposit||'')}</small>`:''}
+    ${(pending(s)||s.region)&&q.stage?`<small>${escape(q.stage)} ${escape(q.deposit||'')}</small>`:''}
     ${q.refund?`<small>${escape(q.refund)}</small>`:''}
     ${q.channel==='SkyRun'?`<small>${dollars(q.usd_rent)} rent + ${dollars(q.usd_reservation_fees+q.usd_processing_fee+q.usd_linen_fee,true)} fees. Refund terms unresolved.</small>`:''}</div>`))}
     ${s.vrbo?`<div class="quote"><div class="split"><b>Vrbo · ${checked(s.vrbo)} · two bookings</b><b>${dollars(s.vrbo.sum)}</b></div>
@@ -242,7 +242,7 @@ function compare(){
     ${row('The essentials',s=>`${price(s)}<p>${s.date} · ${s.town}${s.drive?' · '+s.drive+' to Miami':''}</p><b>${s.rooms} · ${s.joined?'adjoining units':s.units===1?'one home':'two units'}</b><p>${s.catch}</p>`)}
     ${row('Five measures · Price ranks use the same number of nights · T = tied',s=>overview(stays,s.id)||'<p>Reference only · '+s.status+'</p>')}
     ${join(rows.map(([name,key],i)=>row(name,s=>`${photosButton(s,s.compare[i])}<p>${s[key]}</p>`)))}
-    ${row('Walk to food',s=>`<b>${s.coffee} · ${s.meal}</b><p>${s.local.food.length} places in the ten-minute sample</p>`)}
+    ${row('Walk to food',s=>`<b>${s.coffee} · ${s.meal}</b><p>${dimensions[s.id]?.foodUnknown?'Ten-minute walk unconfirmed':s.local.food.length+' places in the ten-minute sample'}</p>`)}
     ${row('Seven priorities',s=>ratings(s))}
     ${row('Before deciding',s=>`<p>${s.risk}</p><a class="text" href="${homeHref(s)}">Explore stay →</a>`)}</div><p class="fine">${footnote}</p>`
 }

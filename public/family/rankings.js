@@ -1,5 +1,5 @@
-import {shortlist,topPick,pending} from './shortlist.js?v=tide1'
-import {label,source} from './evidence.js?v=tide3'
+import {shortlist,topPick,pending} from './shortlist.js?v=gulf4'
+import {label,source} from './evidence.js?v=gulf4'
 import {locator,mapRow} from './locator.js?v=tide3'
 import {trace} from './trace.js'
 // Direct measurements for the reader. Keep these independent of editorial scores.
@@ -13,6 +13,14 @@ export const measures = [
   {id:'beach',name:'Beach',help:'Minutes to the sand',dir:1}
 ]
 export const dimensions = {
+  "gritz-carlton":{"beach":0,"beachNote":"Private stairs lead from the house to the sand. Five places to eat are about 5–8 minutes away. Check the crossing on 30A with a stroller.","space":3300,"source":"Vrbo lists 3,300 ft²."},
+  "five-oclock":{"beach":0,"beachNote":"The private raised walkover has steps. Check stroller access and the route across US 98 before relying on outlet shopping.","spaceNote":"Conflicting size estimates. Ask the manager for finished interior area excluding decks.","foodUnknown":true,"foodNote":"No verified cluster of cafés within ten minutes. The nine-minute Silver Sands shopping landmark does not establish a walk to a specific restaurant or a safe route across US 98."},
+  "esmeralda":{"beach":0,"beachNote":"A shared wooden staircase crosses the dune. The sidewalk café and restaurant are a five-minute walk to the same address. Check crossings and visitor access.","space":3155,"source":"Five Star Gulf Rentals lists 3,155 ft² for Esmeralda."},
+  "dunes-205":{"beach":0,"beachNote":"From the condo, take the common route out to the pool and gated boardwalk. Confirm elevator and beach stairs. Both Camille’s venues are roughly five minutes away.","space":2661,"source":"Destin Vacation lists 2,661 ft² for unit 205."},
+  "sea-winds-9":{"beach":0,"beachNote":"Beach steps and a sandy path lead over the dune. The coffee shop and Pascalli are across Scenic Gulf Drive. Check sidewalks and crossings.","space":2500,"source":"Expedia estimates 2,500 ft². Verify that this excludes the decks.","estimated":true},
+  "sunchase-1":{"beach":0,"beachNote":"The lower deck opens to a sandy path. Coffee and Pascalli require crossing Scenic Gulf Drive. Check stroller access and the crossing.","space":1900,"source":"Expedia estimates 1,900 ft². Verify that this excludes the balconies.","estimated":true},
+  "blue-mountain":{"beach":0,"beachNote":"Private stairs lead straight down to the beach. The bakery is near the ten-minute limit. Check sidewalks and crossings on 30A.","spaceNote":"The listing’s 1,200 ft² is the deck. Ask for interior floor area."},
+  "beachside-paradise":{"beach":0,"beachNote":"Use the beach walkover. Ask about steps and a stroller route. No substantiated food walk within ten minutes.","spaceNote":"No reliable interior figure. Ask 360 Blue for a plan excluding outdoor space.","foodUnknown":true,"foodNote":"No verified food walk within ten minutes. The pool terrace adds amenities, but there is little evidence of a busy beach here."},
   'double-jack':{space:3399,source:'Southern Holiday Homes lists 3,399 ft².',beach:0,beachNote:'Wooden walkway with beach steps.',foodUnknown:true,foodNote:'No named stops verified inside the ten-minute sample. Expedia puts Fonville Press at 16 minutes.'},
   'whale-rested':{space:2515,estimated:true,source:'Expedia lists 2,515 ft² for Whale Rested in the Delos row. Confirm the figure excludes decks.',beach:0,beachNote:'Living room one level up, wooden stairs from the lower terrace to sand.'},
   stargazer:{space:2500,estimated:true,source:'Expedia lists 2,500 ft² for the five-bedroom Stargazer at Delos. Verify interior area.',beach:0,beachNote:'A furnished balcony overlooks a lower splash pool and steps to the Gulf.'},
