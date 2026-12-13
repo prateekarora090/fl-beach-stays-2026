@@ -1,11 +1,11 @@
-import {pricing,source,checked,warning,overage,approaches} from './evidence.js?v=gulf4'
+import {pricing,source,checked,warning,overage,approaches} from './evidence.js?v=sweep5'
 import {shortlist,filters,highlights,listed,pending,topPick,placement,together} from './shortlist.js?v=gulf4'
 import {showMap} from './explore.js?v=gulf4'
 import {welcome,ballot,invitation} from './welcome.js?v=gulf4'
 import {mapRow,openLocator,metricHints} from './locator.js?v=tide3'
-import {overview,showRankings,dimensions} from './rankings.js?v=gulf4'
-import {stays, axes, weights} from './stays.js?v=gulf4'
-import {research} from './research.js?v=gulf4'
+import {overview,showRankings,dimensions} from './rankings.js?v=sweep5'
+import {stays, axes, weights} from './stays.js?v=sweep5'
+import {research} from './research.js?v=sweep5'
 
 const page = document.querySelector('#page')
 const dialog = document.querySelector('#gallery')
@@ -25,7 +25,7 @@ const isPair=s=>placement(s)?.view==='pairs'
 const homeHref=s=>isPair(s)?'#stays/pairs/'+s.id:'#stay/'+s.id
 const categories = {'Beach and location':'Beach & area','Living and kitchen':'Living','Pool and outdoor':'Outdoors','Dining and amenities':'Meals'}
 async function start(){
-  ;[site,quotes,walks,photos,coverage,screened]=await Promise.all(['../data/site_data.json','data/quotes.json?v=gulf4','data/walks.json?v=gulf4','data/photos.json?v=gulf4','data/coverage.json','data/screened-photos.json'].map(file))
+  ;[site,quotes,walks,photos,coverage,screened]=await Promise.all(['../data/site_data.json','data/quotes.json?v=sweep5','data/walks.json?v=sweep5','data/photos.json?v=sweep5','data/coverage.json','data/screened-photos.json'].map(file))
   for(const s of stays){
     s.pics = s.folder ? photos[s.folder].map(p=>{
       const path = 'photos/'+s.folder+'/'+String(p.id).padStart(2,'0')

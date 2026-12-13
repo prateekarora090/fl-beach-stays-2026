@@ -1,5 +1,15 @@
 // Beach access evidence is separate from a numerical walk estimate.
 export const approaches = {
+  "great-expectations":{"photo":1,"second":0,"label":"Boardwalk & Gulf porches","note":"Private wooden boardwalk leads straight from the house over the dune to sand. The second photo shows the covered Travertine Gulf-front porch."},
+  "dune-allen-4kings":{"photo":13,"second":30,"label":"Balcony over private beach","note":"View from the covered Gulf-front balcony looking straight down onto 64 ft of private beach sand. No aerial supplied."},
+  "winston-224":{"photo":1,"second":21,"label":"Patio to private sand","note":"Two-story beachfront home, fire pit patio and sandy beach appear together. The second angle looks straight through the covered ground patio to the Gulf."},
+  "the-brookie":{"photo":0,"second":12,"label":"Beachfront row & balconies","note":"View of the beachfront townhouse row and umbrellas from the Gulf (unmarked). The second photo looks down onto the sand from a covered balcony."},
+  "dunes-101":{"photo":18,"second":19,"label":"Marked aerial","note":"White circle marks Dunes of Crystal Beach on the Gulf side of Scenic Hwy 98. The second view shows the beach and boardwalk straight below unit 101’s balcony."},
+  "sea-turtle-cottage":{"photo":1,"second":13,"label":"Beachfront drone aerial","note":"Low aerial shows the exact house, lawn, private boardwalk and Gulf beach together. The second top-down aerial confirms 50 ft of direct frontage."},
+  "grand-pelican":{"photo":58,"second":50,"label":"Second-row aerial","note":"Drone aerial confirms the house sits one lot behind the oceanfront row beside a beach-access cul-de-sac (not direct on sand). Second photo shows the ocean view from the upper porch."},
+  "quiet-tide":{"photo":44,"second":15,"label":"Lawn to Atlantic sand","note":"House sits directly on a wide oceanfront lawn ~25 ft from the dunes. The second photo shows the covered oceanfront porch with dining and lounging."},
+  "astral-weeks":{"photo":0,"second":2,"label":"Estate drone aerial","note":"Drone aerial shows the walled estate, saltwater pool terrace, dune and Atlantic shoreline together with no road to cross."},
+  "turquoise-turtle":{"photo":19,"second":17,"label":"One house off sand","note":"No aerial showing house and beach together. Sits one house back on a quiet sand road (~70 steps to beach); two stacked villas share an enclosed Common Foyer (photo 29)."},
   "gritz-carlton":{"photo":55,"second":41,"label":"Porches above the Gulf","note":"The beach view shows the house above the dune. See the second photo for the long dining table just outside the upstairs doors."},
   "five-oclock":{"photo":1,"second":15,"label":"Private walkover","note":"The house sits above a raised path to the beach. The second photo shows the third-floor table."},
   "esmeralda":{"photo":4,"second":1,"label":"Patio behind a dune","note":"The aerial shows the beachfront row without a unit marker. Look through the living room doors for the view from this villa."},

@@ -23,12 +23,22 @@ statewide={
     'rendon-house':('4552566',29.17916,-80.98365),
     'ocean-vistas-502':('4100539',29.20372,-80.99625),
     'flagler-patio':('1260094',29.03161,-80.89204),
+    'great-expectations':('144888',30.34726,-86.23307),
+    'dune-allen-4kings':('45013458',30.34992,-86.24303),
+    'winston-224':('2707907',30.2759,-86.01159),
+    'the-brookie':('9787745ha',30.37692,-86.37827),
+    'dunes-101':('1105942',30.38262,-86.42953),
+    'sea-turtle-cottage':('5465275',30.30898,-86.10416),
+    'grand-pelican':('1421089690721766842',30.3073,-81.393),
+    'quiet-tide':('1605053788144705918',30.25617,-81.38108),
+    'astral-weeks':('1267419447600237016',28.0634,-80.555372),
+    'turquoise-turtle':('18999287',29.0249,-80.8887),
 }
 # Independently named businesses at mapped addresses. See links on the records.
 miramar={('node',8616138218):[('Bad Ass Coffee of Hawaii','cafe')],
          ('way',929424821):[('Pascalli Kitchen','restaurant')],
          ('way',929218304):[('Whale’s Tail','restaurant')]}
-supplement={'whale-rested':miramar,'stargazer':miramar,'little-house':miramar,
+supplement={'whale-rested':miramar,'stargazer':miramar,'little-house':miramar,'the-brookie':miramar,
             'rendon-house':{('way',911139046):[('The Shores Marketplace','cafe'),('Azure Oceanfront Dining','restaurant')]},
             'ocean-vistas-502':{('node',8641434097):[('Venn Bar','restaurant')],
                                 ('node',8641403317):[('Daytona Diner','restaurant')]}}
