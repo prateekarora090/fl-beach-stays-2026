@@ -1,0 +1,187 @@
+{
+  "checked": "2026-12-12",
+  "source": "Vrbo desktop live map and selected property pages",
+  "scope": "No bedroom minimum, both geographic bounds retained. Search site changed to Canadian locale during flex checks. CAD totals excluded. Distinct titles can be duplicates. Pin counts include date repeats and tile overlap. On each tile, each title code digit is the number of priced markers in corresponding search order. Missing markers do not establish unavailability.",
+  "order": [
+    [
+      "2026-12-25",
+      "2026-12-31",
+      "9 adults + 1 infant age one"
+    ],
+    [
+      "2026-12-25",
+      "2027-01-01",
+      "9 adults + 1 infant age one"
+    ],
+    [
+      "2026-12-26",
+      "2027-01-01",
+      "9 adults + 1 infant age one"
+    ],
+    [
+      "2026-12-26",
+      "2027-01-02",
+      "9 adults + 1 infant age one"
+    ],
+    [
+      "2026-12-27",
+      "2027-01-02",
+      "9 adults + 1 infant age one"
+    ],
+    [
+      "2026-12-26",
+      "2027-01-01",
+      "9 adults only"
+    ],
+    [
+      "2026-12-26",
+      "2027-01-01",
+      "8 adults only"
+    ]
+  ],
+  "totals": {
+    "fullPartyMarkers": 94,
+    "smallerPartyMarkers": 57,
+    "newQualifiedFourToSixBedroomHomes": 0
+  },
+  "tiles": [
+    {
+      "area": "Fort Lauderdale beach barrier from Port Everglades through Lauderdale-by-the-Sea",
+      "mapBounds": {
+        "south": 26.08191,
+        "west": -80.11667,
+        "north": 26.2231,
+        "east": -80.00589
+      },
+      "counts": [
+        13,
+        14,
+        14,
+        16,
+        14,
+        15,
+        27
+      ],
+      "titles": {
+        "Amazing Waterfront Home with Generous Outdoor Space in Seven Isles/Las Olas": "0010011",
+        "A beautiful beach paradise": "1111111",
+        "Magnificent estate in the prestigious area.2 miles from the beach .": "1111111",
+        "Waterfront Luxury Retreat on the Intracoastal": "1111111",
+        "Waterfront Residence / Heated Pool / grand outdoor / Lime Key": "1111111",
+        "Villa Allure - Luxury Beach Villa with Heated Pool & Spa and Rooftop": "1111111",
+        "★★★★★ Spacious Modern Coastal Retreat w/ Pool Minutes from the Beach- NO SMOKING": "0010011",
+        "Bel Air Beauty: 4BR, Private Pool & Comfort Steps from the Beach - NO SMOKING": "0010011",
+        "5BR | Theater + Arcade | Heated Pool & Hot Tub": "1111111",
+        "Walk to beach / Heated Pool / Ample residence / Marlin Key": "1101000",
+        "Waterfront Compound / 2 Heated Pools / SaltAire & Lime Keys": "1101000",
+        "Waterfront | Heated pool | Dock Access | Your Own Resort | SaltAire Key | RESlDENCES": "1101000",
+        "Walk To Beach / Heated Pool / Serenity at its Finest / Mango Key": "1101000",
+        "Spectacular Tropical Glass Masterpiece ~ Heated Pool ~ Game Room ~ Private Dock!": "0101000",
+        "Fort Lauderdale Beach 8BR Modern Retreat": "0000100",
+        "Modern 8Br Beach Home": "0000100",
+        "Enjoy a Hassle-Free and Comfortable Stay! Outdoor Swimming Pool, Pets Allowed": "1111111",
+        "Bayview Regency Apartments By Lowkl": "1110011",
+        "Group Friendly Retreat | 3 Modern Units | Outdoor Pool | Near South Beach Park": "1000000",
+        "Villa by the Sea Heated Pool 3/3": "0101000",
+        "Renovated 6BR | Pool | Pickleball": "0011111",
+        "3 Beachfront Studios | 2 Queens, Ocean Views & Easy Beach Access": "0011111",
+        "Renovated 6BR w/ Pool Pickleball": "0011111",
+        "Chic 3 BR Villa with Private Pool – Fort Lauderdale": "0000100",
+        "★★★★★ Bright & Modern Villa with Private Pool in Fort Lauderdale - NO SMOKING": "0000100",
+        "Casa Olympus in Fort Lauderdale - Just a Short Walk to the Beach!": "0000011",
+        "Lynora`s Luxe Estate - 3BR/3BA w/ Modern Design & Heated Pool": "0000001",
+        "Seashell Castle Loft · Rooftop & Beach": "0000001",
+        "🌴 Marriott Beachplace Towers✨ Experience Paradise in a 2BR Villa - Sleeps 8!": "0000002",
+        "Haven of Relaxation! 2 Comfortable Units, Minutes to Galleria Fort Lauderdale": "0000001",
+        "2 Bedroom - Marriott's BeachPlace Towers - Full Resort Access": "0000005",
+        "2BR Marriott's BeachPlace Towers. Best Location in Ft Lauderdale Beach!": "0000001",
+        "Luxurious & Spacious 2BD APT Walk to the Beach": "0000001"
+      }
+    },
+    {
+      "area": "Pompano through Hillsboro, Deerfield, Boca, Highland Beach and Delray, overlapping the Fort Lauderdale tile by 0.0107 degrees latitude.",
+      "mapBounds": {
+        "south": 26.2124,
+        "west": -80.10773,
+        "north": 26.49431,
+        "east": -79.88618
+      },
+      "counts": [
+        4,
+        5,
+        5,
+        5,
+        4,
+        5,
+        10
+      ],
+      "titles": {
+        "Direct Oceanfront newly remodeled estate": "1111111",
+        "Heated Salt Water Pool - 1.5 Miles to the Beach": "1111111",
+        "4-bedroom Beach Mansion 3 minute Drive to perfect Pompano Beach": "1111111",
+        "New Luxurious Modern Home with Custom Glass Elevator To The Rooftop Veranda": "0101000",
+        "Bel Air Beauty: 4BR, Private Pool & Comfort Steps from the Beach - NO SMOKING": "0010011",
+        "Family-Friendly Boca Gem: 4BR/3BA w/Heated Pool & Sauna": "1111111",
+        "Modern 3BR Retreat Near Deerfield Beach": "0000001",
+        "Amazing Home w/ Heated Pool 8 mins to the Beach!": "0000001",
+        "Heated Pool w/ Yard Games 3BD Deerfield Beach": "0000001",
+        "3BD Deerfield Beach with Heated Pool and Yard Games": "0000001",
+        "The Sunset House - Heated Pool, Hot Tub & Lake Ida": "0000001"
+      }
+    }
+  ],
+  "leads": [
+    {
+      "name": "Casa Olympus / Greek God",
+      "url": "https://www.vrbo.com/4265143",
+      "stage": "Existing property. Dec 26–Jan 1 offered at $12,768 USD, fees included, to nine adults. No infant included in this price. Partial refund before Dec 19, nonrefundable after that per displayed reservation terms. Request to book.",
+      "caveat": "Full-party listing missing from all five windows. Direct picker gave only an adult count and no child option despite host copy welcoming children. Verify separately for each distribution channel. Listing describes incomplete theme and decor work.",
+      "layout": "3,400 sq ft. Four bedrooms, listed sleeps 16. 1 queen, 2 queens, 1 king, 1 queen plus twin futon. Additional twin futon and double sofa bed in common space. Vrbo lists 5.5 bathrooms. Dining table 6 plus island 2. Dedicated work area.",
+      "beach": "3 minutes walking per Vrbo.",
+      "food": "Gianni’s Table 5 minutes, Ocean2000 and Mastro’s 9 minutes and Shooters 11 minutes on foot.",
+      "photos": [
+        "https://media.vrbo.com/lodging/111000000/110280000/110271100/110271030/d7bf76d1.jpg"
+      ]
+    },
+    {
+      "name": "Renovated 6BR, Pool and Pickleball",
+      "urls": [
+        "https://www.vrbo.com/5527052",
+        "https://www.vrbo.com/5300274"
+      ],
+      "stage": "Both displayed $19,003 USD fees included for Dec 26–Jan 1 for the full party. Possible duplicate. Card metadata omits bedroom count and one card lists only a twin bed. Nine-minute drive to beach disqualifies both.",
+      "photos": [
+        "https://media.vrbo.com/lodging/132000000/131910000/131902200/131902180/cb92dde5.jpg"
+      ]
+    },
+    {
+      "name": "Family-Friendly Boca Gem",
+      "url": "https://www.vrbo.com/4700381",
+      "stage": "Full party returned on all five searches. $1,002 USD nightly marker for core dates, $6,010 stay price seen for nine adults only. Title lists four bedrooms, card lists three and five beds. Beach eight minutes by car."
+    },
+    {
+      "name": "Villa by the Sea Heated Pool 3/3",
+      "url": "https://www.vrbo.com/2008344",
+      "stage": "Seven-night stays. Three bedrooms, four beds, five minutes by car to beach."
+    },
+    {
+      "name": "Chic and Bright modern villas",
+      "urls": [
+        "https://www.vrbo.com/4509959",
+        "https://www.vrbo.com/4269035"
+      ],
+      "stage": "December 27–January 2 only, both three bedrooms and sleep ten. Chic describes driving to beach and contradicts its bed count. Bright lists beach nine minutes by car and Michael’s Cafe ten minutes on foot."
+    }
+  ],
+  "broadwalk": {
+    "address": "320 Polk Street, Hollywood",
+    "advertisedSqft": 3000,
+    "recordSqft": 2814,
+    "caveat": "Google Travel describes a 6BR 4BA seven-bed rental sleeping 12. Property portals list 2,814 square feet. The rental figure appears rounded. Do not assert precise usable area.",
+    "sources": [
+      "https://www.google.com.mt/travel/hotels/entity/CiQI2saZpqXl_9tXENKYgJT638PR-gEaDS9nLzExbnRobGRqeG4QAg?ts=CAEaIgoCGgASHBIUCgcI6g8QCBgIEgcI6g8QCBgOGAYyAhAAOAEqCQoFOgNVU0QaAA",
+      "https://www.realtor.com/rentals/details/320-Polk-St_Hollywood_FL_33019_M61218-17224",
+      "https://www.compass.com/homedetails/320-Polk-St-Hollywood-FL-33019/1CTJNK_pid/"
+    ]
+  }
+}

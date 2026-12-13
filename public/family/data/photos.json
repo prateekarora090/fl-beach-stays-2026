@@ -1483,5 +1483,618 @@
    "creditUrl": "https://media.vrbo.com/lodging/106000000/105560000/105557700/105557609/dad13190.jpg",
    "cat": "1415"
   }
+ ],
+ "surf": [
+  {
+   "folder": "surf",
+   "id": 0,
+   "cap": "Beach",
+   "creditUrl": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/e0efc720.jpg",
+   "cat": "Beach & area"
+  },
+  {
+   "folder": "surf",
+   "id": 1,
+   "cap": "Kitchen",
+   "creditUrl": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/48fb5e69.jpg",
+   "cat": "Meals"
+  },
+  {
+   "folder": "surf",
+   "id": 2,
+   "cap": "Patio",
+   "creditUrl": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/846092ad.jpg",
+   "cat": "Outdoors"
+  },
+  {
+   "folder": "surf",
+   "id": 3,
+   "cap": "Living room",
+   "creditUrl": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/ed24e6b2.jpg",
+   "cat": "Living"
+  },
+  {
+   "folder": "surf",
+   "id": 4,
+   "cap": "Two queens in one bedroom",
+   "creditUrl": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/9f0e3589.jpg",
+   "cat": "Bedrooms"
+  },
+  {
+   "folder": "surf",
+   "id": 5,
+   "cap": "King room with a desk",
+   "creditUrl": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/01b2003f.jpg",
+   "cat": "Bedrooms"
+  },
+  {
+   "folder": "surf",
+   "id": 6,
+   "cap": "King room with a sofa",
+   "creditUrl": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/dd7b62ca.jpg",
+   "cat": "Bedrooms"
+  },
+  {
+   "folder": "surf",
+   "id": 7,
+   "cap": "Shower",
+   "creditUrl": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/18d60083.jpg",
+   "cat": "Baths"
+  },
+  {
+   "folder": "surf",
+   "id": 8,
+   "cap": "Double vanity",
+   "creditUrl": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/f50a4f0c.jpg",
+   "cat": "Baths"
+  },
+  {
+   "folder": "surf",
+   "id": 9,
+   "cap": "Patio dining",
+   "creditUrl": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/ff288835.jpg",
+   "cat": "Meals"
+  },
+  {
+   "folder": "surf",
+   "id": 10,
+   "cap": "Dining area",
+   "creditUrl": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/c31a8c7d.jpg",
+   "cat": "Meals"
+  },
+  {
+   "folder": "surf",
+   "id": 11,
+   "cap": "Grill",
+   "creditUrl": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/0b87c2dd.jpg",
+   "cat": "Outdoors"
+  },
+  {
+   "folder": "surf",
+   "id": 12,
+   "cap": "Living room angle",
+   "creditUrl": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/7e0d9a01.jpg",
+   "cat": "Living"
+  },
+  {
+   "folder": "surf",
+   "id": 13,
+   "cap": "Kitchen",
+   "creditUrl": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/c3ea6a8d.jpg",
+   "cat": "Meals"
+  },
+  {
+   "folder": "surf",
+   "id": 14,
+   "cap": "Storage",
+   "creditUrl": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/96fb5f0e_edited_e88c.jpg",
+   "cat": "More"
+  },
+  {
+   "folder": "surf",
+   "id": 15,
+   "cap": "Kitchen glassware",
+   "creditUrl": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/c0d29bbc.jpg",
+   "cat": "Meals"
+  },
+  {
+   "folder": "surf",
+   "id": 16,
+   "cap": "Dishes and storage",
+   "creditUrl": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/3f1dbbee.jpg",
+   "cat": "More"
+  },
+  {
+   "folder": "surf",
+   "id": 17,
+   "cap": "Area aerial",
+   "creditUrl": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/7912f7a2.jpg",
+   "cat": "Beach & area"
+  },
+  {
+   "folder": "surf",
+   "id": 18,
+   "cap": "Living room with sectional",
+   "creditUrl": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/bb077a3a.jpg",
+   "cat": "Living"
+  },
+  {
+   "folder": "surf",
+   "id": 19,
+   "cap": "Bed detail",
+   "creditUrl": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/296be8a9.jpg",
+   "cat": "Bedrooms"
+  },
+  {
+   "folder": "surf",
+   "id": 20,
+   "cap": "Kitchen and appliances",
+   "creditUrl": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/b282ed2d.jpg",
+   "cat": "Meals"
+  },
+  {
+   "folder": "surf",
+   "id": 21,
+   "cap": "Sofa seating",
+   "creditUrl": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/a52586a1.jpg",
+   "cat": "Living"
+  },
+  {
+   "folder": "surf",
+   "id": 22,
+   "cap": "Kitchen island",
+   "creditUrl": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/bd03e2ac.jpg",
+   "cat": "Meals"
+  },
+  {
+   "folder": "surf",
+   "id": 23,
+   "cap": "Beach aerial",
+   "creditUrl": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/d4f9bb00.jpg",
+   "cat": "Beach & area"
+  },
+  {
+   "folder": "surf",
+   "id": 24,
+   "cap": "Patio",
+   "creditUrl": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/5b8845a2.jpg",
+   "cat": "Outdoors"
+  },
+  {
+   "folder": "surf",
+   "id": 25,
+   "cap": "Bed detail",
+   "creditUrl": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/b6ea2be8.jpg",
+   "cat": "Bedrooms"
+  },
+  {
+   "folder": "surf",
+   "id": 26,
+   "cap": "Kitchen and dining",
+   "creditUrl": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/619251fc.jpg",
+   "cat": "Meals"
+  },
+  {
+   "folder": "surf",
+   "id": 27,
+   "cap": "Small appliances",
+   "creditUrl": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/fccd4a33.jpg",
+   "cat": "Meals"
+  },
+  {
+   "folder": "surf",
+   "id": 28,
+   "cap": "Bathroom",
+   "creditUrl": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/d5525745.jpg",
+   "cat": "Baths"
+  },
+  {
+   "folder": "surf",
+   "id": 29,
+   "cap": "Bedroom with two beds",
+   "creditUrl": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/13fc1d07.jpg",
+   "cat": "Bedrooms"
+  },
+  {
+   "folder": "surf",
+   "id": 30,
+   "cap": "Bedroom with TV",
+   "creditUrl": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/5a8252f1.jpg",
+   "cat": "Bedrooms"
+  },
+  {
+   "folder": "surf",
+   "id": 31,
+   "cap": "Bedroom",
+   "creditUrl": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/595e9ed9.jpg",
+   "cat": "Bedrooms"
+  },
+  {
+   "folder": "surf",
+   "id": 32,
+   "cap": "Beach with lifeguard tower",
+   "creditUrl": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/f40cf87a.jpg",
+   "cat": "Beach & area"
+  },
+  {
+   "folder": "surf",
+   "id": 33,
+   "cap": "Lifeguard tower",
+   "creditUrl": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/cc485a96.jpg",
+   "cat": "Beach & area"
+  },
+  {
+   "folder": "surf",
+   "id": 34,
+   "cap": "Area aerial",
+   "creditUrl": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/2d2ae331.jpg",
+   "cat": "Beach & area"
+  },
+  {
+   "folder": "surf",
+   "id": 35,
+   "cap": "Laundry",
+   "creditUrl": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/320c9e9e.jpg",
+   "cat": "More"
+  }
+ ],
+ "bungalow": [
+  {
+   "folder": "bungalow",
+   "id": 0,
+   "cap": "Shaded seating and fire table",
+   "creditUrl": "https://media.vrbo.com/lodging/130000000/129760000/129752800/129752736/7420c310.jpg",
+   "cat": "Outdoors"
+  },
+  {
+   "folder": "bungalow",
+   "id": 1,
+   "cap": "Nearby bar",
+   "creditUrl": "https://media.vrbo.com/lodging/130000000/129760000/129752800/129752736/1f942922.jpg",
+   "cat": "Beach & area"
+  },
+  {
+   "folder": "bungalow",
+   "id": 2,
+   "cap": "Bedroom with ceiling fan",
+   "creditUrl": "https://media.vrbo.com/lodging/130000000/129760000/129752800/129752736/77872f68.jpg",
+   "cat": "Bedrooms"
+  },
+  {
+   "folder": "bungalow",
+   "id": 3,
+   "cap": "Living room and armchair",
+   "creditUrl": "https://media.vrbo.com/lodging/130000000/129760000/129752800/129752736/9f18e1a7.jpg",
+   "cat": "Living"
+  },
+  {
+   "folder": "bungalow",
+   "id": 4,
+   "cap": "Local directional sign",
+   "creditUrl": "https://media.vrbo.com/lodging/130000000/129760000/129752800/129752736/bae0753d.jpg",
+   "cat": "Beach & area"
+  },
+  {
+   "folder": "bungalow",
+   "id": 5,
+   "cap": "Glass shower",
+   "creditUrl": "https://media.vrbo.com/lodging/130000000/129760000/129752800/129752736/cc864b64.jpg",
+   "cat": "Baths"
+  },
+  {
+   "folder": "bungalow",
+   "id": 6,
+   "cap": "Kitchen cabinets",
+   "creditUrl": "https://media.vrbo.com/lodging/130000000/129760000/129752800/129752736/0bc4e816.jpg",
+   "cat": "Meals"
+  },
+  {
+   "folder": "bungalow",
+   "id": 7,
+   "cap": "Hot tub area",
+   "creditUrl": "https://media.vrbo.com/lodging/130000000/129760000/129752800/129752736/8a47239c.jpg",
+   "cat": "Outdoors"
+  },
+  {
+   "folder": "bungalow",
+   "id": 8,
+   "cap": "Community pool and loungers",
+   "creditUrl": "https://media.vrbo.com/lodging/130000000/129760000/129752800/129752736/07a9000d.jpg",
+   "cat": "Outdoors"
+  },
+  {
+   "folder": "bungalow",
+   "id": 9,
+   "cap": "Living room",
+   "creditUrl": "https://media.vrbo.com/lodging/130000000/129760000/129752800/129752736/bc18eb6d.jpg",
+   "cat": "Living"
+  },
+  {
+   "folder": "bungalow",
+   "id": 10,
+   "cap": "Beach approach",
+   "creditUrl": "https://media.vrbo.com/lodging/130000000/129760000/129752800/129752736/4f68a2ca.jpg",
+   "cat": "Beach & area"
+  },
+  {
+   "folder": "bungalow",
+   "id": 11,
+   "cap": "Outdoor shower",
+   "creditUrl": "https://media.vrbo.com/lodging/130000000/129760000/129752800/129752736/236fc4a5.jpg",
+   "cat": "Outdoors"
+  },
+  {
+   "folder": "bungalow",
+   "id": 12,
+   "cap": "Kitchen",
+   "creditUrl": "https://media.vrbo.com/lodging/130000000/129760000/129752800/129752736/3fa3fbb4.jpg",
+   "cat": "Meals"
+  },
+  {
+   "folder": "bungalow",
+   "id": 13,
+   "cap": "Seating area",
+   "creditUrl": "https://media.vrbo.com/lodging/130000000/129760000/129752800/129752736/2188812b.jpg",
+   "cat": "Living"
+  },
+  {
+   "folder": "bungalow",
+   "id": 14,
+   "cap": "Bedroom by window",
+   "creditUrl": "https://media.vrbo.com/lodging/130000000/129760000/129752800/129752736/3da6bbb8.jpg",
+   "cat": "Bedrooms"
+  },
+  {
+   "folder": "bungalow",
+   "id": 15,
+   "cap": "Kitchen and dining area",
+   "creditUrl": "https://media.vrbo.com/lodging/130000000/129760000/129752800/129752736/1cb4ac3c.jpg",
+   "cat": "Meals"
+  },
+  {
+   "folder": "bungalow",
+   "id": 16,
+   "cap": "Hallway",
+   "creditUrl": "https://media.vrbo.com/lodging/130000000/129760000/129752800/129752736/d6be9649.jpg",
+   "cat": "Living"
+  },
+  {
+   "folder": "bungalow",
+   "id": 17,
+   "cap": "Neighborhood bar",
+   "creditUrl": "https://media.vrbo.com/lodging/130000000/129760000/129752800/129752736/6aa2257f.jpg",
+   "cat": "Beach & area"
+  },
+  {
+   "folder": "bungalow",
+   "id": 18,
+   "cap": "Bathroom and shower",
+   "creditUrl": "https://media.vrbo.com/lodging/130000000/129760000/129752800/129752736/0c54a921.jpg",
+   "cat": "Baths"
+  },
+  {
+   "folder": "bungalow",
+   "id": 19,
+   "cap": "Beachside restaurant",
+   "creditUrl": "https://media.vrbo.com/lodging/130000000/129760000/129752800/129752736/9de0bb0c.jpg",
+   "cat": "Beach & area"
+  },
+  {
+   "folder": "bungalow",
+   "id": 20,
+   "cap": "Outdoor dining area",
+   "creditUrl": "https://media.vrbo.com/lodging/130000000/129760000/129752800/129752736/179b7ca4.jpg",
+   "cat": "Meals"
+  },
+  {
+   "folder": "bungalow",
+   "id": 21,
+   "cap": "Guest bedroom",
+   "creditUrl": "https://media.vrbo.com/lodging/130000000/129760000/129752800/129752736/c813dbe1.jpg",
+   "cat": "Bedrooms"
+  },
+  {
+   "folder": "bungalow",
+   "id": 22,
+   "cap": "Living room and sofa",
+   "creditUrl": "https://media.vrbo.com/lodging/130000000/129760000/129752800/129752736/fe50813b.jpg",
+   "cat": "Living"
+  },
+  {
+   "folder": "bungalow",
+   "id": 23,
+   "cap": "Exterior window",
+   "creditUrl": "https://media.vrbo.com/lodging/130000000/129760000/129752800/129752736/2d1d7e16.jpg",
+   "cat": "Outdoors"
+  },
+  {
+   "folder": "bungalow",
+   "id": 24,
+   "cap": "Bathroom",
+   "creditUrl": "https://media.vrbo.com/lodging/130000000/129760000/129752800/129752736/10026e36.jpg",
+   "cat": "Baths"
+  },
+  {
+   "folder": "bungalow",
+   "id": 25,
+   "cap": "Bed and nightstand",
+   "creditUrl": "https://media.vrbo.com/lodging/130000000/129760000/129752800/129752736/cd8b670a.jpg",
+   "cat": "Bedrooms"
+  },
+  {
+   "folder": "bungalow",
+   "id": 26,
+   "cap": "Guest bedroom",
+   "creditUrl": "https://media.vrbo.com/lodging/130000000/129760000/129752800/129752736/722c6123.jpg",
+   "cat": "Bedrooms"
+  },
+  {
+   "folder": "bungalow",
+   "id": 27,
+   "cap": "Bungalow exterior",
+   "creditUrl": "https://media.vrbo.com/lodging/130000000/129760000/129752800/129752736/872ecfee.jpg",
+   "cat": "Outdoors"
+  },
+  {
+   "folder": "bungalow",
+   "id": 28,
+   "cap": "TV and lounge",
+   "creditUrl": "https://media.vrbo.com/lodging/130000000/129760000/129752800/129752736/7d727a70.jpg",
+   "cat": "Living"
+  },
+  {
+   "folder": "bungalow",
+   "id": 29,
+   "cap": "Sitting area",
+   "creditUrl": "https://media.vrbo.com/lodging/130000000/129760000/129752800/129752736/25f19482.jpg",
+   "cat": "Living"
+  },
+  {
+   "folder": "bungalow",
+   "id": 30,
+   "cap": "Living room",
+   "creditUrl": "https://media.vrbo.com/lodging/130000000/129760000/129752800/129752736/b86b400d.jpg",
+   "cat": "Living"
+  },
+  {
+   "folder": "bungalow",
+   "id": 31,
+   "cap": "Patio seating",
+   "creditUrl": "https://media.vrbo.com/lodging/130000000/129760000/129752800/129752736/0a29b666.jpg",
+   "cat": "Outdoors"
+  },
+  {
+   "folder": "bungalow",
+   "id": 32,
+   "cap": "Garden lounge",
+   "creditUrl": "https://media.vrbo.com/lodging/130000000/129760000/129752800/129752736/83da09fa.jpg",
+   "cat": "Outdoors"
+  },
+  {
+   "folder": "bungalow",
+   "id": 33,
+   "cap": "Kitchen counters",
+   "creditUrl": "https://media.vrbo.com/lodging/130000000/129760000/129752800/129752736/4b815e5e.jpg",
+   "cat": "Meals"
+  },
+  {
+   "folder": "bungalow",
+   "id": 34,
+   "cap": "Kitchen",
+   "creditUrl": "https://media.vrbo.com/lodging/130000000/129760000/129752800/129752736/b5a3cbed.jpg",
+   "cat": "Meals"
+  },
+  {
+   "folder": "bungalow",
+   "id": 35,
+   "cap": "Appliances",
+   "creditUrl": "https://media.vrbo.com/lodging/130000000/129760000/129752800/129752736/21704f9b.jpg",
+   "cat": "Meals"
+  },
+  {
+   "folder": "bungalow",
+   "id": 36,
+   "cap": "Lounge",
+   "creditUrl": "https://media.vrbo.com/lodging/130000000/129760000/129752800/129752736/79770c10.jpg",
+   "cat": "Living"
+  },
+  {
+   "folder": "bungalow",
+   "id": 37,
+   "cap": "Outdoor patio",
+   "creditUrl": "https://media.vrbo.com/lodging/130000000/129760000/129752800/129752736/b9d4d8cf.jpg",
+   "cat": "Outdoors"
+  },
+  {
+   "folder": "bungalow",
+   "id": 38,
+   "cap": "Guest bedroom",
+   "creditUrl": "https://media.vrbo.com/lodging/130000000/129760000/129752800/129752736/7056f98f.jpg",
+   "cat": "Bedrooms"
+  },
+  {
+   "folder": "bungalow",
+   "id": 39,
+   "cap": "Guest bedroom",
+   "creditUrl": "https://media.vrbo.com/lodging/130000000/129760000/129752800/129752736/e18dc780.jpg",
+   "cat": "Bedrooms"
+  },
+  {
+   "folder": "bungalow",
+   "id": 40,
+   "cap": "Bedroom",
+   "creditUrl": "https://media.vrbo.com/lodging/130000000/129760000/129752800/129752736/1d7ce1a4.jpg",
+   "cat": "Bedrooms"
+  },
+  {
+   "folder": "bungalow",
+   "id": 41,
+   "cap": "Laundry",
+   "creditUrl": "https://media.vrbo.com/lodging/130000000/129760000/129752800/129752736/8b92e23b.jpg",
+   "cat": "Living"
+  },
+  {
+   "folder": "bungalow",
+   "id": 42,
+   "cap": "Exterior door",
+   "creditUrl": "https://media.vrbo.com/lodging/130000000/129760000/129752800/129752736/2984d2e3.jpg",
+   "cat": "Outdoors"
+  },
+  {
+   "folder": "bungalow",
+   "id": 43,
+   "cap": "Patio tables",
+   "creditUrl": "https://media.vrbo.com/lodging/130000000/129760000/129752800/129752736/91a37c5c.jpg",
+   "cat": "Outdoors"
+  },
+  {
+   "folder": "bungalow",
+   "id": 44,
+   "cap": "Courtyard",
+   "creditUrl": "https://media.vrbo.com/lodging/130000000/129760000/129752800/129752736/ebcc7ee1.jpg",
+   "cat": "Outdoors"
+  },
+  {
+   "folder": "bungalow",
+   "id": 45,
+   "cap": "Spa area",
+   "creditUrl": "https://media.vrbo.com/lodging/130000000/129760000/129752800/129752736/943603a8.jpg",
+   "cat": "Outdoors"
+  },
+  {
+   "folder": "bungalow",
+   "id": 46,
+   "cap": "Hot tub",
+   "creditUrl": "https://media.vrbo.com/lodging/130000000/129760000/129752800/129752736/a340ae9f.jpg",
+   "cat": "Outdoors"
+  },
+  {
+   "folder": "bungalow",
+   "id": 47,
+   "cap": "Backyard",
+   "creditUrl": "https://media.vrbo.com/lodging/130000000/129760000/129752800/129752736/4e51b252.jpg",
+   "cat": "Outdoors"
+  },
+  {
+   "folder": "bungalow",
+   "id": 48,
+   "cap": "Property exterior",
+   "creditUrl": "https://media.vrbo.com/lodging/130000000/129760000/129752800/129752736/353a85b2.jpg",
+   "cat": "Outdoors"
+  },
+  {
+   "folder": "bungalow",
+   "id": 49,
+   "cap": "Bedroom and sliding door",
+   "creditUrl": "https://media.vrbo.com/lodging/130000000/129760000/129752800/129752736/0b7fc2a0.jpg",
+   "cat": "Bedrooms"
+  },
+  {
+   "folder": "bungalow",
+   "id": 50,
+   "cap": "Two outdoor grills",
+   "creditUrl": "https://media.vrbo.com/lodging/130000000/129760000/129752800/129752736/4bbee1e2.jpg",
+   "cat": "Meals"
+  }
  ]
 }

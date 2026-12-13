@@ -8,9 +8,9 @@ from pathlib import Path
 directory=Path(sys.argv[1])
 site=json.loads(Path('public/data/site_data.json').read_text())
 areas={i['id']:(i['lat'],i['lng']) for i in site['options']}
-sources={'alexander':'seacoast','bw6':'broad','lyfe4111':'lyfe','roami250':'roami','sole_pair':'sole','vrbo1939329':'galt','w':'w',
+sources={'bungalow':'crescent','surfside-house':'surf','alexander':'seacoast','bw6':'broad','lyfe4111':'lyfe','roami250':'roami','sole_pair':'sole','vrbo1939329':'galt','w':'w',
          'villa-del-sol':'ami','southern-exposure':'siesta','summer-house':'siesta'}
-areas.update({'villa-del-sol':(27.526238,-82.73642),'southern-exposure':(27.2755,-82.5671),'summer-house':(27.2764,-82.5669)})
+areas.update({'bungalow':(27.24981,-82.53441),'surfside-house':(26.02075,-80.11594),'villa-del-sol':(27.526238,-82.73642),'southern-exposure':(27.2755,-82.5671),'summer-house':(27.2764,-82.5669)})
 def create(key,source):
     data=json.loads((directory/f'guide-{source}map.json').read_text())['elements']
     lat,lon=areas[key]
@@ -41,6 +41,8 @@ def create(key,source):
             elif points: p=tuple(round(sum(r)/len(r)) for r in zip(*points))
             else: continue
             places.append((name,kind,p))
+    if key=='surfside-house':
+        places.extend((name,t,xy(y,x)) for x,y,t,name in site['foodPois'] if name in ['Nicks Bar & Grill','Margaritaville Coffee Shop','El Aleph Coffee Haus',"Giorgio's Bakery & Bistro"])
     if key=='bw6':
         places.extend((name,t,xy(y,x)) for x,y,t,name in site['foodPois'] if name in ['Margaritaville Coffee Shop','El Aleph Coffee Haus',"Giorgio's Bakery & Bistro"])
     # Snap to the closest passable segment; retain the length of both connectors.

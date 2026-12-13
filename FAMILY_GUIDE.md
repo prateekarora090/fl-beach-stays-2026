@@ -1,6 +1,6 @@
 # Beach week maintainer guide
 
-[Reader](https://prateekarora090.github.io/fl-beach-stays-2026/family/) · [Side by side](https://prateekarora090.github.io/fl-beach-stays-2026/family/#compare/bw6,villa-del-sol,alexander) · [Research](https://prateekarora090.github.io/fl-beach-stays-2026/family/#research)
+[Reader](https://prateekarora090.github.io/fl-beach-stays-2026/family/) · [Rankings](https://prateekarora090.github.io/fl-beach-stays-2026/family/#rankings) · [New Vrbo finds](https://prateekarora090.github.io/fl-beach-stays-2026/family/#stays/new) · [Side by side](https://prateekarora090.github.io/fl-beach-stays-2026/family/#compare/bw6,villa-del-sol,alexander) · [Research](https://prateekarora090.github.io/fl-beach-stays-2026/family/#research)
 
 ## Scope and handoff
 
@@ -8,7 +8,7 @@ This is a separate static corner of the site. Keep the original planner, importe
 
 The family is nine adults and one infant. Four couples plus another adult is an assumption. The target is roughly $25,000 in total, including tax and mandatory fees. Price Dec 26, 2026 to Jan 1, 2027 first. Shift either end by one day, keeping six or seven nights. The resulting five windows, in file order, are Dec 25–31, Dec 25–Jan 1, Dec 26–Jan 1, Dec 26–Jan 2 and Dec 27–Jan 2. Keep New Year's Eve explicit.
 
-Fort Lauderdale through Miami is primary. [Travelmath estimates 36 minutes city to city](https://www.travelmath.com/driving-time/from/Fort%2BLauderdale%2C%2BFL/to/Miami%2C%2BFL). Beach traffic and the exact destination can push the drive above an hour. Verify any specific trip. A northern extension runs to Delray. [Anna Maria Island](https://www.rome2rio.com/s/Anna-Maria-Island/Miami) and [Siesta Key](https://www.rome2rio.com/s/Siesta-Key/Miami) are separate Gulf alternatives, about 4–4½ hours one way to Miami. The Gulf houses have priced observations from Airbnb or SkyRun only.
+Fort Lauderdale through Miami is primary. [Travelmath estimates 36 minutes city to city](https://www.travelmath.com/driving-time/from/Fort%2BLauderdale%2C%2BFL/to/Miami%2C%2BFL). Beach traffic and the exact destination can push the drive above an hour. Verify any specific trip. A northern extension runs to Delray. [Anna Maria Island](https://www.rome2rio.com/s/Anna-Maria-Island/Miami) and [Siesta Key](https://www.rome2rio.com/s/Siesta-Key/Miami) are separate Gulf alternatives, about 4–4½ hours one way to Miami. Gulf price observations include Airbnb, SkyRun and a Vrbo checkout for both halves of a connected duplex.
 
 ## How the site works
 
@@ -25,6 +25,12 @@ python3 -m http.server 8765 --bind 127.0.0.1 --directory public
 - `research.js` contains the map, regional evidence, listing index and adjustable scoring table. MapLibre uses the original vendor files and OpenFreeMap. Example area labels sit near the target communities. The highlighted rectangle is the selected Vrbo viewport when explicit bounds were recorded. Destination searches may extend beyond it.
 - Baseline audit on Dec 12 found the 49 original IDs, 403 photos, 1,200 food pins, 35 beach polygons and seven notes sections in the GitHub data. There were 63 options at that point. These counts describe data records. The planner can change independently. Original card names and prices can refer to older dates and different room combinations.
 
+## Five measures in the reader
+
+Use `#rankings` or pin a selection such as `#rankings/bungalow/connected`. Choose a group to recalculate ranks. The original planner has its own snapshot. The ten current choices exclude the original W pair and the unconfirmed Galt house. Chart marks support pointer preview, keyboard focus, click and tap. The table below sorts by each measure. Photo cards, comparisons and detail pages always use the full shortlist as their reference group.
+
+Maintain the area and beach observations and sources in `rankings.js` alongside each new stay. Price ranks the group total for the displayed dates, including estimates marked with ~. The tax filter keeps checkout quotes. Space sums the layout's interior area. Together ranks one home above a connected duplex, then separate units. Food counts the ten-minute samples in walks.json. Beach uses the longer time when sources disagree. Unknowns receive no rank. Ties share a position and the next position skips the tied entries. These ranks remain independent of the seven adjustable editorial scores.
+
 ## Evidence and reproducibility
 
 `public/family/data/vrbo-*.json` are dated research inputs. Treat them as observations. The main pass used the public Vrbo map, 9 adults plus a child aged 1, four or more bedrooms, across eight overlapping views and all five windows. No beachfront or budget filter was needed for the main screen. Search links retain the dates, party, bedroom count, and destination or bounds. Navigate normally, use the map and inspect every priced page, including results below the initial screen. Record sold-out fillers separately and preserve ambiguous, duplicate and rejected leads.
@@ -40,6 +46,8 @@ python3 -m http.server 8765 --bind 127.0.0.1 --directory public
 
 The sum of 858 is a count of **appearances**. The 49 barrier and 18 outer appearances were also in the regional searches. Multiple ads, overlapping maps, approximate pins and changing inventory make a universal unique-home count unreliable. IDs 3003845 and 4901775 appear to advertise the same Broadwalk house. A separate central main-date buffer returned 20 additional inland hits. The Miami-area two-bedroom search checked 288 priced pins across seven pages for five adults and the infant on the main dates. Partners for four adults were tested selectively. Do not infer that a missing pin was sold out. No claim of universal coverage applies to two-unit combinations, different minimum stays, the Gulf or hidden inventory.
 
+The four `vrbo-second-*.json` files describe follow-ups outside the main count, including relaxed room filters, partial-party discovery, manager calendars and two Siesta Key windows. Keep them separate from the 858 appearances. Surf Side (4535771) was previously screened out by bedroom count. A full-party checkout priced the home for Dec 27–Jan 2. Check the deposit or waiver and refund deadline. Beachside Bungalow (20279484ha) covers both connected halves for Dec 26–Jan 2 and was nonrefundable. Keep the seven-night quote separate from six-night totals. The two galleries use 36 and 51 images respectively.
+
 A separate W pass in `vrbo-w.json` ran all five date windows for both 5 adults plus infant and 4 adults with a 2+ bedroom minimum on a close-up Central Beach map. None of the nine titles in 56 priced observations could be confirmed as a W residence. This does not establish a sellout across all channels.
 
 The northern title files use five-character counts by window. Search cards are fee-inclusive where stated. Pin prices are rounded nightly rates. Never treat these as after-tax totals. The combined index merges exact listing URLs, preserves prices from complementary dates and leaves truly missing prices empty. The original ledgers remain authoritative for each viewport.
@@ -48,6 +56,7 @@ The northern title files use five-character counts by window. Search cards are f
 python3 tools/family_coverage.py
 node tools/check-family.mjs
 node --check public/family/guide.js
+node --check public/family/rankings.js
 node --check public/family/research.js
 ```
 
@@ -55,7 +64,7 @@ Run with Python 3 and Node 22+. The coverage builder validates observed counts a
 
 ## Walk and scoring methodology
 
-`data/walks.json` inside the family folder is a derived [OpenStreetMap](https://www.openstreetmap.org/copyright) database under ODbL, © OpenStreetMap contributors. `tools/family_walks.py` accepts a directory of small public OSM map JSON extracts named `guide-<area>map.json`. Area keys are in the script. Use the OSM API 0.6 map format or a compatible local extract extending at least 1 km around the pin. The December check used nine neighborhood extracts, with two Siesta stays sharing one. Server operation needs no GIS service. For deliberate local refreshes run `python3 tools/family_walks.py /path/to/extracts`.
+`data/walks.json` inside the family folder is a derived [OpenStreetMap](https://www.openstreetmap.org/copyright) database under ODbL, © OpenStreetMap contributors. `tools/family_walks.py` accepts a directory of small public OSM map JSON extracts named `guide-<area>map.json`. Area keys are in the script. Use the OSM API 0.6 map format or a compatible local extract extending at least 1 km around the pin. The December check used eleven neighborhood extracts, with two Siesta stays sharing one. Server operation needs no GIS service. For deliberate local refreshes run `python3 tools/family_walks.py /path/to/extracts`.
 
 Street-network distances include short connectors from approximate home and venue points. Dijkstra uses road and path segments and excludes explicit private access where known. Estimates use 80 metres per minute. Stairs, missing sidewalks, gates, wait times and holiday openings need human verification. Named restaurant, café, bakery, fast food and coffee points form a sample within 800 m. The Broadwalk adds three café pins from the original planner. The Alexander has sparse OSM coverage, so shows the hotel's own two on-site options. Beach estimates are separate host, listing or original planner observations. Review actual public entrances, major roads, parking areas, elevators and the sand approach.
 
@@ -63,4 +72,4 @@ Default weights are beach 25, together 25, food 20, price 10, condition and revi
 
 ## Deployment
 
-Keep the full `public/family/` subtree on main and `family/` on the Pages branch. The existing build scripts do not generate it. Do not prune this folder during another agent's deployment. The separate single-file export still covers the original planner only. Fetch the latest Pages tip first, copy the guide and any intentional navigation change, inspect the staged paths, and push a fast-forward update. Never force push over a simultaneous deployment. Test the live guide, one gallery, comparison and research view. Store no personal messages, session credentials or private checkout links in public artifacts.
+The home page links to the chart and comparison, and uses thumbnails from surf and bungalow. Update its count and links if the shortlist evolves. Keep the full `public/family/` subtree on main and `family/` on the Pages branch. The existing build scripts do not generate it. Do not prune this folder during another agent's deployment. The separate single-file export still covers the original planner only. Fetch the latest Pages tip first, copy the guide and the navigation changes in index.html and styles.css, inspect the staged paths, and push a fast-forward update. Never force push over a simultaneous deployment. Test the live guide, one gallery, comparison and research view. Store no personal messages, session credentials or private checkout links in public artifacts.

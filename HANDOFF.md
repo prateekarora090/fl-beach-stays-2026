@@ -4,7 +4,7 @@ This file lists the exact websites and URLs that blocked our remote sandbox brow
 
 ## Dec 12 local browser follow-up
 
-Read [the family guide handoff](FAMILY_GUIDE.md) and [Vrbo evidence](https://prateekarora090.github.io/fl-beach-stays-2026/family/#research) before repeating the earlier queue. Vrbo was accessible in the local browser. Eight overlapping map views across five windows produced 858 full-party priced appearances. The family reader compares eight layouts. Save new observations by date, listing ID, party and room plan. Exclude personal messages and session data.
+Read [the family guide handoff](FAMILY_GUIDE.md) and [Vrbo evidence](https://prateekarora090.github.io/fl-beach-stays-2026/family/#research) before repeating the earlier queue. Vrbo was accessible in the local browser. Eight overlapping map views across five windows produced 858 full-party priced appearances. The family reader compares ten layouts across five measures. The four vrbo-second-*.json logs are supplemental. The reader now includes the Surf Side whole house and Beachside Bungalow connected duplex with full-party checkout prices. Preserve the Rankings link in the main header and the separate family/ directory on gh-pages. Save new observations by date, listing ID, party and room plan. Exclude personal messages and session data.
 
 - The Broadwalk house had a Dec 26–Jan 1 Airbnb checkout of $26,203.12 including tax, plus a separate $500 security deposit. Vrbo 3003845 and 4901775 look like one property. Verify final tax before comparing.
 - Original W 709 and 602 blocked Dec 27–29. A sponsored hotel feed is insufficient evidence of two available two-bedroom units. Do not promote the three-unit substitute as the same plan.

@@ -82,6 +82,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 }
 .topbar-right {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 8px;
   padding: 6px 0;
@@ -1835,3 +1836,26 @@ table.stays-table th.sorted { color: var(--teal); }
 
 
 
+
+/* Jump straight to the five measurements or compare the new Vrbo homes. */
+.family-entry,.entry-photos {display:flex;align-items:center}
+.family-entry {gap:20px;padding:14px 20px 14px 14px;background:#e6f2ed;border:1px solid #c8ddd5;border-radius:14px}
+.entry-photos {gap:4px}
+.entry-photos img {width:95px;height:74px;object-fit:cover;border-radius:6px}
+.family-entry .entry-title {font:600 24px/1.18 Georgia,serif;letter-spacing:-.025em;color:#133d3b}
+.family-entry p {margin:4px 0 0;font-size:14px;color:#355552}
+.family-entry .entry-compare {margin-left:auto;background:#14635f;border-radius:8px;color:white;font-size:14px;padding:11px 15px;font-weight:600;text-align:center}
+.family-coverage {margin:10px 0 17px;color:#804032;font-size:13px}
+.family-coverage summary {cursor:pointer}
+@media(max-width:940px){
+  .family-entry {display:grid;grid-template-columns:auto 1fr;padding:12px;gap:10px 14px}
+  .family-entry .entry-compare {margin:0;grid-column:1/-1;padding:8px}
+  .family-entry .entry-title {font-size:20px}
+  .family-entry p {font-size:13px}
+  .entry-photos img {height:80px;width:67px}
+}
+@media(max-width:560px){
+  .entry-photos img {width:76px;height:96px}
+  .entry-photos img+img {display:none}
+  .family-entry .entry-compare {font-size:13px}
+}

@@ -1,3 +1,4 @@
+import {overview,showRankings} from './rankings.js'
 import {stays, axes, weights} from './stays.js'
 import {research} from './research.js'
 
@@ -46,10 +47,10 @@ const photosButton=(s,i,cls='',badge='',eager=false)=>{
   return p?`<button class="photo ${cls}" data-show="${s.id}" data-index="${i}" aria-label="${escape(s.name+' · '+p.cap)}"><img ${eager?'':'loading="lazy"'} src="${cls.includes('mini')?p.thumb:p.src}" alt="${escape(p.cap)}">${badge?`<span>${badge}</span>`:''}</button>`:`<div class="missing">No beach photo supplied</div>`
 }
 const title=s=>`<span class="kicker">${s.town}${s.drive?' &nbsp;·&nbsp; '+s.drive+' to Miami':''}</span><h2><a href="#stay/${s.id}">${s.name}</a></h2>`
-const price=s=>`<div class="price"><strong>${s.status==='Unavailable'?'Unavailable':(s.units===2?'~':'')+dollars(s.price)}</strong><small>${s.kind}</small></div>`
+const price=s=>`<div class="price"><strong>${s.status==='Unavailable'?'Unavailable':(s.units===2&&!s.joined?'~':'')+dollars(s.price)}</strong><small>${s.kind}</small></div>`
 const score=s=>`<span class="score" title="Weighted family fit out of 100">${fit(s)}<small> fit</small></span>`
 function facts(s){
-  return `<div class="facts"><span>${s.units===1?'One home':'Two units'}</span><span>${s.rooms}</span><span>${s.date}</span></div>`
+  return `<div class="facts"><span>${s.joined?'Two joined':s.units===1?'One home':'Two units'}</span><span>${s.rooms}</span><span>${s.date}</span></div>`
 }
 const metrics=s=>`<div class="metrics"><div><small>Beach</small><strong>${s.sand}</strong></div><div><small>Coffee</small><strong>${s.coffee}</strong></div><div><small>Food within 10 min*</small><strong>${s.local.food.length} ${s.id==='alexander'?'on site':'mapped'}</strong></div></div>`
 function mosaic(s,more=false){
@@ -60,26 +61,27 @@ function mosaic(s,more=false){
 function card(s){
   return `<article class="card">${mosaic(s)}
     <div class="inner"><div class="split"><div>${title(s)}</div>${price(s)}</div>${facts(s)}
-    ${metrics(s)}<p>${s.note}</p><p class="caution">${s.catch}</p></div>
+    ${metrics(s)}${overview(stays,s.id)}<p>${s.note}</p><p class="caution">${s.catch}</p></div>
     <div class="actions">${score(s)}<button class="text" data-pair="${s.id}">Compare</button><a class="primary" href="#stay/${s.id}">Explore stay <span>→</span></a></div></article>`
 }
 const footnote='* Sample of named places reachable by an estimated 800 m walk from approximate map pins. Coverage varies by neighborhood. Open a stay to see the routes and names.'
-const filters = {picks:'Top picks',near:'Near Miami',gulf:'Gulf Coast',house:'One home',beach:'Direct beach',all:'All stays'}
+const filters = {picks:'Top picks',new:'New on Vrbo',near:'Near Miami',gulf:'Gulf Coast',house:'One home',beach:'Direct beach',all:'All stays'}
 function home(){
-  const list=stays.filter(s=>!s.status&&({picks:['bw6','villa-del-sol'].includes(s.id),near:!s.drive,gulf:s.drive,house:s.units===1,beach:s.sand==='Direct beach',all:true})[segment])
+  const list=stays.filter(s=>!s.status&&({picks:['bw6','villa-del-sol'].includes(s.id),new:['surfside-house','bungalow'].includes(s.id),near:!s.drive,gulf:s.drive,house:s.units===1,beach:s.sand==='Direct beach',all:true})[segment])
   page.innerHTML=`<section class="intro"><div><div class="kicker">Florida &nbsp; / &nbsp; Dec 2026</div><h1>${segment==='picks'?'Two ways to spend beach week':filters[segment]}</h1>
-    <p>${segment==='picks'?'Keep Miami close in Hollywood, or save $12,597 and walk to the Gulf on Anna Maria Island.':segment==='near'?'Fort Lauderdale to Miami. Holiday traffic can push the drive past an hour.':segment==='gulf'?'Three whole homes, each about four hours or more from Miami.':'Every stay has space to gather. See the beds, the walk to coffee and the total for the group.'}</p></div>
+    <p>${segment==='picks'?'Keep Miami close in Hollywood, or save $12,597 and walk to the Gulf on Anna Maria Island.':segment==='new'?'Two stays priced at Vrbo checkout for all ten. Each reserves the whole property in a single booking.':segment==='near'?'Fort Lauderdale to Miami. Holiday traffic can push the drive past an hour.':segment==='gulf'?'Three houses and one connected duplex, about four hours or more from Miami.':'Every stay has space to gather. See the beds, the walk to coffee and the total for the group.'}</p></div>
     <aside><b>Dec 26 – Jan 1 &nbsp;·&nbsp; ±1 day</b><span>9 adults + 1 infant &nbsp;·&nbsp; ~$25k total</span></aside></section>
-    <div class="filters" aria-label="Filter stays">${join(Object.entries(filters).map(([key,label])=>`<button data-filter="${key}" aria-pressed="${segment===key}">${label}</button>`))}</div>
+    <div class="filters" aria-label="Filter stays">${join(Object.entries(filters).map(([key,label])=>`<button data-filter="${key}" aria-pressed="${segment===key}">${label}</button>`))}<a class="rank-invite" href="#rankings">Rank all five measures →</a></div>
+    ${segment==='picks'?'<a class="new-home" href="#compare/surfside-house,bungalow,bw6"><b>New on Vrbo</b> Surf Side at $7,296 and the connected Beachside Bungalow at $17,411. Both prices include tax for all ten. <strong>Compare with Broadwalk →</strong></a>':''}
     <div class="cards">${join(list.map(card))}</div>
-    ${segment==='picks' || segment==='near'?`<a class="find" href="#stay/roami250"><img src="${pic(get('roami250'),0).thumb}" alt=""><div><span class="kicker">New on Vrbo · South of Fifth</span><h3>Five bedrooms in one building for ~$9,440</h3><p>Two kitchens, a four-minute beach walk and plenty of restaurants. No elevator. Taxes and floors unconfirmed.</p></div><b>See both units →</b></a>`:''}
+    ${segment==='near'?`<a class="find" href="#stay/roami250"><img src="${pic(get('roami250'),0).thumb}" alt=""><div><span class="kicker">New on Vrbo · South of Fifth</span><h3>Five bedrooms in one building for ~$9,440</h3><p>Two kitchens, a four-minute beach walk and plenty of restaurants. No elevator. Taxes and floors unconfirmed.</p></div><b>See both units →</b></a>`:''}
     <p class="fine">${footnote}</p>
     ${segment==='picks'?`<div class="line"><h2>More ways to stay</h2><a href="#compare">Compare side by side →</a></div>
-    <div class="more">${join(['roami250','alexander','lyfe4111','sole_pair','southern-exposure','summer-house'].map(id=>tile(get(id))))}</div>`:''}
+    <div class="more">${join(['surfside-house','bungalow','southern-exposure','summer-house','roami250','alexander','lyfe4111','sole_pair'].map(id=>tile(get(id))))}</div>`:''}
     <section class="reference"><div><div class="kicker">The original favorite</div><h2>What happened to the W?</h2><p>602 and 709 both block Dec 27–29. All five windows overlap those dates. Ten Vrbo searches around the W yielded no confirmed pair. Lyfe and The Alexander offer direct beach access, with two kitchens per pair.</p><button data-pair="w" class="text">Compare W, Lyfe &amp; The Alexander →</button></div>${photosButton(get('w'),1,'','W · 709 balcony')}</section>`
 }
 function tile(s){
-  return `<a class="tile" href="#stay/${s.id}"><img loading="lazy" src="${pic(s,s.hero[0]).thumb}" alt=""><div class="kicker">${s.town} · ${s.units===1?'One home':'Two units'}</div><h3>${s.name}</h3><b>${s.status||((s.units===2?'~':'')+dollars(s.price))} · ${s.sand}</b><small>${s.status?s.catch:s.date+' · '+s.kind}</small></a>`
+  return `<a class="tile" href="#stay/${s.id}"><img loading="lazy" src="${pic(s,s.hero[0]).thumb}" alt=""><div class="kicker">${s.town} · ${s.joined?'Two joined':s.units===1?'One home':'Two units'}</div><h3>${s.name}</h3><b>${s.status||((s.units===2&&!s.joined?'~':'')+dollars(s.price))} · ${s.sand}</b><small>${s.status?s.catch:s.date+' · '+s.kind}</small></a>`
 }
 function ratings(s){
   return `<section class="ratings"><div class="line"><h3>Family fit</h3>${score(s)}</div>${join(axes.map((axis,i)=>`<div class="meter"><label>${axis}</label><span><i style="width:${s.scores[i]*10}%"></i></span><b>${s.scores[i]}</b></div>`))}<p class="fine">Editorial scores out of 10. ${s.review}. <a href="#research">See weights</a></p></section>`
@@ -95,7 +97,7 @@ function costs(s){
     ${!s.pair&&!s.quotes.length?`<p>${s.kind} · ${dollars(s.price,true)} · ${s.date}</p>`:''}
     ${s.id==='bw6'?'<div class="quote"><b>Vrbo · $25,001 shown</b><small>Dec 26 – Jan 1. Fees included, tax unverified. Two ads appear to show this same home.</small></div>':''}
     <p>${s.risk}</p>
-    ${s.quotes.length?'<small>Airbnb showed full payment now and a 24-hour full-refund window. Recheck the deadline.</small>':''}
+    ${s.quotes.some(q=>q.channel==='Airbnb')?'<small>Airbnb showed full payment now and a 24-hour full-refund window. Recheck the deadline.</small>':''}
     <div class="links">${join(s.links.map(([name,url])=>link(url,name)))}</div></section>`
 }
 function area(s){
@@ -130,12 +132,12 @@ function detail(s){
   current=s
   page.innerHTML=`<div class="line"><a href="#stays">← All stays</a><button class="text" data-pair="${s.id}">Compare stays →</button></div>
     <div class="split heading"><div>${title(s)}${facts(s)}</div>${price(s)}</div>
-    ${mosaic(s,true)}
+    ${mosaic(s,true)}${overview(stays,s.id,true)}
     <div class="details"><div><h2>${s.status||s.sand}</h2><p class="standfirst">${s.note}</p>
       <p class="caution">${s.catch}</p>
       <div class="life">${join([['Sleeping',s.beds,s.compare[3]],['Meals together',s.table,s.compare[2]],['With the baby',s.baby,s.compare[4]],['Working remotely',s.work,s.compare[1]]].map(([label,note,n])=>`<div>${photosButton(s,n,'mini')}<div><h3>${label}</h3><p>${note}</p></div></div>`))}</div>
     </div><aside>${costs(s)}${ratings(s)}</aside></div>${area(s)}
-    <section class="allpics"><div class="line"><h2>All ${s.pics.length} photos</h2><small>${s.folder==='villa'?'SkyRun':s.vrbo?'Vrbo':s.folder?'Airbnb':'Original planner'} · Listing photos</small></div>
+    <section class="allpics"><div class="line"><h2>All ${s.pics.length} photos</h2><small>${s.folder==='villa'?'SkyRun':(s.vrbo||s.quotes.some(q=>q.channel==='Vrbo'))?'Vrbo':s.folder?'Airbnb':'Original planner'} · Listing photos</small></div>
     <div class="filters">${join(['All',...new Set(s.pics.map(p=>p.cat))].map(c=>`<button data-category="${escape(c)}" aria-pressed="${c==='All'}">${escape(c)}</button>`))}</div>
     <div id="album"></div></section>`
   route(+document.querySelector('[data-walk]').dataset.walk)
@@ -153,11 +155,12 @@ function compare(){
   const group=comparing.map(get)
   const rows=[['Beach & area','walk'],['Shared space','work'],['Eating together','table'],['Sleeping','beds'],['Outdoors','baby']]
   const row=(head,fn)=>`<div class="rowtitle">${head}</div><div class="columns">${join(group.map(s=>`<div>${fn(s)}</div>`))}</div>`
-  page.innerHTML=`<section class="intro"><div><div class="kicker">Side by side</div><h1>Picture the week</h1><p>Choose two or three stays. Tap any photo to see the full gallery.</p></div>
+  page.innerHTML=`<section class="intro"><div><div class="kicker">Side by side</div><h1>Picture the week</h1><p>Choose two or three stays. Tap any photo to see the full gallery.${group.length===3?'<span class="swipe-tip"> Swipe across to see the third stay.</span>':''}</p></div>
     <button class="text" id="count">${group.length===3?'Compare two':'Add a third'} →</button></section>
     <div class="comparison" style="--n:${group.length}"><div class="columns selectors">${join(group.map((s,i)=>`<select aria-label="Stay ${i+1}" data-choose="${i}">${join(stays.map(v=>`<option value="${v.id}" ${v.id===s.id?'selected':''}>${v.name}${v.status?' · '+v.status:''}</option>`))}</select>`))}</div>
     <div class="columns comparephotos">${join(group.map(s=>photosButton(s,s.hero[0])))}</div>
-    ${row('The essentials',s=>`${price(s)}<p>${s.date} · ${s.town}${s.drive?' · '+s.drive+' to Miami':''}</p><b>${s.rooms} · ${s.units===1?'one home':'two units'}</b><p>${s.catch}</p>`)}
+    ${row('The essentials',s=>`${price(s)}<p>${s.date} · ${s.town}${s.drive?' · '+s.drive+' to Miami':''}</p><b>${s.rooms} · ${s.joined?'adjoining units':s.units===1?'one home':'two units'}</b><p>${s.catch}</p>`)}
+    ${row('Rank among the shortlisted stays · T = tied',s=>overview(stays,s.id)||'<p>Reference only · '+s.status+'</p>')}
     ${join(rows.map(([name,key],i)=>row(name,s=>`${photosButton(s,s.compare[i])}<p>${s[key]}</p>`)))}
     ${row('Walk to food',s=>`<b>${s.coffee} · ${s.meal}</b><p>${s.local.food.length} places in the ten-minute sample</p>`)}
     ${row('Seven priorities',s=>ratings(s))}
@@ -199,7 +202,7 @@ dialog.onkeydown=e=>{
 dialog.ontouchstart=e=>{touch=e.target.closest('.slide')?e.touches[0].clientX:null}
 dialog.ontouchend=e=>{if(touch!=null&&Math.abs(touch-e.changedTouches[0].clientX)>45)activePic(touch>e.changedTouches[0].clientX?1:-1)}
 function switchPair(id){
-  comparing=id==='w'?['w','lyfe4111','alexander']:[...new Set([id,'bw6','villa-del-sol','lyfe4111'])].slice(0,3)
+  comparing=id==='w'?['w','lyfe4111','alexander']:['surfside-house','bungalow'].includes(id)?[id,'bw6',id==='bungalow'?'surfside-house':'bungalow']:[...new Set([id,'bw6','villa-del-sol','surfside-house'])].slice(0,3)
   save()
   location.hash='compare/'+comparing.join(',')
 }
@@ -212,7 +215,7 @@ document.addEventListener('click',e=>{
   else if(d.jump!=null)activePic(0,+d.jump)
   else if('close' in d)dialog.close()
   else if(d.walk!=null)route(+d.walk)
-  else if(d.filter){segment=d.filter;home(); const selected=page.querySelector('[data-filter][aria-pressed=true]');selected.parentElement.scrollLeft=selected.offsetLeft-80}
+  else if(d.filter){segment=d.filter;history.replaceState(null,'','#stays/'+segment);home(); const selected=page.querySelector('[data-filter][aria-pressed=true]');selected.parentElement.scrollLeft=selected.offsetLeft-80}
   else if(d.pair)switchPair(d.pair)
   else if(d.category)album(d.category)
   else if(b.id==='count'){
@@ -231,14 +234,16 @@ page.addEventListener('change',e=>{
 })
 function render(){
   if(dialog.open)dialog.close()
-  const [section,id]=location.hash.slice(1).split('/')
+  const [section,id,scope]=location.hash.slice(1).split('/')
+  if(section==='stays')segment=Object.hasOwn(filters,id)?id:'picks'
   if(section==='compare'&&id){
     const ids=[...new Set(id.split(',').filter(get))]
     if(ids.length===2||ids.length===3){comparing=ids;save()}
   }
-  const view=['compare','research'].includes(section)?section:'stays'
+  const view=['compare','research','rankings'].includes(section)?section:'stays'
   document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+view?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'))
-  if(view==='compare')compare()
+  if(view==='rankings')showRankings(page,stays,site,id,scope)
+  else if(view==='compare')compare()
   else if(view==='research')research({site,coverage,stays,axes,weights,page,escape,join,link,fit,tile,dollars})
   else if(section==='stay'&&get(id))detail(get(id))
   else home()
