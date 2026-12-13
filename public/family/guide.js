@@ -1,4 +1,5 @@
-import {overview,showRankings} from './rankings.js?v=trace2'
+import {mapRow,openLocator,metricHints} from './locator.js'
+import {overview,showRankings} from './rankings.js?v=locations1'
 import {stays, axes, weights} from './stays.js'
 import {research} from './research.js?v=shoreline2'
 
@@ -132,7 +133,7 @@ function detail(s){
   current=s
   page.innerHTML=`<div class="line"><a href="#stays">← All stays</a><button class="text" data-pair="${s.id}">Compare stays →</button></div>
     <div class="split heading"><div>${title(s)}${facts(s)}</div>${price(s)}</div>
-    ${mosaic(s,true)}${overview(stays,s.id,true)}
+    ${mosaic(s,true)}${s.status?'<button class="map-jump" data-locate="'+s.id+'">Map ↗</button>':''}${overview(stays,s.id,true)}
     <div class="details"><div><h2>${s.status||s.sand}</h2><p class="standfirst">${s.note}</p>
       <p class="caution">${s.catch}</p>
       <div class="life">${join([['Sleeping',s.beds,s.compare[3]],['Meals together',s.table,s.compare[2]],['With the baby',s.baby,s.compare[4]],['Working remotely',s.work,s.compare[1]]].map(([label,note,n])=>`<div>${photosButton(s,n,'mini')}<div><h3>${label}</h3><p>${note}</p></div></div>`))}</div>
@@ -210,7 +211,8 @@ document.addEventListener('click',e=>{
   const b=e.target.closest('button')
   if(!b)return
   const d=b.dataset
-  if(d.show||d.screen) openGallery(b)
+  if(d.locate)openLocator(mapRow(get(d.locate)))
+  else if(d.show||d.screen) openGallery(b)
   else if(d.shift)activePic(+d.shift)
   else if(d.jump!=null)activePic(0,+d.jump)
   else if('close' in d)dialog.close()
@@ -249,4 +251,5 @@ function render(){
   else home()
   window.scrollTo(0,0)
 }
+metricHints()
 start().catch(err=>{console.error(err);page.innerHTML='<p>The guide could not load. Refresh or visit the <a href="../">original planner</a>.</p>'})

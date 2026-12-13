@@ -144,3 +144,12 @@ assert.equal(sum,366)
 assert.equal(labels.size,60)
 assert(!shore.areas.some(a=>a.key==='key'))
 console.log('Verified 20 core map searches and 5 northern extension searches. Core totals match 366 pins under 60 titles.')
+
+import {meaning} from '../public/family/rankings.js'
+assert.match(meaning(row('bw6'),3),/16 restaurants, cafés.*10-minute/)
+assert.match(meaning(row('alexander'),3),/on-site/)
+for(const r of [...rows,...original]){
+  assert(r.origin.every(Number.isFinite))
+  assert(r.origin[0]>24&&r.origin[0]<29&&r.origin[1]<-79&&r.origin[1]>-84)
+  for(let i=0;i<5;i++)assert(meaning(r,i).length>10)
+}

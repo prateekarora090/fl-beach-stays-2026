@@ -1,3 +1,4 @@
+import {locator,mapRow} from './locator.js'
 import {trace} from './trace.js'
 // Direct measurements for the reader. Keep these independent of editorial scores.
 // Area in square feet. Beach time in minutes, zero denotes direct frontage.
@@ -6,7 +7,7 @@ export const measures = [
   {id:'price',name:'Price',help:'Group stay · USD',dir:1},
   {id:'space',name:'Space',help:'Total interior sq ft',dir:-1},
   {id:'together',name:'Together',help:'Living arrangement',dir:-1},
-  {id:'food',name:'Food on foot',help:'Mapped within 10 min',dir:-1},
+  {id:'food',name:'Food on foot',help:'Restaurants & cafés · 10 min walk',dir:-1},
   {id:'beach',name:'Beach',help:'Minutes to the sand',dir:1}
 ]
 export const dimensions = {
@@ -34,7 +35,7 @@ export function liveRows(stays){
   return stays.filter(s=>!s.status).map((s,i)=>{
     const d=dimensions[s.id]||{}
     const food=d.foodUnknown?null:s.local.food.length
-    return {id:s.id,name:s.name,town:s.town,gulf:!!s.drive,date:s.date,values:[s.price,d.space??null,level(s.units,s.joined),food,d.beach??null],
+    return {...mapRow(s),date:s.date,values:[s.price,d.space??null,level(s.units,s.joined),food,d.beach??null],
       kind:s.kind,uncertain:!s.quotes?.length,notes:d,rooms:s.rooms,color:palette[i%palette.length],
       img:s.pics.find(p=>p.id===s.hero[0])?.thumb,href:'#stay/'+s.id}
   })
@@ -44,7 +45,7 @@ export function baselineRows(site){
     const q=(s.type==='hotel' ? s.quotes.find(o=>o.key==='five'):null) || s.quotes[0]
     const units=q?.units??s.together?.units??null
     const b=s.beach,minutes=b?.cat==='sand'?0:b?.cat==='drive'?Infinity:b?.mins??b?.walkEquiv??null
-    return {id:s.id,name:s.short,town:s.area,date:'Original snapshot',rooms:s.together?.label||s.typeLabel,
+    return {id:s.id,name:s.short,town:s.area,origin:[s.lat,s.lng],date:'Original snapshot',rooms:s.together?.label||s.typeLabel,
       values:[s.available?q?.cmp??q?.total??null:null,q?.sqft??null,s.together?.label==='Separate hotel rooms'&&units==null?0:level(units,s.id==='hyde'),s.food?.n10??null,minutes],
       uncertain:true,notes:{estimated:/estimat/i.test(s.sqftStatus||''),source:s.sqftStatus},
       kind:s.liveLabel||'Earlier snapshot',color:({house:'#096960',condo:'#7052a4',hotel:'#687479'})[s.type]||'#b65912',
@@ -65,8 +66,17 @@ function value(row,i,short=false){
   if(i===0)return (row.uncertain?'~':'')+dollars(v)
   if(i===1)return (row.notes.estimated?'~':'')+v.toLocaleString('en-US')+(short?'':' ft²')
   if(i===2)return together[v]
-  if(i===3)return String(v)+(short?'':' places')
+  if(i===3)return String(v)+(short?'':row.id==='alexander'&&row.local?' on site':' places')
   return row.notes.beachLabel||(v===0?'On the sand':v===Infinity?'Drive':v+' min')
+}
+export function meaning(r,i){
+  const v=r.values[i],amount=value(r,i)
+  if(v==null)return measures[i].name+' is unknown and excluded from the ranking.'
+  if(i===0)return amount+' for the entire group · '+r.date+'. '+(r.uncertain?'Estimate. Taxes or fees may be extra.':'Includes tax. Refundable deposits are separate.')
+  if(i===1)return amount+' of interior space'+(r.values[2]===4?'':' across the group’s units')+'.'+(r.notes.estimated?' Estimated.':'')
+  if(i===2)return ['Separate hotel rooms. No shared living room confirmed.','Three separate units for the group.','Two separate units. Connecting doors are unconfirmed.','Two adjoining units with an internal connection.','One home with a shared living space for the whole family.'][v]
+  if(i===3)return r.id==='alexander'&&r.local?v+' on-site food and coffee options. Off-site coverage is incomplete.':v+' restaurants, cafés and other food stops mapped within a 10-minute walk.'
+  return v===0?'Direct beach access from the property.':v===Infinity?'A drive to the beach is required.':amount+' on foot to the sand, approximately.'
 }
 function rank(rows,row,i,compact=false){
   const p=place(rows,row,i)
@@ -76,15 +86,15 @@ function rank(rows,row,i,compact=false){
 function familyRanks(rows,id){
   const row=rows.find(r=>r.id===id)
   if(!row)return ''
-  return `<a class="rank-strip" href="#rankings/${id}" aria-label="See ${text(row.name)} on all five measures">${join(measures.map((m,i)=>{
+  return `<div class="rank-strip">${join(measures.map((m,i)=>{
     const p=place(rows,row,i)
-    return `<span><small>${m.name}</small><b class="${p?.rank===1?'winner':''}">${p?rank(rows,row,i,true):'—'}</b><em>${value(row,i,true)}</em></span>`
-  }))}</a>`
+    return `<button type="button" class="measured" data-hint="${text(meaning(row,i))}" aria-label="${text(m.name+' · '+meaning(row,i)+' · '+rank(rows,row,i))}"><span><small>${m.name}</small><b class="${p?.rank===1?'winner':''}">${p?rank(rows,row,i,true):'—'}</b><em>${value(row,i,true)}${i===1&&p?' ft²':''}</em></span></button>`
+  }))}</div>`
 }
 export function overview(stays,id,detail=false){
   const rows=liveRows(stays),row=rows.find(r=>r.id===id)
   if(!row)return ''
-  return `<section class="at-a-glance"><div><b>How it ranks</b><a href="#rankings/${id}">See all ${rows.length} stays →</a></div>${familyRanks(rows,id)}
+  return `<section class="at-a-glance"><div><b>How it ranks</b><button type="button" class="map-jump" data-locate="${id}">Map ↗</button><a href="#rankings/${id}">See all ${rows.length} stays →</a></div>${familyRanks(rows,id)}
   ${detail?`<p class="fine">${text(row.notes.source||'Floor area is unconfirmed.')} ${text(row.notes.beachNote||'')} T denotes a tie. Price estimates include only the charges shown. Food counts are samples.</p>`:''}</section>`
 }
 function scale(rows,i,archive,narrow){
@@ -153,9 +163,10 @@ export function showRankings(page,stays,site,selected,scope='all'){
     <p>Farther right is better. Hover to trace a stay across all five rows. Click or tap to pin it.</p>
     <div class="rank-controls"><div class="filters">${join(Object.entries(choices).map(([key,label])=>`<button data-group="${key}" aria-pressed="${scope===key}">${label}</button>`))}</div>
     ${archive?'':`<div class="checks"><label><input type="checkbox" id="mainDate"> Dec 26 – Jan 1</label><label><input type="checkbox" id="taxOnly"> Tax included only</label></div>`}</div>
-    </section><div class="rank-surface"><div id="picked"></div><div id="tracks"></div><div id="chart-notes"></div>
+    </section><div class="rank-surface"><div id="picked"></div><div class="chart-and-map"><div id="tracks"></div><aside class="location" id="rank-location" aria-label="Highlighted stay map"></aside></div><div id="chart-notes"></div>
     <div class="line"><h2>${archive?'Original planner':'All five at a glance'}</h2><small>Select a column to rank by it. T = tied.</small></div><div id="standings"></div></div>`
   const tracks=page.querySelector('#tracks'), picked=page.querySelector('#picked'), table=page.querySelector('#standings')
+  const map=locator(page.querySelector('#rank-location'))
   const current=()=>rows.find(r=>r.id===pin)||rows[0]
   const href=id=>'#rankings/'+id+'/'+scope
   function draw(){
@@ -170,7 +181,7 @@ export function showRankings(page,stays,site,selected,scope='all'){
       const h=Math.max(narrow?44:compact?36:50,lanes*space+4)
       const missing=rows.length-marks.length
       const budget=i===0?`<span class="target" style="left:${transform.pos(transform.band)*100}%"></span>`:''
-      const buttons=join(marks.map(({row,x,lane})=>`<button type="button" data-point="${row.id}" style="left:${100*x/width}%;top:${(h-(lanes-1)*space)/2+lane*space}px;--dot:${row.color}" aria-label="${text(row.name)} · ${m.name} · ${value(row,i)} · ${rank(rows,row,i)}">${symbol(row)}</button>`))
+      const buttons=join(marks.map(({row,x,lane})=>`<button type="button" data-point="${row.id}" style="left:${100*x/width}%;top:${(h-(lanes-1)*space)/2+lane*space}px;--dot:${row.color}" aria-label="${text(row.name)} · ${m.name} · ${text(meaning(row,i))} · ${rank(rows,row,i)}">${symbol(row)}</button>`))
       return `<div class="track"><div class="track-label"><div><b>${m.name}</b><small>${m.help}${missing?' · '+missing+' unknown':''}</small></div><output></output></div>
         <div class="plot" style="height:${h}px">${budget}${buttons}${join(transform.ticks.map(([v,l])=>{
           const x=transform.pos(v)
@@ -189,12 +200,15 @@ export function showRankings(page,stays,site,selected,scope='all'){
     tracks.querySelectorAll('output').forEach((o,i)=>{
       o.innerHTML=`<strong>${value(r,i)}</strong><small>${rank(rows,r,i)}</small>`
     })
-    if(picked.dataset.id!==r.id||!picked.firstChild){
+    map.show(r)
+    tracks.querySelectorAll('.track-label').forEach((node,i)=>node.dataset.hint=meaning(r,i))
+    if(picked.dataset.id!==r.id||!picked.firstChild||picked.querySelector('small')?.dataset.explained){
       picked.dataset.id=r.id
       picked.innerHTML=`${r.img?`<img alt="" src="${text(r.img)}">`:''}<div><h3>${symbol(r)} ${text(r.name)}</h3>
         <small>${text([r.town,r.date,r.kind].filter(Boolean).join(' · '))}</small></div>
-        <a class="text" href="${text(r.href)}" ${archive?'target="_blank" rel="noreferrer"':''}>${archive?'Source ↗':'Explore stay →'}</a>`
+        <button type="button" class="map-jump picked-map">Map ↗</button><a class="text" href="${text(r.href)}" ${archive?'target="_blank" rel="noreferrer"':''}>${archive?'Source ↗':'Explore stay →'}</a>`
     }
+    picked.querySelector('.picked-map').onclick=()=>page.querySelector('.loc-expand').click()
     trace(tracks)
     page.querySelectorAll('#standings tr[data-row]').forEach(t=>t.classList.toggle('current-row',t.dataset.row===r.id))
   }
@@ -202,7 +216,7 @@ export function showRankings(page,stays,site,selected,scope='all'){
     const sorted=[...rows].sort((a,b)=>(place(rows,a,order)?.rank??999)-(place(rows,b,order)?.rank??999)||b.values[2]-a.values[2]||a.name.localeCompare(b.name))
     table.innerHTML=`<table><thead><tr><th>${rows.length} stays</th>${join(measures.map((m,i)=>`<th><button data-order="${i}" aria-pressed="${order===i}">${m.name} ${order===i?'↓':'↕'}</button></th>`))}</tr></thead>
     <tbody>${join(sorted.map(r=>`<tr data-row="${r.id}"><th><button data-pick="${r.id}">${symbol(r)} ${text(r.name)}</button><small>${text(r.town||'')} · ${text(r.date)}</small></th>
-      ${join(measures.map((m,i)=>`<td class="${place(rows,r,i)?.rank===1?'first':''}">${value(r,i)}<small>${rank(rows,r,i)}</small></td>`))}
+      ${join(measures.map((m,i)=>`<td class="${place(rows,r,i)?.rank===1?'first':''}" data-hint="${text(meaning(r,i))}">${value(r,i)}<small>${rank(rows,r,i)}</small></td>`))}
     </tr>`))}</tbody></table>`
   }
   function populate(){
@@ -231,7 +245,16 @@ export function showRankings(page,stays,site,selected,scope='all'){
   }
   const preview=e=>{
     const id=e.target.closest('[data-point]')?.dataset.point
-    if(id)highlight(rows.find(r=>r.id===id))
+    if(id){
+      const r=rows.find(r=>r.id===id)
+      highlight(r)
+      const index=[...tracks.querySelectorAll('.track')].indexOf(e.target.closest('.track'))
+      if(index>=0){
+        const note=picked.querySelector('small')
+        note.dataset.explained='yes'
+        note.textContent=meaning(r,index)
+      }
+    }
   }
   tracks.onpointerout=e=>{
     const dot=e.target.closest('[data-point]')
@@ -243,7 +266,7 @@ export function showRankings(page,stays,site,selected,scope='all'){
   tracks.onkeydown=e=>{
     if(e.key==='Escape'){e.target.blur();highlight(current())}
   }
-  tracks.onclick=e=>{const b=e.target.closest('[data-point]');if(b)select(b.dataset.point)}
+  tracks.onclick=e=>{const b=e.target.closest('[data-point]');if(b){select(b.dataset.point);preview(e)}}
   table.onclick=e=>{
     const b=e.target.closest('button')
     if(!b)return

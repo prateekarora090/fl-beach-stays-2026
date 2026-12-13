@@ -31,6 +31,8 @@ Use `#rankings` or pin a selection such as `#rankings/bungalow/connected`. Choos
 
 Maintain the area and beach observations and sources in `rankings.js` alongside each new stay. Price ranks the group total for the displayed dates, including estimates marked with ~. The tax filter keeps checkout quotes. Space sums the layout's interior area. Together ranks one home above a connected duplex, then separate units. Food counts the ten-minute samples in walks.json. Beach uses the longer time when sources disagree. Unknowns receive no rank. Ties share a position and the next position skips the tied entries. These ranks remain independent of the seven adjustable editorial scores.
 
+The value and rank are equally prominent in each metric. Keep descriptive text for hover, focus and tap in `meaning()`. The rankings map follows preview and pin, using `walks.json` origins, the original planner coordinates for archived options, and OpenFreeMap with MapLibre. `locator.js` and `locator.css` handle the nearby and coast views, expanded map and explanations. All pin locations are approximate.
+
 The connecting lines and inline values live in `trace.js`. The chart uses actual rendered marker centres, including offset ties. Hover or focus should change the trace without changing the URL. Click or tap should pin the option and update its link. Leaving a mark restores the pin. When one value is missing, a faint dotted segment passes over that row without drawing a marker. Recheck after changing the window width and with the original planner.
 
 ## Full-party search without a bedroom minimum
