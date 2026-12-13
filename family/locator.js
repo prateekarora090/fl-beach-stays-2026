@@ -121,6 +121,12 @@ export function openLocator(r){
   d.onclose=()=>{window.removeEventListener('hashchange',close);big.dispose();d.remove()}
 }
 
+const foodHintRegistry=new Map()
+export function registerFoodHints(entries){
+  foodHintRegistry.clear()
+  for(const [id,html] of entries)foodHintRegistry.set(id,html)
+}
+
 // Render outside the card so its clipping and horizontal scrolling cannot hide text.
 export function metricHints(){
   const hint=document.createElement('div')
@@ -128,25 +134,44 @@ export function metricHints(){
   hint.role='tooltip'
   hint.hidden=true
   document.body.append(hint)
-  let anchor=null
+  let anchor=null,pinned=false,openedAt=0
   function reveal(e){
-    const node=e.target.closest?.('[data-hint]')
+    const node=e.target.closest?.('[data-food-hint],[data-hint]')
     if(!node)return
+    const rich=node.dataset.foodHint&&foodHintRegistry.get(node.dataset.foodHint)
+    if(!rich&&!node.dataset.hint)return
+    if(anchor!==node||hint.hidden)openedAt=Date.now()
     anchor=node
-    hint.textContent=node.dataset.hint
+    if(rich){
+      hint.className='meter-hint rich'
+      hint.innerHTML=rich
+    }else{
+      hint.className='meter-hint'
+      hint.textContent=node.dataset.hint
+    }
     hint.hidden=false
     const r=node.getBoundingClientRect()
-    const x=Math.max(8,Math.min(innerWidth-hint.offsetWidth-8,r.left+(r.width-hint.offsetWidth)/2))
-    const y=r.top>hint.offsetHeight+14?r.top-hint.offsetHeight-9:r.bottom+9
+    const w=hint.offsetWidth,h=hint.offsetHeight
+    const x=Math.max(8,Math.min(innerWidth-w-8,r.left+(r.width-w)/2))
+    let y
+    if(r.top>h+14)y=r.top-h-9
+    else if(innerHeight-r.bottom>h+14)y=r.bottom+9
+    else y=Math.max(8,Math.min(innerHeight-h-8,r.top+(r.height-h)/2))
     hint.style.left=x+'px'
     hint.style.top=y+'px'
   }
-  function hide(){hint.hidden=true;anchor=null}
-  document.addEventListener('pointerover',reveal)
+  function hide(){hint.hidden=true;anchor=null;pinned=false}
+  document.addEventListener('pointerover',e=>{if(e.pointerType!=='touch')reveal(e)})
   document.addEventListener('focusin',reveal)
-  document.addEventListener('pointerout',e=>{if(anchor&&!anchor.contains(e.relatedTarget))hide()})
-  document.addEventListener('focusout',hide)
-  document.addEventListener('click',e=>{hide();reveal(e)})
+  document.addEventListener('pointerout',e=>{if(e.pointerType!=='touch'&&anchor&&!anchor.contains(e.relatedTarget))hide()})
+  document.addEventListener('focusout',e=>{if(!pinned)hide()})
+  document.addEventListener('click',e=>{
+    const node=e.target.closest?.('[data-food-hint],[data-hint]')
+    if(!node){hide();return}
+    if(pinned&&anchor===node&&!hint.hidden&&Date.now()-openedAt>200){hide();return}
+    pinned=true
+    reveal(e)
+  })
   document.addEventListener('keydown',e=>{if(e.key==='Escape')hide()})
   window.addEventListener('scroll',hide,true)
   window.addEventListener('resize',hide)

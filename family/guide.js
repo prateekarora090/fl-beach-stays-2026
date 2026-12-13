@@ -2,12 +2,14 @@ import {locationLine,neighborhoodNote} from './neighborhoods.js?v=coast5'
 import {dining,delivery} from './food-check.js?v=porch3'
 import {pricing,source,checked,warning,overage,approaches} from './evidence.js?v=vrbo4'
 import {shortlist,filters,highlights,listed,pending,topPick,placement,together} from './shortlist.js?v=gulf4'
-import {showMap} from './explore.js?v=coast5'
-import {welcome,ballot,invitation} from './welcome.js?v=coast2'
-import {mapRow,openLocator,metricHints} from './locator.js?v=tide3'
-import {overview,showRankings,dimensions} from './rankings.js?v=coast5'
+import {showMap} from './explore.js?v=deliv1'
+import {welcome,ballot,invitation} from './welcome.js?v=deliv1'
+import {mapRow,openLocator,metricHints,registerFoodHints} from './locator.js?v=deliv1'
+import {overview,showRankings,dimensions} from './rankings.js?v=deliv1'
+import {deliveryChipHtml,deliveryChipInfo,deliveryPlain,deliveryShort,deliveryTier,foodHoverHtml,deliverySectionHtml,deliveryCompareHtml} from './delivery.js?v=deliv1'
+import {poolChipHtml,poolInfo} from './pools.js?v=deliv1'
 import {stays, axes, weights} from './stays.js?v=coast5'
-import {research} from './research.js?v=shore6'
+import {research} from './research.js?v=deliv1'
 
 const page = document.querySelector('#page')
 const dialog = document.querySelector('#gallery')
@@ -27,15 +29,17 @@ const isPair=s=>placement(s)?.view==='pairs'
 const homeHref=s=>isPair(s)?'#stays/pairs/'+s.id:'#stay/'+s.id
 const categories = {'Beach and location':'Beach & area','Living and kitchen':'Living','Pool and outdoor':'Outdoors','Dining and amenities':'Meals'}
 async function start(){
-  ;[site,quotes,walks,photos,coverage,screened,uberDelivery]=await Promise.all(['../data/site_data.json','data/quotes.json?v=vrbo4','data/walks.json?v=coast5','data/photos.json?v=vrbo4','data/coverage.json','data/screened-photos.json','data/delivery-statewide-additions.json?v=vrbo4'].map(file))
+  ;[site,quotes,walks,photos,coverage,screened,uberDelivery]=await Promise.all(['../data/site_data.json','data/quotes.json?v=vrbo4','data/walks.json?v=coast5','data/photos.json?v=vrbo4','data/coverage.json','data/screened-photos.json','data/delivery.json?v=deliv1'].map(file))
   for(const s of stays){
     s.pics = s.folder ? photos[s.folder].map(p=>{
       const path = 'photos/'+s.folder+'/'+String(p.id).padStart(2,'0')
       return {...p,src:path+'.webp',thumb:path+'_t.webp'}
     }) : site.options.find(o=>o.id===s.id).photos.map((p,id)=>({...p,id,cat:categories[p.cat]||p.cat,src:'../'+p.src,thumb:'../'+p.thumb}))
     s.local=walks[s.id]
+    s.delivery=uberDelivery.stays?.[s.id]||null
     Object.assign(s,pricing(s,quotes))
   }
+  registerFoodHints(stays.map(s=>[s.id,foodHoverHtml(s,s.delivery,!!dimensions[s.id]?.foodUnknown,dimensions[s.id]?.foodNote||'')]))
   try{
     const stored=JSON.parse(localStorage.getItem('beach-comparison-v1'))
     if(Array.isArray(stored)&&stored.length>=2&&stored.length<=3&&stored.every(id=>canCompare(get(id))))comparing=stored
@@ -85,13 +89,10 @@ function chips(s){
   else if(walkN>=5)add('good',`🚶 ${walkN} walkable spots`)
   else if(walkN>=1)add('warn',`🚶 ${walkN} walkable ${walkN===1?'spot':'spots'}`)
   else add('bad','🚶 0 walkable spots')
-  if(ub){
-    const n=ub.indian_open??ub.indian_total??0
-    add(n>=4?'good':n>=1?'warn':'bad',`🍛 ${n} Indian UE`)
-  }else if(dd){
-    const n=dd.indian.length
-    add(n>=2?'good':n>=1?'warn':'bad',`🍛 ${n} Indian DD`)
-  }
+  const indianChip=deliveryChipHtml(s,ub,dd,true)
+  if(indianChip)list.push(indianChip)
+  const poolChip=poolChipHtml(s)
+  if(poolChip)list.push(poolChip)
   const rev=s.review||''
   const m10=rev.match(/(\d+(?:\.\d+)?)\s*\/\s*10/), m5=rev.match(/(\d+(?:\.\d+)?)\s*\/\s*5/), mCnt=rev.match(/(\d+)\s+(?:vrbo|airbnb|review)/i)
   const score10=m10?+m10[1]:m5?+m5[1]*2:null, revCnt=mCnt?+mCnt[1]:0
@@ -114,14 +115,7 @@ function chips(s){
   return `<div class="chips" aria-label="Key tradeoffs">${join(list)}</div>`
 }
 function uberDining(s){
-  const u=uberDelivery?.stays?.[s.id]
-  if(!u)return ''
-  const ind=(u.indian||[]).map(r=>`<li><b>${escape(r.name)}</b>${r.rating?' · '+escape(r.rating):''}${r.eta?' · '+escape(r.eta):''}${r.status&&r.status!=='open'?' ('+escape(r.status)+')':''}</li>`)
-  return `<section class="paper meal-review"><div class="kicker">Uber Eats live check · ${escape(u.checked_local_date||'Dec 13')}</div>
-    <h2>Indian &amp; vegetarian delivery</h2>
-    <p>Checked live guest-mode delivery at <b>${escape(u.test_address)}</b> (${escape(u.breadth||'Checked')}): <b>${u.indian_open} open Indian</b>${u.indian_later?' (+'+u.indian_later+' schedule-ahead)':''} and <b>${u.veg_results} vegetarian-tagged results</b>.</p>
-    ${ind.length?`<ul>${join(ind)}</ul>`:'<p class="fine">No open Indian restaurants returned at this address during the snapshot.</p>'}
-    <p class="fine">${escape(u.address_note||'Live snapshot — confirm exact house address and holiday hours.')}</p></section>`
+  return deliverySectionHtml(s)
 }
 const title=s=>`<span class="kicker">${s.town}${topPick(s)?' · ★ Top pick':''}</span><h2><a href="${homeHref(s)}">${s.name}</a></h2>`
 const price=s=>`<div class="price"><strong>${s.status==='Unavailable'?'Unavailable':(s.taxIncluded?'':'~')+dollars(s.price)}</strong>
@@ -140,7 +134,12 @@ const score=s=>`<span class="score" title="Weighted family fit out of 100">${fit
 function facts(s){
   return `<div class="facts"><span>${s.joined?'Two joined':s.units===1?'One home':'Two units'}</span><span>${s.rooms}</span><span>${s.date}</span></div>`
 }
-const metrics=s=>`<div class="metrics"><div><small>Beach</small><strong>${s.sand}</strong></div><div><small>Coffee</small><strong>${s.coffee}</strong></div><div><small>Food within 10 min*</small><strong>${dimensions[s.id]?.foodUnknown?'Unconfirmed':s.local.food.length+(s.id==='alexander'?' on site':' mapped')}</strong></div></div>`
+const metrics=s=>{
+  const d=s.delivery
+  const deliv=d?` <i class="deliv-inline ${deliveryTier(d)}">${deliveryShort(d)}</i>`:''
+  const walkLabel=dimensions[s.id]?.foodUnknown?'Walk unconfirmed':`${s.local.food.length} ${s.id==='alexander'?'on site':'walk'}`
+  return `<div class="metrics"><div><small>Beach</small><strong>${s.sand}</strong></div><div><small>Coffee</small><strong>${s.coffee}</strong></div><button type="button" class="metric-food" data-food-hint="${s.id}" data-hint="${escape(deliveryPlain(d))}" aria-label="${escape('Walk and delivery · '+walkLabel+(d?' · '+deliveryPlain(d):''))}"><small>Walk &amp; delivery*</small><strong><span>${walkLabel}</span>${deliv}</strong></button></div>`
+}
 function mosaic(s,more=false){
   const order=[...new Set([...s.hero,...s.compare.filter(n=>n!=null),...s.pics.map(p=>p.id)])].slice(0,more?5:3)
   return `<div class="mosaic ${more?'large':''}">${join(order.map((n,i)=>photosButton(s,n,i?'mini':'lead',i===order.length-1?'▦ &nbsp;'+s.pics.length+' photos':'',true)))}
@@ -172,19 +171,26 @@ function researchLink(s){
     <a href="#stay/${s.id}"><img src="${pic(s,s.hero[0]).src}" alt="${escape(pic(s,s.hero[0]).cap)}"></a>
     <div><span class="kicker">${s.town} · ${s.sand} · ${s.restriction||s.status||'Candidate'}</span>
       <div class="split"><h3><a href="#stay/${s.id}">${s.name}</a></h3><b>${dollars(s.price,true)}</b></div>
-      <small>${source(s)} · ${s.date} · ${s.rooms} · ${s.local.food.length} food stops within a 10-minute walk</small>
+      <small>${source(s)} · ${s.date} · ${s.rooms} · ${s.local.food.length} food stops within a 10-minute walk${s.delivery?` · ${s.delivery.indian_total} Indian delivery`:''}${poolInfo(s)?` · ${poolInfo(s).short}`:''}</small>
       <p>${s.catch}</p>
       <div class="links"><a href="#stay/${s.id}">Explore ${s.pics.length} photos →</a><a href="#compare/${base.id},${s.id}">Compare with ${base.name} →</a></div>
     </div></article>`
 }
-const footnote='* Sample of named places reachable by an estimated 800 m walk from approximate map pins. Miami times are rough drives from the area. Allow extra time for holiday traffic. Coverage varies by neighborhood. Open a stay to see the routes and names.'
+const footnote='* Walk counts sample named places within ~800 m from approximate pins. Delivery counts reflect live Uber Eats & DoorDash checks (Dec 13 ET) — hover or tap any Indian delivery chip or Walk & delivery box to see exact restaurants. Miami times are rough drives from the area.'
 function quickPick(s){
   const [,,trade]=highlights[s.id]||[s.tag,s.note,s.catch]
+  const ind=deliveryChipInfo(s.delivery,delivery[s.id])
+  const pool=poolInfo(s)
+  const badges=[
+    ind?`<em class="peek-chip ${ind.cls}">${escape(ind.label)}</em>`:'',
+    pool?`<em class="peek-chip ${pool.cls}">${escape(pool.label)}</em>`:''
+  ].filter(Boolean).join('')
   return `<button class="peek" data-scroll="card-${s.id}" type="button">
     <img src="${pic(s,s.hero[0]).thumb}" alt="">
     <span><small>${topPick(s)?'★ Top pick · ':''}${s.town} · ${s.joined?'Joined duplex':s.rooms.split(' ')[0]+' BR'}</small>
       <strong>${s.name}</strong>
       <b>${dollars(s.price)} <i>· ${s.sand}</i></b>
+      ${badges?`<em class="peek-chips">${badges}</em>`:''}
       <small>${source(s)}</small><small class="nearby-line">${locationLine(s)}</small><small class="trade">${warning(s)||trade}</small></span></button>`
 }
 function home(){
@@ -320,11 +326,11 @@ function compare(){
     <button class="text" id="count">${group.length===3?'Compare two':'Add a third'} →</button></section>
     <div class="comparison" style="--n:${group.length}"><div class="columns selectors">${join(group.map((s,i)=>`<select aria-label="Stay ${i+1}" data-choose="${i}">${join(optionsForComparison().map(v=>`<option value="${v.id}" ${v.id===s.id?'selected':''}>${v.name}${v.status||v.restriction?' · '+(v.status||v.restriction):''}</option>`))}</select>`))}</div>
     <div class="columns comparephotos">${join(group.map(s=>photosButton(s,s.hero[0])))}</div>
-    ${row('The essentials',s=>`${price(s)}<p>${s.date} · ${s.town}</p><b>${s.rooms} · ${s.joined?'adjoining units':s.units===1?'one home':'two units'}</b><p>${s.catch}</p>`)}
+    ${row('The essentials',s=>`${price(s)}<p>${s.date} · ${s.town}</p><b>${s.rooms} · ${s.joined?'adjoining units':s.units===1?'one home':'two units'}</b>${chips(s)}<p>${s.catch}</p>`)}
     ${row('On foot & by car · Miami times are estimates before holiday traffic',neighborhoodNote)}
     ${row('Five measures · Price ranks use the same number of nights · T = tied',s=>overview(stays,s.id)||'<p>Reference only · '+s.status+'</p>')}
     ${join(rows.map(([name,key],i)=>row(name,s=>`${photosButton(s,s.compare[i])}<p>${s[key]}</p>`)))}
-    ${row('Walk to food',s=>`<b>${s.coffee} · ${s.meal}</b><p>${dimensions[s.id]?.foodUnknown?'Ten-minute walk unconfirmed':s.local.food.length+' places in the ten-minute sample'}</p>`)}
+    ${row('Walk &amp; order in',s=>`<b>${s.coffee} · ${s.meal}</b><p>${dimensions[s.id]?.foodUnknown?'Ten-minute walk unconfirmed':s.local.food.length+' places in the ten-minute sample'}</p>${deliveryCompareHtml(s)}`)}
     ${row('Seven priorities',s=>ratings(s))}
     ${row('Before deciding',s=>`<p>${s.risk}</p><a class="text" href="${homeHref(s)}">Explore stay →</a>`)}</div><p class="fine">${footnote}</p>`
 }

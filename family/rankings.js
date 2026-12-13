@@ -1,6 +1,7 @@
 import {shortlist,topPick,pending} from './shortlist.js?v=gulf4'
 import {label,source} from './evidence.js?v=vrbo4'
-import {locator,mapRow} from './locator.js?v=tide3'
+import {locator,mapRow} from './locator.js?v=deliv1'
+import {deliveryPlain,deliveryShort,deliveryTier} from './delivery.js?v=deliv1'
 import {trace} from './trace.js'
 // Direct measurements for the reader. Keep these independent of editorial scores.
 // Area in square feet. Beach time in minutes, zero denotes direct frontage.
@@ -9,7 +10,7 @@ export const measures = [
   {id:'price',name:'Price',help:'Group stay · USD',dir:1},
   {id:'space',name:'Space',help:'Total interior sq ft',dir:-1},
   {id:'together',name:'Together',help:'Living arrangement',dir:-1},
-  {id:'food',name:'Food on foot',help:'Restaurants & cafés · 10 min walk',dir:-1},
+  {id:'food',name:'Food & deliv.',help:'10 min walk · hover for Uber Eats',dir:-1},
   {id:'beach',name:'Beach',help:'Minutes to the sand',dir:1}
 ]
 export const dimensions = {
@@ -73,7 +74,7 @@ export function measuredStay(s,i){
   const d=dimensions[s.id]||{}
   const food=d.foodUnknown?null:s.local.food.length
   return {...mapRow(s),date:s.date,values:[s.price,d.space??null,level(s.units,s.joined),food,d.beach??null],
-    kind:label(s),priceSource:source(s),picked:topPick(s),nights:s.nights,total:s.price,uncertain:!s.taxIncluded,notes:d,rooms:s.rooms,color:palette[i%palette.length],
+    kind:label(s),priceSource:source(s),picked:topPick(s),nights:s.nights,total:s.price,uncertain:!s.taxIncluded,notes:d,rooms:s.rooms,delivery:s.delivery||null,color:palette[i%palette.length],
     img:s.pics.find(p=>p.id===s.hero[0])?.thumb,href:'#stay/'+s.id,foodCheck:s.foodCheck,foodScore:s.scores?.[2]}
 }
 export function liveRows(stays){
@@ -126,13 +127,16 @@ export function meaning(r,i){
     const full=dollars(r.total)+' for the group · '+r.date+' · '+(r.nights||'?')+' nights. '
     return (r.nightly&&v!=null?dollars(v)+' per night for the group. ':'')+full+r.kind+'. '+(r.uncertain?'Estimate. Check taxes and fees.':'Includes tax.')+(v==null?' Excluded from this price comparison.':'')
   }
-  if(v==null&&i===3&&r.notes?.foodUnknown)return r.notes.foodNote
+  if(v==null&&i===3&&r.notes?.foodUnknown)return r.notes.foodNote+(r.delivery?' '+deliveryPlain(r.delivery):'')
   if(v==null)return measures[i].name+' is unknown and excluded from the ranking.'
   if(i===0)return amount+' for the entire group · '+r.date+'. '+(r.uncertain?'Estimate. Taxes or fees may be extra.':'Includes tax. Refundable deposits are separate.')
   if(i===1)return amount+' of interior space'+(r.values[2]===4?'':' across the group’s units')+'.'+(r.notes.estimated?' Estimated.':'')
   if(i===2)return ['Separate hotel rooms. No shared living room confirmed.','Three separate units for the group.','Two separate units. Connecting doors are unconfirmed.','Two adjoining units with an internal connection.','One home with a shared living space for the whole family.'][v]
   if(i===3&&r.foodCheck)return v+' mapped stops within ten minutes. Food fit '+r.foodScore+'/10 includes '+r.foodCheck.indianMiles.length+' Indian delivery options with vegetarian mains at the pin. Confirm the exact address.'
-  if(i===3)return r.id==='alexander'&&r.local?v+' on-site food and coffee options. Off-site coverage is incomplete.':v+' restaurants, cafés and other food stops mapped within a 10-minute walk.'
+  if(i===3){
+    const base=r.id==='alexander'&&r.local?v+' on-site food and coffee options. Off-site coverage is incomplete.':v+' restaurants, cafés and other food stops mapped within a 10-minute walk.'
+    return base+(r.delivery?' '+deliveryPlain(r.delivery):'')
+  }
   return v===0?'Direct beach access from the property.':v===Infinity?'A drive to the beach is required.':amount+' on foot to the sand, approximately.'
 }
 function rank(rows,row,i,compact=false){
@@ -145,7 +149,9 @@ function familyRanks(rows,id){
   if(!row)return ''
   return `<div class="rank-strip">${join(measures.map((m,i)=>{
     const p=place(rows,row,i)
-    return `<button type="button" class="measured" data-hint="${text(meaning(row,i))}" aria-label="${text(m.name+' · '+meaning(row,i)+' · '+rank(rows,row,i))}"><span><small>${m.name}</small><b class="${p?.rank===1?'winner':''}">${p?rank(rows,row,i,true):'—'}</b><em>${value(row,i,true)}${i===1&&p?' ft²':''}</em></span></button>`
+    const fh=i===3&&row.delivery?` data-food-hint="${row.id}"`:''
+    const sub=i===3&&row.delivery?`<i class="deliv-sub ${deliveryTier(row.delivery)}">${deliveryShort(row.delivery)}</i>`:''
+    return `<button type="button" class="measured" data-hint="${text(meaning(row,i))}"${fh} aria-label="${text(m.name+' · '+meaning(row,i)+' · '+rank(rows,row,i))}"><span><small>${m.name}</small><b class="${p?.rank===1?'winner':''}">${p?rank(rows,row,i,true):'—'}</b><em>${value(row,i,true)}${i===1&&p?' ft²':''}</em>${sub}</span></button>`
   }))}</div>`
 }
 export function overview(stays,id,detail=false){
@@ -155,11 +161,15 @@ export function overview(stays,id,detail=false){
     if(!stay||stay.status)return ''
     const r=measuredStay(stay,0)
     return `<section class="at-a-glance"><div><b>${pending(stay)?'Awaiting review':'Separate units'}</b><button type="button" class="map-jump" data-locate="${id}">Map ↗</button></div>
-      <div class="rank-strip">${join(measures.map((m,i)=>`<button class="measured" type="button" data-hint="${text(meaning(r,i))}" aria-label="${text(m.name+' · '+meaning(r,i))}"><span><small>${m.name}</small><em>${value(r,i,true)}${i===1&&r.values[i]!=null?' ft²':''}</em></span></button>`))}</div>
-      ${detail?`<p class="fine">${text(r.notes.source||r.notes.spaceNote||'')} ${text(r.notes.beachNote||'')} Excluded from the main rankings.</p>`:''}</section>`
+      <div class="rank-strip">${join(measures.map((m,i)=>{
+        const fh=i===3&&r.delivery?` data-food-hint="${r.id}"`:''
+        const sub=i===3&&r.delivery?`<i class="deliv-sub ${deliveryTier(r.delivery)}">${deliveryShort(r.delivery)}</i>`:''
+        return `<button class="measured" type="button" data-hint="${text(meaning(r,i))}"${fh} aria-label="${text(m.name+' · '+meaning(r,i))}"><span><small>${m.name}</small><em>${value(r,i,true)}${i===1&&r.values[i]!=null?' ft²':''}</em>${sub}</span></button>`
+      }))}</div>
+      ${detail?`<p class="fine">${text(r.notes.source||r.notes.spaceNote||'')} ${text(r.notes.beachNote||'')} Hover or tap Food &amp; deliv. for Uber Eats delivery lists. Excluded from the main rankings.</p>`:''}</section>`
   }
   return `<section class="at-a-glance"><div><b>How it ranks</b><button type="button" class="map-jump" data-locate="${id}">Map ↗</button><a href="#rankings/${id}">See all ${rows.length} stays →</a></div>${familyRanks(rows,id)}
-  ${detail?`<p class="fine">${text(row.notes.source||row.notes.spaceNote||'Floor area is unconfirmed.')} ${text(row.notes.beachNote||'')} T denotes a tie. Price ranks use tax-inclusive totals for the same number of nights. A dash means no comparable rank. Food counts are samples.</p>`:''}</section>`
+  ${detail?`<p class="fine">${text(row.notes.source||row.notes.spaceNote||'Floor area is unconfirmed.')} ${text(row.notes.beachNote||'')} T denotes a tie. Price ranks use tax-inclusive totals for the same number of nights. Food ranks use 10-min walks; hover or tap Food &amp; deliv. for Uber Eats Indian &amp; vegetarian delivery.</p>`:''}</section>`
 }
 function scale(rows,i,archive,narrow){
   const vals=rows.map(r=>r.values[i]).filter(Number.isFinite)
@@ -255,7 +265,7 @@ export function showRankings(page,stays,site,selected,scope='all'){
       const h=Math.max(narrow?44:compact?36:50,lanes*space+4)
       const missing=rows.length-marks.length
       const budget=i===0&&transform.band!=null?`<span class="target" style="left:${transform.pos(transform.band)*100}%"></span>`:''
-      const buttons=join(marks.map(({row,x,lane})=>`<button type="button" data-point="${row.id}" style="left:${100*x/width}%;top:${(h-(lanes-1)*space)/2+lane*space}px;--dot:${row.color}" aria-label="${text(row.name)} · ${m.name} · ${text(meaning(row,i))} · ${rank(rows,row,i)}">${symbol(row)}</button>`))
+      const buttons=join(marks.map(({row,x,lane})=>`<button type="button" data-point="${row.id}"${i===3&&row.delivery?` data-food-hint="${row.id}"`:''} style="left:${100*x/width}%;top:${(h-(lanes-1)*space)/2+lane*space}px;--dot:${row.color}" aria-label="${text(row.name)} · ${m.name} · ${text(meaning(row,i))} · ${rank(rows,row,i)}">${symbol(row)}</button>`))
       return `<div class="track"><div class="track-label"><div><b>${m.name}</b><small>${help}${missing?' · '+missing+(i===0&&!archive?' outside price group':' unknown'):''}</small></div><output></output></div>
         <div class="plot" style="height:${h}px">${budget}${buttons}${join(transform.ticks.map(([v,l])=>{
           const x=transform.pos(v)
@@ -272,10 +282,14 @@ export function showRankings(page,stays,site,selected,scope='all'){
       b.setAttribute('aria-pressed',b.dataset.point===pin)
     }
     tracks.querySelectorAll('output').forEach((o,i)=>{
-      o.innerHTML=`<strong>${value(r,i)}</strong><small>${rank(rows,r,i)}</small>`
+      o.innerHTML=`<strong>${value(r,i)}</strong><small>${rank(rows,r,i)}${i===3&&r.delivery?' · '+deliveryShort(r.delivery):''}</small>`
     })
     map.show(r)
-    tracks.querySelectorAll('.track-label').forEach((node,i)=>node.dataset.hint=meaning(r,i))
+    tracks.querySelectorAll('.track-label').forEach((node,i)=>{
+      node.dataset.hint=meaning(r,i)
+      if(i===3&&r.delivery)node.dataset.foodHint=r.id
+      else delete node.dataset.foodHint
+    })
     if(picked.dataset.id!==r.id||!picked.firstChild){
       picked.dataset.id=r.id
       picked.innerHTML=`${r.img?`<img alt="" src="${text(r.img)}">`:''}<div><h3>${symbol(r)} ${text(r.name)}</h3>
@@ -291,7 +305,7 @@ export function showRankings(page,stays,site,selected,scope='all'){
     const sorted=[...rows].sort((a,b)=>(place(rows,a,order)?.rank??999)-(place(rows,b,order)?.rank??999)||b.values[2]-a.values[2]||a.name.localeCompare(b.name))
     table.innerHTML=`<table><thead><tr><th>${rows.length} stays</th>${join(measures.map((m,i)=>`<th><button data-order="${i}" aria-pressed="${order===i}">${m.name} ${order===i?'↓':'↕'}</button></th>`))}</tr></thead>
     <tbody>${join(sorted.map(r=>`<tr data-row="${r.id}"><th><button data-pick="${r.id}">${symbol(r)} ${text(r.name)}</button><small>${text(r.town||'')} · ${text(r.date)}</small>${r.priceSource?`<small>${text(r.kind)}</small>`:''}</th>
-      ${join(measures.map((m,i)=>`<td class="${place(rows,r,i)?.rank===1?'first':''}" data-hint="${text(meaning(r,i))}">${value(r,i)}<small>${rank(rows,r,i)}</small></td>`))}
+      ${join(measures.map((m,i)=>`<td class="${place(rows,r,i)?.rank===1?'first':''}" data-hint="${text(meaning(r,i))}"${i===3&&r.delivery?` data-food-hint="${r.id}"`:''}>${value(r,i)}<small>${rank(rows,r,i)}${i===3&&r.delivery?` · <i class="deliv-inline ${deliveryTier(r.delivery)}">${deliveryShort(r.delivery)}</i>`:''}</small></td>`))}
     </tr>`))}</tbody></table>`
   }
   function populate(){
@@ -335,7 +349,7 @@ export function showRankings(page,stays,site,selected,scope='all'){
       const index=[...tracks.querySelectorAll('.track')].indexOf(e.target.closest('.track'))
       if(index>=0){
         const note=picked.querySelector('.hover-description')
-        note.textContent=index===0&&r.total!=null?dollars(r.total)+' total for '+r.nights+' nights'+(r.nightly?' · '+dollars(r.total/r.nights)+' per night':'')+(r.values[0]==null?' · outside this price group':''):meaning(r,index)
+        note.textContent=index===0&&r.total!=null?dollars(r.total)+' total for '+r.nights+' nights'+(r.nightly?' · '+dollars(r.total/r.nights)+' per night':'')+(r.values[0]==null?' · outside this price group':''):index===3&&r.delivery?value(r,3)+' on foot · '+r.delivery.indian_total+' Indian deliver ('+r.delivery.breadth+')':meaning(r,index)
       }
     }
   }
