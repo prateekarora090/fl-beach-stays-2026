@@ -65,6 +65,8 @@ function mealLines(s){
 
 export function photoReview(stays){
   const get=id=>stays.find(s=>s.id===id)
+  // Match the two reference homes with their closest challengers on small screens.
+  const quick=[refs[0],reviews[0],refs[1],...reviews.slice(1)]
   const card=r=>{
     const s=get(r.id),d=dimensions[s.id]
     const area=d.space?'~'+d.space.toLocaleString('en-US')+' ft²':'Area unknown'
@@ -91,12 +93,22 @@ export function photoReview(stays){
   return `<section class="porch-review" aria-labelledby="porch-heading">
     <div class="porch-head">
       <div class="kicker">Research · Dec 26 – Jan 1 · 9 adults + 1 infant · Six nights with tax · $25,000 limit</div>
-      <h1 id="porch-heading">Six beachfront stays, side by side</h1>
+      <h1 id="porch-heading">Six new stays, two favorites</h1>
       <p><strong>Gritz Carlton still has the best table for nine.</strong> You can eat together facing the Gulf and walk to five food stops. <strong>Burnt Bottom</strong> saves ${price(get('gritz-carlton').price-get('burnt-bottom').price)} and opens straight onto the pool deck, but drops to two walkable stops.</p>
     </div>
     <div class="porch-controls" role="group" aria-label="Show the same view for all homes">
       <b>Compare photos</b>
       ${scenes.map((title,i)=>`<button type="button" data-focus-scene="${i}" aria-pressed="${i===0}">${title}</button>`).join('')}
+    </div>
+    <div class="porch-overview" role="group" aria-label="Quick comparison with rounded prices and ten-minute food counts">
+      ${quick.map(r=>{
+        const s=get(r.id),count=walkCount(s)
+        const tag=r.separate?'Detached room':s.id==='pugsys-paradise'?'Check child policy':''
+        return `<div class="porch-tile" data-home="${s.id}">
+          <b>${esc(s.name)}</b>
+          <span>${Math.round(s.price).toLocaleString('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0})} · ${count} food stop${count===1?'':'s'}</span>${tag?'<small>'+tag+'</small>':''}
+        </div>`
+      }).join('')}
     </div>
     <div class="porch-grid">${reviews.map(card).join('')}</div>
     <p class="porch-disclosure">Checked Dec 13, 2026. Walking estimates cover 800 m and include cafés and snacks. Food scores allow five points for walking and five for delivery. DoorDash listed these kitchens at approximate map pins. Holiday delivery to the door, neighborhood safety, crossings and December crowds are unconfirmed. Ask about egg, stock and fish sauce for strict vegetarian meals.</p>
@@ -112,11 +124,27 @@ export function photoReview(stays){
 export function wireReview(root){
   const grids=root.querySelectorAll('.porch-grid')
   const controls=root.querySelectorAll('[data-focus-scene]')
+  // Reuse the same five credited shots and gallery actions as the detailed cards.
+  function updateTiles(scene){
+    for(const tile of root.querySelectorAll('.porch-tile')){
+      const source=root.querySelector(`.porch-photos [data-show="${tile.dataset.home}"][data-scene="${scene}"]`)
+      const photo=source.cloneNode(true)
+      photo.removeAttribute('data-scene')
+      photo.className=''
+      photo.querySelector('span').remove()
+      photo.querySelector('img').loading='eager'
+      const prior=tile.querySelector('button')
+      if(prior)prior.replaceWith(photo)
+      else tile.prepend(photo)
+    }
+  }
+  updateTiles(0)
   for(const b of controls)b.onclick=()=>{
     for(const control of controls)control.setAttribute('aria-pressed',String(b===control))
     for(const shot of root.querySelectorAll('[data-scene]')){
       shot.classList.toggle('porch-focus',shot.dataset.scene===b.dataset.focusScene)
     }
     for(const grid of grids)grid.classList.add('porch-reordered')
+    updateTiles(b.dataset.focusScene)
   }
 }

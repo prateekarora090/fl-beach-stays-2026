@@ -44,24 +44,33 @@
 }
 @media(max-width:735px){
  .porch-grid{grid-template-columns:minmax(0,1fr);gap:18px}
- .porch-review{margin-top:18px}
- .porch-head .kicker{letter-spacing:1px;font-size:10px}
- .porch-head h1{font-size:32px}
- .porch-head p{font-size:14px}
- .porch-controls{margin:13px 0;gap:4px}
- .porch-controls b{display:none}
- .porch-controls button{font-size:clamp(11px,3vw,14px);padding:8px 2px;flex:auto}
  .porch-title{padding-block:12px}
  .porch-title .kicker{letter-spacing:.9px}
  .porch-photos span{font-size:clamp(10px,2.8vw,13px)}
  .porch-title small{font-size:12px}
 }
-@media(max-width:370px){
- .porch-controls{display:grid;grid-template-columns:repeat(3,1fr)}
- .porch-controls b{display:block;font-size:12px;margin:0}
-}
 @media print{
  .porch-controls{display:none}
  .porch-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
  .porch-card{break-inside:avoid}
+}
+
+.porch-overview{display:none}
+@media(max-width:735px){
+ .porch-review{display:flex;flex-direction:column;margin-top:12px}
+ .porch-head{display:contents}
+ .porch-head .kicker,.porch-head h1,.porch-controls,.porch-overview{order:-1}
+ .porch-head .kicker{font-size:10px;letter-spacing:.65px}
+ .porch-head h1{font-size:clamp(22px,6.8vw,32px);margin:4px 0 0}
+ .porch-head p{font-size:14px;margin:14px 0 18px}
+ .porch-controls{display:flex;flex-wrap:nowrap;margin:10px 0;gap:3px}
+ .porch-controls button{font-size:clamp(11px,3vw,14px);flex:auto;padding:9px 2px;letter-spacing:-.2px}
+ .porch-controls b{display:none}
+ .porch-overview{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 8px}
+ .porch-tile{min-width:0;line-height:1.3}
+ .porch-tile button,.porch-tile img{display:block;width:100%;aspect-ratio:1.52;object-fit:cover;border-radius:10px}
+ .porch-tile button{background:#dcece8;cursor:zoom-in}
+ .porch-tile b{display:block;font-size:clamp(13px,3.8vw,16px);margin-top:4px}
+ .porch-tile span{display:block;font-size:clamp(11.5px,3.25vw,14px);color:var(--teal);font-variant-numeric:tabular-nums}
+ .porch-tile small{font-size:12px;display:block;color:var(--ochre);font-weight:650}
 }
