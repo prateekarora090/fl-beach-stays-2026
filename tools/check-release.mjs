@@ -7,6 +7,7 @@ for(const js of readdirSync('public/family').filter(f=>f.endsWith('.js')))run(['
 run(['tools/check-family.mjs'])
 run(['tools/check-food-research.mjs'])
 run(['tools/check-miami-rooms.mjs'])
+run(['tools/check-vrbo-coast.mjs'])
 run(['tools/check-stays-render.mjs'])
 const dir=process.argv[2]
 if(dir){
