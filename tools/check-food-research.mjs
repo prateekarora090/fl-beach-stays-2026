@@ -125,3 +125,17 @@ assert(items.some(x=>x.s.id==='gritz-carlton'&&x.tests.includes('shore')))
 assert(preview.includes('Kids’ beach ball drop')&&preview.includes('Johnson Street stage'))
 const {outlook}=await import('../public/family/shore.js')
 for(const {s} of items)assert(outlook[s.id]&&preview.includes(outlook[s.id]),s.id)
+
+// The new price view compares complete quotes. The audit keeps discovery prices separate.
+for(const {s,tests} of items)assert.equal(tests.includes('budget'),s.price>=12000&&s.price<=15000)
+assert(preview.includes('data-band-comparison')&&preview.includes('data/shore-budget.json'))
+const record=data('shore-budget')
+const band=p=>p>=record.band[0]&&p<=record.band[1]
+const hits=record.airbnb.searches.flatMap(area=>area.windows.flatMap(({matches},w)=>matches.map(([id,p])=>({id,w,p}))))
+const distinct=rows=>new Set(rows.map(r=>r.id)).size
+assert.equal(distinct(hits),record.airbnb.distinct_ids)
+assert.equal(distinct(hits.filter(x=>x.w===0)),record.airbnb.main_window_ids)
+assert.equal(distinct(hits.filter(x=>x.w===0&&band(x.p))),record.airbnb.band_main)
+assert.equal(distinct(hits.filter(x=>band(x.p))),record.airbnb.band_any)
+assert.deepEqual(new Set(record.airbnb.findings.map(x=>x.url.split('/').pop())),new Set(hits.filter(x=>band(x.p)).map(x=>x.id)))
+assert.deepEqual(new Set(record.prior_statewide.findings.map(x=>x.url.split('/').pop())),new Set(log.rows.filter(r=>band(r.prices[2])).map(r=>r.id)))
