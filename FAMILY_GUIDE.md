@@ -25,6 +25,12 @@ python3 -m http.server 8765 --bind 127.0.0.1 --directory public
 - `research.js` contains the map, regional evidence, listing index and adjustable scoring table. MapLibre uses the original vendor files and OpenFreeMap. Example area labels sit near the target communities. The highlighted rectangle is the selected Vrbo viewport when explicit bounds were recorded. Destination searches may extend beyond it.
 - Baseline audit on Dec 12 found the 49 original IDs, 403 photos, 1,200 food pins, 35 beach polygons and seven notes sections in the GitHub data. There were 63 options at that point. These counts describe data records. The planner can change independently. Original card names and prices can refer to older dates and different room combinations.
 
+## Welcome and voting
+
+The family landing page lives at `/family/` and `#home`. `#stays` remains the direct top picks link. The illustrated header, featured stays, search summary and ballot are in `welcome.js`, `welcome.css` and `shore.svg`. The original planner remains available at the repository site root.
+
+The generic ballot accepts a first name. An optional invitation fragment, such as `#home?crew=Alex,Lee&baby=Tiny`, sets a local roster while that page stays open. The fragment is visible to anyone who receives the link. Reopen it after refreshing or opening a new tab. Never check real names, invitations, private family photos, video links or votes into this public repo. Votes are copied or shared at the visitor’s request, with an optional second line for the smallest traveler. To count replies, paste the vote lines into the local tally in chronological order. Keep the latest choice per name. No shared database or automatic delivery. Test card-to-ballot selection, the landing page carousel and mobile layout after changing the roster code or property IDs.
+
 ## Five measures in the reader
 
 Use `#rankings` or pin a selection such as `#rankings/bungalow/connected`. Choose a group to recalculate ranks. The original planner has its own snapshot. The ten current choices exclude the original W pair and the unconfirmed Galt house. Chart marks support pointer preview, keyboard focus, click and tap. The table below sorts by each measure. Photo cards, comparisons and detail pages always use the full shortlist as their reference group.

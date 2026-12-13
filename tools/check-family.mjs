@@ -153,3 +153,7 @@ for(const r of [...rows,...original]){
   assert(r.origin[0]>24&&r.origin[0]<29&&r.origin[1]<-79&&r.origin[1]>-84)
   for(let i=0;i<5;i++)assert(meaning(r,i).length>10)
 }
+
+import {countVotes} from '../public/family/welcome.js'
+assert.deepEqual(countVotes('🌊 Guest → The Broadwalk House\n🌸 Tiny → Villa Del Sol\n🌊 Guest → Villa Del Sol\nOther text',stays),[{name:'Villa Del Sol',n:2}])
+assert.deepEqual(countVotes('🌊 Alex → A missing home',stays),[])
