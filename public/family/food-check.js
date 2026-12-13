@@ -1,6 +1,6 @@
 // DoorDash delivery searches at the listing pins, Dec 13, 2026 ET.
 // Distances are the platform's figures in miles. No saved destination or checkout.
-const menus = {
+export const menus = {
   41486878:['Taste of India Halal','vegetable biryani, mixed vegetable korma'],
   466545:['Holi','dal tadka, dum aloo gobi'],
   51860083:['Indian Grill','chana masala, dal makhni'],

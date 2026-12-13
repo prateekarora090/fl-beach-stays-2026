@@ -56,3 +56,26 @@ const out=mealResearch(sample,u=>u,n=>String(n))
 assert(!out.includes('undefined'))
 assert(out.includes('data-show="perfect-view"')&&!out.includes('#stay/perfect-view'))
 console.log('Verified dated search records, six checkout previews, vegetarian menus and separate walking and delivery scores.')
+
+import {photoReview,reviews,scenes} from '../public/family/photo-review.js'
+const benchmarks=stays.filter(s=>['gritz-carlton','villa-del-sol'].includes(s.id))
+const reviewHomes=[...sample,...benchmarks].map(s=>({...s,...pricing(s,market),local:walks[s.id],
+  pics:images[s.folder].map(p=>({...p,thumb:'photos/'+s.folder+'/'+String(p.id).padStart(2,'0')+'_t.webp'}))}))
+assert.deepEqual(new Set(reviews.map(r=>r.id)),new Set(sample.map(s=>s.id)))
+const preview=photoReview(reviewHomes)
+assert(!/undefined|NaN|#stay\/perfect-view/.test(preview))
+assert.equal(preview.match(/<img /g).length,40)
+assert.equal(preview.match(/data-focus-scene=/g).length,scenes.length)
+for(const home of reviewHomes){
+  const ids=[...preview.matchAll(new RegExp('data-show="'+home.id+'" data-index="(\\d+)"','g'))].map(m=>Number(m[1]))
+  assert.equal(new Set(ids).size,scenes.length)
+  for(const id of ids){
+    const p=home.pics.find(p=>p.id===id)
+    assert(p?.cap && preview.includes('src="'+p.thumb+'"'))
+    for(const path of [p.thumb,p.thumb.replace('_t.webp','.webp')])
+      assert.equal(readFileSync('public/family/'+path).toString('ascii',8,12),'WEBP')
+  }
+}
+const research=readFileSync('public/family/research.js','utf8')
+assert(research.includes('page.innerHTML=`${photoReview(stays)}'))
+console.log('Verified 40 inline photos, five scene controls and both existing benchmarks ahead of the search notes.')
