@@ -1,13 +1,13 @@
-import {locationLine,neighborhoodNote} from './neighborhoods.js?v=walk1'
+import {locationLine,neighborhoodNote} from './neighborhoods.js?v=walk2'
 import {dining,delivery} from './food-check.js?v=porch3'
 import {pricing,source,checked,warning,overage,approaches} from './evidence.js?v=vrbo4'
 import {shortlist,filters,highlights,listed,pending,topPick,placement,together} from './shortlist.js?v=gulf4'
-import {showMap} from './explore.js?v=walk1'
+import {showMap} from './explore.js?v=walk2'
 import {welcome,ballot,invitation} from './welcome.js?v=coast2'
 import {mapRow,openLocator,metricHints} from './locator.js?v=tide3'
 import {overview,showRankings,dimensions} from './rankings.js?v=vrbo4'
 import {stays, axes, weights} from './stays.js?v=vrbo4'
-import {research} from './research.js?v=vrbo4'
+import {research} from './research.js?v=walk2'
 
 const page = document.querySelector('#page')
 const dialog = document.querySelector('#gallery')

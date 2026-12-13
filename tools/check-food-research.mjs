@@ -3,7 +3,6 @@ import {readFileSync} from 'node:fs'
 import {stays} from '../public/family/stays.js'
 import {delivery,foodScore,dining,mealResearch} from '../public/family/food-check.js'
 import {comparisons,photoReview,scenes} from '../public/family/photo-review.js'
-import {pending} from '../public/family/shortlist.js'
 import {pricing} from '../public/family/evidence.js'
 const data=name=>JSON.parse(readFileSync('public/family/data/'+name+'.json','utf8'))
 const log=data('food-sweep'),walks=data('walks'),market=data('quotes'),images=data('photos')
@@ -59,10 +58,10 @@ assert(!out.includes('undefined'))
 assert(out.includes('data-show="perfect-view"')&&!out.includes('#stay/perfect-view'))
 console.log('Verified dated search records, six checkout previews, vegetarian menus and separate walking and delivery scores.')
 
-const idsOfInterest=['gritz-carlton','villa-del-sol']
+const site=JSON.parse(readFileSync('public/data/site_data.json'))
 const uber=data('delivery-statewide-additions').stays
-const reviewHomes=stays.filter(s=>pending(s)||idsOfInterest.includes(s.id)).map(s=>({...s,...pricing(s,market),local:walks[s.id],
-  pics:images[s.folder].map(p=>({...p,thumb:'photos/'+s.folder+'/'+String(p.id).padStart(2,'0')+'_t.webp'}))}))
+const reviewHomes=stays.filter(s=>!s.status).map(s=>({...s,...pricing(s,market),local:walks[s.id],
+  pics:!s.folder?site.options.find(o=>o.id===s.id).photos.map((p,id)=>({...p,id,thumb:'../'+p.thumb})):images[s.folder].map(p=>({...p,thumb:'photos/'+s.folder+'/'+String(p.id).padStart(2,'0')+'_t.webp'}))}))
 const items=comparisons(reviewHomes,uber)
 const preview=photoReview(reviewHomes,uber)
 assert(!/undefined|NaN|#stay\/(perfect-view|turquoise-turtle)/.test(preview))
@@ -72,6 +71,9 @@ assert.equal(preview.match(/class="porch-tile"/g).length,items.length)
 assert.deepEqual(new Set(items.map(x=>x.s.id)),new Set(reviewHomes.filter(s=>s.units===1||s.joined||s.id==='perfect-view').map(s=>s.id)))
 assert.deepEqual(new Set(items.filter(x=>x.tests.includes('latest')).map(x=>x.s.id)),new Set(Object.keys(uber)))
 for(const {s:home,dates,indian,walk,tests,r} of items){
+  assert(walk.includes('unclear')||walk===home.local.food.filter(f=>f.m<=400).length+' in 5 min · '+home.local.food.length+' in 10 min')
+  assert.equal(tests.includes('close'),home.local.food.filter(f=>f.m<=400).length>=3)
+  if(tests.includes('shore'))assert(home.units===1&&home.sand==='Direct beach'&&tests.includes('lively')&&home.evidence.checkout>='2027-01-01'&&home.price<=25000)
   assert.notEqual(r.tag,'New research','Select matched photo IDs for '+home.id)
   assert.equal(preview.split('data-home="'+home.id+'"').length,2)
   const article=preview.split('id="review-'+home.id+'"')[1].split('</article>')[0]
@@ -108,3 +110,8 @@ for(const {s,tests} of items){
   assert.equal(tests.includes('lively'),neighborhoods[s.id].lively)
 }
 assert.match(preview,/option value="lively"/)
+assert.deepEqual(items.filter(x=>x.tests.includes('miami')).map(x=>x.s.id).sort(),['bw6','surfside-house'])
+assert(items.some(x=>x.s.id==='gritz-carlton'&&x.tests.includes('shore')))
+assert(preview.includes('Kids’ beach ball drop')&&preview.includes('Johnson Street stage'))
+const {outlook}=await import('../public/family/shore.js')
+for(const {s} of items)assert(outlook[s.id]&&preview.includes(outlook[s.id]),s.id)
