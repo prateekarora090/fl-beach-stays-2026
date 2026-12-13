@@ -1,0 +1,307 @@
+{
+  "checked": "2026-12-12",
+  "timezone": "America/New_York",
+  "source": "Vrbo US desktop search, sorted by Recommended",
+  "party": {
+    "adults": 9,
+    "infants": 1,
+    "age": 1
+  },
+  "minimumBedrooms": 4,
+  "currency": "USD",
+  "evidence": "Dates below follow chronological order. Each map pin price is a rounded nightly amount. Search-card stay prices include fees. Taxes and final checkout were not verified. An absent pin does not establish unavailability.",
+  "method": "Counted priced map pins in every results page, ignoring fillers explicitly labeled sold out. Deduplicated across dates by map title after removing the nightly price. Different titles may be duplicate homes. Used marker placement and title to screen coastal prospects, then checked selected cards and listing pages.",
+  "area": "Lauderdale-by-the-Sea through Galt Mile, Fort Lauderdale Beach, Las Olas and Harbor Beach to Port Everglades",
+  "geography": "Fort Lauderdale Beach destination region 6221384. Primary map was centered near 26.134, -80.140 at zoom 11.31. Reviewed shoreline near 26.08 to 26.22 N and checked nearby eastern pins plus walk-to-beach titles. Result totals include much broader inland and neighboring-city inventory.",
+  "limits": "Ranked regional search. Individual pins can be approximate. No claim to exhaust off-platform inventory, pairings, unlisted homes, hidden pins or all possible map boundaries. Prices reflect discovery, not booking commitments.",
+  "windows": [
+    {
+      "start": "2026-12-25",
+      "end": "2026-12-31",
+      "priced": 57,
+      "pages": [
+        50,
+        7
+      ],
+      "soldOutPins": 43,
+      "url": "https://www.vrbo.com/search?destination=Fort+Lauderdale+Beach%2C+Fort+Lauderdale%2C+Florida%2C+United+States+of+America&startDate=2026-12-25&endDate=2026-12-31&adults=9&children=1_1&bedroom_count_gt=4&regionId=6221384&sort=RECOMMENDED"
+    },
+    {
+      "start": "2026-12-25",
+      "end": "2027-01-01",
+      "priced": 60,
+      "pages": [
+        50,
+        10
+      ],
+      "soldOutPins": 40,
+      "url": "https://www.vrbo.com/search?destination=Fort+Lauderdale+Beach%2C+Fort+Lauderdale%2C+Florida%2C+United+States+of+America&startDate=2026-12-25&endDate=2027-01-01&adults=9&children=1_1&bedroom_count_gt=4&regionId=6221384&sort=RECOMMENDED"
+    },
+    {
+      "start": "2026-12-26",
+      "end": "2027-01-01",
+      "priced": 63,
+      "pages": [
+        50,
+        13
+      ],
+      "soldOutPins": 37,
+      "url": "https://www.vrbo.com/search?destination=Fort+Lauderdale+Beach%2C+Fort+Lauderdale%2C+Florida%2C+United+States+of+America&startDate=2026-12-26&endDate=2027-01-01&adults=9&children=1_1&bedroom_count_gt=4&regionId=6221384&sort=RECOMMENDED"
+    },
+    {
+      "start": "2026-12-26",
+      "end": "2027-01-02",
+      "priced": 68,
+      "pages": [
+        50,
+        18
+      ],
+      "soldOutPins": 32,
+      "url": "https://www.vrbo.com/search?destination=Fort+Lauderdale+Beach%2C+Fort+Lauderdale%2C+Florida%2C+United+States+of+America&startDate=2026-12-26&endDate=2027-01-02&adults=9&children=1_1&bedroom_count_gt=4&regionId=6221384&sort=RECOMMENDED"
+    },
+    {
+      "start": "2026-12-27",
+      "end": "2027-01-02",
+      "priced": 65,
+      "pages": [
+        50,
+        15
+      ],
+      "soldOutPins": 35,
+      "url": "https://www.vrbo.com/search?destination=Fort+Lauderdale+Beach%2C+Fort+Lauderdale%2C+Florida%2C+United+States+of+America&startDate=2026-12-27&endDate=2027-01-02&adults=9&children=1_1&bedroom_count_gt=4&regionId=6221384&sort=RECOMMENDED"
+    }
+  ],
+  "totals": {
+    "pages": 10,
+    "pricedPins": 313,
+    "soldOutFillers": 187,
+    "distinctPricedTitles": 78
+  },
+  "candidates": [
+    {
+      "name": "A beautiful beach paradise",
+      "url": "https://www.vrbo.com/1939329",
+      "existingId": "vrbo1939329",
+      "nightly": [
+        1009,
+        1002,
+        1009,
+        1002,
+        1009
+      ],
+      "layout": "Advertises five bedrooms and capacity 14. Room details list only three kings. Verify before shortlisting.",
+      "beach": "Vrbo estimates 2 minutes on foot, 0.2 km.",
+      "food": "Mastro’s 6, Shooters 7, Greek Islands Taverna 8, FL’s 9 and Bokamper’s 10 minutes on foot per Vrbo.",
+      "decision": "Hold for bed count, host and existing verification concerns."
+    },
+    {
+      "name": "Bel Air Beauty",
+      "url": "https://www.vrbo.com/4516650",
+      "nightly": [
+        null,
+        null,
+        1319,
+        null,
+        null
+      ],
+      "stay": [
+        null,
+        null,
+        7913,
+        null,
+        null
+      ],
+      "layout": "4BR/2BA, private pool, sleeps 10. Description lists two kings, a queen and two doubles while the header says seven beds. Pack ’n Play costs $100 with one week’s notice. Washer, kitchen and internet. 9.6/10 from 32 external reviews.",
+      "beach": "Named Lauderdale-by-the-Sea Beach 1.4 km or a two-minute drive. Verify any nearer public entrance.",
+      "food": "First Watch 17 minutes on foot. Other four listings were seven to eight minutes by car.",
+      "decision": "Poor fit for walking to independent meals. Verify adult capacity and bed count.",
+      "photos": [
+        "https://media.vrbo.com/lodging/115000000/114570000/114561900/114561896/dd7cef04.jpg",
+        "https://media.vrbo.com/lodging/115000000/114570000/114561900/114561896/cbf00b04.jpg",
+        "https://media.vrbo.com/lodging/115000000/114570000/114561900/114561896/15c9e80e.jpg"
+      ]
+    },
+    {
+      "name": "Spacious Modern Coastal Retreat",
+      "url": "https://www.vrbo.com/3507274",
+      "nightly": [
+        null,
+        null,
+        2206,
+        null,
+        null
+      ],
+      "stay": [
+        null,
+        null,
+        13237,
+        null,
+        null
+      ],
+      "layout": "4BR/2BA, sleeps 10, two kings, one queen and two doubles. Private pool, kitchen, internet. 9/10 across four reviews.",
+      "beach": "Named Lauderdale-by-the-Sea Beach is listed as 1.7 km or a three-minute drive. A nearer usable beach entrance remains unverified.",
+      "food": "First Watch is listed at an 18-minute walk.",
+      "decision": "Poor fit for independent meals. Check nearest public beach path.",
+      "photos": [
+        "https://media.vrbo.com/lodging/97000000/96070000/96065100/96065049/2f225eaa.jpg",
+        "https://media.vrbo.com/lodging/97000000/96070000/96065100/96065049/583889af.jpg",
+        "https://media.vrbo.com/lodging/97000000/96070000/96065100/96065049/9579477f.jpg"
+      ]
+    },
+    {
+      "name": "Marlin Key",
+      "url": "https://www.vrbo.com/4091657",
+      "existingId": "marlinkey",
+      "nightly": [
+        2113,
+        1945,
+        null,
+        1997,
+        null
+      ],
+      "beach": "Vrbo estimates 15 minutes to Fort Lauderdale Beach. Site estimate of 10 minutes appears optimistic.",
+      "food": "B Ocean and Wreck Bar 12 min, Riva 14 min, Olive & Sea 17 min on foot per Vrbo.",
+      "decision": "A six-night Dec 25 arrival surfaced in addition to both seven-night windows."
+    },
+    {
+      "name": "Mango Key",
+      "url": "https://www.vrbo.com/5434660",
+      "existingId": "mangokey",
+      "nightly": [
+        2226,
+        2276,
+        null,
+        2383,
+        null
+      ],
+      "decision": "Six-night Dec 25 arrival also surfaced. Verify food and beach route before shortlisting."
+    },
+    {
+      "name": "Villa Allure",
+      "nightly": [
+        6079,
+        6165,
+        6271,
+        6431,
+        6411
+      ],
+      "decision": "At least $36k for six nights. Above cap."
+    },
+    {
+      "name": "Waterfront Luxury Retreat on the Intracoastal",
+      "nightly": [
+        5110,
+        4912,
+        5289,
+        5058,
+        5468
+      ],
+      "decision": "Above cap, canal frontage."
+    },
+    {
+      "name": "Fort Lauderdale Beach 8BR Modern Retreat",
+      "url": "https://www.vrbo.com/5527053",
+      "nightly": [
+        null,
+        null,
+        null,
+        null,
+        2994
+      ],
+      "decision": "Vrbo states 3.4 km from Fort Lauderdale Beach. Marker colocated with #5300280. Possible duplicate."
+    },
+    {
+      "name": "Modern 8Br Beach Home",
+      "url": "https://www.vrbo.com/5300280",
+      "nightly": [
+        null,
+        null,
+        null,
+        null,
+        3062
+      ],
+      "decision": "Inland, 4/10 across one review. Possible duplicate of #5527053."
+    }
+  ],
+  "titleCode": "Each digit counts priced pins with this normalized title in the corresponding date window. Zero means absent, not confirmed unavailable. A two means there were two pins with this title.",
+  "titles": {
+    "Amazing Waterfront Home with Generous Outdoor Space in Seven Isles/Las Olas": "00100",
+    "Fort Lauderdale 8BR Duplex for 24 | 2 Saltwater Pools, Near Las Olas & Beach": "11111",
+    "Casa Las Olas | Pool, Hot Tub & Cold Plunge Pool": "11111",
+    "Freedom House • Urban Oasis • Eclectic Retreat • Fort Lauderdale FL • SLEEPS 25!": "11111",
+    "A beautiful beach paradise": "11111",
+    "Magnificent estate in the prestigious area.2 miles from the beach .": "11111",
+    "Luxury 7BR Waterfront Villa w/ Rooftop, Pool & Dock – Sleeps 14 near Las Olas": "11111",
+    "Waterfront Luxury Retreat on the Intracoastal": "11111",
+    "Waterfront Residence / Heated Pool / grand outdoor / Lime Key": "11111",
+    "\"MIA Casa\"! 4BR 3Bath 2500Sqft home 5 min to Beach": "11111",
+    "Villa Allure - Luxury Beach Villa with Heated Pool & Spa and Rooftop": "11111",
+    "4BR Fort Lauderdale Townhome | Heated Pool": "22222",
+    "Luxury 5 Villa Heated Pool near Beach & Casino": "00111",
+    "Great Location Heated Pool near Hollywood Beach": "00111",
+    "Waterfront 7BR | Pool | Beach 7 Min Walk": "11111",
+    "Amazing 5BR/3BA Villa Heated Pool near Hard Rock": "00111",
+    "Beachfront by Boardwalk, Heated Pool/Gameroom": "11111",
+    "Lifestyle Villa on the water": "11111",
+    "AMAZING LARGE NEWLY REMODELED ESTATE HOME": "11111",
+    "Luxe Modern Design 5000sf/Heated pool/Gameroom": "11111",
+    "Great for Large Gatherings–Sleeps 30–PalmWaveStays": "11111",
+    "Luxury 5BR | Heated pool | Playground": "00111",
+    "Charming Waterfront 5BR/4BTH Villa North of Miami": "11111",
+    "★★★★★ Spacious Modern Coastal Retreat w/ Pool Minutes from the Beach- NO SMOKING": "00100",
+    "NEW STUNNING LUXURY SPACIOUS 5/3 NEW !!!": "11111",
+    "Spacious 5bedroom house in amazing Hollywood with AC and Heated Pool": "11111",
+    "Salty Fox – 5BD Oasis w/ Spa, Beach & Downtown": "11111",
+    "Hot Tub! Roof Top w/ Firepit and Water Front Views": "00222",
+    "Villa Utopia Waterfront Pool Hollywood beach 8 min": "11111",
+    "Spacious 7-bedroom house in amazing Fort Lauderdale with AC": "11111",
+    "Heated Salt Water Pool - 1.5 Miles to the Beach": "11111",
+    "Bel Air Beauty: 4BR, Private Pool & Comfort Steps from the Beach - NO SMOKING": "00100",
+    "NEW MODERN LUXURY HOME IN HOLLYWOOD 5 BR 3BTH + POOL": "11111",
+    "8500sf Intracoastal Mansion/Cinema/Dock/Pool": "11111",
+    "4-bedroom 3 bathroom room house with AC with Private Pool in great Pompano Beach": "11111",
+    "5 Million Dollar Villa!": "11111",
+    "Pompano beach, Florida house": "11111",
+    "Beautiful House w/Pool Near The Beach": "11111",
+    "Great for Large Gatherings–Sleeps 19–PalmWaveStays": "00111",
+    "STUNNING 4/3 W PRIVATE POOL IN HOLLYWOOD , FREE PARKING": "11111",
+    "Luxury 6BR Near Beach w/ Pool & Game Room": "11111",
+    "★★★★★ A Designers 5 Bedroom Home - Heated Pool/BBQ/ Boat Dock 55ft": "11111",
+    "Modern luxe home | Heated pool | Game room": "11111",
+    "4BR - 2BA Modern Home w Private POOL - BBQ-FLL-MIAMI": "11111",
+    "Modern 4BR Home w/ Pool, Games near Beach & FLL": "11111",
+    "\"MIA GETAWAY!\" 4BR 2100Sqft in Fort Lauderdale": "11111",
+    "5BR | Theater + Arcade | Heated Pool & Hot Tub": "11111",
+    "\"MIA Retreat\"! 4BR 2300Sqft in Ft Lauderdale": "11111",
+    "Waterfront Hallendale Beach Modern Stylish Home, Grill & Pool": "00111",
+    "LARGE 5 Bedroom POOL HOME IN HOLLYWOOD WOW!!! plus POOL and more": "11111",
+    "4 bedroom, 2 bath, king bed, near FTL marine center & Port Everglades": "00111",
+    "Waterfront Paradise w/pool and hot tub 5 minutes to the beach": "11111",
+    "Beachfront by Boardwalk/Heated Pool/Gameroom - N": "11111",
+    "Spacious 4-bedroom house in adorable Hollywood with AC, pool and patio": "11111",
+    "Private gated house close to the beach. 5 bed rooms , 4 bathrooms , POMPANO": "11111",
+    "Home w Guest House Managed by BNR Vacation Rentals": "11100",
+    "4-bedroom Beach Mansion 3 minute Drive to perfect Pompano Beach": "11111",
+    "Deluxe Haven: Modern Elegance & Comfort, Beach": "11111",
+    "Lovely 4br Newly redone pool home": "11111",
+    "Bliss by V • Luxury Retreat • 5 Mi to Beach": "11111",
+    "4/2 Home w/pool Near Casino/Beach": "11111",
+    "Walk to beach / Heated Pool / Ample residence / Marlin Key": "11010",
+    "Waterfront Compound / 2 Heated Pools / SaltAire & Lime Keys": "11010",
+    "Waterfront | Heated pool | Dock Access | Your Own Resort | SaltAire Key | RESlDENCES": "11010",
+    "Walk To Beach / Heated Pool / Serenity at its Finest / Mango Key": "11010",
+    "Furnished Waterfront Rental House with Dock and Boat Access": "01010",
+    "New Luxurious Modern Home with Custom Glass Elevator To The Rooftop Veranda": "01010",
+    "Spacious Luxury Oasis Getaway w/pool 15 mins from beach": "11000",
+    "Private Hollywood Oasis, Heated Pool, Spa and BBQ": "01010",
+    "Spectacular Tropical Glass Masterpiece ~ Heated Pool ~ Game Room ~ Private Dock!": "01010",
+    "Heated Pool, Sunny Escape, 4 bedroom, 9 beds, 4 bathrooms": "10000",
+    "4BD Villa: 4-Hole Mini Putt, Heated Salt Pool, Wooden Playset": "00010",
+    "Caribbean Paradise Compound | Pool, Hot Tub & Bar": "00001",
+    "Fort Lauderdale Beach 8BR Modern Retreat": "00001",
+    "Modern 8Br Beach Home": "00001",
+    "Blackrock Lux ~ High-End Designer Oasis ~ 7min from Airport ~ EV Charger": "00001",
+    "New Year’s Joy | Private Pool & Tropical Garden": "00001",
+    "Lauderdale Luxe Retreat- spacious 4 bedroom with pool": "00001"
+  }
+}

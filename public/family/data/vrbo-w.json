@@ -1,0 +1,267 @@
+{
+  "checked": "2026-12-12",
+  "timezone": "America/New_York",
+  "source": "Vrbo US desktop, fixed Central Beach viewport centered near 401 N Fort Lauderdale Beach Blvd",
+  "area": "W Fort Lauderdale and nearby properties",
+  "bounds": {
+    "sw": [
+      26.125,
+      -80.1068
+    ],
+    "ne": [
+      26.13206,
+      -80.10152
+    ],
+    "center": [
+      26.12853,
+      -80.10416
+    ]
+  },
+  "minimumBedrooms": 2,
+  "currency": "USD",
+  "method": "Checked every visible priced map marker for each of five date windows with 5 adults plus an infant age 1 and then 4 adults. Reviewed names and relative map positions and checked selected listings. Calendar resets were excluded. All ten valid searches retained the same viewport.",
+  "result": "No confirmed W residence or same-building W pairing. The nine listing names clustered north of Windamar Street and south of Granada Street. None had a W-branded title or a map marker on the W block. A hotel listing for two suites is a bundle of separate rooms.",
+  "limits": "Map locations may be approximate. A private owner may omit W from the title. Vrbo may suppress units or offer hotels as multiple rooms. No proof the W is sold out. Other channels were outside this check. A missing price means no qualifying pin, not definitive unavailability.",
+  "evidence": "All arrays follow the chronological windows below. Stay totals are fees-included search-card displays. Taxes and checkout terms remain unverified. Nightly amounts are rounded map labels. Counts include nearby buildings, hotel room bundles and repeated IDs across dates and party sizes.",
+  "totals": {
+    "searches": 10,
+    "pricedPinObservations": 56,
+    "distinctTitles": 9,
+    "confirmedW": 0
+  },
+  "windows": [
+    {
+      "start": "2026-12-25",
+      "end": "2026-12-31",
+      "searches": [
+        {
+          "adults": 5,
+          "infants": 1,
+          "priced": 3,
+          "url": "https://www.vrbo.com/search?startDate=2026-12-25&endDate=2026-12-31&adults=5&children=1_1&bedroom_count_gt=2&sort=RECOMMENDED&latLong=26.12853%2C-80.10416&mapBounds=26.125%2C-80.1068&mapBounds=26.13206%2C-80.10152&dateSelectedByUser=true"
+        },
+        {
+          "adults": 4,
+          "infants": 0,
+          "priced": 6,
+          "url": "https://www.vrbo.com/search?startDate=2026-12-25&endDate=2026-12-31&adults=4&bedroom_count_gt=2&sort=RECOMMENDED&latLong=26.12853%2C-80.10416&mapBounds=26.125%2C-80.1068&mapBounds=26.13206%2C-80.10152&dateSelectedByUser=true"
+        }
+      ]
+    },
+    {
+      "start": "2026-12-25",
+      "end": "2027-01-01",
+      "searches": [
+        {
+          "adults": 5,
+          "infants": 1,
+          "priced": 4,
+          "url": "https://www.vrbo.com/search?startDate=2026-12-25&endDate=2027-01-01&adults=5&children=1_1&bedroom_count_gt=2&sort=RECOMMENDED&latLong=26.12853%2C-80.10416&mapBounds=26.125%2C-80.1068&mapBounds=26.13206%2C-80.10152&dateSelectedByUser=true"
+        },
+        {
+          "adults": 4,
+          "infants": 0,
+          "priced": 7,
+          "url": "https://www.vrbo.com/search?startDate=2026-12-25&endDate=2027-01-01&adults=4&bedroom_count_gt=2&sort=RECOMMENDED&latLong=26.12853%2C-80.10416&mapBounds=26.125%2C-80.1068&mapBounds=26.13206%2C-80.10152&dateSelectedByUser=true"
+        }
+      ]
+    },
+    {
+      "start": "2026-12-26",
+      "end": "2027-01-01",
+      "searches": [
+        {
+          "adults": 5,
+          "infants": 1,
+          "priced": 4,
+          "url": "https://www.vrbo.com/search?startDate=2026-12-26&endDate=2027-01-01&adults=5&children=1_1&bedroom_count_gt=2&sort=RECOMMENDED&latLong=26.12853%2C-80.10416&mapBounds=26.125%2C-80.1068&mapBounds=26.13206%2C-80.10152&dateSelectedByUser=true"
+        },
+        {
+          "adults": 4,
+          "infants": 0,
+          "priced": 7,
+          "url": "https://www.vrbo.com/search?startDate=2026-12-26&endDate=2027-01-01&adults=4&bedroom_count_gt=2&sort=RECOMMENDED&latLong=26.12853%2C-80.10416&mapBounds=26.125%2C-80.1068&mapBounds=26.13206%2C-80.10152&dateSelectedByUser=true"
+        }
+      ]
+    },
+    {
+      "start": "2026-12-26",
+      "end": "2027-01-02",
+      "searches": [
+        {
+          "adults": 5,
+          "infants": 1,
+          "priced": 5,
+          "url": "https://www.vrbo.com/search?startDate=2026-12-26&endDate=2027-01-02&adults=5&children=1_1&bedroom_count_gt=2&sort=RECOMMENDED&latLong=26.12853%2C-80.10416&mapBounds=26.125%2C-80.1068&mapBounds=26.13206%2C-80.10152&dateSelectedByUser=true"
+        },
+        {
+          "adults": 4,
+          "infants": 0,
+          "priced": 8,
+          "url": "https://www.vrbo.com/search?startDate=2026-12-26&endDate=2027-01-02&adults=4&bedroom_count_gt=2&sort=RECOMMENDED&latLong=26.12853%2C-80.10416&mapBounds=26.125%2C-80.1068&mapBounds=26.13206%2C-80.10152&dateSelectedByUser=true"
+        }
+      ]
+    },
+    {
+      "start": "2026-12-27",
+      "end": "2027-01-02",
+      "searches": [
+        {
+          "adults": 5,
+          "infants": 1,
+          "priced": 4,
+          "url": "https://www.vrbo.com/search?startDate=2026-12-27&endDate=2027-01-02&adults=5&children=1_1&bedroom_count_gt=2&sort=RECOMMENDED&latLong=26.12853%2C-80.10416&mapBounds=26.125%2C-80.1068&mapBounds=26.13206%2C-80.10152&dateSelectedByUser=true"
+        },
+        {
+          "adults": 4,
+          "infants": 0,
+          "priced": 8,
+          "url": "https://www.vrbo.com/search?startDate=2026-12-27&endDate=2027-01-02&adults=4&bedroom_count_gt=2&sort=RECOMMENDED&latLong=26.12853%2C-80.10416&mapBounds=26.125%2C-80.1068&mapBounds=26.13206%2C-80.10152&dateSelectedByUser=true"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "name": "2 King Ocean View Suites w/ Balcony, Pool and Beach Access",
+      "url": "https://www.vrbo.com/4003025",
+      "largerStay": [
+        8863,
+        10400,
+        9113,
+        10647,
+        9207
+      ],
+      "smallerNightly": [
+        1477,
+        1486,
+        1519,
+        1521,
+        1535
+      ],
+      "decision": "Two suites, two separate living rooms. No evidence of a shared two-bedroom residence."
+    },
+    {
+      "name": "3 Beachfront Studios | 2 Queens, Ocean Views & Easy Beach Access",
+      "url": "https://www.vrbo.com/4003034",
+      "largerStay": [
+        null,
+        null,
+        12632,
+        14859,
+        12778
+      ],
+      "smallerNightly": [
+        null,
+        null,
+        2105,
+        2123,
+        2130
+      ],
+      "decision": "Three separate studios."
+    },
+    {
+      "name": "Holiday Waves: Oceanview Charm at Central Beach",
+      "url": "https://www.vrbo.com/4278904",
+      "largerStay": [
+        19650,
+        23265,
+        20369,
+        23979,
+        20615
+      ],
+      "smallerNightly": [
+        3275,
+        3324,
+        3395,
+        3426,
+        3436
+      ],
+      "decision": "Three-bedroom unit north of the W by map. Unverified building."
+    },
+    {
+      "name": "Beachfront Condo Fort Lauderdale Beach",
+      "url": "https://www.vrbo.com/pdp/lo/110588393",
+      "largerNightly": [
+        4249,
+        4080,
+        4404,
+        4205,
+        4457
+      ],
+      "smallerNightly": [
+        4086,
+        3884,
+        4131,
+        4015,
+        4187
+      ],
+      "decision": "Three-bedroom and two-bedroom configurations by party size. A single larger stay exceeds $25k."
+    },
+    {
+      "name": "2-bedroom villa in beautiful Fort Lauderdale with cool vibes, sleeps 8",
+      "url": "https://www.vrbo.com/5047170",
+      "largerStay": [
+        null,
+        4633,
+        null,
+        4633,
+        null
+      ],
+      "smallerStay": [
+        null,
+        4633,
+        null,
+        4633,
+        null
+      ],
+      "decision": "Map marker south of Granada. The Gallery at Beach Place listed 3 minutes away. Two kings plus sofa beds. Same listing in both searches, so there is no evidence of a second villa."
+    },
+    {
+      "name": "Eden by the Beach",
+      "url": "https://www.vrbo.com/pdp/lo/118462818",
+      "smallerNightly": [
+        305,
+        318,
+        330,
+        340,
+        356
+      ],
+      "decision": "Separate property with a marker near the villa. No same-building pairing established."
+    },
+    {
+      "name": "Beachfront Condo with Spacious Balcony",
+      "smallerNightly": [
+        3142,
+        3158,
+        3177,
+        3265,
+        3221
+      ],
+      "decision": "North cluster near Holiday Waves. No identity confirmation beyond map label."
+    },
+    {
+      "name": "Tropical Holiday: Fort Lauderdale Beach Condo",
+      "url": "https://www.vrbo.com/4278902",
+      "smallerNightly": [
+        3148,
+        3198,
+        3264,
+        3297,
+        3304
+      ],
+      "decision": "Two king bedrooms for four adults. North cluster near Holiday Waves."
+    },
+    {
+      "name": "2 Bedroom City View Penthouse Suite with Luxury Amenities and Modern Finishes",
+      "smallerNightly": [
+        null,
+        null,
+        null,
+        null,
+        1228
+      ],
+      "decision": "North cluster at the same map pin as the separate-suite hotel bundles. No evidence it belongs to W."
+    }
+  ]
+}

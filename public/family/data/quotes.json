@@ -1,0 +1,191 @@
+{
+  "checked_local_date": "2026-12-12",
+  "timezone": "America/New_York",
+  "party": {
+    "adults": 9,
+    "infants": 1,
+    "age": 1
+  },
+  "currency": "USD",
+  "nights": 6,
+  "submissions": 0,
+  "quotes": [
+    {
+      "id": "villa-del-sol",
+      "channel": "SkyRun",
+      "checkin": "2026-12-26",
+      "checkout": "2027-01-01",
+      "usd_total": 13606.08,
+      "usd_tax": 1565.3,
+      "usd_rent": 10682,
+      "usd_reservation_fees": 953.62,
+      "usd_processing_fee": 305.16,
+      "usd_linen_fee": 100,
+      "usd_due_at_booking": 13606.08,
+      "refund": "Unresolved. FAQ mentions a nonrefundable deposit and a 14-day cutoff. Obtain the property-specific terms.",
+      "stage": "itemized manager quote, 9 adults and 1 child (no age input)",
+      "url": "https://skyrun.com/anna-maria-island/vrp/unit/Villa-Del-Sol--AMIS--67--15/"
+    },
+    {
+      "id": "villa-del-sol",
+      "channel": "Airbnb",
+      "checkin": "2026-12-26",
+      "checkout": "2027-01-01",
+      "usd_total": 16103.85,
+      "usd_tax": 1852.65,
+      "usd_before_tax": 14251.2,
+      "refund": "Full refund within 24 hours of booking as displayed. Recheck before paying.",
+      "stage": "checkout preview",
+      "url": "https://www.airbnb.com/rooms/1624164664663257053?check_in=2026-12-26&check_out=2027-01-01&adults=9&infants=1"
+    },
+    {
+      "id": "southern-exposure",
+      "channel": "Airbnb",
+      "checkin": "2026-12-27",
+      "checkout": "2027-01-02",
+      "usd_total": 18413.35,
+      "usd_tax": 2118.35,
+      "usd_before_tax": 16295,
+      "refund": "Full refund within 24 hours of booking as displayed. Recheck before paying.",
+      "stage": "checkout preview",
+      "url": "https://www.airbnb.com/rooms/1547799614557075231?check_in=2026-12-27&check_out=2027-01-02&adults=9&infants=1"
+    },
+    {
+      "id": "summer-house",
+      "channel": "Airbnb",
+      "checkin": "2026-12-26",
+      "checkout": "2027-01-01",
+      "usd_total": 23682.6,
+      "usd_tax": 3612.6,
+      "usd_before_tax": 20070,
+      "refund": "Full refund within 24 hours of booking as displayed. Recheck before paying.",
+      "stage": "checkout preview",
+      "url": "https://www.airbnb.com/rooms/1656157346769137239?check_in=2026-12-26&check_out=2027-01-01&adults=9&infants=1"
+    },
+    {
+      "id": "bw6",
+      "channel": "Airbnb",
+      "checkin": "2026-12-25",
+      "checkout": "2026-12-31",
+      "usd_total": 25044.87,
+      "usd_tax": 2881.27,
+      "usd_before_tax": 22163.6,
+      "refund": "Full refund within 24 hours of booking as displayed. Recheck before paying.",
+      "usd_separate_security_deposit": 500,
+      "stage": "checkout preview",
+      "url": "https://www.airbnb.com/rooms/655730077588511829?check_in=2026-12-25&check_out=2026-12-31&adults=9&infants=1"
+    },
+    {
+      "id": "bw6",
+      "channel": "Airbnb",
+      "checkin": "2026-12-26",
+      "checkout": "2027-01-01",
+      "usd_total": 26203.12,
+      "usd_tax": 3014.52,
+      "usd_before_tax": 23188.6,
+      "refund": "Full refund within 24 hours of booking as displayed. Recheck before paying.",
+      "usd_separate_security_deposit": 500,
+      "stage": "checkout preview",
+      "url": "https://www.airbnb.com/rooms/655730077588511829?check_in=2026-12-26&check_out=2027-01-01&adults=9&infants=1"
+    },
+    {
+      "id": "bw6",
+      "channel": "Airbnb",
+      "checkin": "2026-12-27",
+      "checkout": "2027-01-02",
+      "usd_total": 26759.08,
+      "usd_tax": 3078.48,
+      "usd_before_tax": 23680.6,
+      "refund": "Full refund within 24 hours of booking as displayed. Recheck before paying.",
+      "usd_separate_security_deposit": 500,
+      "stage": "checkout preview",
+      "url": "https://www.airbnb.com/rooms/655730077588511829?check_in=2026-12-27&check_out=2027-01-02&adults=9&infants=1"
+    }
+  ],
+  "photos_villa_del_sol": {
+    "source": "https://skyrun.com/anna-maria-island/vrp/unit/Villa-Del-Sol--AMIS--67--15/",
+    "beach_access": "https://img.trackhs.com/x1080/https://track-pm.s3.amazonaws.com/skyrunannamaria/image/84e86eac-9124-4701-8d93-c517f7d3dd60",
+    "family_room": "https://img.trackhs.com/x1080/https://track-pm.s3.amazonaws.com/skyrunannamaria/image/8c0a887e-25d7-449a-b1e1-b7fae1260f40",
+    "kitchen": "https://img.trackhs.com/x1080/https://track-pm.s3.amazonaws.com/skyrunannamaria/image/f0906b9e-84c4-4aab-858f-a269ec19e175",
+    "dining": "https://img.trackhs.com/x1080/https://track-pm.s3.amazonaws.com/skyrunannamaria/image/732effb5-04f0-43e9-bc6f-943be4505e79",
+    "bedroom_5": "https://img.trackhs.com/x1080/https://track-pm.s3.amazonaws.com/skyrunannamaria/image/776089bc-06cc-4e94-a45d-780014d0d7e4",
+    "swim_spa": "https://img.trackhs.com/x1080/https://track-pm.s3.amazonaws.com/skyrunannamaria/image/14892c23-32ca-4d47-9f18-cf8745106415"
+  },
+  "pair_estimates": [
+    {
+      "id": "roami250",
+      "units": [
+        "3BR",
+        "2BR"
+      ],
+      "unit_rates": [
+        7137.08,
+        5974.31
+      ],
+      "sum": 13111.39,
+      "checkin": "2026-12-26",
+      "checkout": "2027-01-01",
+      "source": "https://www.booking.com/hotel/us/250-collins-by-sextant.html?checkin=2026-12-26&checkout=2027-01-01&no_rooms=2&group_adults=9&group_children=1&age=1&selected_currency=USD",
+      "stage": "Room rates only. Verify paired availability, final total, terms and placement before relying on it.",
+      "cancellation_shown_until_utc": "2026-12-24T04:59:59+00:00"
+    },
+    {
+      "id": "sole_pair",
+      "units": [
+        "2BR City View",
+        "2BR City View"
+      ],
+      "unit_rates": [
+        7242.17,
+        7242.17
+      ],
+      "sum": 14484.34,
+      "checkin": "2026-12-26",
+      "checkout": "2027-01-01",
+      "source": "https://www.booking.com/hotel/us/sole-on-the-ocean.html?checkin=2026-12-26&checkout=2027-01-01&no_rooms=2&group_adults=9&group_children=1&age=1&selected_currency=USD",
+      "stage": "Illustrative pair estimate using the displayed nonrefundable rate twice. Occupancy pricing varies. Verify the final total and room placement."
+    }
+  ],
+  "vrbo_pairs": [
+    {
+      "id": "roami250",
+      "checkin": "2026-12-26",
+      "checkout": "2027-01-01",
+      "stage": "Separately available Vrbo listings with fees. Tax, final combined total and placement unverified.",
+      "sum": 9440,
+      "units": [
+        {
+          "url": "https://www.vrbo.com/20181042ha?chkin=2026-12-26&chkout=2027-01-01&adults=5&children=1_1",
+          "layout": "3BR · 5 adults + infant",
+          "rate": 5066
+        },
+        {
+          "url": "https://www.vrbo.com/20181037ha?chkin=2026-12-26&chkout=2027-01-01&adults=4",
+          "layout": "2BR · 4 adults",
+          "rate": 4374
+        }
+      ]
+    },
+    {
+      "id": "alexander",
+      "checkin": "2026-12-26",
+      "checkout": "2027-01-01",
+      "stage": "Vrbo display sum before additional resort fees and unverified taxes. Both rates were nonrefundable.",
+      "sum": 13476,
+      "resort_fee_low": 528,
+      "resort_fee_high": 576,
+      "units": [
+        {
+          "layout": "1415 · 4 adults",
+          "rate": 6756,
+          "url": "https://www.vrbo.com/4022328?chkin=2026-12-26&chkout=2027-01-01&adults=4"
+        },
+        {
+          "layout": "1515 · 5 adults + infant",
+          "rate": 6720,
+          "url": "https://www.vrbo.com/4002099?chkin=2026-12-26&chkout=2027-01-01&adults=5&children=1_1"
+        }
+      ]
+    }
+  ]
+}

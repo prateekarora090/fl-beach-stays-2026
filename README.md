@@ -4,6 +4,14 @@ Interactive family trip planner & live availability/arbitrage tracker for **9 ad
 
 **Live Site (GitHub Pages):** `https://prateekarora090.github.io/fl-beach-stays-2026/`
 
+## Beach week photo guide
+
+[Browse the stays](https://prateekarora090.github.io/fl-beach-stays-2026/family/) · [Compare photos](https://prateekarora090.github.io/fl-beach-stays-2026/family/#compare/bw6,villa-del-sol,alexander) · [Search evidence](https://prateekarora090.github.io/fl-beach-stays-2026/family/#research) · [Maintainer guide](FAMILY_GUIDE.md)
+
+The separate reader lives in `public/family/`. It covers eight layouts, two references, room galleries, named food walks and dated price evidence. The research view keeps the Vrbo map checks, exclusions, rating weights and original index separate. Read [FAMILY_GUIDE.md](FAMILY_GUIDE.md) before updating stays or deploying. Keep `family/` in the Pages tree. The existing Python build and offline export do not generate this route.
+
+**Dec 12 decision criteria** use a roughly $25,000 group ceiling including taxes and mandatory fees. Prefer a single home near the sand and independent meals. The primary area is Fort Lauderdale through Miami. Longer-drive Gulf options are labeled separately. The current five windows allow one day on either end of Dec 26–Jan 1 with six or seven nights. Older work below covers wider price and date ranges.
+
 ## Family Requirements & Core Preferences
 - **Party:** 9 adults + 1 infant (just turned 1 year old) — ideally **4+ bedrooms**.
 - **Dates:** Primary `Dec 26, 2026 – Jan 1, 2027` (6 nights), flexible **±1 day on both ends & 6–7 nights** (`Dec 25 – Jan 3`, including Sat–Sat `Dec 26 – Jan 2`).

@@ -2,6 +2,18 @@
 
 This file lists the exact websites and URLs that blocked our remote sandbox browser with CAPTCHAs / WAF challenges on **Dec 12, 2026** (never bypassed), so a local/non-remote browser session can verify them directly and register any lower cross-platform prices or newly uncovered beachfront gems.
 
+## Dec 12 local browser follow-up
+
+Read [the family guide handoff](FAMILY_GUIDE.md) and [Vrbo evidence](https://prateekarora090.github.io/fl-beach-stays-2026/family/#research) before repeating the earlier queue. Vrbo was accessible in the local browser. Eight overlapping map views across five windows produced 858 full-party priced appearances. The family reader compares eight layouts. Save new observations by date, listing ID, party and room plan. Exclude personal messages and session data.
+
+- The Broadwalk house had a Dec 26–Jan 1 Airbnb checkout of $26,203.12 including tax, plus a separate $500 security deposit. Vrbo 3003845 and 4901775 look like one property. Verify final tax before comparing.
+- Original W 709 and 602 blocked Dec 27–29. A sponsored hotel feed is insufficient evidence of two available two-bedroom units. Do not promote the three-unit substitute as the same plan.
+- Recheck both apartments as a set for Roami 20181042ha + 20181037ha and The Alexander 4022328 + 4002099. Record total, placement, visitor rules, infant, refundability and the ninth adult's bed before upgrading their confidence.
+- Villa Del Sol is a Gulf alternative. Reconfirm the manager's written refund terms, stair and spa barriers, and adult use of the lower bunk. No messages, holds or payments were sent.
+- For the next pass, extend the two-bedroom pairing search to the other dates, price potential partners separately and recheck new cancellations. Distinguish map coverage from confirmed availability.
+
+The rest of this file preserves the earlier remote session and its historical prices.
+
 ## 1. Exact Bot-Gated URLs to Check Locally
 
 ### A. Vrbo (`vrbo.com` — blocked by "Bot or Not?" HTTP 429 in remote sandbox)
