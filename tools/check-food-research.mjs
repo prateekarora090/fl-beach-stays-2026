@@ -101,3 +101,10 @@ const research=readFileSync('public/family/research.js','utf8')
 assert(research.includes('page.innerHTML=`${photoReview(stays,uberDelivery.stays)}'))
 assert(!research.includes('drafts.map(researchLink)'))
 console.log('Verified six matched photos per home, date windows and both food checks across '+items.length+' comparisons.')
+
+const {neighborhoods,locationLine,neighborhoodNote}=await import('../public/family/neighborhoods.js')
+for(const {s,tests} of items){
+  assert(preview.includes(locationLine(s))&&preview.includes(neighborhoodNote(s)),s.id)
+  assert.equal(tests.includes('lively'),neighborhoods[s.id].lively)
+}
+assert.match(preview,/option value="lively"/)

@@ -43,3 +43,25 @@ assert.match(location.hash,/^#stays\/pairs\/compare\//)
 assert(!open('#compare').includes('The Alexander'))
 assert.match(open('#compare/villa-del-sol,happy-ours'),/5 nights only/)
 console.log('Verified Stays rendering, eight filters, price labels and old comparison links.')
+
+const {neighborhoods,locationLine,neighborhoodNote}=await import('../public/family/neighborhoods.js')
+const {stays}=await import('../public/family/stays.js')
+const walks=JSON.parse(readFileSync('public/family/data/walks.json','utf8'))
+for(const s of stays){
+  const place=neighborhoods[s.id]
+  assert(place?.label&&place.note&&(s.drive||place.drive),s.id)
+  assert.equal(new URL(place.url).protocol,'https:')
+  const note=neighborhoodNote({...s,local:walks[s.id]})
+  assert(!/undefined|NaN/.test(note+locationLine(s)))
+  assert(note.includes(encodeURIComponent(walks[s.id].origin.join(',')))&&note.includes('to Miami'),s.id)
+  assert(note.includes(place.url))
+}
+const occurrences=(html,cls)=>html.split('class="'+cls+'"').length-1
+const catalog=open('#stays')
+assert.equal(occurrences(catalog,'nearby-line'),main.length)
+assert.equal(occurrences(catalog,'nearby-note'),main.length)
+assert.equal(occurrences(open('#stays/pairs'),'nearby-note'),4)
+assert.equal(occurrences(open('#compare/bw6,gritz-carlton,villa-del-sol'),'nearby-note'),3)
+assert.match(page.innerHTML,/35 min to Miami/)
+assert.match(page.innerHTML,/30A crossing/)
+console.log('Verified sources and Miami routes for '+stays.length+' layouts, plus Stays, Two units and Compare notes.')

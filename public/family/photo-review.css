@@ -1,4 +1,11 @@
 .porch-review{margin:26px 0 46px;--g:clamp(14px,1.5vw,21px)}
+.nearby-note{border-left:3px solid #478782;padding:9px 12px;background:#edf5f1;color:#1f4245;font-size:14px;line-height:1.45;border-radius:0 8px 8px 0}
+.nearby-note strong,.nearby-line{color:var(--teal);font-weight:650}
+.nearby-note div{margin-top:4px}
+.nearby-note a{font-size:inherit;text-underline-offset:2px;text-decoration:underline;text-decoration-color:#8db5ac}
+.nearby-note div a{font-size:12px;white-space:nowrap}
+.nearby-line{text-wrap:balance}
+.card .nearby-note,.details .nearby-note{margin:15px 0}
 .porch-head h1{font-size:clamp(34px,3.5vw,49px);margin:5px 0 8px}
 .porch-head p{max-width:100ch;line-height:1.45}
 .porch-head strong,.porch-copy strong{color:var(--teal)}

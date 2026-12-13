@@ -1,7 +1,8 @@
+import {locationLine,neighborhoodNote} from './neighborhoods.js?v=walk1'
 import {dining,delivery} from './food-check.js?v=porch3'
 import {pricing,source,checked,warning,overage,approaches} from './evidence.js?v=vrbo4'
 import {shortlist,filters,highlights,listed,pending,topPick,placement,together} from './shortlist.js?v=gulf4'
-import {showMap} from './explore.js?v=coast2'
+import {showMap} from './explore.js?v=walk1'
 import {welcome,ballot,invitation} from './welcome.js?v=coast2'
 import {mapRow,openLocator,metricHints} from './locator.js?v=tide3'
 import {overview,showRankings,dimensions} from './rankings.js?v=vrbo4'
@@ -122,7 +123,7 @@ function uberDining(s){
     ${ind.length?`<ul>${join(ind)}</ul>`:'<p class="fine">No open Indian restaurants returned at this address during the snapshot.</p>'}
     <p class="fine">${escape(u.address_note||'Live snapshot — confirm exact house address and holiday hours.')}</p></section>`
 }
-const title=s=>`<span class="kicker">${s.town}${s.drive?' &nbsp;·&nbsp; '+s.drive+' to Miami':''}${topPick(s)?' · ★ Top pick':''}</span><h2><a href="${homeHref(s)}">${s.name}</a></h2>`
+const title=s=>`<span class="kicker">${s.town}${topPick(s)?' · ★ Top pick':''}</span><h2><a href="${homeHref(s)}">${s.name}</a></h2>`
 const price=s=>`<div class="price"><strong>${s.status==='Unavailable'?'Unavailable':(s.taxIncluded?'':'~')+dollars(s.price)}</strong>
   <small>${s.evidence?.url?link(s.evidence.url,s.evidence.channel):escape(s.evidence?.channel||s.kind)} · ${checked(s.evidence)}</small>
   <small>${s.taxIncluded?'Includes tax':s.kind}${s.nights?' · '+s.nights+' nights':''}</small>
@@ -148,7 +149,7 @@ function mosaic(s,more=false){
 function card(s){
   return `<article class="card" id="card-${s.id}" tabindex="-1">${mosaic(s)}
     <div class="inner"><div class="split"><div>${title(s)}</div>${price(s)}</div>${facts(s)}
-    ${chips(s)}${orientation(s)}${metrics(s)}${overview(stays,s.id)}<p>${s.note}</p><p class="caution">${s.catch}</p></div>
+    ${chips(s)}${orientation(s)}${metrics(s)}${neighborhoodNote(s)}${overview(stays,s.id)}<p>${s.note}</p><p class="caution">${s.catch}</p></div>
     <div class="actions">${score(s)}<button class="text" data-pair="${s.id}">Compare</button><a class="primary" href="${homeHref(s)}">Explore stay <span>→</span></a></div></article>`
 }
 function researchLink(s){
@@ -176,7 +177,7 @@ function researchLink(s){
       <div class="links"><a href="#stay/${s.id}">Explore ${s.pics.length} photos →</a><a href="#compare/${base.id},${s.id}">Compare with ${base.name} →</a></div>
     </div></article>`
 }
-const footnote='* Sample of named places reachable by an estimated 800 m walk from approximate map pins. Coverage varies by neighborhood. Open a stay to see the routes and names.'
+const footnote='* Sample of named places reachable by an estimated 800 m walk from approximate map pins. Miami times are rough drives from the area. Allow extra time for holiday traffic. Coverage varies by neighborhood. Open a stay to see the routes and names.'
 function quickPick(s){
   const [,,trade]=highlights[s.id]||[s.tag,s.note,s.catch]
   return `<button class="peek" data-scroll="card-${s.id}" type="button">
@@ -184,7 +185,7 @@ function quickPick(s){
     <span><small>${topPick(s)?'★ Top pick · ':''}${s.town} · ${s.joined?'Joined duplex':s.rooms.split(' ')[0]+' BR'}</small>
       <strong>${s.name}</strong>
       <b>${dollars(s.price)} <i>· ${s.sand}</i></b>
-      <small>${source(s)}</small><small class="trade">${warning(s)||trade}</small></span></button>`
+      <small>${source(s)}</small><small class="nearby-line">${locationLine(s)}</small><small class="trade">${warning(s)||trade}</small></span></button>`
 }
 function home(){
   const list=shortlist(stays,segment), pairs=shortlist(stays,'pairs')
@@ -279,6 +280,7 @@ function detail(s){
     ${s.banner||home?`<p class="short-stay">${s.banner||s.catch}</p>`:''}
     ${mosaic(s,true)}${chips(s)}${orientation(s)}${overview(stays,s.id,true)}
     <div class="details"><div><h2>${home?s.sand:s.status||s.sand}</h2><p class="standfirst">${s.note}</p>
+      ${neighborhoodNote(s)}
       ${s.banner||home?'':`<p class="caution">${s.catch}</p>`}
       <div class="life">${join([['Sleeping',s.beds,s.compare[3]],['Meals together',s.table,s.compare[2]],['With the baby',s.baby,s.compare[4]],['Working remotely',s.work,s.compare[1]]].map(([label,note,n])=>`<div>${photosButton(s,n,'mini')}<div><h3>${label}</h3><p>${note}</p></div></div>`))}</div>
     </div><aside>${costs(s)}${ratings(s)}</aside></div>
@@ -318,7 +320,8 @@ function compare(){
     <button class="text" id="count">${group.length===3?'Compare two':'Add a third'} →</button></section>
     <div class="comparison" style="--n:${group.length}"><div class="columns selectors">${join(group.map((s,i)=>`<select aria-label="Stay ${i+1}" data-choose="${i}">${join(optionsForComparison().map(v=>`<option value="${v.id}" ${v.id===s.id?'selected':''}>${v.name}${v.status||v.restriction?' · '+(v.status||v.restriction):''}</option>`))}</select>`))}</div>
     <div class="columns comparephotos">${join(group.map(s=>photosButton(s,s.hero[0])))}</div>
-    ${row('The essentials',s=>`${price(s)}<p>${s.date} · ${s.town}${s.drive?' · '+s.drive+' to Miami':''}</p><b>${s.rooms} · ${s.joined?'adjoining units':s.units===1?'one home':'two units'}</b><p>${s.catch}</p>`)}
+    ${row('The essentials',s=>`${price(s)}<p>${s.date} · ${s.town}</p><b>${s.rooms} · ${s.joined?'adjoining units':s.units===1?'one home':'two units'}</b><p>${s.catch}</p>`)}
+    ${row('On foot & by car · Miami times are estimates before holiday traffic',neighborhoodNote)}
     ${row('Five measures · Price ranks use the same number of nights · T = tied',s=>overview(stays,s.id)||'<p>Reference only · '+s.status+'</p>')}
     ${join(rows.map(([name,key],i)=>row(name,s=>`${photosButton(s,s.compare[i])}<p>${s[key]}</p>`)))}
     ${row('Walk to food',s=>`<b>${s.coffee} · ${s.meal}</b><p>${dimensions[s.id]?.foodUnknown?'Ten-minute walk unconfirmed':s.local.food.length+' places in the ten-minute sample'}</p>`)}

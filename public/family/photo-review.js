@@ -1,3 +1,4 @@
+import {neighborhoods,locationLine,neighborhoodNote} from './neighborhoods.js?v=walk1'
 import {delivery,menus,foodScore} from './food-check.js?v=porch3'
 import {dimensions} from './rankings.js?v=vrbo4'
 import {pending} from './shortlist.js?v=gulf4'
@@ -148,6 +149,7 @@ export function comparisons(stays,uber={}){
     const dates=s.evidence?.checkin?dateLabel(s.evidence):s.date
     const tests=['all']
     if(newIds.has(s.id))tests.push('latest')
+    if(neighborhoods[s.id]?.lively)tests.push('lively')
     if(count>=5)tests.push('walk')
     if(indian>=4)tests.push('indian')
     if(!r.access&&d.beach===0&&s.units===1&&count>=4&&indian>=2)tests.push('both')
@@ -210,6 +212,7 @@ function tile({s,r,dates,walk,indian,tests,isRef}){
       <b>${esc(r.short||s.name)}</b>
       <span>${price(s.price,false)} · ${dates}</span>
       <small>${walk} · ${indian==null?'Indian ?':indian+' Indian'}</small>
+      <small class="nearby-line">${locationLine(s)}</small>
       ${flag?`<em>${flag}</em>`:isRef?'<em class="porch-ref">Existing pick</em>':''}
     </button>
   </div>`
@@ -239,6 +242,7 @@ function card(item,offline){
       ${costs.map(q=>`<p><strong>Save ${price(q.usd_total-s.price)} on ${esc(s.evidence.channel)}.</strong> ${esc(q.channel)} quoted ${price(q.usd_total)} for the same house and dates.</p>`).join('')}
       <p>${esc(r.take||s.note)}</p>
       <p><strong>Sleeping</strong> ${esc(r.beds||s.beds)}</p>
+      ${neighborhoodNote(s)}
       <p class="porch-walk"><strong>On foot in 10 min</strong> ${places.length?places.map(f=>esc(f.name)+' ('+f.m+' m)').join(' · '):'No stops mapped. Check the route.'}${more?' and '+more+' more':''}</p>
       ${meals(item)}
       <div class="porch-warn"><b>${refund(s)}${/request/i.test(s.evidence.stage||'')?' · Host approval':''}</b> ${esc(r.caveat||s.catch)}</div>
@@ -252,7 +256,7 @@ function card(item,offline){
 export function photoReview(stays,uber={},offline=false){
   const items=comparisons(stays,uber)
   const dates=[...new Set(items.map(item=>item.dates))].sort()
-  const groups=[['all','All homes'],['latest','New search'],['both','Beach + food'],['walk','5+ on foot'],['indian','4+ Indian']]
+  const groups=[['all','All homes'],['latest','New search'],['lively','Lively walks'],['both','Beach + food'],['walk','5+ on foot'],['indian','4+ Indian']]
   const get=id=>stays.find(s=>s.id===id)
   return `<section class="porch-review" aria-labelledby="porch-heading">
     <div class="porch-head">
@@ -272,13 +276,13 @@ export function photoReview(stays,uber={},offline=false){
     </div>
     <div class="porch-key"><b data-result-count role="status">${items.length} homes</b> · <span data-key>10-min walks · Indian delivery · ? = unknown</span></div>
     <div class="porch-none" hidden>No homes matched both filters. <button type="button" data-reset-porch>Show all homes</button></div>
-    <div class="porch-overview" aria-label="Photos, rounded group prices, walking and delivery">
+    <div class="porch-overview" aria-label="Photos, group prices, food, neighborhood and Miami drive">
       ${items.map(tile).join('')}
     </div>
     <div class="porch-summary" tabindex="-1">
       <h2>What you gain and give up</h2>
       <p>For a livelier breakfast view, A Perfect View faces the pier and has 18 food stops, with one room across the carport. Great Expectations has seven stops near Gulf Place, but needs seven nights. The Quiet Tide has a table for twelve and seven Indian delivery options, with no cafés mapped in a ten-minute walk.</p>
-      <p class="porch-disclosure">Group totals include tax for the dates shown. Checked Dec 13, 2026. Food stops include cafés and snacks within 800 m. DoorDash counts sampled Indian menus with vegetarian dishes. Uber Eats counts Indian results open at the check. Vegetarian filter results can include mixed menus. The platforms cover different locations and times. Holiday delivery, availability, safe crossings and neighborhood conditions need confirmation.</p>
+      <p class="porch-disclosure">Group totals include tax for the dates shown. Checked Dec 13, 2026. Food stops include cafés and snacks within 800 m. Lively walks lead to a village, live music or a dining strip within about 10 minutes. Miami drives are estimates from the area in light traffic. Allow extra time over the holidays. DoorDash counts sampled Indian menus with vegetarian dishes. Uber Eats counts Indian results open at the check. Vegetarian filter results can include mixed menus. The platforms cover different locations and times. Holiday delivery, availability, safe crossings and neighborhood conditions need confirmation.</p>
     </div>
     <div class="porch-grid">${items.map(item=>card(item,offline)).join('')}</div>
     <p class="porch-disclosure">These are comparison notes. Only Gritz Carlton and Villa Del Sol from this group are already on Stays. The detached bedroom and the two-villa layout are research notes only.</p>
@@ -295,6 +299,7 @@ export function wireReview(root){
   const key=panel.querySelector('[data-key]')
   const defaultKey=key.textContent
   const guidance={
+    lively:'About 10 min to a village, music or a busy dining strip · Check crossings and holiday hours',
     both:'One rental on the beach · 4+ food stops in 10 min · 2+ Indian delivery options',
     indian:'4+ Indian delivery options at the time of the check',
     latest:'Latest additions · Uber Eats delivery checks',
@@ -334,6 +339,10 @@ export function wireReview(root){
     if(top.getBoundingClientRect().top<0)top.scrollIntoView({block:'start'})
   }
   date.onchange=group.onchange=filter
+  if(location.hash==='#research/lively'){
+    group.value='lively'
+    filter()
+  }
   panel.querySelector('[data-reset-porch]').onclick=()=>{date.value=group.value='all';filter();date.focus()}
   for(const tile of tiles){
     tile.querySelector('[data-notes]').onclick=()=>go(grid.querySelector('#review-'+tile.dataset.home))
