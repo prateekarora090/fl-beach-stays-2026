@@ -1,4 +1,5 @@
-import {neighborhoods,locationLine,neighborhoodNote} from './neighborhoods.js?v=walk1'
+import {outlook,outing} from './shore.js?v=walk2'
+import {neighborhoods,locationLine,neighborhoodNote} from './neighborhoods.js?v=coast5'
 import {delivery,menus,foodScore} from './food-check.js?v=porch3'
 import {deliveryChipHtml} from './delivery.js?v=deliv1'
 import {poolChipHtml,poolInfo} from './pools.js?v=deliv1'
@@ -40,6 +41,17 @@ const doorDashNotes=[
     stops:[0,1]}
 ]
 const benchmarks=[
+  {id:'bw6',shots:[17,0,3,10,6,21],tag:'Six bedrooms above budget',extra:'Street',access:'2 min to sand',short:'Broadwalk House'},
+  {id:'surfside-house',shots:[9,34,3,4,10,2],tag:'Three bedrooms by the Broadwalk',extra:'Patio',access:'1 min to sand',short:'Surf Side House'},
+  {id:'bungalow',shots:[0,10,3,2,20,47],tag:'Connected duplex',extra:'Yard',access:'3 min to sand'},
+  {id:'southern-exposure',shots:[2,13,1,34,36,3],tag:'Village dining',extra:'Pool',access:'Check 2 min walk'},
+  {id:'summer-house',shots:[6,42,2,37,22,4],tag:'Check the beach route',extra:'Pool',access:'2–12 min to sand',route:'Patio only'},
+  {id:'happy-ours',shots:[13,41,2,20,11,39],tag:'Checkout before New Year’s Eve',extra:'Path'},
+  {id:'double-jack',shots:[28,18,4,46,23,0],tag:'Quiet beach porch',extra:'Map'},
+  {id:'five-oclock',shots:[15,42,4,11,8,1],tag:'Dining above the sand',extra:'House'},
+  {id:'esmeralda',shots:[1,7,10,25,33,4],tag:'Low terrace behind dune',extra:'Row'},
+  {id:'dunes-205',shots:[0,34,12,41,20,16],tag:'Shared walkover',extra:'Pool'},
+  {id:'sea-winds-9',shots:[3,45,1,36,15,47],tag:'Deck condition needs checking',extra:'Deck'},
   {id:'gritz-carlton',shots:[41,55,31,26,34,53],tag:'Covered table for nine',extra:'Dune',
     take:'The long table is just outside the upstairs living room. It faces the Gulf above the pool and dune. You see the action from above, with private steps down to the sand.',
     beds:'Three kings and a queen for the couples. The ninth adult gets a room with two queens.',
@@ -60,7 +72,7 @@ const additions=[
   {id:'great-expectations',shots:[0,10,5,36,42,1],tag:'Gulf Place for seven nights',extra:'House',
     take:'Two covered porches face the Gulf, with a private boardwalk over the dune. Great for sitting together. The pictures show sofas outside and the large dining table indoors.',
     beds:'Five en suite rooms, with three kings, three queens and bunks. Confirm how the queens are divided among rooms.',
-    caveat:'Jan 2 checkout and host approval required. No elevator. Check pool fencing, heat charge, and guest limit for ten.',stops:[0,2,5]},
+    caveat:'Jan 2 checkout and host approval required. No elevator. Check pool fencing, heat charge, and guest limit for ten.',stops:[1,2,3]},
   {id:'quiet-tide',shots:[42,43,0,7,2,44],tag:'Patio for twelve',extra:'Lawn',short:'The Quiet Tide',
     take:'The sunroom opens to a shaded table on the lawn. A dune interrupts the view of people on the sand. A better fit for big family meals than for café walks or beach crowds.',
     beds:'Two kings and two queens in separate rooms. Adult nine gets a twin room. The listing includes a full-size crib.',
@@ -78,7 +90,7 @@ const additions=[
     beds:'Four private king rooms and a twin bunk room. The dining table seats six, with four more seats at the island.',
     caveat:'Check the crossing for food, bunk rating, fire pit and stair gates. No elevator or pool.'},
   {id:'dune-allen-4kings',shots:[33,34,17,4,3,30],tag:'Four Gulf-facing king suites',short:'Dune Allen',extra:'View',route:'Shoreline',
-    take:'Balconies look out over a private stretch of sand. The shore photo shows the beach itself. Confirm stairs and the path from the house. Listed restaurants are roughly 11–17 minutes away.',
+    take:'Balconies look out over a private stretch of sand. The shore photo shows the beach itself. Confirm stairs and the path from the house. Allow 16–17 minutes for the listed restaurants. Vue has closed.',
     beds:'Each couple gets a king suite. The ninth adult takes a bunk or sofa bed in a second lounge.',
     caveat:'Seven nights, host approval and age rules. No Airbnb reviews yet. The ten reviews shown are from the matching Vrbo listing.'},
   {id:'grand-pelican',shots:[50,58,0,7,2,47],tag:'Short walk behind the first row',access:'Second row',extra:'Table',
@@ -92,7 +104,23 @@ const additions=[
   {id:'astral-weeks',shots:[27,19,13,9,6,1],tag:'Hold · 30-day minimum listed',short:'Astral Weeks',extra:'Pond',
     take:'A glass table beside the ocean-facing doors, two terraces and a private boardwalk. The listing states a 30-day minimum despite a seven-night checkout preview.',
     beds:'One king, a pull-out king and two queens. The fifth bed is unspecified.',
-    caveat:'Do not rely on the quote until the host resolves the minimum stay. Unprotected pond and pool, uncertain linens and zero reviews.'}
+    caveat:'Do not rely on the quote until the host resolves the minimum stay. Unprotected pond and pool, uncertain linens and zero reviews.'},
+  {id:'kokomo-30a',shots:[0,18,8,5,10,38],tag:'Sub-$6k standalone 30A Gulf-front',short:'Kokomo · 30A',extra:'Porch',
+    take:'Four covered Gulf porches and a gated private wooden boardwalk right onto sugar-white 30A sand for $5,675 all-in — less than half the price of Gritz Carlton.',
+    beds:'One king and six queens across five real bedrooms (reviewed as perfect for five couples). Everyone gets a real bed.',
+    caveat:'Nonrefundable Request to book, no private pool (heated community pool), no elevator, and only 1 open Indian Uber Eats option.',stops:[0]},
+  {id:'le-fortune',shots:[21,0,2,6,20,1],tag:'$257 cheaper than The Brookie next door',short:'Le Fortune',extra:'Pool',
+    take:'The living room opens to a covered table over Miramar Beach. The photos don’t show seats for nine outside. Private elevator and splash pool, four food stops on foot and four Indian options at the delivery check.',
+    beds:'Four private king rooms plus a four-queen bedroom. Identical beachfront townhouse row ~24 m west of The Brookie.',
+    caveat:'Nonrefundable Instant Book, shared townhouse wall, 7 reviews (fewer than The Brookie’s 26), and check Scenic Gulf Drive crossing with stroller.',stops:[0,1,2]},
+  {id:'el-dorado-clearwater',shots:[9,3,12,4,2,14],tag:'Warm 72°F Clearwater · 10 Indian UE',short:'El Dorado · Clearwater',extra:'House',access:'Across quiet street',
+    take:'3,300 ft² standalone home with a private heated backyard pool directly across a quiet residential street from Clearwater Beach (1–2 min walk) and 10 local Indian Uber Eats spots incl. pure-veg Kamat.',
+    beds:'One king and three queens for couples, plus a queen futon in bedroom five.',
+    caveat:'Older home (8.6 cleanliness; Mar 2026 review noted clutter/landscaping upkeep), 0 OSM walks within 800 m (Mandalay Ave 3 min drive), and confirm host response on Request to book (partial refund before Dec 19).'},
+  {id:'modern-oceana',shots:[8,0,7,5,23,9],tag:'Warm 72°F Treasure Island · 2 joined units',short:'Modern Oceana',extra:'Pool',
+    take:'Direct Treasure Island beachfront condo combining two side-by-side units via a pass-through door with a wide beachfront sun deck, pool and 5 local Indian Uber Eats spots.',
+    beds:'Two kings and two queens across four bedrooms — verify sleeper sofa comfort for adult nine.',
+    caveat:'Zero Vrbo reviews yet, nonrefundable Request to book, all shower-only bathrooms (no tub for infant), and confirm whether 1,902 or 3,804 ft² applies.'}
 ]
 
 const earlier=[
@@ -113,7 +141,7 @@ const price=(n,precise=true)=>n.toLocaleString('en-US',{style:'currency',currenc
 const notes=[...benchmarks,...additions,...doorDashNotes,...earlier]
 const referenceIds=new Set(benchmarks.map(r=>r.id))
 const newIds=new Set(additions.map(r=>r.id))
-const first=['gritz-carlton','the-brookie','great-expectations','quiet-tide','villa-del-sol','burnt-bottom','perfect-view','dunes-101','rendon-house','azure-201','winston-224']
+const first=['gritz-carlton','villa-del-sol','le-fortune','the-brookie','perfect-view','great-expectations','winston-224','surfside-house','bw6','azure-201','rendon-house','quiet-tide','kokomo-30a','el-dorado-clearwater','modern-oceana','burnt-bottom','dunes-101']
 const order=id=>first.includes(id)?first.indexOf(id):first.length
 const dateLabel=q=>[q.checkin,q.checkout].map(d=>new Date(d+'T12:00:00Z').toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'America/New_York'})).join('–')
 
@@ -129,13 +157,22 @@ export function comparisons(stays,uber={}){
     const u=uber[s.id],dd=delivery[s.id],d=dimensions[s.id]
     const count=s.local.food.length
     const indian=u?.indian_total??u?.indian_open??dd?.indian.length??null
-    const walk=d.foodUnknown&&!count?'Walk unclear':count+' on foot'
+    const close=s.local.food.filter(f=>f.m<=400).length
+    const walk=d.foodUnknown&&!count?'Food walk unclear':close+' in 5 min · '+count+' in 10 min'
     const access=r.access||s.sand
     const isRef=referenceIds.has(s.id)
     const dates=s.evidence?.checkin?dateLabel(s.evidence):s.date
     const tests=['all']
     if(newIds.has(s.id))tests.push('latest')
-    if(neighborhoods[s.id]?.lively)tests.push('lively')
+    if(s.price>=12000&&s.price<=15000)tests.push('budget')
+    const onSand=d.beach===0&&s.units===1&&s.evidence.checkout>='2027-01-01'
+    if(onSand&&count>=4&&s.price<=15000)tests.push('upgrade')
+    if(neighborhoods[s.id]?.lively){
+      tests.push('lively')
+      if(onSand&&s.price<=25000)tests.push('shore')
+    }
+    if(close>=3)tests.push('close')
+    if(!s.drive&&neighborhoods[s.id]?.drive)tests.push('miami')
     if(count>=5)tests.push('walk')
     if(indian>=4)tests.push('indian')
     if(!r.access&&d.beach===0&&s.units===1&&count>=4&&indian>=2)tests.push('both')
@@ -188,10 +225,20 @@ const refund=s=>{
   if(/24 hours/i.test(terms))return '24-hour refund window'
   return 'Confirm cancellation terms'
 }
+const warnings={
+  'sea-winds-9':'Several reviews through Sep 2026 reported deteriorated decking and holes in floors. Verify repairs before booking.',
+  'dunes-205':'The most recent review found was Oct 2023. Verify the sliding door lock after a guest reported a fault.',
+  esmeralda:'Check smoke and carbon monoxide alarms. Neither was reported. Two cars maximum.',
+  'summer-house':'The second photo shows the patio. It does not establish a beach path.'
+}
 const flags={
+  bw6:'$1,203 over $25k','surfside-house':'3 bedrooms · Dec 27','happy-ours':'Misses New Year’s Eve',
+  'sea-winds-9':'Check deck repairs',bungalow:'2 baths · sofa bed','summer-house':'Beach route unclear',
+  'southern-exposure':'Dec 27 arrival',
   'perfect-view':'Detached fourth room','pugsys-paradise':'Check child policy','grand-pelican':'Second row',
-  'turquoise-turtle':'Two villas off sand','villa-del-sol':'Across a parking lot','astral-weeks':'30-day minimum listed',
-  'winston-224':'Review concerns','blue-mountain':'Separate entrance','flagler-patio':'Only three bedrooms'
+  'turquoise-turtle':'Two villas off sand','villa-del-sol':'1 min to sand','astral-weeks':'30-day minimum listed',
+  'winston-224':'Review concerns','blue-mountain':'Separate entrance','flagler-patio':'Only three bedrooms',
+  'el-dorado-clearwater':'Across street · older home','modern-oceana':'0 reviews · 2 joined units'
 }
 function tile({s,r,dates,walk,indian,tests,isRef}){
   const flag=flags[s.id]
@@ -200,9 +247,10 @@ function tile({s,r,dates,walk,indian,tests,isRef}){
     <button type="button" class="porch-jump" data-notes="${s.id}" aria-label="Read the comparison for ${esc(s.name)}">
       <b>${esc(r.short||s.name)}</b>
       <span>${price(s.price,false)} · ${dates}</span>
-      <small>${walk} · ${indian==null?'Indian ?':indian+' Indian'}${pool?' · '+esc(pool.short):''}</small>
       <small class="nearby-line">${locationLine(s)}</small>
-      ${flag?`<em>${flag}</em>`:isRef?'<em class="porch-ref">Existing pick</em>':''}
+      <small>${walk}</small>
+      <small>${esc(outlook[s.id]||s.sand)} · ${indian==null?'Indian ?':indian+' Indian'}${pool?' · '+esc(pool.short):''}</small>
+      ${flag?`<em>${flag}</em>`:isRef?'<em class="porch-ref">On Stays</em>':''}
     </button>
   </div>`
 }
@@ -212,9 +260,9 @@ function card(item,offline){
   const places=(r.stops||[0,1,2]).map(i=>s.local.food[i]).filter(Boolean)
   const more=s.local.food.length-places.length
   const costs=s.quotes.filter(q=>q!==s.evidence&&q.checkin===s.evidence.checkin&&q.checkout===s.evidence.checkout&&q.usd_total>s.price&&q.usd_tax!=null)
-  const label=r.separate?'Detached fourth room':s.joined?'Two villas':s.units===1?'One rental':'Separate units'
-  const stamp=isRef?'Existing pick':newIds.has(s.id)?'New search':'Research'
-  const paired=s.units>1
+  const label=r.separate?'Detached fourth room':s.id==='bungalow'?'Connected duplex':s.id==='modern-oceana'?'Connected condos':s.joined?'Two villas':s.units===1?'One rental':'Separate units'
+  const stamp=isRef?'On Stays':newIds.has(s.id)?'New search':'Research'
+  const paired=s.units>1&&!isRef
   const walkCls=d.foodUnknown&&!s.local.food.length?'warn':s.local.food.length>=5?'good':s.local.food.length>=1?'warn':'bad'
   const indChip=deliveryChipHtml(s,u,dd,!offline)||`<span class="chip warn">🍛 Indian unverified</span>`
   const poolChip=poolChipHtml(s)
@@ -236,9 +284,10 @@ function card(item,offline){
       <p>${esc(r.take||s.note)}</p>
       <p><strong>Sleeping</strong> ${esc(r.beds||s.beds)}</p>
       ${neighborhoodNote(s)}
+      ${outing(s)}
       <p class="porch-walk"><strong>On foot in 10 min</strong> ${places.length?places.map(f=>esc(f.name)+' ('+f.m+' m)').join(' · '):'No stops mapped. Check the route.'}${more?' and '+more+' more':''}</p>
       ${meals(item)}
-      <div class="porch-warn"><b>${refund(s)}${/request/i.test(s.evidence.stage||'')?' · Host approval':''}</b> ${esc(r.caveat||s.catch)}</div>
+      <div class="porch-warn"><b>${refund(s)}${/request/i.test(s.evidence.stage||'')?' · Host approval':''}</b> ${esc(r.caveat||s.catch)}${warnings[s.id]?' '+esc(warnings[s.id]):''}</div>
       <small>${esc(s.review)} · Photos from ${esc(s.photoCredit||s.evidence.channel)}</small>
       ${offline?'':`<div class="porch-links">${paired?`<button type="button" data-show="${s.id}" data-index="${r.shots[0]}">All ${s.pics.length} photos</button>`:`<a href="#stay/${s.id}">Map &amp; ${s.pics.length} photos</a>`}
         <a href="${esc(s.evidence.url)}" target="_blank" rel="noreferrer">${esc(s.evidence.channel)} ↗</a></div>`}
@@ -249,12 +298,15 @@ function card(item,offline){
 export function photoReview(stays,uber={},offline=false){
   const items=comparisons(stays,uber)
   const dates=[...new Set(items.map(item=>item.dates))].sort()
-  const groups=[['all','All homes'],['latest','New search'],['lively','Lively walks'],['both','Beach + food'],['walk','5+ on foot'],['indian','4+ Indian']]
+  const groups=[['all','All homes'],['latest','New search'],['lively','Lively walks'],['shore','Lively + sand'],['budget','$12k–$15k'],['upgrade','Sand + food ≤$15k'],['close','5-min walks'],['miami','Near Miami'],['both','Beach + food'],['walk','5+ on foot'],['indian','4+ Indian']]
   const get=id=>stays.find(s=>s.id===id)
+  const mainBeach=items.filter(x=>x.s.units===1&&x.d.beach===0&&x.dates==='Dec 26–Jan 1')
+  const livelyShare=homes=>homes.filter(x=>x.tests.includes('lively')).length+' of '+homes.length
   return `<section class="porch-review" aria-labelledby="porch-heading">
     <div class="porch-head">
       <div class="kicker">Research · 9 adults + 1 infant · $25,000 limit</div>
-      <h1 id="porch-heading">${items.length-benchmarks.length} stays and two favorites</h1>
+      <h1 id="porch-heading">Beach life at ${items.length} homes</h1>
+      <p><strong>Within five minutes</strong> you can reach seven food stops at Villa Del Sol and one each at Gritz and The Brookie. The Hollywood houses are near Miami and the Broadwalk, both behind the beach row.</p>
       <p><strong>The Brookie</strong> saves ${price(get('gritz-carlton').price-get('the-brookie').price)} over Gritz for Dec 26–Jan 1, with four king rooms and four Indian delivery options in a nearby check. <strong>Gritz Carlton</strong> has the clearest photo of a covered table for nine facing the beach.</p>
     </div>
     <div class="porch-tools">
@@ -267,18 +319,38 @@ export function photoReview(stays,uber={},offline=false){
         <button type="button" data-to-notes>Details ↓</button>
       </div>
     </div>
-    <div class="porch-key"><b data-result-count role="status">${items.length} homes</b> · <span data-key>10-min walks · Indian delivery · Pool</span></div>
+    <div class="porch-key"><b data-result-count role="status">${items.length} homes</b> · <span data-key>Food stops within 5 and 10 minutes · View from home · Indian delivery · Pool</span></div>
     <div class="porch-none" hidden>No homes matched both filters. <button type="button" data-reset-porch>Show all homes</button></div>
     <div class="porch-overview" aria-label="Photos, group prices, food, neighborhood and Miami drive">
       ${items.map(tile).join('')}
     </div>
+    <aside class="porch-budget" aria-label="Beachfront price comparison">
+      <div data-price-comparison hidden>
+        <strong>Gritz costs ${price(get('gritz-carlton').price-get('le-fortune').price)} more than Le Fortune</strong>
+        <p>Both living rooms open onto covered beachfront tables for the same Dec 26–Jan 1 stay. Gritz shows seats for nine and has live music about 7 minutes away. Le Fortune has the shorter coffee walk, a smaller table and four Indian delivery options in the sample. Both are over 10 hours from Miami.</p>
+      </div>
+      <div data-band-comparison hidden>
+        <strong>What does $12k–$15k buy for Dec 26–Jan 1?</strong>
+        <p>Among single rentals directly on the beach, ${livelyShare(mainBeach.filter(x=>x.tests.includes('budget')))} in this range have a lively walk, compared with ${livelyShare(mainBeach.filter(x=>x.s.price<12000))} below $12k. These counts describe only the homes in this guide.</p>
+        <p><strong>Gritz Carlton</strong> costs ${price(get('villa-del-sol').price-get('gritz-carlton').price)} less than Villa Del Sol before any optional fees. Gritz has the beach table. Villa has more cafés close by and cuts about six hours off the drive to Miami. The nearby Gulf Place check found just one open Indian kitchen. Delivery to Gritz remains unconfirmed.</p>
+      </div>
+      <details data-miami-check>
+        <summary>Can $12k–$15k get all ten on the beach near Miami?</summary>
+        <p><strong>No confirmed match in this search.</strong> On Booking.com across five date windows, 25 of 134 properties showed a price in range. At 24, the largest unit returned slept just two to five. The one home for ten was inland in Hollywood, about a mile from the Broadwalk even in a straight line.</p>
+        <p>Among the 13 tagged beachfront, the largest unit shown slept four. Both Hollywood houses in the photo guide sit one row back. Surf Side has three bedrooms and the six-bedroom Broadwalk House exceeds $25k.</p>
+        <small>Booking.com · Dec 13, 2026 · Hollywood, Fort Lauderdale, Sunny Isles and South Beach. We checked all 51 matching prices against room capacity. Search totals can cover multiple rooms. Availability and final charges can change.${offline?'':' <a href="data/miami-room-check.json" target="_blank" rel="noreferrer">See the search records ↗</a>'}</small>
+        <p><strong>Airbnb</strong> · Across 14 coastal areas, four of 58 results fell in range for Dec 26–Jan 1. One was Villa Del Sol again. Two faced sheltered water and one required a drive to the beach.</p>
+        <p><strong>Vrbo</strong> · The 13 statewide results in range included Gritz and 224 Winston. The other listings offered no clear gain on both beach access and local activity. Even the $21,762 listing at 408 Blue Mountain warned that its private beach access was closed for repairs.</p>
+        <small>Dec 13, 2026 · Search prices can change at checkout. We reused the dated Vrbo results after a fresh map request was blocked.${offline?'':' <a href="data/shore-budget.json" target="_blank" rel="noreferrer">Read the listing checks ↗</a>'}</small>
+      </details>
+    </aside>
     <div class="porch-summary" tabindex="-1">
       <h2>What you gain and give up</h2>
-      <p>For a livelier breakfast view, A Perfect View faces the pier and has 18 food stops, with one room across the carport. Great Expectations has seven stops near Gulf Place, but needs seven nights. The Quiet Tide has a table for twelve and seven Indian delivery options, with no cafés mapped in a ten-minute walk.</p>
-      <p class="porch-disclosure">Group totals include tax for the dates shown. Checked Dec 13, 2026. Food stops include cafés and snacks within 800 m. Lively walks lead to a village, live music or a dining strip within about 10 minutes. Miami drives are estimates from the area in light traffic. Allow extra time over the holidays. DoorDash counts sampled Indian menus with vegetarian dishes. Uber Eats counts delivering Indian restaurants (open now plus schedule-ahead/dinner spots, excluding pickup-only). Vegetarian filter results can include mixed menus. The platforms cover different locations and times. Holiday delivery, availability, safe crossings and neighborhood conditions need confirmation.</p>
+      <p>For a livelier breakfast view, A Perfect View faces the pier and has 18 food stops. Pier Park’s Dec 31 family festivities include fireworks at 8 pm. One bedroom is across the carport. Great Expectations reaches the same five Gulf Place stops as Gritz and needs seven nights. The Quiet Tide has a table for twelve and seven Indian delivery options, with no cafés mapped in a ten-minute walk.</p>
+      <p class="porch-disclosure">Group totals include tax for the dates shown. Checked Dec 13, 2026. Walks use approximate pins and 400 m or 800 m at 80 m/min. Food counts include cafés, snacks and sometimes two menus at one address. Allow more time with a stroller. Lively walks lead to a village, live music or a dining strip within about 10 minutes. Drives to downtown Miami assume light traffic. Events can change and crowds vary. Allow extra time over the holidays. DoorDash counts sampled Indian menus with vegetarian dishes. Uber Eats counts delivering Indian restaurants (open now plus schedule-ahead/dinner spots, excluding pickup-only). Vegetarian filter results can include mixed menus. The platforms cover different locations and times. Holiday delivery, availability, safe crossings and neighborhood conditions need confirmation.</p>
     </div>
     <div class="porch-grid">${items.map(item=>card(item,offline)).join('')}</div>
-    <p class="porch-disclosure">These are comparison notes. Only Gritz Carlton and Villa Del Sol from this group are already on Stays. The detached bedroom and the two-villa layout are research notes only.</p>
+    <p class="porch-disclosure">These are comparison notes. ${benchmarks.length} homes are on Stays. The other ${items.length-benchmarks.length} are under review. The detached bedroom and the two-villa layout are research notes only.</p>
   </section>`
 }
 
@@ -292,8 +364,13 @@ export function wireReview(root){
   const key=panel.querySelector('[data-key]')
   const defaultKey=key.textContent
   const guidance={
+    shore:'Direct beach · one unit · lively walk · includes New Year’s Eve · within $25k. Check beds and entrances.',
+    budget:'Group totals from $12,000 through $15,000 · Includes homes set back from the beach',
+    upgrade:'Direct beach · one unit · 4+ food stops in 10 min · includes New Year’s Eve · up to $15k. Check beds and child policies.',
+    close:'At least 3 mapped food stops within about 5 minutes (400 m). Counts include cafés and snacks.',
+    miami:'Hollywood Beach · about 35 min to downtown Miami in light traffic. Both homes are set back from the sand.',
     lively:'About 10 min to a village, music or a busy dining strip · Check crossings and holiday hours',
-    both:'One rental on the beach · 4+ food stops in 10 min · 2+ Indian delivery options',
+    both:'One unit on the beach · 4+ food stops in 10 min · 2+ Indian delivery options',
     indian:'4+ Indian delivery options at the time of the check',
     latest:'Latest additions · Uber Eats delivery checks',
     walk:'5+ food stops within 800 m · Indian delivery counts are separate'
@@ -326,14 +403,23 @@ export function wireReview(root){
     jump.disabled=!count
     summary.hidden=!count
     const filtered=date.value!=='all'||group.value!=='all'
-    key.textContent=guidance[group.value]||defaultKey
-    panel.querySelector('.porch-head p').hidden=filtered
+    const budget=panel.querySelector('.porch-budget')
+    const compareTables=group.value==='upgrade'&&['gritz-carlton','le-fortune'].every(id=>!grid.querySelector('#review-'+id).hidden)
+    const compareBand=group.value==='budget'&&['all','Dec 26–Jan 1'].includes(date.value)
+    budget.querySelector('[data-band-comparison]').hidden=!compareBand
+    budget.hidden=!count||(!compareBand&&!compareTables&&(date.value!=='all'||!['all','miami'].includes(group.value)))
+    budget.querySelector('[data-price-comparison]').hidden=!compareTables
+    budget.querySelector('[data-miami-check]').open=group.value==='miami'
+    key.textContent=guidance[group.value]?guidance[group.value]+' · Food stops within 5 and 10 min · Indian delivery · Pool':defaultKey
+    for(const p of panel.querySelectorAll('.porch-head p'))p.hidden=filtered
     summary.querySelector('p').hidden=filtered
     if(top.getBoundingClientRect().top<0)top.scrollIntoView({block:'start'})
   }
   date.onchange=group.onchange=filter
-  if(location.hash==='#research/lively'){
-    group.value='lively'
+  const preset=location.hash.match(/^#research\/([a-z]+)$/)?.[1]
+  if(preset&&Array.from(group.options).some(o=>o.value===preset)){
+    group.value=preset
+    if(preset==='budget')date.value='Dec 26–Jan 1'
     filter()
   }
   panel.querySelector('[data-reset-porch]').onclick=()=>{date.value=group.value='all';filter();date.focus()}

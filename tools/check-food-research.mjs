@@ -3,7 +3,6 @@ import {readFileSync} from 'node:fs'
 import {stays} from '../public/family/stays.js'
 import {delivery,foodScore,dining,mealResearch} from '../public/family/food-check.js'
 import {comparisons,photoReview,scenes} from '../public/family/photo-review.js'
-import {pending} from '../public/family/shortlist.js'
 import {pricing} from '../public/family/evidence.js'
 const data=name=>JSON.parse(readFileSync('public/family/data/'+name+'.json','utf8'))
 const log=data('food-sweep'),walks=data('walks'),market=data('quotes'),images=data('photos')
@@ -59,13 +58,22 @@ assert(!out.includes('undefined'))
 assert(out.includes('data-show="perfect-view"')&&!out.includes('#stay/perfect-view'))
 console.log('Verified dated search records, six checkout previews, vegetarian menus and separate walking and delivery scores.')
 
-const idsOfInterest=['gritz-carlton','villa-del-sol']
+const site=JSON.parse(readFileSync('public/data/site_data.json'))
 const additions=data('delivery-statewide-additions').stays
 const uber=data('delivery').stays
-const reviewHomes=stays.filter(s=>pending(s)||idsOfInterest.includes(s.id)).map(s=>({...s,...pricing(s,market),local:walks[s.id],delivery:uber[s.id]||null,
-  pics:images[s.folder].map(p=>({...p,thumb:'photos/'+s.folder+'/'+String(p.id).padStart(2,'0')+'_t.webp'}))}))
+const reviewHomes=stays.filter(s=>!s.status).map(s=>({...s,...pricing(s,market),local:walks[s.id],delivery:uber[s.id]||null,
+  pics:!s.folder?site.options.find(o=>o.id===s.id).photos.map((p,id)=>({...p,id,thumb:'../'+p.thumb})):images[s.folder].map(p=>({...p,thumb:'photos/'+s.folder+'/'+String(p.id).padStart(2,'0')+'_t.webp'}))}))
 const items=comparisons(reviewHomes,uber)
 const preview=photoReview(reviewHomes,uber)
+assert.match(preview,/option value="upgrade"/)
+assert.match(preview,/data\/miami-room-check\.json/)
+assert(!photoReview(reviewHomes,uber,true).includes('data/miami-room-check.json'))
+assert.deepEqual(walks['great-expectations'].food.map(f=>f.name),walks['gritz-carlton'].food.map(f=>f.name))
+assert.equal(walks['great-expectations'].food.filter(f=>f.m<=400).length,4)
+assert.deepEqual(walks['kokomo-30a'].food.map(f=>f.name),['Local Catch Bar & Grill'])
+for(const id of ['gritz-carlton','great-expectations','le-fortune']){
+  assert(items.find(item=>item.s.id===id).tests.includes('upgrade'))
+}
 assert(!/undefined|NaN|null results|Indian unverified|Indian \?|#stay\/(perfect-view|turquoise-turtle)/.test(preview))
 assert.equal(preview.match(/<img /g).length,items.length*6)
 assert.equal(preview.match(/data-focus-scene=/g).length,scenes.length)
@@ -73,6 +81,10 @@ assert.equal(preview.match(/class="porch-tile"/g).length,items.length)
 assert.deepEqual(new Set(items.map(x=>x.s.id)),new Set(reviewHomes.filter(s=>s.units===1||s.joined||s.id==='perfect-view').map(s=>s.id)))
 assert.deepEqual(new Set(items.filter(x=>x.tests.includes('latest')).map(x=>x.s.id)),new Set(Object.keys(additions)))
 for(const {s:home,dates,indian,walk,tests,r} of items){
+  assert(walk.includes('unclear')||walk===home.local.food.filter(f=>f.m<=400).length+' in 5 min · '+home.local.food.length+' in 10 min')
+  assert.equal(tests.includes('close'),home.local.food.filter(f=>f.m<=400).length>=3)
+  if(tests.includes('shore'))assert(home.units===1&&home.sand==='Direct beach'&&tests.includes('lively')&&home.evidence.checkout>='2027-01-01'&&home.price<=25000)
+  assert.equal(tests.includes('upgrade'),home.units===1&&home.sand==='Direct beach'&&home.local.food.length>=4&&home.evidence.checkout>='2027-01-01'&&home.price<=15000,home.id)
   assert.notEqual(r.tag,'New research','Select matched photo IDs for '+home.id)
   assert.equal(preview.split('data-home="'+home.id+'"').length,2)
   const article=preview.split('id="review-'+home.id+'"')[1].split('</article>')[0]
@@ -113,3 +125,22 @@ for(const {s,tests} of items){
   assert.equal(tests.includes('lively'),neighborhoods[s.id].lively)
 }
 assert.match(preview,/option value="lively"/)
+assert.deepEqual(items.filter(x=>x.tests.includes('miami')).map(x=>x.s.id).sort(),['bw6','surfside-house'])
+assert(items.some(x=>x.s.id==='gritz-carlton'&&x.tests.includes('shore')))
+assert(preview.includes('Kids’ beach ball drop')&&preview.includes('Johnson Street stage'))
+const {outlook}=await import('../public/family/shore.js')
+for(const {s} of items)assert(outlook[s.id]&&preview.includes(outlook[s.id]),s.id)
+
+// The new price view compares complete quotes. The audit keeps discovery prices separate.
+for(const {s,tests} of items)assert.equal(tests.includes('budget'),s.price>=12000&&s.price<=15000)
+assert(preview.includes('data-band-comparison')&&preview.includes('data/shore-budget.json'))
+const record=data('shore-budget')
+const band=p=>p>=record.band[0]&&p<=record.band[1]
+const hits=record.airbnb.searches.flatMap(area=>area.windows.flatMap(({matches},w)=>matches.map(([id,p])=>({id,w,p}))))
+const distinct=rows=>new Set(rows.map(r=>r.id)).size
+assert.equal(distinct(hits),record.airbnb.distinct_ids)
+assert.equal(distinct(hits.filter(x=>x.w===0)),record.airbnb.main_window_ids)
+assert.equal(distinct(hits.filter(x=>x.w===0&&band(x.p))),record.airbnb.band_main)
+assert.equal(distinct(hits.filter(x=>band(x.p))),record.airbnb.band_any)
+assert.deepEqual(new Set(record.airbnb.findings.map(x=>x.url.split('/').pop())),new Set(hits.filter(x=>band(x.p)).map(x=>x.id)))
+assert.deepEqual(new Set(record.prior_statewide.findings.map(x=>x.url.split('/').pop())),new Set(log.rows.filter(r=>band(r.prices[2])).map(r=>r.id)))

@@ -49,7 +49,11 @@ export const pools = {
   'perfect-view': p('none', 'bad', '🏊 No pool', 'No pool', 'No private or community pool; covered beachfront deck facing Pier Park.'),
   'burnt-bottom': p('private', 'good', '🏊 Private pool', 'Private pool', 'Private pool beside the outdoor kitchen counter and private boardwalk; check heat fee and isolation.'),
   'azure-201': p('shared', 'warn', '🏊 Shared pool', 'Shared pool', 'Shared resort pool deck; verify winter heating and pool gates.'),
-  'pugsys-paradise': p('none', 'bad', '🏊 No pool', 'No pool', 'No pool; direct beachfront townhouse with Gulf-facing deck.')
+  'pugsys-paradise': p('none', 'bad', '🏊 No pool', 'No pool', 'No pool; direct beachfront townhouse with Gulf-facing deck.'),
+  'kokomo-30a': p('shared', 'warn', '🏊 Shared pool', 'Shared pool', 'Heated community pool in the gated Old Florida Beach neighborhood (no private pool).'),
+  'le-fortune': p('private', 'good', '🏊 Private splash pool', 'Splash pool', 'Private Gulf-front splash pool; confirm pool barrier and gate.'),
+  'el-dorado-clearwater': p('private', 'good', '🏊 Private pool', 'Private pool', 'Private backyard heated pool; confirm pool fence and door alarms.'),
+  'modern-oceana': p('shared', 'warn', '🏊 Shared pool', 'Shared pool', 'Shared beachfront condo pool and sun deck; verify pool gating.')
 }
 
 export function poolInfo(s) {

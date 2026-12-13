@@ -1,0 +1,1758 @@
+{
+  "checked": "2026-12-13",
+  "party": "9 adults and one infant aged one",
+  "currency": "USD",
+  "band": [
+    12000,
+    15000
+  ],
+  "question": "Does a higher budget improve beachfront life and short food walks without giving up space or access to Miami?",
+  "note": "Screening evidence only. Search cards are not checkout totals. Prices can change. Zero food pins means no short walk established. It does not rule out a local business. Counts by listing ID can include the same physical house on multiple channels.",
+  "windows": [
+    [
+      "2026-12-26",
+      "2027-01-01"
+    ],
+    [
+      "2026-12-26",
+      "2027-01-02"
+    ],
+    [
+      "2026-12-27",
+      "2027-01-02"
+    ],
+    [
+      "2026-12-25",
+      "2027-01-01"
+    ]
+  ],
+  "guide_at_review": {
+    "commit": "ef3d3e9",
+    "research": 29,
+    "research_under_12000": 24,
+    "under_12000_lively": 4,
+    "direct_one_unit_main_dates": {
+      "under_12000": [
+        19,
+        2
+      ],
+      "from_12000_through_15000": [
+        4,
+        2
+      ],
+      "above_15000": [
+        1,
+        0
+      ],
+      "key": "Number of homes, then number with lively walks. Separate room and bed checks still apply."
+    }
+  },
+  "airbnb": {
+    "method": "Public map search. Entire home and 4+ bedrooms. No price, shopping or beach filter. Four windows including New Year’s Eve in each of 14 coastal boxes. Followed all Next links and excluded nearby suggestions. Each pair is listing ID and displayed stay price. A map area can include inland homes or omit nearby inventory.",
+    "distinct_ids": 85,
+    "main_window_ids": 58,
+    "band_main": 4,
+    "band_any": 10,
+    "findings": [
+      {
+        "url": "https://www.airbnb.com/rooms/1431360797671758853",
+        "prices": [
+          12766,
+          14888,
+          13152,
+          null
+        ],
+        "finding": "Golden Isles waterfront with boat slip. No sandy ocean frontage shown."
+      },
+      {
+        "url": "https://www.airbnb.com/rooms/871811957841686926",
+        "prices": [
+          11943,
+          13421,
+          12042,
+          13421
+        ],
+        "finding": "Casa Grande. Ocean Drive and Lummus Park separate it from the beach. Three kitchens."
+      },
+      {
+        "url": "https://www.airbnb.com/rooms/1804821679941103283",
+        "prices": [
+          12500,
+          14500,
+          12500,
+          14500
+        ],
+        "finding": "Protected cove and bay views. Ocean access by water does not establish a beach at the house."
+      },
+      {
+        "url": "https://www.airbnb.com/rooms/1777104702339400593",
+        "prices": [
+          14671,
+          17094,
+          14952,
+          null
+        ],
+        "finding": "The host describes a drive to the beach, up to two miles away."
+      },
+      {
+        "url": "https://www.airbnb.com/rooms/1750016533523353056",
+        "prices": [
+          null,
+          15632,
+          null,
+          14926
+        ],
+        "finding": "Mango Key. Walk to the beach."
+      },
+      {
+        "url": "https://www.airbnb.com/rooms/1624164664663257053",
+        "prices": [
+          14109,
+          14850,
+          14286,
+          14208
+        ],
+        "finding": "Villa Del Sol again. Two houses back from the beach. Already compared at the lower direct quote."
+      },
+      {
+        "url": "https://www.airbnb.com/rooms/1485207929864851907",
+        "prices": [
+          null,
+          14500,
+          null,
+          null
+        ],
+        "finding": "On a canal. About a five-minute walk to Cortez Beach."
+      },
+      {
+        "url": "https://www.airbnb.com/rooms/1201398383939396589",
+        "prices": [
+          null,
+          null,
+          13758,
+          null
+        ],
+        "finding": "A collection of apartments and efficiencies in Cocoa Beach."
+      },
+      {
+        "url": "https://www.airbnb.com/rooms/1049922675660388225",
+        "prices": [
+          null,
+          12915,
+          null,
+          12915
+        ],
+        "finding": "Five Sea Club II condos on the bay. Walk to Crescent Beach."
+      },
+      {
+        "url": "https://www.airbnb.com/rooms/53032012",
+        "prices": [
+          null,
+          null,
+          13009,
+          null
+        ],
+        "finding": "Sweetwater. Pool and garden near Siesta Village. Direct beachfront not established."
+      }
+    ],
+    "searches": [
+      {
+        "area": "hollywood",
+        "windows": [
+          {
+            "url": "https://www.airbnb.com/s/Florida--United-States/homes?checkin=2026-12-26&checkout=2027-01-01&adults=9&infants=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=4&ne_lat=26.045&ne_lng=-80.11&sw_lat=25.982&sw_lng=-80.12&zoom_level=14&search_by_map=true",
+            "pages": 1,
+            "matches": [
+              [
+                "655730077588511829",
+                21855
+              ],
+              [
+                "1400028946548951425",
+                21855
+              ]
+            ]
+          },
+          {
+            "url": "https://www.airbnb.com/s/Florida--United-States/homes?checkin=2026-12-26&checkout=2027-01-02&adults=9&infants=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=4&ne_lat=26.045&ne_lng=-80.11&sw_lat=25.982&sw_lng=-80.12&zoom_level=14&search_by_map=true",
+            "pages": 1,
+            "matches": [
+              [
+                "655730077588511829",
+                24445
+              ],
+              [
+                "1400028946548951425",
+                24445
+              ]
+            ]
+          },
+          {
+            "url": "https://www.airbnb.com/s/Florida--United-States/homes?checkin=2026-12-27&checkout=2027-01-02&adults=9&infants=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=4&ne_lat=26.045&ne_lng=-80.11&sw_lat=25.982&sw_lng=-80.12&zoom_level=14&search_by_map=true",
+            "pages": 1,
+            "matches": [
+              [
+                "655730077588511829",
+                21997
+              ],
+              [
+                "1400028946548951425",
+                21997
+              ]
+            ]
+          },
+          {
+            "url": "https://www.airbnb.com/s/Florida--United-States/homes?checkin=2026-12-25&checkout=2027-01-01&adults=9&infants=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=4&ne_lat=26.045&ne_lng=-80.11&sw_lat=25.982&sw_lng=-80.12&zoom_level=14&search_by_map=true",
+            "pages": 1,
+            "matches": [
+              [
+                "655730077588511829",
+                23801
+              ],
+              [
+                "1400028946548951425",
+                23801
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "area": "sunny",
+        "windows": [
+          {
+            "url": "https://www.airbnb.com/s/Florida--United-States/homes?checkin=2026-12-26&checkout=2027-01-01&adults=9&infants=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=4&ne_lat=25.982&ne_lng=-80.113&sw_lat=25.881&sw_lng=-80.127&zoom_level=14&search_by_map=true",
+            "pages": 1,
+            "matches": [
+              [
+                "1431360797671758853",
+                12766
+              ]
+            ]
+          },
+          {
+            "url": "https://www.airbnb.com/s/Florida--United-States/homes?checkin=2026-12-26&checkout=2027-01-02&adults=9&infants=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=4&ne_lat=25.982&ne_lng=-80.113&sw_lat=25.881&sw_lng=-80.127&zoom_level=14&search_by_map=true",
+            "pages": 1,
+            "matches": [
+              [
+                "1431360797671758853",
+                14888
+              ]
+            ]
+          },
+          {
+            "url": "https://www.airbnb.com/s/Florida--United-States/homes?checkin=2026-12-27&checkout=2027-01-02&adults=9&infants=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=4&ne_lat=25.982&ne_lng=-80.113&sw_lat=25.881&sw_lng=-80.127&zoom_level=14&search_by_map=true",
+            "pages": 1,
+            "matches": [
+              [
+                "1431360797671758853",
+                13152
+              ]
+            ]
+          },
+          {
+            "url": "https://www.airbnb.com/s/Florida--United-States/homes?checkin=2026-12-25&checkout=2027-01-01&adults=9&infants=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=4&ne_lat=25.982&ne_lng=-80.113&sw_lat=25.881&sw_lng=-80.127&zoom_level=14&search_by_map=true",
+            "pages": 1,
+            "matches": []
+          }
+        ]
+      },
+      {
+        "area": "miamibeach",
+        "windows": [
+          {
+            "url": "https://www.airbnb.com/s/Florida--United-States/homes?checkin=2026-12-26&checkout=2027-01-01&adults=9&infants=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=4&ne_lat=25.881&ne_lng=-80.115&sw_lat=25.767&sw_lng=-80.138&zoom_level=14&search_by_map=true",
+            "pages": 1,
+            "matches": [
+              [
+                "40137190",
+                35561
+              ],
+              [
+                "1526199182720990427",
+                120000
+              ],
+              [
+                "871811957841686926",
+                11943
+              ],
+              [
+                "8311444",
+                36538
+              ],
+              [
+                "856494535178355664",
+                36159
+              ],
+              [
+                "1783412457645871280",
+                119988
+              ],
+              [
+                "1783413031505870393",
+                119988
+              ],
+              [
+                "1804821679941103283",
+                12500
+              ],
+              [
+                "1831336941631706285",
+                35290
+              ],
+              [
+                "1833471076832089939",
+                31200
+              ]
+            ]
+          },
+          {
+            "url": "https://www.airbnb.com/s/Florida--United-States/homes?checkin=2026-12-26&checkout=2027-01-02&adults=9&infants=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=4&ne_lat=25.881&ne_lng=-80.115&sw_lat=25.767&sw_lng=-80.138&zoom_level=14&search_by_map=true",
+            "pages": 1,
+            "matches": [
+              [
+                "40137190",
+                42921
+              ],
+              [
+                "1526199182720990427",
+                126000
+              ],
+              [
+                "871811957841686926",
+                13421
+              ],
+              [
+                "8311444",
+                41849
+              ],
+              [
+                "856494535178355664",
+                43599
+              ],
+              [
+                "1783413031505870393",
+                125988
+              ],
+              [
+                "1804821679941103283",
+                14500
+              ],
+              [
+                "1831336941631706285",
+                41940
+              ],
+              [
+                "1833471076832089939",
+                38400
+              ]
+            ]
+          },
+          {
+            "url": "https://www.airbnb.com/s/Florida--United-States/homes?checkin=2026-12-27&checkout=2027-01-02&adults=9&infants=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=4&ne_lat=25.881&ne_lng=-80.115&sw_lat=25.767&sw_lng=-80.138&zoom_level=14&search_by_map=true",
+            "pages": 1,
+            "matches": [
+              [
+                "40137190",
+                37810
+              ],
+              [
+                "639858245086437001",
+                120067
+              ],
+              [
+                "1526199182720990427",
+                120000
+              ],
+              [
+                "1602334480199480221",
+                115589
+              ],
+              [
+                "1603078847597854792",
+                114789
+              ],
+              [
+                "1603088320955556697",
+                114789
+              ],
+              [
+                "871811957841686926",
+                12042
+              ],
+              [
+                "8311444",
+                38538
+              ],
+              [
+                "856494535178355664",
+                38408
+              ],
+              [
+                "1783413031505870393",
+                119988
+              ],
+              [
+                "1783419504366138770",
+                119988
+              ],
+              [
+                "1804821679941103283",
+                12500
+              ],
+              [
+                "1831336941631706285",
+                36210
+              ],
+              [
+                "1833471076832089939",
+                31200
+              ]
+            ]
+          },
+          {
+            "url": "https://www.airbnb.com/s/Florida--United-States/homes?checkin=2026-12-25&checkout=2027-01-01&adults=9&infants=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=4&ne_lat=25.881&ne_lng=-80.115&sw_lat=25.767&sw_lng=-80.138&zoom_level=14&search_by_map=true",
+            "pages": 1,
+            "matches": [
+              [
+                "40137190",
+                40941
+              ],
+              [
+                "1526199182720990427",
+                126000
+              ],
+              [
+                "871811957841686926",
+                13421
+              ],
+              [
+                "8311444",
+                39949
+              ],
+              [
+                "856494535178355664",
+                41619
+              ],
+              [
+                "1783413031505870393",
+                125988
+              ],
+              [
+                "1804821679941103283",
+                14500
+              ],
+              [
+                "1831336941631706285",
+                41020
+              ],
+              [
+                "1833471076832089939",
+                38400
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "area": "lauderdale",
+        "windows": [
+          {
+            "url": "https://www.airbnb.com/s/Florida--United-States/homes?checkin=2026-12-26&checkout=2027-01-01&adults=9&infants=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=4&ne_lat=26.208&ne_lng=-80.09&sw_lat=26.096&sw_lng=-80.114&zoom_level=14&search_by_map=true",
+            "pages": 1,
+            "matches": [
+              [
+                "50624136",
+                17881
+              ],
+              [
+                "826618785075634791",
+                19231
+              ],
+              [
+                "1277504112988693450",
+                28825
+              ],
+              [
+                "1553712526036227810",
+                4253
+              ],
+              [
+                "1263884833572462317",
+                18359
+              ],
+              [
+                "565277160232194625",
+                29060
+              ],
+              [
+                "1261895367842829565",
+                10313
+              ],
+              [
+                "1750276256030475157",
+                3675
+              ],
+              [
+                "1777104702339400593",
+                14671
+              ],
+              [
+                "1796695370615400847",
+                33550
+              ]
+            ]
+          },
+          {
+            "url": "https://www.airbnb.com/s/Florida--United-States/homes?checkin=2026-12-26&checkout=2027-01-02&adults=9&infants=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=4&ne_lat=26.208&ne_lng=-80.09&sw_lat=26.096&sw_lng=-80.114&zoom_level=14&search_by_map=true",
+            "pages": 1,
+            "matches": [
+              [
+                "826618785075634791",
+                19293
+              ],
+              [
+                "1277504112988693450",
+                29696
+              ],
+              [
+                "1553712526036227810",
+                4483
+              ],
+              [
+                "47710123",
+                17896
+              ],
+              [
+                "1263884833572462317",
+                21479
+              ],
+              [
+                "1291287984675080696",
+                38719
+              ],
+              [
+                "1315417291839935110",
+                504000
+              ],
+              [
+                "565277160232194625",
+                33695
+              ],
+              [
+                "1261895367842829565",
+                10937
+              ],
+              [
+                "1729634358343037172",
+                19499
+              ],
+              [
+                "1750016533523353056",
+                15632
+              ],
+              [
+                "1750276256030475157",
+                4275
+              ],
+              [
+                "1777104702339400593",
+                17094
+              ],
+              [
+                "1796695370615400847",
+                40054
+              ]
+            ]
+          },
+          {
+            "url": "https://www.airbnb.com/s/Florida--United-States/homes?checkin=2026-12-27&checkout=2027-01-02&adults=9&infants=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=4&ne_lat=26.208&ne_lng=-80.09&sw_lat=26.096&sw_lng=-80.114&zoom_level=14&search_by_map=true",
+            "pages": 1,
+            "matches": [
+              [
+                "826618785075634791",
+                19231
+              ],
+              [
+                "1277504112988693450",
+                29096
+              ],
+              [
+                "1553712526036227810",
+                4253
+              ],
+              [
+                "1263884833572462317",
+                18679
+              ],
+              [
+                "565277160232194625",
+                29060
+              ],
+              [
+                "1261895367842829565",
+                9817
+              ],
+              [
+                "1750276256030475157",
+                3725
+              ],
+              [
+                "1777104702339400593",
+                14952
+              ],
+              [
+                "1796695370615400847",
+                34125
+              ]
+            ]
+          },
+          {
+            "url": "https://www.airbnb.com/s/Florida--United-States/homes?checkin=2026-12-25&checkout=2027-01-01&adults=9&infants=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=4&ne_lat=26.208&ne_lng=-80.09&sw_lat=26.096&sw_lng=-80.114&zoom_level=14&search_by_map=true",
+            "pages": 1,
+            "matches": [
+              [
+                "826618785075634791",
+                19293
+              ],
+              [
+                "1277504112988693450",
+                28706
+              ],
+              [
+                "1553712526036227810",
+                4483
+              ],
+              [
+                "47710123",
+                17590
+              ],
+              [
+                "1263884833572462317",
+                21159
+              ],
+              [
+                "1291287984675080696",
+                38150
+              ],
+              [
+                "1315417291839935110",
+                504000
+              ],
+              [
+                "565277160232194625",
+                33695
+              ],
+              [
+                "1261895367842829565",
+                10898
+              ],
+              [
+                "1729634358343037172",
+                21099
+              ],
+              [
+                "1750016533523353056",
+                14926
+              ],
+              [
+                "1750276256030475157",
+                4225
+              ],
+              [
+                "1796695370615400847",
+                38542
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "area": "pompano",
+        "windows": [
+          {
+            "url": "https://www.airbnb.com/s/Florida--United-States/homes?checkin=2026-12-26&checkout=2027-01-01&adults=9&infants=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=4&ne_lat=26.33&ne_lng=-80.069&sw_lat=26.208&sw_lng=-80.099&zoom_level=14&search_by_map=true",
+            "pages": 1,
+            "matches": [
+              [
+                "1287758516197263832",
+                7323
+              ]
+            ]
+          },
+          {
+            "url": "https://www.airbnb.com/s/Florida--United-States/homes?checkin=2026-12-26&checkout=2027-01-02&adults=9&infants=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=4&ne_lat=26.33&ne_lng=-80.069&sw_lat=26.208&sw_lng=-80.099&zoom_level=14&search_by_map=true",
+            "pages": 1,
+            "matches": [
+              [
+                "1287758516197263832",
+                8824
+              ],
+              [
+                "1828619877298121903",
+                28404
+              ]
+            ]
+          },
+          {
+            "url": "https://www.airbnb.com/s/Florida--United-States/homes?checkin=2026-12-27&checkout=2027-01-02&adults=9&infants=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=4&ne_lat=26.33&ne_lng=-80.069&sw_lat=26.208&sw_lng=-80.099&zoom_level=14&search_by_map=true",
+            "pages": 1,
+            "matches": [
+              [
+                "1287758516197263832",
+                7929
+              ]
+            ]
+          },
+          {
+            "url": "https://www.airbnb.com/s/Florida--United-States/homes?checkin=2026-12-25&checkout=2027-01-01&adults=9&infants=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=4&ne_lat=26.33&ne_lng=-80.069&sw_lat=26.208&sw_lng=-80.099&zoom_level=14&search_by_map=true",
+            "pages": 1,
+            "matches": [
+              [
+                "1828619877298121903",
+                28404
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "area": "delray",
+        "windows": [
+          {
+            "url": "https://www.airbnb.com/s/Florida--United-States/homes?checkin=2026-12-26&checkout=2027-01-01&adults=9&infants=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=4&ne_lat=26.488&ne_lng=-80.052&sw_lat=26.328&sw_lng=-80.075&zoom_level=14&search_by_map=true",
+            "pages": 1,
+            "matches": []
+          },
+          {
+            "url": "https://www.airbnb.com/s/Florida--United-States/homes?checkin=2026-12-26&checkout=2027-01-02&adults=9&infants=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=4&ne_lat=26.488&ne_lng=-80.052&sw_lat=26.328&sw_lng=-80.075&zoom_level=14&search_by_map=true",
+            "pages": 1,
+            "matches": []
+          },
+          {
+            "url": "https://www.airbnb.com/s/Florida--United-States/homes?checkin=2026-12-27&checkout=2027-01-02&adults=9&infants=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=4&ne_lat=26.488&ne_lng=-80.052&sw_lat=26.328&sw_lng=-80.075&zoom_level=14&search_by_map=true",
+            "pages": 1,
+            "matches": []
+          },
+          {
+            "url": "https://www.airbnb.com/s/Florida--United-States/homes?checkin=2026-12-25&checkout=2027-01-01&adults=9&infants=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=4&ne_lat=26.488&ne_lng=-80.052&sw_lat=26.328&sw_lng=-80.075&zoom_level=14&search_by_map=true",
+            "pages": 1,
+            "matches": []
+          }
+        ]
+      },
+      {
+        "area": "lakeworth",
+        "windows": [
+          {
+            "url": "https://www.airbnb.com/s/Florida--United-States/homes?checkin=2026-12-26&checkout=2027-01-01&adults=9&infants=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=4&ne_lat=26.793&ne_lng=-80.026&sw_lat=26.49&sw_lng=-80.051&zoom_level=14&search_by_map=true",
+            "pages": 1,
+            "matches": [
+              [
+                "53414953",
+                30790
+              ]
+            ]
+          },
+          {
+            "url": "https://www.airbnb.com/s/Florida--United-States/homes?checkin=2026-12-26&checkout=2027-01-02&adults=9&infants=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=4&ne_lat=26.793&ne_lng=-80.026&sw_lat=26.49&sw_lng=-80.051&zoom_level=14&search_by_map=true",
+            "pages": 1,
+            "matches": [
+              [
+                "53414953",
+                21880
+              ]
+            ]
+          },
+          {
+            "url": "https://www.airbnb.com/s/Florida--United-States/homes?checkin=2026-12-27&checkout=2027-01-02&adults=9&infants=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=4&ne_lat=26.793&ne_lng=-80.026&sw_lat=26.49&sw_lng=-80.051&zoom_level=14&search_by_map=true",
+            "pages": 1,
+            "matches": [
+              [
+                "53414953",
+                30790
+              ]
+            ]
+          },
+          {
+            "url": "https://www.airbnb.com/s/Florida--United-States/homes?checkin=2026-12-25&checkout=2027-01-01&adults=9&infants=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=4&ne_lat=26.793&ne_lng=-80.026&sw_lat=26.49&sw_lng=-80.051&zoom_level=14&search_by_map=true",
+            "pages": 1,
+            "matches": [
+              [
+                "53414953",
+                21880
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "area": "clearwater",
+        "windows": [
+          {
+            "url": "https://www.airbnb.com/s/Florida--United-States/homes?checkin=2026-12-26&checkout=2027-01-01&adults=9&infants=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=4&ne_lat=28.01&ne_lng=-82.82&sw_lat=27.947&sw_lng=-82.839&zoom_level=14&search_by_map=true",
+            "pages": 1,
+            "matches": []
+          },
+          {
+            "url": "https://www.airbnb.com/s/Florida--United-States/homes?checkin=2026-12-26&checkout=2027-01-02&adults=9&infants=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=4&ne_lat=28.01&ne_lng=-82.82&sw_lat=27.947&sw_lng=-82.839&zoom_level=14&search_by_map=true",
+            "pages": 1,
+            "matches": []
+          },
+          {
+            "url": "https://www.airbnb.com/s/Florida--United-States/homes?checkin=2026-12-27&checkout=2027-01-02&adults=9&infants=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=4&ne_lat=28.01&ne_lng=-82.82&sw_lat=27.947&sw_lng=-82.839&zoom_level=14&search_by_map=true",
+            "pages": 1,
+            "matches": []
+          },
+          {
+            "url": "https://www.airbnb.com/s/Florida--United-States/homes?checkin=2026-12-25&checkout=2027-01-01&adults=9&infants=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=4&ne_lat=28.01&ne_lng=-82.82&sw_lat=27.947&sw_lng=-82.839&zoom_level=14&search_by_map=true",
+            "pages": 1,
+            "matches": []
+          }
+        ]
+      },
+      {
+        "area": "indianrocks",
+        "windows": [
+          {
+            "url": "https://www.airbnb.com/s/Florida--United-States/homes?checkin=2026-12-26&checkout=2027-01-01&adults=9&infants=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=4&ne_lat=27.941&ne_lng=-82.827&sw_lat=27.825&sw_lng=-82.852&zoom_level=14&search_by_map=true",
+            "pages": 2,
+            "matches": [
+              [
+                "40040419",
+                3211
+              ],
+              [
+                "51663649",
+                5614
+              ],
+              [
+                "656681345726774752",
+                2319
+              ],
+              [
+                "985704873289470567",
+                5749
+              ],
+              [
+                "1364613887601441198",
+                4760
+              ],
+              [
+                "1483509469383828307",
+                7549
+              ],
+              [
+                "1542776927361424505",
+                4233
+              ],
+              [
+                "32780948",
+                4185
+              ],
+              [
+                "1379057675892487975",
+                2720
+              ],
+              [
+                "42811233",
+                6277
+              ],
+              [
+                "50029033",
+                4185
+              ],
+              [
+                "50029043",
+                4185
+              ],
+              [
+                "50029045",
+                6277
+              ],
+              [
+                "54246578",
+                6277
+              ],
+              [
+                "54246900",
+                6277
+              ],
+              [
+                "54246943",
+                4185
+              ],
+              [
+                "54246984",
+                4185
+              ],
+              [
+                "629581397737331148",
+                4185
+              ],
+              [
+                "1553852712917348216",
+                3275
+              ],
+              [
+                "1806205756832516699",
+                10025
+              ],
+              [
+                "1820413046489904830",
+                15200
+              ]
+            ]
+          },
+          {
+            "url": "https://www.airbnb.com/s/Florida--United-States/homes?checkin=2026-12-26&checkout=2027-01-02&adults=9&infants=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=4&ne_lat=27.941&ne_lng=-82.827&sw_lat=27.825&sw_lng=-82.852&zoom_level=14&search_by_map=true",
+            "pages": 2,
+            "matches": [
+              [
+                "40040419",
+                3379
+              ],
+              [
+                "51663649",
+                5728
+              ],
+              [
+                "656681345726774752",
+                2531
+              ],
+              [
+                "985704873289470567",
+                5710
+              ],
+              [
+                "1364613887601441198",
+                4858
+              ],
+              [
+                "1483509469383828307",
+                8730
+              ],
+              [
+                "1542776927361424505",
+                4141
+              ],
+              [
+                "32780948",
+                4650
+              ],
+              [
+                "1379057675892487975",
+                2782
+              ],
+              [
+                "42811233",
+                6975
+              ],
+              [
+                "50029033",
+                4650
+              ],
+              [
+                "50029043",
+                4650
+              ],
+              [
+                "50029045",
+                6975
+              ],
+              [
+                "54246578",
+                6975
+              ],
+              [
+                "54246900",
+                6975
+              ],
+              [
+                "54246943",
+                4650
+              ],
+              [
+                "54246984",
+                4650
+              ],
+              [
+                "629581397737331148",
+                4650
+              ],
+              [
+                "1553852712917348216",
+                3678
+              ],
+              [
+                "1806205756832516699",
+                10895
+              ],
+              [
+                "1820413046489904830",
+                17600
+              ]
+            ]
+          },
+          {
+            "url": "https://www.airbnb.com/s/Florida--United-States/homes?checkin=2026-12-27&checkout=2027-01-02&adults=9&infants=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=4&ne_lat=27.941&ne_lng=-82.827&sw_lat=27.825&sw_lng=-82.852&zoom_level=14&search_by_map=true",
+            "pages": 2,
+            "matches": [
+              [
+                "40040419",
+                3211
+              ],
+              [
+                "51663649",
+                5614
+              ],
+              [
+                "656681345726774752",
+                2311
+              ],
+              [
+                "985704873289470567",
+                5795
+              ],
+              [
+                "1364613887601441198",
+                4560
+              ],
+              [
+                "1483509469383828307",
+                7686
+              ],
+              [
+                "1542776927361424505",
+                4233
+              ],
+              [
+                "32780948",
+                3953
+              ],
+              [
+                "773282778358366414",
+                3620
+              ],
+              [
+                "1045762470446122600",
+                3295
+              ],
+              [
+                "1379057675892487975",
+                2547
+              ],
+              [
+                "42811233",
+                5929
+              ],
+              [
+                "50029033",
+                3953
+              ],
+              [
+                "50029043",
+                3953
+              ],
+              [
+                "50029045",
+                5929
+              ],
+              [
+                "54246578",
+                5929
+              ],
+              [
+                "54246900",
+                5929
+              ],
+              [
+                "54246943",
+                3953
+              ],
+              [
+                "54246984",
+                3953
+              ],
+              [
+                "629581397737331148",
+                3953
+              ],
+              [
+                "855125191483567012",
+                2942
+              ],
+              [
+                "1036257484684880486",
+                4335
+              ],
+              [
+                "1553852712917348216",
+                3240
+              ],
+              [
+                "1806205756832516699",
+                10025
+              ],
+              [
+                "1820413046489904830",
+                15200
+              ]
+            ]
+          },
+          {
+            "url": "https://www.airbnb.com/s/Florida--United-States/homes?checkin=2026-12-25&checkout=2027-01-01&adults=9&infants=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=4&ne_lat=27.941&ne_lng=-82.827&sw_lat=27.825&sw_lng=-82.852&zoom_level=14&search_by_map=true",
+            "pages": 2,
+            "matches": [
+              [
+                "40040419",
+                3379
+              ],
+              [
+                "51663649",
+                5728
+              ],
+              [
+                "656681345726774752",
+                2539
+              ],
+              [
+                "985704873289470567",
+                5631
+              ],
+              [
+                "1483509469383828307",
+                8436
+              ],
+              [
+                "1542776927361424505",
+                4141
+              ],
+              [
+                "32780948",
+                4629
+              ],
+              [
+                "1379057675892487975",
+                2938
+              ],
+              [
+                "42811233",
+                6942
+              ],
+              [
+                "50029033",
+                4629
+              ],
+              [
+                "50029043",
+                4629
+              ],
+              [
+                "50029045",
+                6942
+              ],
+              [
+                "54246578",
+                6942
+              ],
+              [
+                "54246900",
+                6942
+              ],
+              [
+                "54246943",
+                4629
+              ],
+              [
+                "54246984",
+                4629
+              ],
+              [
+                "629581397737331148",
+                4629
+              ],
+              [
+                "1553852712917348216",
+                3692
+              ],
+              [
+                "1806205756832516699",
+                10895
+              ],
+              [
+                "1820413046489904830",
+                17600
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "area": "johnspass",
+        "windows": [
+          {
+            "url": "https://www.airbnb.com/s/Florida--United-States/homes?checkin=2026-12-26&checkout=2027-01-01&adults=9&infants=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=4&ne_lat=27.825&ne_lng=-82.746&sw_lat=27.717&sw_lng=-82.83&zoom_level=14&search_by_map=true",
+            "pages": 1,
+            "matches": [
+              [
+                "813313049109656320",
+                2997
+              ],
+              [
+                "23589431",
+                4175
+              ],
+              [
+                "565870450896938773",
+                8437
+              ],
+              [
+                "1671345623838180399",
+                4788
+              ],
+              [
+                "1671726884235625221",
+                4951
+              ],
+              [
+                "1709670098735383323",
+                9800
+              ],
+              [
+                "1826527511084382333",
+                7142
+              ],
+              [
+                "1829737397609385807",
+                3080
+              ]
+            ]
+          },
+          {
+            "url": "https://www.airbnb.com/s/Florida--United-States/homes?checkin=2026-12-26&checkout=2027-01-02&adults=9&infants=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=4&ne_lat=27.825&ne_lng=-82.746&sw_lat=27.717&sw_lng=-82.83&zoom_level=14&search_by_map=true",
+            "pages": 1,
+            "matches": [
+              [
+                "813313049109656320",
+                3478
+              ],
+              [
+                "1470271696379140818",
+                6229
+              ],
+              [
+                "23589431",
+                4487
+              ],
+              [
+                "31291633",
+                6404
+              ],
+              [
+                "565870450896938773",
+                9369
+              ],
+              [
+                "1671345623838180399",
+                5436
+              ],
+              [
+                "1709670098735383323",
+                11400
+              ],
+              [
+                "1826527511084382333",
+                7733
+              ],
+              [
+                "1829737397609385807",
+                3218
+              ]
+            ]
+          },
+          {
+            "url": "https://www.airbnb.com/s/Florida--United-States/homes?checkin=2026-12-27&checkout=2027-01-02&adults=9&infants=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=4&ne_lat=27.825&ne_lng=-82.746&sw_lat=27.717&sw_lng=-82.83&zoom_level=14&search_by_map=true",
+            "pages": 1,
+            "matches": [
+              [
+                "813313049109656320",
+                2997
+              ],
+              [
+                "23589431",
+                4175
+              ],
+              [
+                "565870450896938773",
+                8322
+              ],
+              [
+                "1671345623838180399",
+                4715
+              ],
+              [
+                "1709670098735383323",
+                9800
+              ],
+              [
+                "1826527511084382333",
+                6983
+              ],
+              [
+                "1829737397609385807",
+                3080
+              ]
+            ]
+          },
+          {
+            "url": "https://www.airbnb.com/s/Florida--United-States/homes?checkin=2026-12-25&checkout=2027-01-01&adults=9&infants=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=4&ne_lat=27.825&ne_lng=-82.746&sw_lat=27.717&sw_lng=-82.83&zoom_level=14&search_by_map=true",
+            "pages": 1,
+            "matches": [
+              [
+                "813313049109656320",
+                3373
+              ],
+              [
+                "1470271696379140818",
+                6315
+              ],
+              [
+                "23589431",
+                4487
+              ],
+              [
+                "31291633",
+                6403
+              ],
+              [
+                "565870450896938773",
+                9480
+              ],
+              [
+                "1671345623838180399",
+                5387
+              ],
+              [
+                "1671726884235625221",
+                5077
+              ],
+              [
+                "1709670098735383323",
+                11400
+              ],
+              [
+                "1826527511084382333",
+                7892
+              ],
+              [
+                "1829737397609385807",
+                3218
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "area": "bradenton",
+        "windows": [
+          {
+            "url": "https://www.airbnb.com/s/Florida--United-States/homes?checkin=2026-12-26&checkout=2027-01-01&adults=9&infants=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=4&ne_lat=27.543&ne_lng=-82.679&sw_lat=27.44&sw_lng=-82.754&zoom_level=14&search_by_map=true",
+            "pages": 1,
+            "matches": [
+              [
+                "1624164664663257053",
+                14109
+              ],
+              [
+                "1724246723520828934",
+                26370
+              ]
+            ]
+          },
+          {
+            "url": "https://www.airbnb.com/s/Florida--United-States/homes?checkin=2026-12-26&checkout=2027-01-02&adults=9&infants=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=4&ne_lat=27.543&ne_lng=-82.679&sw_lat=27.44&sw_lng=-82.754&zoom_level=14&search_by_map=true",
+            "pages": 1,
+            "matches": [
+              [
+                "1485207929864851907",
+                14500
+              ],
+              [
+                "1493435493772683613",
+                16568
+              ],
+              [
+                "1497439041371256266",
+                16117
+              ],
+              [
+                "1624164664663257053",
+                14850
+              ],
+              [
+                "1724246723520828934",
+                27630
+              ],
+              [
+                "1830709483091527295",
+                21250
+              ]
+            ]
+          },
+          {
+            "url": "https://www.airbnb.com/s/Florida--United-States/homes?checkin=2026-12-27&checkout=2027-01-02&adults=9&infants=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=4&ne_lat=27.543&ne_lng=-82.679&sw_lat=27.44&sw_lng=-82.754&zoom_level=14&search_by_map=true",
+            "pages": 1,
+            "matches": [
+              [
+                "53978761",
+                17739
+              ],
+              [
+                "1624164664663257053",
+                14286
+              ],
+              [
+                "1724246723520828934",
+                26370
+              ],
+              [
+                "1830709483091527295",
+                19480
+              ]
+            ]
+          },
+          {
+            "url": "https://www.airbnb.com/s/Florida--United-States/homes?checkin=2026-12-25&checkout=2027-01-01&adults=9&infants=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=4&ne_lat=27.543&ne_lng=-82.679&sw_lat=27.44&sw_lng=-82.754&zoom_level=14&search_by_map=true",
+            "pages": 1,
+            "matches": [
+              [
+                "1624164664663257053",
+                14208
+              ],
+              [
+                "1724246723520828934",
+                26591
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "area": "cocoa",
+        "windows": [
+          {
+            "url": "https://www.airbnb.com/s/Florida--United-States/homes?checkin=2026-12-26&checkout=2027-01-01&adults=9&infants=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=4&ne_lat=28.406&ne_lng=-80.587&sw_lat=28.301&sw_lng=-80.616&zoom_level=14&search_by_map=true",
+            "pages": 1,
+            "matches": [
+              [
+                "1392796635191036581",
+                2706
+              ]
+            ]
+          },
+          {
+            "url": "https://www.airbnb.com/s/Florida--United-States/homes?checkin=2026-12-26&checkout=2027-01-02&adults=9&infants=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=4&ne_lat=28.406&ne_lng=-80.587&sw_lat=28.301&sw_lng=-80.616&zoom_level=14&search_by_map=true",
+            "pages": 1,
+            "matches": [
+              [
+                "1392796635191036581",
+                3157
+              ]
+            ]
+          },
+          {
+            "url": "https://www.airbnb.com/s/Florida--United-States/homes?checkin=2026-12-27&checkout=2027-01-02&adults=9&infants=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=4&ne_lat=28.406&ne_lng=-80.587&sw_lat=28.301&sw_lng=-80.616&zoom_level=14&search_by_map=true",
+            "pages": 1,
+            "matches": [
+              [
+                "1201398383939396589",
+                13758
+              ],
+              [
+                "1392796635191036581",
+                2706
+              ]
+            ]
+          },
+          {
+            "url": "https://www.airbnb.com/s/Florida--United-States/homes?checkin=2026-12-25&checkout=2027-01-01&adults=9&infants=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=4&ne_lat=28.406&ne_lng=-80.587&sw_lat=28.301&sw_lng=-80.616&zoom_level=14&search_by_map=true",
+            "pages": 1,
+            "matches": [
+              [
+                "1392796635191036581",
+                3157
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "area": "deerfieldnorth",
+        "windows": [
+          {
+            "url": "https://www.airbnb.com/s/Florida--United-States/homes?checkin=2026-12-26&checkout=2027-01-01&adults=9&infants=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=4&ne_lat=26.364&ne_lng=-80.063&sw_lat=26.29&sw_lng=-80.09&zoom_level=14&search_by_map=true",
+            "pages": 1,
+            "matches": []
+          },
+          {
+            "url": "https://www.airbnb.com/s/Florida--United-States/homes?checkin=2026-12-26&checkout=2027-01-02&adults=9&infants=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=4&ne_lat=26.364&ne_lng=-80.063&sw_lat=26.29&sw_lng=-80.09&zoom_level=14&search_by_map=true",
+            "pages": 1,
+            "matches": [
+              [
+                "1828619877298121903",
+                28404
+              ]
+            ]
+          },
+          {
+            "url": "https://www.airbnb.com/s/Florida--United-States/homes?checkin=2026-12-27&checkout=2027-01-02&adults=9&infants=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=4&ne_lat=26.364&ne_lng=-80.063&sw_lat=26.29&sw_lng=-80.09&zoom_level=14&search_by_map=true",
+            "pages": 1,
+            "matches": []
+          },
+          {
+            "url": "https://www.airbnb.com/s/Florida--United-States/homes?checkin=2026-12-25&checkout=2027-01-01&adults=9&infants=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=4&ne_lat=26.364&ne_lng=-80.063&sw_lat=26.29&sw_lng=-80.09&zoom_level=14&search_by_map=true",
+            "pages": 1,
+            "matches": [
+              [
+                "1828619877298121903",
+                28404
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "area": "siesta",
+        "windows": [
+          {
+            "url": "https://www.airbnb.com/s/Florida--United-States/homes?checkin=2026-12-26&checkout=2027-01-01&adults=9&infants=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=4&ne_lat=27.287&ne_lng=-82.539&sw_lat=27.243&sw_lng=-82.576&zoom_level=14&search_by_map=true",
+            "pages": 1,
+            "matches": [
+              [
+                "1656157346769137239",
+                20070
+              ]
+            ]
+          },
+          {
+            "url": "https://www.airbnb.com/s/Florida--United-States/homes?checkin=2026-12-26&checkout=2027-01-02&adults=9&infants=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=4&ne_lat=27.287&ne_lng=-82.539&sw_lat=27.243&sw_lng=-82.576&zoom_level=14&search_by_map=true",
+            "pages": 1,
+            "matches": [
+              [
+                "1049922675660388225",
+                12915
+              ],
+              [
+                "1835788105409319217",
+                4742
+              ]
+            ]
+          },
+          {
+            "url": "https://www.airbnb.com/s/Florida--United-States/homes?checkin=2026-12-27&checkout=2027-01-02&adults=9&infants=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=4&ne_lat=27.287&ne_lng=-82.539&sw_lat=27.243&sw_lng=-82.576&zoom_level=14&search_by_map=true",
+            "pages": 1,
+            "matches": [
+              [
+                "1547799614557075231",
+                16295
+              ],
+              [
+                "53032012",
+                13009
+              ]
+            ]
+          },
+          {
+            "url": "https://www.airbnb.com/s/Florida--United-States/homes?checkin=2026-12-25&checkout=2027-01-01&adults=9&infants=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=4&ne_lat=27.287&ne_lng=-82.539&sw_lat=27.243&sw_lng=-82.576&zoom_level=14&search_by_map=true",
+            "pages": 1,
+            "matches": [
+              [
+                "1049922675660388225",
+                12915
+              ],
+              [
+                "1835788105409319217",
+                4690
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "prior_statewide": {
+    "source": "food-sweep.json",
+    "method": "Rechecked every main-window search card in the stated band across both sites. A new Vrbo map request returned HTTP 429. These are earlier dated cards, with property descriptions and walk records used to check fit.",
+    "findings": [
+      {
+        "source": "Vrbo",
+        "url": "https://www.vrbo.com/3841407",
+        "card": 13280,
+        "finding": "Two houses."
+      },
+      {
+        "source": "Vrbo",
+        "url": "https://www.vrbo.com/2504962",
+        "card": 13201,
+        "finding": "Five O’Clock, already compared."
+      },
+      {
+        "source": "Vrbo",
+        "url": "https://www.vrbo.com/5100030",
+        "card": 12920,
+        "finding": "Shared Moments. Carriage house and zero mapped food stops within 800 m."
+      },
+      {
+        "source": "Vrbo",
+        "url": "https://www.vrbo.com/4042062",
+        "card": 14220,
+        "finding": "Ole River site. No food stops mapped within 800 m."
+      },
+      {
+        "source": "Vrbo",
+        "url": "https://www.vrbo.com/4183729",
+        "card": 13189,
+        "finding": "Sugar Sands Sanctuary. No food stops mapped within 800 m."
+      },
+      {
+        "source": "Vrbo",
+        "url": "https://www.vrbo.com/1502681",
+        "card": 12277,
+        "finding": "Gritz Carlton, already compared."
+      },
+      {
+        "source": "Vrbo",
+        "url": "https://www.vrbo.com/2707907",
+        "card": 12520,
+        "finding": "224 Winston, already compared."
+      },
+      {
+        "source": "Vrbo",
+        "url": "https://www.vrbo.com/5465275",
+        "card": 12150,
+        "finding": "Sea Turtle Cottage, already compared."
+      },
+      {
+        "source": "Vrbo",
+        "url": "https://www.vrbo.com/5437619",
+        "card": 14503,
+        "finding": "Mermaid Cove. The lagoon is at the house. The ocean is across the road."
+      },
+      {
+        "source": "Vrbo",
+        "url": "https://www.vrbo.com/2592773",
+        "card": 12875,
+        "finding": "Shellstone Cottage. Fourth room has bunks. No food stops mapped within 800 m."
+      },
+      {
+        "source": "Vrbo",
+        "url": "https://www.vrbo.com/3879879",
+        "card": 13231,
+        "finding": "Villas Belvedere A. No food stops mapped within 800 m."
+      },
+      {
+        "source": "Vrbo",
+        "url": "https://www.vrbo.com/1986980",
+        "card": 12669,
+        "finding": "Three bedrooms in the search results."
+      },
+      {
+        "source": "Vrbo",
+        "url": "https://www.vrbo.com/4847606",
+        "card": 12992,
+        "finding": "Three bedrooms in the search results."
+      },
+      {
+        "source": "Airbnb",
+        "url": "https://www.airbnb.com/rooms/1605150168033534360",
+        "card": 12009,
+        "finding": "Shared Moments, also Vrbo 5100030."
+      },
+      {
+        "source": "Airbnb",
+        "url": "https://www.airbnb.com/rooms/625363385344291426",
+        "card": 13550,
+        "finding": "224 Winston, also Vrbo 2707907."
+      },
+      {
+        "source": "Airbnb",
+        "url": "https://www.airbnb.com/rooms/1624164664663257053",
+        "card": 14109,
+        "finding": "Villa Del Sol again. Two houses back from the beach. Already compared at the lower direct quote."
+      },
+      {
+        "source": "Airbnb",
+        "url": "https://www.airbnb.com/rooms/1751507840563083797",
+        "card": 14852,
+        "finding": "Mermaid Cove, also Vrbo 5437619."
+      },
+      {
+        "source": "Airbnb",
+        "url": "https://www.airbnb.com/rooms/1602533122105889377",
+        "card": 13269,
+        "finding": "Seagrove. About a five-minute walk to a beach access."
+      },
+      {
+        "source": "Airbnb",
+        "url": "https://www.airbnb.com/rooms/599157138522417227",
+        "card": 12654,
+        "finding": "Slice of Paradise. Short walk to the beach. No confirmed walk-out dining porch at the sand."
+      },
+      {
+        "source": "Airbnb",
+        "url": "https://www.airbnb.com/rooms/1759588368352477514",
+        "card": 12184,
+        "finding": "Two houses."
+      },
+      {
+        "source": "Airbnb",
+        "url": "https://www.airbnb.com/rooms/1759591588003430293",
+        "card": 12184,
+        "finding": "Two houses."
+      }
+    ]
+  },
+  "extra_checks": [
+    {
+      "url": "https://www.vrbo.com/1422079",
+      "finding": "408 Blue Mountain. Even at $21,762 before tax confirmation, the host reports the private beach access closed for repairs with reopening expected in early 2027."
+    },
+    {
+      "url": "https://www.vrbo.com/1597361",
+      "finding": "On Hollywood Beach, sleeps eight."
+    },
+    {
+      "url": "https://www.vrbo.com/2518543",
+      "finding": "Two separate condos on the same floor in Hollywood."
+    },
+    {
+      "url": "https://www.airbnb.com/rooms/1634477023840767781",
+      "finding": "Sian Oceanfront penthouse. Three kings and two queens, with a shared fourth room for adult nine. No verified dates or total. High-rise with balconies."
+    }
+  ],
+  "expedia": {
+    "method": "Supplemental vacation rental search for main dates, minimum four bedrooms requested. Returned results did not always respect the filters. Screened actual totals across ten areas. No confirmed direct beach match in band.",
+    "ids_screened": 122,
+    "band": [
+      {
+        "id": "92952720",
+        "name": "Fort Lauderdale 8BR Duplex for 24 | 2 Saltwater Pools, Near Las Olas & Beach",
+        "usd": 12675,
+        "reason": "Duplex near Las Olas, inland."
+      },
+      {
+        "id": "96065049",
+        "name": "★★★★★ Spacious Modern Coastal Retreat w/ Pool Minutes from the Beach- NO SMOKING",
+        "usd": 14799,
+        "reason": "Pompano Beach house a drive from the beach. See Vrbo 3507274."
+      },
+      {
+        "id": "89869370",
+        "name": "Amazing Waterfront Home w/ Pool - walk to the Beach!",
+        "usd": 12085,
+        "reason": "Waterfront house with a separate walk to the beach. See Vrbo 3155905."
+      }
+    ]
+  }
+}
