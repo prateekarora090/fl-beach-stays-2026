@@ -355,7 +355,7 @@ export function photoReview(stays,uber={},offline=false){
   return `<section class="porch-review" aria-labelledby="porch-heading">
     <div class="porch-head">
       <div class="kicker">Research · 9 adults + 1 infant · $25,000 limit</div>
-      ${offline?'':'<a class="coast-entry" href="#research/vrbo">New Vrbo checks · Miami coast, photos and a five-night Broadwalk price →</a>'}
+      ${offline?'':'<a class="coast-entry" href="#research/waterfront">Waterfront near Miami · full weeks and six-night homes with photos →</a><br><a class="coast-entry" href="#research/vrbo">New Vrbo checks · Miami coast, photos and a five-night Broadwalk price →</a>'}
       <h1 id="porch-heading">Beach life at ${items.length} homes</h1>
       <p><strong>Within five minutes</strong> you can reach seven food stops at Villa Del Sol and one each at Gritz and The Brookie. The Hollywood houses are near Miami and the Broadwalk, both behind the beach row.</p>
       <p><strong>The Brookie</strong> saves ${price(get('gritz-carlton').price-get('the-brookie').price)} over Gritz for Dec 26–Jan 1, with four king rooms and four Indian delivery options in a nearby check. <strong>Gritz Carlton</strong> has the clearest photo of a covered table for nine facing the beach.</p>
