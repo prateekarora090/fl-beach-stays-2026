@@ -1,4 +1,5 @@
-import {shortlist,highlights} from './shortlist.js?v=coast3'
+import {source,warning,label} from './evidence.js?v=tide1'
+import {shortlist,highlights,topPick} from './shortlist.js?v=tide1'
 // Family-only personalization can travel in the fragment of an invitation.
 // No names or ballots are committed, sent to an API, or added to outbound URLs.
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
@@ -21,9 +22,9 @@ const pictogram={
 }
 const icons=key=>`<svg viewBox="0 0 27 27" width="27" height="27" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${pictogram[key]}"/></svg>`
 export function welcome(page,stays){
-  const homes=stays.filter(s=>!s.status)
+  const homes=shortlist(stays,'all','home')
   const photos=homes.reduce((n,s)=>n+s.pics.length,0)
-  const features=shortlist(stays,'picks').map(s=>[s.id,...(highlights[s.id]||[s.tag,s.note,s.catch])])
+  const features=homes.map(s=>[s.id,...(highlights[s.id]||[s.tag,s.note,s.catch])])
   const tabs=[
     ['stays','Stays',`Browse ${photos} photos. Check who sleeps where and what’s within walking distance.`],
     ['map','Map','Explore both coasts. Choose a home to see its beach and nearby places to eat.'],
@@ -38,7 +39,7 @@ export function welcome(page,stays){
         <div class="kicker">Florida &nbsp; / &nbsp; Dec 26, 2026 – Jan 1, 2027</div>
         <h1>Beach week,<br><i>together.</i></h1>
         <p>Welcome, family! Let’s find a place where we can walk to coffee, wander down to the sand and all come home for dinner.</p>
-        <div class="hello-actions"><a class="primary" href="#stays">See all ${features.length} top picks <span>→</span></a><a href="#map">View map</a></div>
+        <div class="hello-actions"><a class="primary" href="#stays/picks">See ${shortlist(stays,'picks').length} top picks <span>→</span></a><a href="#stays">Browse all ${homes.length}</a><a href="#map">View map</a></div>
       </div>
       <div class="feature-frame"><div id="featured" aria-live="polite"></div>
         <div class="feature-nav"><button type="button" aria-label="Previous featured stay" data-step="-1">←</button>
@@ -68,9 +69,9 @@ export function welcome(page,stays){
     const s=homes.find(x=>x.id===id)
     const pic=img(s)
     page.querySelector('#featured').innerHTML=`<a class="featured-image" href="#stay/${id}"><img src="${pic.src}" fetchpriority="high" alt="${esc(pic.cap)}">
-      <span class="postmark">${tag}</span><span class="feature-town">${esc(s.town)} · ${s.sand}</span></a>
+      <span class="postmark">${topPick(s)?'★ Top pick · ':''}${tag}</span><span class="feature-town">${esc(s.town)} · ${s.sand}</span></a>
       <div class="feature-title"><h2><a href="#stay/${id}">${s.name} ↗</a></h2><strong>${usd(s.price)}</strong></div>
-      <p>${line}</p><small>${s.date} · ${trade}</small>`
+      <small class="quote-source">${source(s)} · ${s.date}</small><p>${line}</p><small>${warning(s)||trade}</small>`
     page.querySelectorAll('[data-feature]').forEach(b=>b.setAttribute('aria-pressed',Number(b.dataset.feature)===index))
   }
   for(const btn of page.querySelectorAll('[data-step]'))btn.onclick=()=>feature(index+Number(btn.dataset.step))
@@ -117,7 +118,7 @@ export function countVotes(text,homes){
   return homes.map(h=>({name:h.name,n:[...latest.values()].filter(id=>id===h.id).length})).filter(h=>h.n).sort((a,b)=>b.n-a.n)
 }
 export function ballot(page,stays,preferred){
-  const homes=stays.filter(s=>!s.status)
+  const homes=shortlist(stays,'all','vote')
   const baby=esc(invite.baby||'the little one')
   const options=homes.map(s=>`<option value="${s.id}">${s.name}</option>`).join('')
   const shareable=typeof navigator.share==='function'
@@ -125,7 +126,7 @@ export function ballot(page,stays,preferred){
     <div class="vote-intro"><div class="kicker">The family vote</div><h1>Which one feels like us?</h1>
     <p>Choose your favorite, then share your vote in the family chat. The site doesn’t collect votes.</p></div>
     <div class="vote-columns">
-      <div class="vote-choices">${homes.map(s=>`<button class="vote-choice" data-choice="${s.id}" type="button" aria-pressed="false"><img src="${img(s).thumb}" alt=""><span><b>${s.name}</b><small>${s.town} · ${s.date}</small><small>${s.units===1?'One home':s.joined?'Two joined':'Two units'} · ${s.quotes.length?'':'~'}${usd(s.price)}</small></span><em aria-hidden="true"></em></button>`).join('')}</div>
+      <div class="vote-choices">${homes.map(s=>`<button class="vote-choice" data-choice="${s.id}" type="button" aria-pressed="false"><img src="${img(s).thumb}" alt=""><span><b>${s.name}</b><small>${s.town} · ${s.date}</small><small>${s.units===1?'One home':s.joined?'Two joined':'Two units'} · ${s.quotes.length?'':'~'}${usd(s.price)}</small><small>${label(s)}</small></span><em aria-hidden="true"></em></button>`).join('')}</div>
       <aside class="vote-panel"><h2>Your ballot</h2><label for="voter">Your first name</label>
       ${invite.crew.length?`<select id="voter"><option value="">Choose your name</option>${invite.crew.map(n=>`<option>${esc(n)}</option>`).join('')}</select>`:'<input id="voter" maxlength="26" autocomplete="off" placeholder="First name or initials">'}
       <label for="choice">Your favorite</label><select id="choice"><option value="">Choose a stay</option>${options}</select>
@@ -133,7 +134,7 @@ export function ballot(page,stays,preferred){
         <label for="tiny">Tiny traveler’s choice</label><select id="tiny"><option value="">Skip this vote</option>${options}</select></details>
       <pre class="vote-preview"></pre>
       <div class="vote-actions"><button id="copy-vote" class="primary">Copy vote</button>${shareable?'<button id="send-vote" class="text">Share…</button>':''}</div>
-      <p id="vote-status" role="status">Your vote stays here until you share it.</p><a href="#stays">Back to the top picks →</a></aside>
+      <p id="vote-status" role="status">Your vote stays here until you share it.</p><a href="#stays/picks">Back to the top picks →</a></aside>
     </div>
     <details class="vote-count"><summary>Tally replies from the family chat</summary><p>Paste the copied vote lines here in order. Only the latest choice for each name counts. This tally stays on this device and clears when you leave the page.</p>
     <textarea rows="4" aria-label="Family vote lines" placeholder="Paste votes here"></textarea><div role="status" id="tally"></div></details>
@@ -170,7 +171,7 @@ export function ballot(page,stays,preferred){
   }
   const tally=$('.vote-count textarea')
   tally.oninput=()=>{
-    const scores=countVotes(tally.value,homes)
+    const scores=countVotes(tally.value,stays)
     $('#tally').innerHTML=scores.map(h=>`<div><b>${h.name}</b><span>${h.n} ${h.n===1?'vote':'votes'}</span></div>`).join('')||'No matching votes yet.'
   }
   update()

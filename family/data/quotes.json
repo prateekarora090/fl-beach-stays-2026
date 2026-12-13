@@ -25,7 +25,8 @@
       "stage": "itemized manager quote, 9 adults and 1 child (no age input)",
       "url": "https://skyrun.com/anna-maria-island/vrp/unit/Villa-Del-Sol--AMIS--67--15/",
       "nights": 6,
-      "rechecked_local_date": "2026-12-13"
+      "rechecked_local_date": "2026-12-13",
+      "checked_local_date": "2026-12-12"
     },
     {
       "id": "villa-del-sol",
@@ -38,7 +39,8 @@
       "refund": "Full refund within 24 hours of booking as displayed. Recheck before paying.",
       "stage": "checkout preview",
       "url": "https://www.airbnb.com/rooms/1624164664663257053?check_in=2026-12-26&check_out=2027-01-01&adults=9&infants=1",
-      "nights": 6
+      "nights": 6,
+      "checked_local_date": "2026-12-12"
     },
     {
       "id": "southern-exposure",
@@ -51,7 +53,8 @@
       "refund": "Full refund within 24 hours of booking as displayed. Recheck before paying.",
       "stage": "checkout preview",
       "url": "https://www.airbnb.com/rooms/1547799614557075231?check_in=2026-12-27&check_out=2027-01-02&adults=9&infants=1",
-      "nights": 6
+      "nights": 6,
+      "checked_local_date": "2026-12-12"
     },
     {
       "id": "summer-house",
@@ -64,7 +67,8 @@
       "refund": "Full refund within 24 hours of booking as displayed. Recheck before paying.",
       "stage": "checkout preview",
       "url": "https://www.airbnb.com/rooms/1656157346769137239?check_in=2026-12-26&check_out=2027-01-01&adults=9&infants=1",
-      "nights": 6
+      "nights": 6,
+      "checked_local_date": "2026-12-12"
     },
     {
       "id": "bw6",
@@ -78,7 +82,8 @@
       "usd_separate_security_deposit": 500,
       "stage": "checkout preview",
       "url": "https://www.airbnb.com/rooms/655730077588511829?check_in=2026-12-25&check_out=2026-12-31&adults=9&infants=1",
-      "nights": 6
+      "nights": 6,
+      "checked_local_date": "2026-12-12"
     },
     {
       "id": "bw6",
@@ -92,7 +97,8 @@
       "usd_separate_security_deposit": 500,
       "stage": "checkout preview",
       "url": "https://www.airbnb.com/rooms/655730077588511829?check_in=2026-12-26&check_out=2027-01-01&adults=9&infants=1",
-      "nights": 6
+      "nights": 6,
+      "checked_local_date": "2026-12-12"
     },
     {
       "id": "bw6",
@@ -106,7 +112,8 @@
       "usd_separate_security_deposit": 500,
       "stage": "checkout preview",
       "url": "https://www.airbnb.com/rooms/655730077588511829?check_in=2026-12-27&check_out=2027-01-02&adults=9&infants=1",
-      "nights": 6
+      "nights": 6,
+      "checked_local_date": "2026-12-12"
     },
     {
       "id": "surfside-house",
@@ -121,7 +128,8 @@
       "stage": "Checkout preview for 9 adults plus infant. No payment made.",
       "refund": "Full refund before Dec 13 shown. Then partial through the next cutoff, Dec 20. Recheck exact time.",
       "url": "https://www.vrbo.com/4535771?chkin=2026-12-27&chkout=2027-01-02&adults=9&children=1_1",
-      "nights": 6
+      "nights": 6,
+      "checked_local_date": "2026-12-12"
     },
     {
       "id": "bungalow",
@@ -136,7 +144,8 @@
       "usd_discount": 1260,
       "stage": "Checkout preview for 10 guests, 9 adults and 1 infant. Two adjoining units in one booking.",
       "refund": "Nonrefundable.",
-      "url": "https://www.vrbo.com/20279484ha?chkin=2026-12-26&chkout=2027-01-02&adults=9&children=1_1"
+      "url": "https://www.vrbo.com/20279484ha?chkin=2026-12-26&chkout=2027-01-02&adults=9&children=1_1",
+      "checked_local_date": "2026-12-12"
     },
     {
       "id": "happy-ours",
@@ -144,7 +153,6 @@
       "checkin": "2026-12-26",
       "checkout": "2026-12-31",
       "nights": 5,
-      "research_only": true,
       "channel": "Once Upon a Beach",
       "usd_total": 17768.12,
       "usd_before_tax": 15724,
@@ -152,7 +160,8 @@
       "usd_due_at_booking": 17768.12,
       "stage": "Direct quote with 9 adults and 1 child selected. Optional travel insurance excluded. No age selector.",
       "refund": "Inside 14 days, only nights the manager rebooks qualify for a refund, less the processing fee.",
-      "url": "https://www.onceuponabeachami.com/rentals/happy-ours"
+      "url": "https://www.onceuponabeachami.com/rentals/happy-ours",
+      "short_stay": true
     },
     {
       "id": "happy-ours",
@@ -160,7 +169,6 @@
       "checkin": "2026-12-26",
       "checkout": "2026-12-31",
       "nights": 5,
-      "research_only": true,
       "channel": "Vrbo",
       "usd_total": 19472.61,
       "usd_before_tax": 17482.5,
@@ -168,7 +176,8 @@
       "usd_discount": 1512,
       "stage": "Checkout preview for 10 guests. Discount already included.",
       "refund": "Nonrefundable rate.",
-      "url": "https://www.vrbo.com/5157395?chkin=2026-12-26&chkout=2026-12-31&adults=9&children=1_1"
+      "url": "https://www.vrbo.com/5157395?chkin=2026-12-26&chkout=2026-12-31&adults=9&children=1_1",
+      "short_stay": true
     }
   ],
   "photos_villa_del_sol": {
@@ -196,7 +205,8 @@
       "checkout": "2027-01-01",
       "source": "https://www.booking.com/hotel/us/250-collins-by-sextant.html?checkin=2026-12-26&checkout=2027-01-01&no_rooms=2&group_adults=9&group_children=1&age=1&selected_currency=USD",
       "stage": "Room rates only. Verify paired availability, final total, terms and placement before relying on it.",
-      "cancellation_shown_until_utc": "2026-12-24T04:59:59+00:00"
+      "cancellation_shown_until_utc": "2026-12-24T04:59:59+00:00",
+      "checked_local_date": "2026-12-12"
     },
     {
       "id": "sole_pair",
@@ -212,7 +222,8 @@
       "checkin": "2026-12-26",
       "checkout": "2027-01-01",
       "source": "https://www.booking.com/hotel/us/sole-on-the-ocean.html?checkin=2026-12-26&checkout=2027-01-01&no_rooms=2&group_adults=9&group_children=1&age=1&selected_currency=USD",
-      "stage": "Illustrative pair estimate using the displayed nonrefundable rate twice. Occupancy pricing varies. Verify the final total and room placement."
+      "stage": "Illustrative pair estimate using the displayed nonrefundable rate twice. Occupancy pricing varies. Verify the final total and room placement.",
+      "checked_local_date": "2026-12-12"
     }
   ],
   "vrbo_pairs": [
@@ -233,7 +244,8 @@
           "layout": "2BR · 4 adults",
           "rate": 4374
         }
-      ]
+      ],
+      "checked_local_date": "2026-12-12"
     },
     {
       "id": "alexander",
@@ -254,7 +266,8 @@
           "rate": 6720,
           "url": "https://www.vrbo.com/4002099?chkin=2026-12-26&chkout=2027-01-01&adults=5&children=1_1"
         }
-      ]
+      ],
+      "checked_local_date": "2026-12-12"
     }
   ],
   "nights_supported": [
