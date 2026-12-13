@@ -202,3 +202,127 @@ stays.push({
   scores:[10,8,8.5,6,7,5,7.5],hero:[41,0,2],compare:[41,24,11,20,39],
   links:[['Manager and photos','https://www.onceuponabeachami.com/rentals/happy-ours'],['Cancellation terms','https://www.onceuponabeachami.com/cancellation-policy-trip-insurance'],['City rental information','https://www.cityofannamaria.com/240/Vacation-Rental-Ordinances-Previous-Reso']]
 })
+
+// Dec 13 statewide research. Each Vrbo pin is approximate. See data/vrbo-statewide.json.
+const miramar={
+  town:'Miramar Beach',region:'Gulf Coast · Florida Panhandle',drive:'~10¾ h',tag:'Gulf front',
+  coffee:'Bad Ass Coffee of Hawaii',meal:'Pascalli Kitchen',
+  travel:'Fly into Destin–Fort Walton Beach (VPS), about 32 minutes away before traffic. Late December daytime highs average about 62°F. Beach activity in winter is uncertain.',
+}
+const miramarLinks=[
+  ['Coffee address','https://www.waltoncountyfltourism.com/press/the-definitive-guide-eating-south-walton/'],
+  ['Pascalli Kitchen','https://www.pascallikitchen.com/contact'],
+  ['Walton County rentals','https://www.mywaltonfl.gov/1524/FAQs'],
+  ['VPS airport','https://www.rome2rio.com/s/Nearby-Airports/Miramar-Beach'],
+  ['December weather','https://weatherspark.com/m/14499/12/Average-Weather-in-December-in-Miramar-Beach-Florida-United-States'],
+  ['Drive to Miami','https://www.rome2rio.com/s/Miramar-Beach/Miami']
+]
+const joes=['Pompano Joe’s','https://www.pompano-joes.com/locations']
+const volusia={
+  town:'Daytona Beach Shores',region:'Atlantic Coast · east-central Florida',drive:'~4 h 10 min',tag:'Atlantic front',
+  travel:'Daytona Beach International (DAB) is the closest commercial airport. Daytona’s typical high at the end of December is about 69°F. Check current beach traffic zones and staffed lifeguard hours.',
+}
+const volusiaLinks=[
+  ['Beach traffic','https://www.volusia.org/services/public-protection/beach-safety/beach-driving-and-parking.stml'],
+  ['December weather · Daytona','https://plainclimate.com/city/daytona-beach-fl/december'],
+  ['Daytona airport','https://www.visitflorida.com/beaches/faq/beaches-near-airports/']
+]
+const daytonaDrive=['Drive to Miami','https://www.travelmath.com/driving-time/from/Daytona%2BBeach%2BShores%2C%2BFL/to/Miami%2C%2BFL']
+stays.push({
+  ...miramar,id:'whale-rested',folder:'whale',name:'Whale Rested',units:1,rooms:'5 bedrooms · 4 baths',
+  price:6101,kind:'Vrbo checkout',date:'Dec 27 – Jan 2',review:'9.8 / 10 · 28 Vrbo reviews',
+  sand:'Direct beach',walk:'Wooden steps from the lower terrace to the sand. Allow for carrying the stroller. Coffee and Pascalli are across Scenic Gulf Drive. Check the crossing, sidewalk and holiday service before relying on that walk.',
+  beds:'Four private king rooms across three floors. Adult nine could use a lower bunk in room five. The bed grid shows twin bunks while the manager describes two full and two queen mattresses. Confirm size and adult weight rating.',
+  table:'The living room opens to a covered dining table above the beach. An indoor table and kitchen counter give the group room to spread out. Verify nine seats together and a high chair.',
+  baby:'Elevator connects all three floors. A downstairs bedroom opens by the splash pool. Verify door alarms, pool barrier, stair gates, railing gaps and crib space.',
+  work:'Four closed bedrooms above and below the gathering space, including two kings on the top floor. Check upload speed, desk space and noise with the balcony open.',
+  note:'Sit at the covered table just outside the living room and watch the beach while someone stays inside for a nap. Four couples each get a king. The table is one level above the sand on a quieter stretch of coast.',
+  catch:'Arrive one day later. The bunk sizes conflict and the splash pool is right by a bedroom. Confirm cancellation terms immediately. Seasonal chair service ends Nov 30.',
+  risk:'Up to $500 for incidental damage. The stated capacity is 16. Verify permitted occupancy for ten. The cancellation banner and the detailed cutoff differ.',
+  scores:[10,9,6,10,9,5,7],hero:[15,13,6],compare:[15,6,13,37,0],
+  links:[['Bluewater Rentals','https://bwrentalsdestin.com/rentals/whale-rested-at-frangista-beach'],['Floor area · Expedia','https://www.expedia.com/Miramar-Beach-Hotels-Remodeled-BeachfrontFrangista-DelosHeated-Splash-PoolElevator-Arcade-Games.h89990192.Hotel-Information'],joes,...miramarLinks]
+},{
+  ...miramar,id:'stargazer',folder:'delos',name:'Stargazer',units:1,rooms:'5 bedrooms · 4 baths',
+  price:8656.08,kind:'Vrbo checkout',date:'Dec 26 – Jan 1',review:'9.8 / 10 · 88 Vrbo reviews',
+  sand:'Direct beach',walk:'Private lower deck with stairs down to the beach. Plan to carry the stroller. Pompano Joe’s is along the shore road. Verify the crossing of Scenic Gulf Drive for coffee and breakfast.',
+  beds:'Two king bedrooms on the third floor and a queen on each of the other floors. The fifth room lists two doubles and two twins. Verify that adult nine can use a lower bunk.',
+  table:'The lounge opens to a Gulf balcony with a small dining set for about four. Use the indoor dining area and counter for group meals. Ask for the chair count.',
+  baby:'The lower bedroom opens onto an 8½ by 6 ft splash pool. Confirm latches, stair gates, crib clearance and elevator availability.',
+  work:'With five bedrooms occupied, plan calls in a bedroom. Check desk availability and upload speed.',
+  note:'The green arrow shows the exact home in the beachfront row. Go from the living room to a furnished balcony overlooking the water. The lower deck has its own pool and beach stairs.',
+  catch:'Nonrefundable. Four private rooms for couples, but the outdoor table fits only a few people. This stretch has fewer cafés than Anna Maria.',
+  risk:'The listing sleeps 12. Verify permitted occupancy, adult bunk rating and pool heating charges. The neighboring Whale Rested has a different bedroom plan.',
+  scores:[10,9,6,10,9,5,7],hero:[1,5,21],compare:[1,21,5,12,0],
+  links:[['Floor area · Expedia','https://www.expedia.com/Miramar-Beach-Hotels-NEW-Luxury-Home.h57994502.Hotel-Information'],joes,...miramarLinks]
+},{
+  ...volusia,id:'rendon-house',folder:'rendon',name:'Beach house by Frank Rendon Park',units:1,rooms:'4 bedrooms + gym · 3 baths',
+  price:11981.50,kind:'Vrbo request preview',date:'Dec 26 – Jan 1',review:'10 / 10 · 7 Vrbo reviews',
+  sand:'Direct beach',walk:'Private walkover with steps across a narrow lawn. Vrbo’s beach landmark is three minutes away. Top of Daytona is about seven minutes away. The other two stops, Azure and the Marketplace, share one resort building. Its map footprint connects to the street network but the door location is uncertain. Check walk-in access, sidewalks and crossings.',
+  meal:'Top of Daytona',coffee:'The Shores Marketplace',
+  beds:'A king room and a queen room on the beach level. The street level has a queen room and a two-queen room. Four couples get doors. Adult nine can share the two-queen room or use a temporary queen EZ Bed in the gym. Check privacy and setup.',
+  table:'Indoor dining beside the windows, two lounges and sofas on the patio. The outdoor kitchen closes September through January. The barbecue requires two weeks’ notice.',
+  baby:'Check open stair rails, gates, patio latches, crib room and elevator access. Vehicles use this beach. Check the active driving lanes before setting up near the water.',
+  work:'A second living room can stay quiet during naps. Confirm the gym can close for calls, plus Wi-Fi speed and desk space.',
+  note:'The lounge opens almost at beach level. Sit on the outdoor sofas, look across a short lawn and see people on the sand. The walkover keeps the beach in view without a road or a shared pool deck in the way.',
+  catch:'Request to book, nonrefundable. The fifth room is a gym and the outdoor kitchen is closed during this stay. Two of three food stops share a resort. Cars can use the beach.',
+  risk:'The listing advertises 16 guests. Get the occupancy limit and sleeping layout in writing. The perfect review score rests on just seven reviews.',
+  scores:[10,8,5.5,9,7,4,7.5],hero:[0,31,14],compare:[0,14,22,29,13],
+  links:[['Resort coffee','https://www.shoresresort.com/dining/marketplace/'],['Resort dining','https://www.shoresresort.com/dining/'],['Azure reservations','https://www.opentable.com/azure-daytona-beach-shores'],daytonaDrive,...volusiaLinks]
+},{
+  ...miramar,id:'little-house',folder:'little',name:'Little House on the Beach',units:1,rooms:'5 bedrooms · 4½ baths',
+  price:4059.12,kind:'Vrbo checkout',date:'Dec 27 – Jan 2',review:'8.8 / 10 · 43 Vrbo reviews',
+  sand:'Direct beach',walk:'Steps off the lower deck lead to a sandy dune path. The stroller may need carrying. Check the crossing of Scenic Gulf Drive to coffee and Pascalli Kitchen. Whale’s Tail is about nine minutes away.',
+  beds:'Two kings, a queen and a double for four couples. Adult nine could use the twin or trundle in bedroom five. Confirm dimensions and weight limits.',
+  table:'The sofa sits beside the slider to a four-seat outdoor table. Eat together inside using the table and counter. Verify room for a high chair.',
+  baby:'Three levels. Check crib clearance, sliding-door locks, stair gates, rails and whether there is an elevator.',
+  work:'The only main lounge sits next to the balcony. Check desks and Wi-Fi speed in the bedrooms for calls.',
+  note:'Open the living room slider and step straight out to breakfast above the beach. A second, lower deck leads down toward the sand. The outdoor table is small and the beach lacks a busy promenade.',
+  catch:'Arrive one day later. One couple gets a double and adult nine needs the twin or trundle. The cancellation penalty increases on Dec 13. December beach chairs cost extra if available.',
+  risk:'Primary guest 25+. The listing displays 15 guests while the description says 13. Verify the legal limit and exact townhouse. The star rating is lower than the other two Miramar homes.',
+  scores:[10,8,6,10,7,5,6],hero:[4,9,20],compare:[4,9,12,33,43],
+  links:[['Whale’s Tail','https://www.seascape-resort.com/'],['RealJoy','https://www.realjoy.com/beach-rentals/little-house-on-the-beach'],['Floor area · Booking.com','https://www.booking.com/hotel/us/little-house-on-the-beach-by-realjoy-vacations.html'],...miramarLinks]
+},{
+  ...volusia,id:'flagler-patio',folder:'flagler',name:'Oceanfront Rental near Flagler Avenue',town:'New Smyrna Beach',drive:'~3 h 35 min',units:1,rooms:'3 bedrooms · 3 baths',
+  price:7287.95,kind:'Vrbo request preview',date:'Dec 26 – Jan 2',review:'10 / 10 · 27 Vrbo reviews',
+  sand:'Direct beach',walk:'Lawn and dunes between the patio and sand. Verify steps and stroller access. Coffee and fish are in range from the approximate pin. Vrbo estimates 12 minutes to Flagler Avenue Park, outside the count. Wake Up Cafe at 749 E 3rd is another breakfast possibility without an exact map pin.',
+  meal:'Boston’s Fish House',coffee:'Lines and Vines Coffee',
+  beds:'A king, a queen and a third room with a queen and twin. Couple four needs a double futon in the bonus room. Adult nine can take the twin if adult-rated or the living room futon. Verify the raised bed and bonus room door.',
+  table:'The indoor dining room faces the Atlantic. A stone patio has its own table just outside. Verify group seating and high chair space.',
+  baby:'Vehicles are visible on the beach. Ask about the dune route, crib placement, stairs, locks and the ladder in bedroom three. Exterior cameras are listed.',
+  work:'Using both futons for sleep cuts into daytime workspace. Verify upload speed, a door on the bonus room and desk space.',
+  note:'A patio table close to the living space, coffee and a seafood restaurant on foot. The low chairs sit behind dune grass. Standing up gives a clearer ocean view than sitting down.',
+  catch:'Seven nights, nonrefundable, request to book. Just three bedrooms. One couple needs a futon and the busier Flagler Avenue area takes a longer walk.',
+  risk:'Up to $1,500 damage liability. Capacity shows ten in one place and 11 in another. Confirm nine adults and a child are permitted.',
+  scores:[9.5,6,5,10,9,5,5],hero:[8,27,22],compare:[8,2,3,51,22],
+  links:[['Wake Up Cafe','https://wakeupcafensb.com/'],['Nearest airport · DAB','https://www.visitnsbfl.com/daytona-airport'],['Drive to Miami','https://www.travelmath.com/driving-time/from/New%2BSmyrna%2BBeach%2C%2BFL/to/Miami%2C%2BFL'],...volusiaLinks]
+},{
+  ...volusia,id:'ocean-vistas-502',folder:'vistas',name:'Ocean Vistas 502',units:1,rooms:'4 bedrooms · 3 baths',
+  price:3430.50,kind:'Vrbo checkout',date:'Dec 26 – Jan 1',review:'9.8 / 10 · 49 Vrbo reviews',
+  sand:'Direct beach',walk:'The condo building fronts the ocean. Allow for the elevator, common pool terrace and beach gate. Confirm steps and stroller access. Venn Bar serves breakfast at a hotel. Daytona Diner at Castaways is about seven minutes away. Verify outside guests can enter and check street crossings.',
+  meal:'Venn Bar',coffee:'Daytona Diner',
+  beds:'Two king rooms and a queen room for three couples. The fourth couple would have separate twins. The host lists four rollaways. Confirm an adult-size one for adult nine and which room can take it.',
+  table:'Large indoor dining area and a furnished balcony with a table and grill. The 500 ft² balcony is separate from the interior figure.',
+  baby:'Check elevator access, balcony locks and railing gaps, pool gates, beach driving and space for a crib alongside a rollaway.',
+  work:'The large lounge gives everyone space. Confirm whether any bedroom has a desk and ask about upload speed.',
+  note:'The private balcony has a table and a wide beach view. The building sits directly on the beach, but the upper-floor unit feels removed from people on the sand.',
+  catch:'Nonrefundable. One couple gets twins and adult nine needs a rollaway. A shared pool deck separates the building from the sand. Two breakfast stops, both in resort buildings.',
+  risk:'The host lists 12 guests and requires a primary guest aged 25+. Verify occupancy and the $100 cash fee for arrival from 8 pm to midnight.',
+  scores:[8,7,5,10,9,5,6],hero:[23,2,0],compare:[23,0,4,17,2],
+  links:[['Daytona Diner','https://www.tripadvisor.ca/Restaurant_Review-g7791278-d438324-Reviews-Daytona_Diner-Daytona_Beach_Shores_Florida.html'],['Venn Bar','https://www.maxdaytona.com/eat-drink/venn-bar/'],daytonaDrive,...volusiaLinks]
+})
+stays.push({
+  id:'double-jack',folder:'double-jack',name:'The Double Jack',town:'Seacrest · 30A',region:'Gulf Coast · Florida Panhandle',drive:'~10 h',tag:'Gulf front',units:1,rooms:'5 bedrooms · 6½ baths',
+  price:8393.22,kind:'Vrbo checkout',date:'Dec 26 – Jan 1',review:'9.8 / 10 · 6 Vrbo reviews',
+  sand:'Direct beach',walk:'A private wooden walkover leads down to the beach. Expect stairs with the stroller. Vrbo’s eight minutes to Alys Beach refers to a place marker. Expedia estimates 16 minutes to Fonville Press. No café or restaurant could be confirmed within 800 m of this pin. Check the route along 30A and crossings before counting on walks.',
+  meal:'Fonville Press · ~16 min',coffee:'Beyond the sample',
+  beds:'One king on the second floor. A king, two queens in separate rooms and a pair of regular twins on the third. Each room has its own bathroom. Four couples get private rooms and adult nine gets the twin room without using a bunk or sofa.',
+  table:'The kitchen and living level opens onto a covered balcony with a dining table. Eight seats inside plus counter stools. Check the number of outdoor chairs and a high chair. The extra event tables on the lawn may require separate arrangements.',
+  baby:'Three floors and beach stairs. Check gates, balcony locks, fire table, crib space and elevator availability before relying on easy stroller trips.',
+  work:'Three living spaces make it easier to separate calls and naps. Verify upload speed and a desk behind a door.',
+  note:'The living level opens onto a covered table looking right down the Gulf. The private shoreline and separate sitting rooms make it easy to come and go. A quieter beach and a longer walk to coffee are the compromises.',
+  catch:'Nonrefundable. The address falls short on verified food walks. The nearest documented café is about 16 minutes away. The property advertises six bikes.',
+  risk:'The manager lists 16 guests and requires a parent or legal guardian for guests under 25. Verify the permitted headcount, balcony seating and stairs. The review sample is small.',
+  travel:'Northwest Florida Beaches International (ECP) is about 34 minutes away per Vrbo. Allow close to ten hours to Miami using Rosemary Beach as the starting point. Nearby Panama City Beach averages about 63°F by day at the end of December.',
+  scores:[10,10,3,10,8,5,8.5],hero:[0,28,4],compare:[0,4,28,46,18],
+  links:[['Manager · floor area','https://southernholidayhomes.com.livereznetwork.com/property/the-double-jack'],['Café walk · Expedia','https://www.expedia.com/Panama-City-Beach-Hotels-Gulf-Front-With-Private-Beach-Walk-To-Alys-Rosemary-6-Bikes-Included.h102234877.Hotel-Information'],['Walton County rentals','https://www.mywaltonfl.gov/1524/FAQs'],['December weather · Panama City Beach','https://weatherspark.com/m/14996/12/Average-Weather-in-December-in-Panama-City-Beach-Florida-United-States'],['Drive to Miami · Rosemary Beach','https://www.travelmath.com/driving-time/from/Rosemary%2BBeach%2C%2BFL/to/Miami%2C%2BFL']]
+})

@@ -1,5 +1,12 @@
 // Beach access evidence is separate from a numerical walk estimate.
 export const approaches = {
+  'double-jack':{photo:0,second:28,label:'Marked aerial',note:'The manager’s pin places the home on the beach side of 30A with no road to cross. The second view shows the table under the covered balcony.'},
+  'whale-rested':{photo:15,second:13,label:'Beach stairs',note:'Vrbo shows the sand below the stairs and a covered dining table beside the living room. No marked aerial.'},
+  stargazer:{photo:1,second:5,label:'Marked aerial',note:'The green arrow identifies Stargazer in the row on the sand. The second view shows the outdoor table above the Gulf.'},
+  'little-house':{photo:4,second:9,label:'Beachfront row',note:'The row is visible from the sand. The unit is unmarked. The slider beside the sofa opens to the dining balcony.'},
+  'rendon-house':{photo:0,second:31,label:'Patio to beach',note:'The patio, lawn and private beach steps are visible together. The area aerial has no marker.'},
+  'flagler-patio':{photo:8,second:27,label:'Lawn and dunes',note:'The unmarked aerial shows a low patio, grass and the beach beyond. Cars appear on the sand.'},
+  'ocean-vistas-502':{photo:23,second:2,label:'Building view',note:'The pool deck fronts the beach. This view does not identify unit 502. See the second angle for the balcony.'},
   bw6:{photo:0,label:'Behind the beachfront row',note:'About 118 m via North Surf Road. Cross the residential lane and the Broadwalk.'},
   'villa-del-sol':{photo:2,label:'Behind Sandbar parking lot',note:'Two houses back, directly behind The Sandbar Restaurant’s busy parking lot (front balcony overlooks the lot, not the dunes). Flat ~1-minute walk to the sand.'},
   'surfside-house':{photo:34,second:17,label:'Marked aerial',note:'The white pin marks Surf Side behind the shops along the Broadwalk. The one-minute walk is a Vrbo estimate.'},

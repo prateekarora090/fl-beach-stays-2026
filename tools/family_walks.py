@@ -14,6 +14,27 @@ areas.update({'bungalow':(27.24981,-82.53441),'surfside-house':(26.02075,-80.115
 # The manager's approximate map position for the home on Magnolia Avenue.
 sources['happy-ours']='ami'
 areas['happy-ours']=(27.5248818,-82.7359934)
+# Approximate Vrbo map pins. IDs refer to listings, not exact addresses.
+statewide={
+    'double-jack':('3846255',30.28709,-86.0421),
+    'whale-rested':('3161605',30.37727,-86.38034),
+    'stargazer':('2067611',30.37721,-86.37989),
+    'little-house':('2086017',30.37649,-86.3768),
+    'rendon-house':('4552566',29.17916,-80.98365),
+    'ocean-vistas-502':('4100539',29.20372,-80.99625),
+    'flagler-patio':('1260094',29.03161,-80.89204),
+}
+# Independently named businesses at mapped addresses. See links on the records.
+miramar={('node',8616138218):[('Bad Ass Coffee of Hawaii','cafe')],
+         ('way',929424821):[('Pascalli Kitchen','restaurant')],
+         ('way',929218304):[('Whale’s Tail','restaurant')]}
+supplement={'whale-rested':miramar,'stargazer':miramar,'little-house':miramar,
+            'rendon-house':{('way',911139046):[('The Shores Marketplace','cafe'),('Azure Oceanfront Dining','restaurant')]},
+            'ocean-vistas-502':{('node',8641434097):[('Venn Bar','restaurant')],
+                                ('node',8641403317):[('Daytona Diner','restaurant')]}}
+for key,(source,y,x) in statewide.items():
+    sources[key]=source
+    areas[key]=(y,x)
 def create(key,source):
     data=json.loads((directory/f'guide-{source}map.json').read_text())['elements']
     lat,lon=areas[key]
@@ -37,6 +58,9 @@ def create(key,source):
                         edges.append((a,b))
                         graph[a].append((b,weight))
                         graph[b].append((a,weight))
+        for business,category in supplement.get(key,{}).get((obj['type'],obj['id']),[]):
+            point=nodes[obj['id']] if obj['type']=='node' else tuple(round(sum(r)/len(r)) for r in zip(*points))
+            places.append((business,category,point))
         name=tags.get('name')
         kind=tags.get('amenity') or tags.get('shop')
         if name and kind in ['restaurant','fast_food','cafe','bakery','coffee']:
@@ -87,5 +111,10 @@ def create(key,source):
         food=[dict(name=name,kind=kind,m=0,point=[0,0],path=[[0,0]]) for name,kind in [('Hotel coffee shop','cafe'),('Silan','restaurant')]]
     print(key,round(start),len(food),[(f['name'],f['m']) for f in food[:9]])
     return dict(origin=(lat,lon),roads=roads,coast=coast,food=food)
-result={k:create(k,v) for k,v in sources.items()}
-Path('public/family/data/walks.json').write_text(json.dumps(result,separators=(',',':'),ensure_ascii=False))
+target=Path('public/family/data/walks.json')
+# Allow individual research refreshes without overwriting approved records.
+selected=sys.argv[2:]
+result=json.loads(target.read_text()) if selected else {}
+for key in selected or sources:
+    result[key]=create(key,sources[key])
+target.write_text(json.dumps(result,separators=(',',':'),ensure_ascii=False))
