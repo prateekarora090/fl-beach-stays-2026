@@ -1,6 +1,8 @@
-import {welcome,ballot,invitation} from './welcome.js'
-import {mapRow,openLocator,metricHints} from './locator.js'
-import {overview,showRankings} from './rankings.js?v=locations1'
+import {shortlist,filters,highlights} from './shortlist.js?v=coast3'
+import {showMap} from './explore.js?v=coast3'
+import {welcome,ballot,invitation} from './welcome.js?v=coast3'
+import {mapRow,openLocator,metricHints} from './locator.js?v=coast3'
+import {overview,showRankings} from './rankings.js?v=coast3'
 import {stays, axes, weights} from './stays.js'
 import {research} from './research.js?v=shoreline2'
 
@@ -61,25 +63,46 @@ function mosaic(s,more=false){
     <span class="ribbon">${s.status || s.tag}</span></div>`
 }
 function card(s){
-  return `<article class="card">${mosaic(s)}
+  return `<article class="card" id="card-${s.id}" tabindex="-1">${mosaic(s)}
     <div class="inner"><div class="split"><div>${title(s)}</div>${price(s)}</div>${facts(s)}
     ${metrics(s)}${overview(stays,s.id)}<p>${s.note}</p><p class="caution">${s.catch}</p></div>
     <div class="actions">${score(s)}<button class="text" data-pair="${s.id}">Compare</button><a class="primary" href="#stay/${s.id}">Explore stay <span>→</span></a></div></article>`
 }
 const footnote='* Sample of named places reachable by an estimated 800 m walk from approximate map pins. Coverage varies by neighborhood. Open a stay to see the routes and names.'
-const filters = {picks:'Top picks',new:'New on Vrbo',near:'Near Miami',gulf:'Gulf Coast',house:'One home',beach:'Direct beach',all:'All stays'}
+function quickPick(s){
+  const [,,trade]=highlights[s.id]||[s.tag,s.note,s.catch]
+  return `<button class="peek" data-scroll="card-${s.id}" type="button">
+    <img src="${pic(s,s.hero[0]).thumb}" alt="">
+    <span><small>${s.town} · ${s.joined?'Joined duplex':s.rooms.split(' ')[0]+' BR'}</small>
+      <strong>${s.name}</strong>
+      <b>${dollars(s.price)} <i>· ${s.sand}</i></b>
+      <small class="trade">${trade}</small></span></button>`
+}
 function home(){
-  const list=stays.filter(s=>!s.status&&({picks:['bw6','villa-del-sol'].includes(s.id),new:['surfside-house','bungalow'].includes(s.id),near:!s.drive,gulf:s.drive,house:s.units===1,beach:s.sand==='Direct beach',all:true})[segment])
-  page.innerHTML=`<section class="intro"><div><div class="kicker">Florida &nbsp; / &nbsp; Dec 2026</div><h1>${segment==='picks'?'Two ways to spend beach week':filters[segment]}</h1>
-    <p>${segment==='picks'?'Keep Miami close in Hollywood, or save $12,597 and walk to the Gulf on Anna Maria Island.':segment==='new'?'Two stays priced at Vrbo checkout for all ten. Each reserves the whole property in a single booking.':segment==='near'?'Fort Lauderdale to Miami. Holiday traffic can push the drive past an hour.':segment==='gulf'?'Three houses and one connected duplex, about four hours or more from Miami.':'Every stay has space to gather. See the beds, the walk to coffee and the total for the group.'}</p></div>
-    <aside><b>Dec 26 – Jan 1 &nbsp;·&nbsp; ±1 day</b><span>9 adults + 1 infant &nbsp;·&nbsp; ~$25k total</span></aside></section>
-    <div class="filters" aria-label="Filter stays">${join(Object.entries(filters).map(([key,label])=>`<button data-filter="${key}" aria-pressed="${segment===key}">${label}</button>`))}<a class="rank-invite" href="#rankings">Rank all five measures →</a></div>
-    ${segment==='picks'?'<a class="new-home" href="#compare/surfside-house,bungalow,bw6"><b>New on Vrbo</b> Surf Side at $7,296 and the connected Beachside Bungalow at $17,411. Both prices include tax for all ten. <strong>Compare with Broadwalk →</strong></a>':''}
+  const list=shortlist(stays,segment), pairs=shortlist(stays,'pairs')
+  const picks=segment==='picks',total=shortlist(stays).length
+  const summary={
+    picks:`${shortlist(stays,'house').length} whole homes and ${list.filter(s=>s.joined).length} connected duplex. Pick a photo for the full details.`,
+    new:'Two stays priced at Vrbo checkout for all ten. Each reserves the whole property in a single booking.',
+    near:'Hollywood Beach to Miami Beach. Holiday traffic can push the drive past an hour.',
+    gulf:'Three houses and one connected duplex, about four hours or more from Miami.',
+    beach:'Direct access to the sand. Each plan splits us between two apartments.',
+    pairs:'Two apartments in one building. Check both reservations and ask how far apart the doors are.',
+    all:'Whole homes and the connected duplex come first, followed by two-unit alternatives.'
+  }
+  page.innerHTML=`<section class="intro stay-head"><div><div class="kicker">Dec 26 – Jan 1 &nbsp;·&nbsp; ±1 day &nbsp; / &nbsp; 9 adults + 1 infant</div><h1>${picks?'Stay together':filters[segment][0]}</h1>
+    <p>${summary[segment]||'A single house for the whole family. Compare the beds, the walk to coffee and the total for the group.'}</p></div>
+    <a href="#map" class="primary">Map all ${total} stays ↗</a></section>
+    <div class="filters stay-filters" aria-label="Filter stays">${join(Object.entries(filters).map(([key,[label]])=>`<button data-filter="${key}" aria-pressed="${segment===key}">${label} <b>${shortlist(stays,key).length}</b></button>`))}</div>
+    ${picks?`<div class="pick-grid">${join(list.map(quickPick))}</div>
+    <div class="picks-more"><button class="text" data-scroll="pair-options">See ${pairs.length} two-unit alternatives ↓</button><a href="#rankings/bw6/original">Original ${site.options.length} options ↗</a></div>
+    <div class="line"><h2>Inside the ${list.length} top picks</h2><a href="#rankings/bw6/connected">Rank all ${list.length} →</a></div>`:''}
     <div class="cards">${join(list.map(card))}</div>
-    ${segment==='near'?`<a class="find" href="#stay/roami250"><img src="${pic(get('roami250'),0).thumb}" alt=""><div><span class="kicker">New on Vrbo · South of Fifth</span><h3>Five bedrooms in one building for ~$9,440</h3><p>Two kitchens, a four-minute beach walk and plenty of restaurants. No elevator. Taxes and floors unconfirmed.</p></div><b>See both units →</b></a>`:''}
     <p class="fine">${footnote}</p>
-    ${segment==='picks'?`<div class="line"><h2>More ways to stay</h2><a href="#compare">Compare side by side →</a></div>
-    <div class="more">${join(['surfside-house','bungalow','southern-exposure','summer-house','roami250','alexander','lyfe4111','sole_pair'].map(id=>tile(get(id))))}</div>`:''}
+    ${picks?`<section id="pair-options" tabindex="-1"><div class="line"><h2>Two apartments, one building</h2><a href="#stays/pairs">Compare all ${pairs.length} plans →</a></div>
+    <p>Three put us directly on the beach. Roami has the most food nearby. Confirm both units and the final price together.</p>
+    <div class="more">${join(pairs.map(tile))}</div></section>`:''}
+    <div class="picks-more"><a href="#research">See the search and pricing evidence →</a><a href="#rankings/bw6/original">Rank the original ${site.options.length} options →</a></div>
     <section class="reference"><div><div class="kicker">The original favorite</div><h2>What happened to the W?</h2><p>602 and 709 both block Dec 27–29. All five windows overlap those dates. Ten Vrbo searches around the W yielded no confirmed pair. Lyfe and The Alexander offer direct beach access, with two kitchens per pair.</p><button data-pair="w" class="text">Compare W, Lyfe &amp; The Alexander →</button></div>${photosButton(get('w'),1,'','W · 709 balcony')}</section>`
 }
 function tile(s){
@@ -132,7 +155,7 @@ function route(i){
 }
 function detail(s){
   current=s
-  page.innerHTML=`<div class="line"><a href="#stays">← All stays</a><button class="text" data-pair="${s.id}">Compare stays →</button></div>
+  page.innerHTML=`<div class="line"><a href="#stays">← Stays</a>${s.status?'':`<a href="#map/${s.id}">On the map ↗</a>`}<button class="text" data-pair="${s.id}">Compare stays →</button></div>
     <div class="split heading"><div>${title(s)}${facts(s)}</div>${price(s)}</div>
     ${s.status?'':`<div class="stay-vote"><a href="#vote/${s.id}">Vote for this stay →</a></div>`}
     ${mosaic(s,true)}${s.status?'<button class="map-jump" data-locate="'+s.id+'">Map ↗</button>':''}${overview(stays,s.id,true)}
@@ -219,6 +242,7 @@ document.addEventListener('click',e=>{
   else if(d.jump!=null)activePic(0,+d.jump)
   else if('close' in d)dialog.close()
   else if(d.walk!=null)route(+d.walk)
+  else if(d.scroll){const target=document.getElementById(d.scroll);target.focus({preventScroll:true});target.scrollIntoView({block:'start'})}
   else if(d.filter){segment=d.filter;history.replaceState(null,'','#stays/'+segment);home(); const selected=page.querySelector('[data-filter][aria-pressed=true]');selected.parentElement.scrollLeft=selected.offsetLeft-80}
   else if(d.pair)switchPair(d.pair)
   else if(d.category)album(d.category)
@@ -245,9 +269,10 @@ function render(){
     const ids=[...new Set(id.split(',').filter(get))]
     if(ids.length===2||ids.length===3){comparing=ids;save()}
   }
-  const view=!section?'home':['home','vote','compare','research','rankings'].includes(section)?section:'stays'
+  const view=!section?'home':['home','map','vote','compare','research','rankings'].includes(section)?section:'stays'
   document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+view?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'))
   if(view==='home')welcome(page,stays)
+  else if(view==='map')showMap(page,stays,id)
   else if(view==='vote')ballot(page,stays,id)
   else if(view==='rankings')showRankings(page,stays,site,id,scope)
   else if(view==='compare')compare()
@@ -257,4 +282,21 @@ function render(){
   window.scrollTo(0,0)
 }
 metricHints()
+// Returning to an older tab should offer the latest guide without discarding a ballot.
+let checkedAt=Date.now()
+document.addEventListener('visibilitychange',async()=>{
+  if(document.hidden||Date.now()-checkedAt<60000||document.querySelector('.update-guide'))return
+  checkedAt=Date.now()
+  try{
+    const res=await fetch('./index.html',{cache:'no-store'})
+    if(!res.ok)return
+    const next=new DOMParser().parseFromString(await res.text(),'text/html').querySelector('script[type=module]')?.getAttribute('src')
+    if(!next||next===document.querySelector('script[type=module]').getAttribute('src'))return
+    const refresh=document.createElement('button')
+    refresh.className='primary update-guide'
+    refresh.textContent='New guide available · Refresh'
+    refresh.onclick=()=>location.reload()
+    document.body.append(refresh)
+  }catch{} // Keep the current page usable if offline.
+})
 start().catch(err=>{console.error(err);page.innerHTML='<p>The guide could not load. Refresh or visit the <a href="../">original planner</a>.</p>'})

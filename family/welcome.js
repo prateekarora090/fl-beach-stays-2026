@@ -1,3 +1,4 @@
+import {shortlist,highlights} from './shortlist.js?v=coast3'
 // Family-only personalization can travel in the fragment of an invitation.
 // No names or ballots are committed, sent to an API, or added to outbound URLs.
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
@@ -12,6 +13,7 @@ export function invitation(hash){
 }
 const flower=`<svg class="floaty" aria-hidden="true" viewBox="0 0 70 70">${[0,72,144,216,288].map(a=>`<g transform="rotate(${a} 35 35)"><ellipse cx="35" cy="18" rx="14" ry="16" fill="#eb7884"/><circle cx="35" cy="14" r="5" fill="#ffb9a5"/></g>`).join('')}<circle cx="35" cy="35" r="12" fill="#ffe89e"/><g fill="#143d49"><circle cx="31" cy="33" r="1.65"/><circle cx="39" cy="33" r="1.65"/></g><path d="M31 38Q35 42 39 38" stroke="#143d49" stroke-linecap="round" stroke-width="1.6" fill="none"/></svg>`
 const pictogram={
+ map:'M2 6L10 3L17 6L25 3V21L17 24L10 21L2 24ZM10 3V21M17 6V24',
  stays:'M3 12L13 3L23 12M6 10V22H20V10M11 22V15H15V22',
  rankings:'M3 6H23M3 13H23M3 20H23M9 6L19 13L13 20M9 4V8M19 11V15M13 18V22',
  compare:'M3 5H11V21H3ZM15 5H23V21H15Z',
@@ -21,13 +23,10 @@ const icons=key=>`<svg viewBox="0 0 27 27" width="27" height="27" fill="none" st
 export function welcome(page,stays){
   const homes=stays.filter(s=>!s.status)
   const photos=homes.reduce((n,s)=>n+s.pics.length,0)
-  const features=[
-    ['bw6','Room for everyone','Six bedrooms and two lounges, with the Broadwalk just down the lane.','About $1,203 over budget'],
-    ['villa-del-sol','A Gulf Coast escape','Four king rooms and an elevator, two houses back from the Gulf.','About 4½ hours to Miami'],
-    ['surfside-house','A smaller beach house','Stay near the Broadwalk for less, if sharing bedrooms works for everyone.','Dec 27 arrival · one sofa bed']
-  ]
+  const features=shortlist(stays,'picks').map(s=>[s.id,...(highlights[s.id]||[s.tag,s.note,s.catch])])
   const tabs=[
     ['stays','Stays',`Browse ${photos} photos. Check who sleeps where and what’s within walking distance.`],
+    ['map','Map','Explore both coasts. Choose a home to see its beach and nearby places to eat.'],
     ['rankings','Rankings','Trace a stay across five measures. Tap a dot to pin it and follow the map.'],
     ['compare','Compare','Put two or three places side by side, from the beach path to the bedrooms.'],
     ['research','Research','See the dates, quotes and search results behind the shortlist.']
@@ -39,7 +38,7 @@ export function welcome(page,stays){
         <div class="kicker">Florida &nbsp; / &nbsp; Dec 26, 2026 – Jan 1, 2027</div>
         <h1>Beach week,<br><i>together.</i></h1>
         <p>Welcome, family! Let’s find a place where we can walk to coffee, wander down to the sand and all come home for dinner.</p>
-        <div class="hello-actions"><a class="primary" href="#stays">See our top picks <span>→</span></a><a href="#vote">Cast a vote</a></div>
+        <div class="hello-actions"><a class="primary" href="#stays">See all ${features.length} top picks <span>→</span></a><a href="#map">View map</a></div>
       </div>
       <div class="feature-frame"><div id="featured" aria-live="polite"></div>
         <div class="feature-nav"><button type="button" aria-label="Previous featured stay" data-step="-1">←</button>

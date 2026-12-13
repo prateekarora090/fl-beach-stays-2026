@@ -46,8 +46,14 @@
  .loc-tools button{font-size:12px;padding-inline:7px}.loc-tail{padding-inline:8px}.tick small{font-size:10px}
 }
 @media(max-width:1000px){
- .chart-and-map{grid-template-columns:1fr;gap:0}
- #rank-location{margin:0 0 16px}.loc-view{min-height:215px}
+ .chart-and-map{grid-template-columns:minmax(0,1fr);gap:0}
+ #rank-location{grid-row:1;margin:8px 0 0;display:grid;grid-template-columns:1fr 247px;align-items:center}
+ #rank-location .loc-view{grid-row:1/4;grid-column:1;height:100%;min-height:172px}
+ #rank-location .loc-tools{padding-top:0}
+ #rank-location .loc-head{padding-bottom:2px}
+ .rank-head{padding-top:10px}
+ .rank-head h1{margin:0 0 4px}
+ .rank-controls{margin:7px 0 10px;gap:4px 12px}
  .rank-strip .measured em,.rank-strip .measured b{font-size:14px}
  .at-a-glance>div{gap:5px}
 }
@@ -68,3 +74,22 @@
  .rank-strip .measured em{overflow-wrap:anywhere}
  .map-jump{font-size:12px;padding:4px 8px}
 }
+@media(max-width:580px){
+ #rank-location{grid-template-columns:minmax(0,1fr) auto}
+ #rank-location .loc-view{grid-row:1;grid-column:1/-1;min-height:145px}
+ #rank-location .loc-head{padding:7px 0 7px 9px}
+ #rank-location .loc-head b{font-size:14px}
+ #rank-location .loc-head small{font-size:11px}
+ #rank-location .loc-tools{padding:6px;gap:4px}
+ #rank-location .loc-tools button{font-size:12px;padding:5px 7px}
+ #rank-location .loc-tail{grid-column:1/-1;padding:0 9px 6px}
+}
+@media(max-width:360px){#rank-location .loc-tools .loc-expand{display:none}}
+.loc-sketch{display:grid;place-items:center}
+.location .maplibregl-ctrl-attrib{font-size:10px;line-height:15px;padding:1px 5px}
+.location .maplibregl-ctrl-bottom-right{max-width:100%}
+.location .maplibregl-ctrl-attrib a{font-weight:500}
+.loc-key{display:none;color:var(--sub);font-size:12px;margin-top:5px}
+.location[data-view="local"][data-food] .loc-key{display:block}
+.loc-key:before{content:'';display:inline-block;background:#d67829;width:9px;height:9px;border-radius:50%;margin-right:5px}
+@media(max-width:580px){#rank-location .loc-key{display:none}}

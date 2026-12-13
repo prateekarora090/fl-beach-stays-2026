@@ -22,24 +22,31 @@ function sketch(r){
     ${r.local.food.map(p=>`<circle cx="${p.point[0]}" cy="${p.point[1]}" r="11" fill="#c5783b"/>`).join('')}
     <circle r="38" stroke="white" stroke-width="9" fill="#075957"/></svg>`
 }
-export function locator(el,large=false){
+export function locator(el,large=false,overview=null){
   let active,view='local',map,marker,extras=[],resize,dead=false
-  el.innerHTML=`<div class="loc-head"><b></b><small></small></div>
+  el.innerHTML=`<div class="loc-head"><b></b><small></small><span class="loc-key">Food &amp; coffee</span></div>
     <div class="loc-view"><div class="loc-sketch"></div><div class="loc-canvas"></div></div>
-    <div class="loc-tools"><button type="button" data-mode="local" aria-pressed="true">Nearby</button><button type="button" data-mode="region" aria-pressed="false">Coast</button>
+    <div class="loc-tools">${overview?'<button type="button" data-mode="all">All stays</button>':''}<button type="button" data-mode="local" aria-pressed="true">Nearby</button><button type="button" data-mode="region" aria-pressed="false">Coast</button>
     ${large?'':'<button type="button" class="loc-expand" aria-label="Expand stay map">Expand ↗</button>'}</div>
     <div class="loc-tail"><small>Approximate pin</small><a target="_blank" rel="noreferrer">Google Maps ↗</a></div>`
   const canvas=el.querySelector('.loc-canvas')
   const fallback=el.querySelector('.loc-sketch')
   function draw(){
+    el.dataset.view=view
+    for(const b of el.querySelectorAll('[data-mode]'))b.setAttribute('aria-pressed',b.dataset.mode===view)
     if(!active||!map||dead)return
+    for(const m of extras)m.remove()
+    extras=[]
+    if(view==='all'){
+      marker.remove()
+      overview.fit(map)
+      return
+    }
     const [lat,lng]=active.origin
     const zoom=view==='local'?large?15:14:large?8.7:7.2
     map.jumpTo({center:[lng,lat],zoom})
     marker.setLngLat([lng,lat]).addTo(map)
     marker.getElement().setAttribute('aria-label',active.name)
-    for(const m of extras)m.remove()
-    extras=[]
     if(active.local&&view==='local')for(const place of active.local.food){
       const [x,y]=place.point
       const dot=document.createElement('span')
@@ -48,35 +55,51 @@ export function locator(el,large=false){
       extras.push(new window.maplibregl.Marker({element:dot}).setLngLat([lng+x/(111320*Math.cos(lat*Math.PI/180)),lat-y/111132]).addTo(map))
     }
   }
-  function show(r){
-    if(!r||dead||r.id===active?.id)return
+  function show(r,mode=view){
+    if(!r||dead||r.id===active?.id&&mode===view)return
+    view=mode
     active=r
     el.dataset.location=r.id
+    el.toggleAttribute('data-food',!!r.local?.food.length)
     el.querySelector('.loc-head b').textContent=r.town||r.name
     el.querySelector('.loc-head small').textContent=r.gulf?'Gulf Coast · west Florida':'Atlantic Coast · southeast Florida'
     el.querySelector('.loc-tail a').href='https://www.google.com/maps/search/?api=1&query='+r.origin.join(',')
-    canvas.setAttribute('aria-label','Approximate location of '+r.name)
-    if(!map||!canvas.classList.contains('loaded'))fallback.innerHTML=sketch(r)
+    canvas.setAttribute('aria-label',view==='all'?'All shortlisted stays':'Approximate location of '+r.name)
+    if(!map||!canvas.classList.contains('loaded'))fallback.innerHTML=view==='all'?'<span>Locating stays on both coasts…</span>':sketch(r)
     draw()
   }
   for(const b of el.querySelectorAll('[data-mode]'))b.onclick=()=>{
-    view=b.dataset.mode
-    for(const child of el.querySelectorAll('[data-mode]'))child.setAttribute('aria-pressed',child===b)
-    draw()
+    show(active,b.dataset.mode)
+    if(overview)overview.change(view)
   }
   if(!large)el.querySelector('.loc-expand').onclick=()=>openLocator(active)
   loadMap().then(gl=>{
     if(dead||!el.isConnected||!active)return
     map=new gl.Map({container:canvas,style:'https://tiles.openfreemap.org/styles/positron',center:[active.origin[1],active.origin[0]],zoom:14,scrollZoom:large,attributionControl:false,dragRotate:false})
-    map.addControl(new gl.AttributionControl({compact:true}),'bottom-right')
+    map.addControl(new gl.AttributionControl({compact:false}),'bottom-right')
     map.addControl(new gl.NavigationControl({showCompass:false}),'top-right')
     marker=new gl.Marker({color:'#05665d',scale:.91})
     marker.getElement().style.zIndex='1'
-    map.once('idle',()=>{canvas.classList.add('loaded');fallback.replaceChildren()})
-    resize=new ResizeObserver(()=>map.resize())
+    overview?.mount(map)
+    map.once('load',()=>{
+      canvas.classList.add('loaded')
+      fallback.replaceChildren()
+      for(const layer of map.getStyle().layers){
+        if(layer.type==='fill'&&layer['source-layer']==='water')map.setPaintProperty(layer.id,'fill-color','#a3d8e3')
+      }
+    })
+    resize=new ResizeObserver(()=>{
+      map.resize()
+      if(view==='all')overview.fit(map)
+    })
     resize.observe(canvas)
     draw()
-  }).catch(()=>{if(!dead)el.querySelector('.loc-tail small').textContent='Street sketch · © OpenStreetMap'})
+  }).catch(()=>{
+    if(dead)return
+    el.querySelector('.loc-tail small').textContent='Street sketch · © OpenStreetMap'
+    el.querySelector('.loc-tools').hidden=true
+    show(active,'local')
+  })
   function dispose(){dead=true;resize?.disconnect();map?.remove()}
   if(!large)window.addEventListener('hashchange',dispose,{once:true})
   return {show,dispose}
