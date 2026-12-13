@@ -4406,13 +4406,21 @@
       "checked_local_date": "2026-12-13",
       "platform": "Uber Eats",
       "test_address": "Seaside Ave, Santa Rosa Beach, FL 32459",
-      "address_note": "Live Seaside Town Center Uber Eats check at 23 E Ruskin St (~80 m south).",
-      "breadth": "Zero Indian \u00b7 Moderate general veg",
-      "indian_total": 0,
+      "address_note": "Re-verified live on Uber Eats at Seaside, FL (30.3196, -86.1365): Holi Indian Kitchen Miramar Beach delivers ($0 fee on $15+ + $0.49 long-range fee; split lunch/dinner hours).",
+      "breadth": "1 strong Indian delivery \u00b7 71 veg results",
+      "indian_total": 1,
       "indian_open": 0,
-      "indian_later": 0,
+      "indian_later": 1,
       "veg_results": 71,
-      "indian": [],
+      "indian": [
+        {
+          "name": "Holi Indian Kitchen Miramar Beach",
+          "area": "Miramar Beach, FL (~17 mi west)",
+          "rating": "4.5\u2605 (800+ UE \u00b7 4.7\u2605 Google)",
+          "eta": "Dinner 4:30\u20138:45 PM CT ($0.49 long-range fee)",
+          "status": "later"
+        }
+      ],
       "veg": [
         {
           "name": "Playa Bowls (Watercolor Way)",
@@ -4445,20 +4453,28 @@
           "eta": "Delivery"
         }
       ],
-      "summary": "0 Indian restaurants deliver to Seaside Town Center on Uber Eats (the Indian search returned only general Asian/chain fallbacks). 71 general vegetarian-filter listings deliver from 30A / Watercolor / Miramar, and 23 Seaside Town Center caf\u00e9s/restaurants are within a 5-min walk.",
-      "caveat": "Zero Indian Uber Eats delivery is a real blindspot in Seaside compared with Hollywood Beach (20 Indian), Clearwater (10), Miramar Beach (4), or Rosemary Beach (2 open + 2 schedule-ahead from PCB)."
+      "summary": "1 dedicated Indian restaurant delivers to Seaside on Uber Eats: Holi Indian Kitchen Miramar Beach (4.5\u2605 800+ UE / 4.7\u2605 3,960 Google; $0 delivery fee on $15+ plus $0.49 long-range fee; serves lunch 10:30\u20132:45 & dinner 4:30\u20138:45 PM CT with full vegetarian Subzi, paneer biryani, chaat and Indo-Chinese menu). Zero walkable Indian inside Seaside's 80-acre village, though 23 caf\u00e9s/food trucks sit within 5 min.",
+      "caveat": "Single Indian delivery source (~17 mi west, split lunch/dinner hours) rather than multiple neighborhood Indian spots; Taste of India Destin (~22 mi west) is outside delivery radius."
     },
     "selah-seaside": {
       "checked_local_date": "2026-12-13",
       "platform": "Uber Eats",
       "test_address": "23 E Ruskin St, Santa Rosa Beach, FL 32459",
-      "address_note": "Exact Seaside Town Center listing address (23 E Ruskin St, Santa Rosa Beach, FL 32459).",
-      "breadth": "Zero Indian \u00b7 Moderate general veg",
-      "indian_total": 0,
+      "address_note": "Re-verified live on Uber Eats at Seaside, FL (30.3196, -86.1365): Holi Indian Kitchen Miramar Beach delivers ($0 fee on $15+ + $0.49 long-range fee; split lunch/dinner hours).",
+      "breadth": "1 strong Indian delivery \u00b7 71 veg results",
+      "indian_total": 1,
       "indian_open": 0,
-      "indian_later": 0,
+      "indian_later": 1,
       "veg_results": 71,
-      "indian": [],
+      "indian": [
+        {
+          "name": "Holi Indian Kitchen Miramar Beach",
+          "area": "Miramar Beach, FL (~17 mi west)",
+          "rating": "4.5\u2605 (800+ UE \u00b7 4.7\u2605 Google)",
+          "eta": "Dinner 4:30\u20138:45 PM CT ($0.49 long-range fee)",
+          "status": "later"
+        }
+      ],
       "veg": [
         {
           "name": "Playa Bowls (Watercolor Way)",
@@ -4491,8 +4507,8 @@
           "eta": "Delivery"
         }
       ],
-      "summary": "0 Indian restaurants deliver to Seaside Town Center on Uber Eats (the Indian search returned only general Asian/chain fallbacks). 71 general vegetarian-filter listings deliver from 30A / Watercolor / Miramar, and 23 Seaside Town Center caf\u00e9s/restaurants are within a 5-min walk.",
-      "caveat": "Zero Indian Uber Eats delivery is a real blindspot in Seaside compared with Hollywood Beach (20 Indian), Clearwater (10), Miramar Beach (4), or Rosemary Beach (2 open + 2 schedule-ahead from PCB)."
+      "summary": "1 dedicated Indian restaurant delivers to Seaside on Uber Eats: Holi Indian Kitchen Miramar Beach (4.5\u2605 800+ UE / 4.7\u2605 3,960 Google; $0 delivery fee on $15+ plus $0.49 long-range fee; serves lunch 10:30\u20132:45 & dinner 4:30\u20138:45 PM CT with full vegetarian Subzi, paneer biryani, chaat and Indo-Chinese menu). Zero walkable Indian inside Seaside's 80-acre village, though 23 caf\u00e9s/food trucks sit within 5 min.",
+      "caveat": "Single Indian delivery source (~17 mi west, split lunch/dinner hours) rather than multiple neighborhood Indian spots; Taste of India Destin (~22 mi west) is outside delivery radius."
     }
   }
 }
