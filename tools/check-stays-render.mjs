@@ -20,8 +20,8 @@ const open=hash=>{
 }
 const names=html=>Array.from(html.matchAll(/<article class="card" id="card-([^"]+)"/g),m=>m[1])
 const main=names(page.innerHTML)
-assert.equal(main.length,13,'Stays failed to load')
-assert.deepEqual(names(open('#stays/picks')),['bw6','villa-del-sol','gritz-carlton'])
+assert.equal(main.length,15,'Stays failed to load')
+assert.deepEqual(names(open('#stays/picks')),['bw6','villa-del-sol','gritz-carlton','feeling-good-seaside','selah-seaside'])
 assert.match(page.innerHTML,/\$1,203 over \$25k/)
 assert.match(page.innerHTML,/SkyRun.*Checked Dec 13/)
 assert.equal(names(open('#stays/pairs')).length,4)
@@ -68,7 +68,7 @@ assert.match(page.innerHTML,/30A crossing/)
 
 // Verify Indian delivery and Pool emoji chips appear on every Stays, Two units, Detail and Compare view.
 const cardsOf=html=>html.split('<article class="card"').slice(1)
-for(const [route,expected] of [['#stays',13],['#stays/pairs',4]]){
+for(const [route,expected] of [['#stays',15],['#stays/pairs',4]]){
   const html=open(route)
   const cards=cardsOf(html)
   assert.equal(cards.length,expected,route)
@@ -78,7 +78,7 @@ for(const [route,expected] of [['#stays',13],['#stays/pairs',4]]){
   }
 }
 const staysHtml=open('#stays')
-assert.equal((staysHtml.match(/class="peek-chips"/g)||[]).length,13,'Every quick-pick card should show Indian & Pool chips')
+assert.equal((staysHtml.match(/class="peek-chips"/g)||[]).length,15,'Every quick-pick card should show Indian & Pool chips')
 assert.match(staysHtml,/data-food-hint="bw6"/)
 assert.match(staysHtml,/36 Indian delivery/)
 assert.match(staysHtml,/2 Indian delivery/)
@@ -105,10 +105,10 @@ assert.match(voteHtml,/Help Myra Vote/)
 for(const name of ['Prateek','Shreya','UT (Utkarsh)','VB (Vaishali)','Myra','Pankaj','Seema','Simran','SP Singh','Tanuja Singh']){
   assert(voteHtml.includes(name),'Missing family member on #vote: '+name)
 }
-assert.equal((voteHtml.match(/class="vote-card/g)||[]).length,13,'Vote tab must list all 13 main stays')
+assert.equal((voteHtml.match(/class="vote-card/g)||[]).length,main.length,'Vote tab must list all main stays')
 const staysVoteHtml=open('#stays')
 assert.match(staysVoteHtml,/voter-banner/)
-assert.equal((staysVoteHtml.match(/class="stay-vote-strip/g)||[]).length,13,'Every main Stays card should have a vote strip')
+assert.equal((staysVoteHtml.match(/class="stay-vote-strip/g)||[]).length,main.length,'Every main Stays card should have a vote strip')
 assert(!open('#stays/pairs').includes('stay-vote-strip'),'Two units must not include main voting strips')
 assert.match(open('#stay/bw6'),/stay-vote-strip/)
 console.log('Verified sources, Miami routes, Indian delivery labels, Pool labels and per-person family voting across '+stays.length+' layouts.')

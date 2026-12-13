@@ -1,7 +1,7 @@
-import {source,warning,label} from './evidence.js?v=coast1'
-import {shortlist,highlights,topPick} from './shortlist.js?v=gulf4'
+import {source,warning,label} from './evidence.js?v=lively6'
+import {shortlist,highlights,topPick} from './shortlist.js?v=picks2'
 import {deliveryChipHtml} from './delivery.js?v=deliv1'
-import {poolChipHtml} from './pools.js?v=deliv1'
+import {poolChipHtml} from './pools.js?v=lively6'
 import {ROSTER,MAX_VOTES,getActiveVoter,getAllVotes,getVoterPicks,getStayVoters,clearVoterPicks,tallyByStay,voterPillsHtml,voterStatusBarHtml,myraArtwork,shareVoteUrl,formatMemberVoteMessage,importVotesFromText,showVoteToast} from './votes.js?v=vote2'
 // Family landing page, optional invitation fragment, and per-person family voting.
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
@@ -283,7 +283,7 @@ export function ballot(page,stays,preferred){
         `}
         <div class="vp-nav-links">
           <a href="#stays">← Browse all ${homes.length} stays</a>
-          <a href="#stays/picks">3 top picks →</a>
+          <a href="#stays/picks">${shortlist(stays,'picks').length} top picks →</a>
         </div>
       </aside>
     </div>

@@ -1,10 +1,10 @@
-import {outlook,outing} from './shore.js?v=walk2'
-import {neighborhoods,locationLine,neighborhoodNote} from './neighborhoods.js?v=coast5'
+import {outlook,outing} from './shore.js?v=lively6'
+import {neighborhoods,locationLine,neighborhoodNote} from './neighborhoods.js?v=lively6'
 import {delivery,menus,foodScore} from './food-check.js?v=porch3'
 import {deliveryChipHtml} from './delivery.js?v=deliv1'
-import {poolChipHtml,poolInfo} from './pools.js?v=deliv1'
-import {dimensions} from './rankings.js?v=deliv1'
-import {pending} from './shortlist.js?v=gulf4'
+import {poolChipHtml,poolInfo} from './pools.js?v=lively6'
+import {dimensions} from './rankings.js?v=lively6'
+import {pending,listed} from './shortlist.js?v=picks2'
 
 // Same scene order across homes. Each number refers to the credited photo ID.
 export const scenes=['Outside','Beach access','Living room','Beds','Dining']
@@ -120,7 +120,31 @@ const additions=[
   {id:'modern-oceana',shots:[8,0,7,5,23,9],tag:'Warm 72°F Treasure Island · 2 joined units',short:'Modern Oceana',extra:'Pool',
     take:'Direct Treasure Island beachfront condo combining two side-by-side units via a pass-through door with a wide beachfront sun deck, pool and 5 local Indian Uber Eats spots.',
     beds:'Two kings and two queens across four bedrooms — verify sleeper sofa comfort for adult nine.',
-    caveat:'Zero Vrbo reviews yet, nonrefundable Request to book, all shower-only bathrooms (no tub for infant), and confirm whether 1,902 or 3,804 ft² applies.'}
+    caveat:'Zero Vrbo reviews yet, nonrefundable Request to book, all shower-only bathrooms (no tub for infant), and confirm whether 1,902 or 3,804 ft² applies.'},
+  {id:'hollywood-broadwalk-pool',shots:[3,2,0,20,8,10],tag:'Warm 77°F · Broadwalk + heated pool',short:'Broadwalk Pool Villa',extra:'Game room',access:'1 min to sand',
+    take:'Just $317 over approved Broadwalk House while adding a private heated pool, hot tub, billiards room and 6 real bedrooms literally half a block off the Broadwalk (21 walkable stops, 20 Indian UE).',
+    beds:'Three kings and four queens across six real bedrooms under one roof — every couple and adult nine get a private room.',
+    caveat:'$1,520 over $25k (+$500 refundable deposit), nonrefundable, half a block behind the Broadwalk (no ocean-view dining porch), indoor table seats ~7 (split with poolside table), and check unfenced pool alarms.',stops:[0,1,2]},
+  {id:'toast-to-the-coast',shots:[0,6,4,14,5,3],tag:'5,239 ft² direct Gulf + oceanfront pool',short:'Toast to the Coast',extra:'Pool',
+    take:'Massive four-story direct Gulf-front home right next to Rosemary Beach with a covered beach-view porch swing & table, private oceanfront swimming pool, and direct wooden boardwalk onto white sand.',
+    beds:'Five private King en-suites plus a 4-bunk room — all four couples and adult nine each get their own King suite.',
+    caveat:'Zero Vrbo reviews yet, nonrefundable, elevator locked unless pre-arranged with Dune Vacation Rentals for elderly/disabled guests, pool heat $65/day, and Rosemary Square proper starts ~10–12 min away.',stops:[0,1]},
+  {id:'winston-at-rosemary',shots:[3,16,6,14,1,17],tag:'6 Kings + pool · 10 Rosemary walks',short:'Winston at Rosemary',extra:'Patio',route:'Compound',access:'2–5 min to sand',
+    take:'Walled compound bordering Rosemary Beach in the $12k–$15k tier with 10 walkable restaurants (Paradis, Amavida, La Crema), private pool, putting green, ping-pong and 9.6/10 reviews.',
+    beds:'Four Kings + 4-bunk alcove inside the main house plus two more King suites in the detached 2-story carriage house across the pool patio.',
+    caveat:'Not direct beachfront (~380–410 m / 2–5 min walk south to public sand access), elevator restricted to elderly/disabled by pre-arrangement, pool heat $65/day, and nonrefundable.',stops:[0,2,5]},
+  {id:'white-haven-rosemary',shots:[2,29,0,6,1,9],tag:'Inland Pinecrest · Partial refund Dec 19',short:'White Haven',extra:'Pool',route:'Aerial',access:'Inland (~5 min)',
+    take:'One-roof 6BR/6BA home bordering Rosemary Beach (10 walkable stops) with a rare partial refund before Dec 19 — but aerial confirms it sits inland beside the shared 8-home pool, NOT beachfront.',
+    beds:'Four private King en-suites plus a 2-twin room and a bunk+trundle room under one roof.',
+    caveat:'Misleading "Beachfront" Vrbo title (~5 min inland walk), shared pool only, Aug 2026 review noted very little outdoor space for a large family, and an open spiral staircase inside the living room.',stops:[0,2,4]},
+  {id:'feeling-good-seaside',shots:[0,37,2,18,11,36],tag:'23 Seaside walks in 5 min · 8 BR',short:'Feeling Good · Seaside',extra:'Rooftop',route:'Aerial',access:'3 min to sand',
+    take:'Unbeatable Seaside Town Center walkability (23 cafés, food trucks and shops within 5 min!) in a 3,772 ft² 8-en-suite main house with wraparound porch, Gulf rooftop deck and private Seaside beach cards.',
+    beds:'All 8 en-suite bedrooms (3 Kings, 3 Queens, 2 twin/bunk rooms, incl. 1st-floor accessible suite) sit inside the main house.',
+    caveat:'1 Indian delivery option only (Holi Miramar Beach ~17 mi west, lunch/dinner hours; no walkable Indian), 3 min walk off sand, Seaside pool passes cost $280/day extra, adjacent 2BR guest cottage can rent separately, steep ladder to rooftop, nonrefundable.',stops:[2,5,6]},
+  {id:'selah-seaside',shots:[0,20,1,19,17,10],tag:'23 Seaside walks · Pool + Gulf tower',short:'Selah · Seaside',extra:'Pool',route:'Aerial',access:'2 min to sand',
+    take:'Steps from Seaside Square (23 stops inside 5 min) and ~2 min flat walk to Ruskin beach pavilion, featuring a private covered ground-floor pool and a Gulf-view rooftop tower porch.',
+    beds:'Three King en-suites in the main house + 1 Queen en-suite in the detached Carriage House + four 3rd-floor daybeds for adult nine.',
+    caveat:'1 Indian delivery option only (Holi Miramar Beach ~17 mi west, lunch/dinner hours), only 3 main-house bedrooms (couple four uses Carriage House, adult nine uses daybed), spiral staircase in tower, indoor pool safety, strict 2-car max, nonrefundable.',stops:[2,5,8]}
 ]
 
 const earlier=[
@@ -141,14 +165,14 @@ const price=(n,precise=true)=>n.toLocaleString('en-US',{style:'currency',currenc
 const notes=[...benchmarks,...additions,...doorDashNotes,...earlier]
 const referenceIds=new Set(benchmarks.map(r=>r.id))
 const newIds=new Set(additions.map(r=>r.id))
-const first=['gritz-carlton','villa-del-sol','le-fortune','the-brookie','perfect-view','great-expectations','winston-224','surfside-house','bw6','azure-201','rendon-house','quiet-tide','kokomo-30a','el-dorado-clearwater','modern-oceana','burnt-bottom','dunes-101']
+const first=['gritz-carlton','villa-del-sol','hollywood-broadwalk-pool','toast-to-the-coast','winston-at-rosemary','feeling-good-seaside','selah-seaside','white-haven-rosemary','le-fortune','the-brookie','perfect-view','great-expectations','winston-224','surfside-house','bw6','azure-201','rendon-house','quiet-tide','kokomo-30a','el-dorado-clearwater','modern-oceana','burnt-bottom','dunes-101']
 const order=id=>first.includes(id)?first.indexOf(id):first.length
 const dateLabel=q=>[q.checkin,q.checkout].map(d=>new Date(d+'T12:00:00Z').toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'America/New_York'})).join('–')
 
 // Use the same registered homes as the Research gallery. Never add an unapproved
 // split to the main selector. A Perfect View keeps its research-only annex note.
 export function comparisons(stays,uber={}){
-  return stays.filter(s=>referenceIds.has(s.id)||pending(s)&&(s.units===1||s.joined||s.id==='perfect-view')).map(s=>{
+  return stays.filter(s=>referenceIds.has(s.id)||listed(s)||pending(s)&&(s.units===1||s.joined||s.id==='perfect-view')).map(s=>{
     const [beach,room,dining,bed,outside]=s.compare
     const base=[outside,beach,room,bed,dining]
     const r=notes.find(n=>n.id===s.id)||{
@@ -160,7 +184,7 @@ export function comparisons(stays,uber={}){
     const close=s.local.food.filter(f=>f.m<=400).length
     const walk=d.foodUnknown&&!count?'Food walk unclear':close+' in 5 min · '+count+' in 10 min'
     const access=r.access||s.sand
-    const isRef=referenceIds.has(s.id)
+    const isRef=referenceIds.has(s.id)||listed(s)
     const dates=s.evidence?.checkin?dateLabel(s.evidence):s.date
     const tests=['all']
     if(newIds.has(s.id))tests.push('latest')
@@ -238,7 +262,10 @@ const flags={
   'perfect-view':'Detached fourth room','pugsys-paradise':'Check child policy','grand-pelican':'Second row',
   'turquoise-turtle':'Two villas off sand','villa-del-sol':'1 min to sand','astral-weeks':'30-day minimum listed',
   'winston-224':'Review concerns','blue-mountain':'Separate entrance','flagler-patio':'Only three bedrooms',
-  'el-dorado-clearwater':'Across street · older home','modern-oceana':'0 reviews · 2 joined units'
+  'el-dorado-clearwater':'Across street · older home','modern-oceana':'0 reviews · 2 joined units',
+  'hollywood-broadwalk-pool':'$1,520 over $25k','toast-to-the-coast':'0 reviews · elevator check',
+  'winston-at-rosemary':'2–5 min walk · carriage house','white-haven-rosemary':'Not beachfront · spiral stair',
+  'feeling-good-seaside':'1 Indian (Holi) · 3 min walk','selah-seaside':'1 Indian (Holi) · 3 main BR + carriage'
 }
 function tile({s,r,dates,walk,indian,tests,isRef}){
   const flag=flags[s.id]
@@ -305,6 +332,7 @@ export function photoReview(stays,uber={},offline=false){
   return `<section class="porch-review" aria-labelledby="porch-heading">
     <div class="porch-head">
       <div class="kicker">Research · 9 adults + 1 infant · $25,000 limit</div>
+      ${offline?'':'<a class="coast-entry" href="#research/vrbo">New Vrbo checks · Miami coast, photos and a five-night Broadwalk price →</a>'}
       <h1 id="porch-heading">Beach life at ${items.length} homes</h1>
       <p><strong>Within five minutes</strong> you can reach seven food stops at Villa Del Sol and one each at Gritz and The Brookie. The Hollywood houses are near Miami and the Broadwalk, both behind the beach row.</p>
       <p><strong>The Brookie</strong> saves ${price(get('gritz-carlton').price-get('the-brookie').price)} over Gritz for Dec 26–Jan 1, with four king rooms and four Indian delivery options in a nearby check. <strong>Gritz Carlton</strong> has the clearest photo of a covered table for nine facing the beach.</p>
@@ -350,7 +378,7 @@ export function photoReview(stays,uber={},offline=false){
       <p class="porch-disclosure">Group totals include tax for the dates shown. Checked Dec 13, 2026. Walks use approximate pins and 400 m or 800 m at 80 m/min. Food counts include cafés, snacks and sometimes two menus at one address. Allow more time with a stroller. Lively walks lead to a village, live music or a dining strip within about 10 minutes. Drives to downtown Miami assume light traffic. Events can change and crowds vary. Allow extra time over the holidays. DoorDash counts sampled Indian menus with vegetarian dishes. Uber Eats counts delivering Indian restaurants (open now plus schedule-ahead/dinner spots, excluding pickup-only). Vegetarian filter results can include mixed menus. The platforms cover different locations and times. Holiday delivery, availability, safe crossings and neighborhood conditions need confirmation.</p>
     </div>
     <div class="porch-grid">${items.map(item=>card(item,offline)).join('')}</div>
-    <p class="porch-disclosure">These are comparison notes. ${benchmarks.length} homes are on Stays. The other ${items.length-benchmarks.length} are under review. The detached bedroom and the two-villa layout are research notes only.</p>
+    <p class="porch-disclosure">These are comparison notes. ${items.filter(x=>x.isRef).length} homes are on Stays. The other ${items.filter(x=>!x.isRef).length} are under review. The detached bedroom and the two-villa layout are research notes only.</p>
   </section>`
 }
 
@@ -368,7 +396,7 @@ export function wireReview(root){
     budget:'Group totals from $12,000 through $15,000 · Includes homes set back from the beach',
     upgrade:'Direct beach · one unit · 4+ food stops in 10 min · includes New Year’s Eve · up to $15k. Check beds and child policies.',
     close:'At least 3 mapped food stops within about 5 minutes (400 m). Counts include cafés and snacks.',
-    miami:'Hollywood Beach · about 35 min to downtown Miami in light traffic. Both homes are set back from the sand.',
+    miami:'Hollywood Beach · about 35 min to downtown Miami in light traffic. All three homes sit just behind the Broadwalk.',
     lively:'About 10 min to a village, music or a busy dining strip · Check crossings and holiday hours',
     both:'One unit on the beach · 4+ food stops in 10 min · 2+ Indian delivery options',
     indian:'4+ Indian delivery options at the time of the check',

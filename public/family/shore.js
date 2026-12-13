@@ -20,7 +20,13 @@ export const outlook={
   'astral-weeks':'Ocean terraces','reel-lucky':'Above private pool',
   'french-kiss':'Gulf and pool','burnt-bottom':'Poolside counter',
   'perfect-view':'Deck facing pier','azure-201':'Resort balcony',
-  'pugsys-paradise':'Raised beach table'
+  'pugsys-paradise':'Raised beach table',
+  'hollywood-broadwalk-pool':'Heated backyard pool',
+  'toast-to-the-coast':'Gulf porch and ocean pool',
+  'winston-at-rosemary':'Private pool and putting green',
+  'white-haven-rosemary':'Small porch and shared pool',
+  'feeling-good-seaside':'Colonnaded porch and roof',
+  'selah-seaside':'Gulf-view roof and pool'
 }
 const events=[
   [['kokomo-30a'],'Local Catch','https://www.localcatch30afl.com/',
@@ -29,7 +35,7 @@ const events=[
     'Plan a ride south for the nightly family celebration. Allow extra time for parking.'],
   [['modern-oceana'],'Treasure Island Beach Trail','https://treasureislandbeachtrail.com/',
     'The paved mile along the shore is a separate outing to the north. Check access with a stroller.'],
-  [['bw6','surfside-house'],'Hollywood Beach Theatre','https://www.hollywoodfl.org/calendar.aspx?CID=27%2C28%2C37&month=12&view=list&year=2026',
+  [['bw6','surfside-house','hollywood-broadwalk-pool'],'Hollywood Beach Theatre','https://www.hollywoodfl.org/calendar.aspx?CID=27%2C28%2C37&month=12&view=list&year=2026',
     'Walk along the Broadwalk to the Johnson Street stage. Music runs 7–9 pm Dec 27, 30 and 31.'],
   [['perfect-view','pugsys-paradise','reel-lucky','french-kiss','burnt-bottom'],'Pier Park','https://www.visitpanamacitybeach.com/events/holiday-events/new-years-eve/',
     'Kids’ beach ball drop and fireworks at 8 pm Dec 31.'],
@@ -41,8 +47,10 @@ const events=[
     'Drive to Seawalk Pavilion in Jacksonville Beach for lighted lifeguard chairs in the evenings through Jan 1.'],
   [['le-fortune','whale-rested','stargazer','the-brookie','little-house','sea-winds-9','sunchase-1','five-oclock','beachside-paradise'],'Baytowne Wharf','https://www.baytownewharf.com/what_to_do.php?month=12',
     'Plan a drive to Sandestin on Dec 31 for family activities at 6 pm and fireworks at 8.'],
-  [['winston-224'],'Rosemary Beach market','https://30a.com/events/30a-farmers-market-2026-12-27/',
+  [['winston-224','toast-to-the-coast','winston-at-rosemary','white-haven-rosemary'],'Rosemary Beach market','https://30a.com/events/30a-farmers-market-2026-12-27/',
     'Walk into town for the farmers market on North Barrett Square, Sun Dec 27, 9 am–1 pm.'],
+  [['feeling-good-seaside','selah-seaside'],'Seaside Amphitheater & NYE','https://seasidefl.com/events/',
+    'Steps from Seaside Central Square for live music, Airstream food trucks and Dec 31 family New Year’s Eve festivities.'],
   [['bungalow','summer-house','southern-exposure'],'Siesta drum circle','https://www.visitsarasota.com/article/feel-beat-drum-circles',
     'A separate trip to the main public beach. The circle usually starts about an hour before sunset on Sundays. Check Dec 27 plans.'],
   [['great-expectations','gritz-carlton'],'Shunk Gulley','https://www.shunkgulley.com/about-us',

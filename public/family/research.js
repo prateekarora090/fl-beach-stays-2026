@@ -1,8 +1,9 @@
 import {mealResearch} from './food-check.js?v=porch3'
-import {photoReview,wireReview} from './photo-review.js?v=deliv1'
+import {photoReview,wireReview} from './photo-review.js?v=picks2'
+import {vrboReview} from './vrbo-coast.js?v=south1'
 import {showSweep} from './food-sweep.js?v=coast1'
 import {statewide} from './statewide.js?v=tide3'
-import {shortlist,listed} from './shortlist.js?v=gulf4'
+import {shortlist,listed} from './shortlist.js?v=picks2'
 import {loadAudit} from './audit.js?v=tide1'
 // This view surfaces search evidence. A hit in a date column never means a booking.
 let activeMap
@@ -54,7 +55,11 @@ function coast(groups,focus){
     window.addEventListener('hashchange',()=>{activeMap?.remove();activeMap=null},{once:true})
   }catch{el.textContent='Map unavailable. The same search areas are listed alongside.'}
 }
-export function research({site,coverage,uberDelivery,stays,axes,weights,page,escape:e,join,link,fit,tile,dollars,researchLink}){
+export function research({site,coverage,screened,uberDelivery,stays,axes,weights,page,escape:e,join,link,fit,tile,dollars,researchLink}){
+  if(location.hash==='#research/vrbo'){
+    page.innerHTML=vrboReview(stays,screened)
+    return
+  }
   const groups=Object.entries(coverage).sort(([a],[b])=>areas[b][1]-areas[a][1])
   const priced=groups.reduce((sum,[,g])=>sum+g.windows.reduce((n,w)=>n+w.priced,0),0)
   const evidence=groups.flatMap(([key,g])=>(g.candidates||[]).map(c=>({...c,key})))
@@ -109,7 +114,7 @@ export function research({site,coverage,uberDelivery,stays,axes,weights,page,esc
    <p class="fine">Vrbo · Checked Dec 12, 2026 ET. Five columns follow the dates above. Fees are included where shown. Taxes are unresolved unless stated. A dash means no price captured. Rows labeled nightly use pin rates. Repeat URLs merge into the first region listed in the data. The original ledgers retain all sightings. Expand a title for notes and links.</p>
    <div id="matches"></div><details class="paper"><summary>Map title inventory · ${archive.length} regional title records</summary><p class="fine">One row per title and region. Each column counts priced pins. Near-identical titles or listings can refer to the same home.</p><div id="titles"></div></details></section>
    <section id="watch"><div class="line"><h2>Why these didn’t make the cut</h2></div>
-   <div class="cards"><article class="paper"><div class="researchpics">${shots('delray',3)}</div><h3>Highland Beach oceanfront</h3><p>Vrbo · Checked Dec 12 · Dec 26 – Jan 1 · $20,390 shown · six bedrooms. Two hotel dining options about six minutes away. The only review, 4/10 in 2023, describes hot water, air-conditioning and pool issues. Current condition unknown.</p>
+   <div class="cards"><article class="paper"><div class="researchpics">${shots('delray',3)}</div><h3>Highland Beach oceanfront</h3><a href="#research/vrbo">New checkout total, photos and delivery checks →</a><p>Vrbo · Checked Dec 12 · Dec 26 – Jan 1 · $20,390 shown · six bedrooms. Two hotel dining options about six minutes away. The only review, 4/10 in 2023, describes hot water, air-conditioning and pool issues. Current condition unknown.</p>
    <div class="links">${link('https://www.vrbo.com/2581017','Vrbo 2581017')}${link('https://www.vacationrenter.com/p/376997488','Guest account')}</div></article>
    <article class="paper"><div class="researchpics">${shots('surf',4)}${shots('coastal',2)}</div><h3>Two addresses near the Broadwalk</h3><p>Vrbo · Checked Dec 12 · Dec 27 – Jan 2 · $9,902 shown. Surf Side, $6,516 for 3BR, is about one minute from sand and four from coffee. Coastal Sunset, $3,386 for 2BR, has a 6.8/10 rating and a nonrefundable rate. Pins are ~180 m apart. Verify access, visitor rules and extra fees.</p>
    <div class="links">${link('https://www.vrbo.com/4535771','Surf Side')}${link('https://www.vrbo.com/pdp/lo/100924322','Coastal Sunset')}</div></article>

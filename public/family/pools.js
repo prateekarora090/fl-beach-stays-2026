@@ -53,7 +53,13 @@ export const pools = {
   'kokomo-30a': p('shared', 'warn', '🏊 Shared pool', 'Shared pool', 'Heated community pool in the gated Old Florida Beach neighborhood (no private pool).'),
   'le-fortune': p('private', 'good', '🏊 Private splash pool', 'Splash pool', 'Private Gulf-front splash pool; confirm pool barrier and gate.'),
   'el-dorado-clearwater': p('private', 'good', '🏊 Private pool', 'Private pool', 'Private backyard heated pool; confirm pool fence and door alarms.'),
-  'modern-oceana': p('shared', 'warn', '🏊 Shared pool', 'Shared pool', 'Shared beachfront condo pool and sun deck; verify pool gating.')
+  'modern-oceana': p('shared', 'warn', '🏊 Shared pool', 'Shared pool', 'Shared beachfront condo pool and sun deck; verify pool gating.'),
+  'hollywood-broadwalk-pool': p('private', 'good', '🏊 Private heated pool + hot tub', 'Heated pool', 'Private heated backyard pool and hot tub (heater stops below 65°F ambient); confirm pool barrier and alarms.'),
+  'toast-to-the-coast': p('private', 'good', '🏊 Private oceanfront pool', 'Oceanfront pool', 'Private Gulf-front pool under covered terrace overlooking the sand ($65/day heating option); verify barrier and alarms.'),
+  'winston-at-rosemary': p('private', 'good', '🏊 Private pool', 'Private pool', 'Private walled courtyard pool ($65/day heating option) beside putting green and carriage house; confirm barrier.'),
+  'white-haven-rosemary': p('shared', 'warn', '🏊 Shared pool (8 homes)', 'Shared pool', 'Neighborhood pool shared among 8 Pinecrest homes; no private pool.'),
+  'feeling-good-seaside': p('shared', 'warn', '🏊 Community pool ($280/day)', 'Paid pool pass', 'No private pool; access to Seaside’s 3 community pools costs $280/day extra.'),
+  'selah-seaside': p('private', 'good', '🏊 Private covered pool', 'Covered pool', 'Private ground-floor indoor/covered plunge pool ($65/day heating option) plus Seaside community pool access; verify toddler door locks.')
 }
 
 export function poolInfo(s) {

@@ -93,3 +93,24 @@ Check across **Dec 26–Jan 1 (6 nts)**, **Dec 26–Jan 2 (7 nts Sat–Sat)**, *
 2. Add/update its entry, arbitrage rows, and editorial card in `build_master_data.py` / `editorial_content.py` and run `python3 build_master_data.py`.
 3. Run `python3 build_shareable.py` to refresh the offline single-file HTML.
 4. Commit & push `main`, then sync `public/` to `gh-pages` so the live GitHub Pages site updates automatically.
+
+## 3. Dec 13, 2026 — Lively City-Proximate & Walkable Beach-Village Vrbo Sweep ($10k–$26.5k)
+- Completed a 100%-capture live Chrome Vrbo sweep (zero bot blocks) across 12 lively city-proximate and walkable beach-village hubs (30 search pages across Dec 26–Jan 1, Dec 26–Jan 2, and Dec 27–Jan 2, `adults=9`, `children=1_1`, `4+ BR`): Miami Beach, Hollywood Beach, Fort Lauderdale, Delray/Palm Beach, Pinellas, Sarasota/AMI, Naples/FMB, Jax/Neptune, NSB/Daytona, Seaside, Rosemary/Inlet Beach, and Gulf Place.
+- **Registered 6 newly audited lively contenders into Research** (all verified at live Vrbo checkout with exact tax, full WebP galleries, OSM 800 m street-network walks, and live Uber Eats checks):
+  1. `hollywood-broadwalk-pool` (`vrbo/3003845`, **$26,519.78** all-in + $500 refundable deposit, 6BR/4BA, 2,992 ft², private heated pool + hot tub + game room, half block to Hollywood Beach Broadwalk, 21 OSM walks, 20 open Indian UE, ~77°F, 15 min FLL / 35 min MIA).
+  2. `toast-to-the-coast` (`vrbo/5360356`, **$20,626.34** all-in, 5,239 ft², 5 King en-suites + bunk room, direct Gulf-front boardwalk + private oceanfront pool, 2 OSM stops inside 800 m / Rosemary Square ~10–12 min, 2 open + 2 later Indian UE; 0 reviews, elevator restricted).
+  3. `winston-at-rosemary` (`vrbo/5057410`, **$12,480.97** all-in, 3,131 ft², 6 King suites across main house + carriage house, private pool + putting green, 9.6/10 across 5 rev, 10 Rosemary OSM stops, 2–5 min walk to sand, 2 open + 2 later Indian UE).
+  4. `white-haven-rosemary` (`vrbo/4997772`, **$14,010.12** all-in, partial refund by Dec 19, 3,002 ft², 6BR/6BA under one roof, 10 Rosemary OSM stops; aerial confirms inland ~5 min walk in Pinecrest, NOT beachfront despite listing title; spiral stair + small outdoor space).
+  5. `feeling-good-seaside` (`vrbo/1561103`, **$13,504.46** all-in, 3,772 ft², 8 en-suite BRs inside main house, 23 Seaside Town Center walks all within 5 min, 3 min to private Seaside beach; **0 Indian Uber Eats**, $280/day optional Seaside pool pass).
+  6. `selah-seaside` (`vrbo/4504082`, **$16,112.70** all-in, 3,224 ft², 3 main Kings + carriage Queen + 4 daybeds, private covered pool + Gulf-view tower, 23 Seaside walks within 5 min, 2 min to sand; **0 Indian Uber Eats**, 2-car max).
+- **Notable non-registered market reality:** Miami Beach / South Beach / Sunny Isles had zero single-roof 4+BR beachfront homes under $26.5k for NYE week ($36k–$113k); Fort Lauderdale *Mango Key* (`vrbo/5434660`, $18,451.93 for 7 nts, 5BR + heated pool, 7.4/10) sits an 11-min inland walk from the beach.
+
+
+## Dec 13 · Vrbo in Chrome, Miami coast
+
+[Photo comparison](https://prateekarora090.github.io/fl-beach-stays-2026/family/?v=south1#research/vrbo) · Research only. Retain the $25k total ceiling. The goal is to see beach activity while sitting outside the living room and walk to a choice of restaurants. Verify four private couple rooms, adult nine, child safety and Indian and vegetarian delivery.
+
+- Broadwalk House, Vrbo 3003845, is the Airbnb house already on Stays. The pictures of the pool and dining area, coordinates and the recorded cross-listing agree. Count it once. Keep the six-night overage. The new five-night Dec 27–Jan 1 quote retains New Year’s Eve but the pool faces away from the beach.
+- 2581017 was in the older screening notes. It surfaced under Near the beach. The prior review raises serious unresolved condition and child-safety questions. 1025702 was a search result with no mapped food walk. It is a distant, quiet alternative. Neither clears the walk and beach brief. Their photos are in the screened gallery, separate from eligible candidates.
+- See public/family/vrbo-coast.js for four checkout previews, date windows, menu checks and map counts. Search totals overlap. The main tight map covered 25.755 to 26.055, west edge −80.154 and east −80.085. The wider Miami pass covered 25.72789 to 26.12533 with west edge −80.15431. The southeast filter passes covered 25.49975 to 26.77416 with west edge −80.84265. Retain sold-out listings as watch items, especially 1 Hotel 1720. Check for cancellations. Do not treat the sweep as a guarantee of all inventory.
+- DoorDash queries for Indian and vegetarian food used approximate listing pins on Dec 13. Only the named menus were checked. No exact address, holiday availability or checkout confirmed. Use the same 800 m network method for future walks. Coordinates and OpenStreetMap extracts are in public/family/data/vrbo-coast-walks.json.

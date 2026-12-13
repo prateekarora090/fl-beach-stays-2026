@@ -1,4 +1,4 @@
-import {placements,splitExceptions} from './approvals.js?v=gulf4'
+import {placements,splitExceptions} from './approvals.js?v=picks2'
 
 export const placement=s=>placements.find(p=>p.id===s?.id)
 export const together=s=>s.units===1||!!(s.units===2&&s.joined&&placement(s)?.connected)
@@ -40,5 +40,7 @@ export const highlights={
   'southern-exposure':['Walk to the Village','A bed for every adult and a five-minute walk to restaurants in Siesta Key Village.','Dec 27 arrival · verify room six'],
   'summer-house':['Six private baths','Six bedrooms with private bathrooms and space to spread out on one floor.','Beach walk estimates vary'],
   bungalow:['Two sides, one booking','A connecting door, two lounges and a shared yard near Crescent Beach.','7 nights · nonrefundable'],
-  'happy-ours':['A porch on the Gulf','A private path over the dunes leads to the water. Two bedrooms have bunks.','5 nights · leaves Dec 31']
+  'happy-ours':['A porch on the Gulf','A private path over the dunes leads to the water. Two bedrooms have bunks.','5 nights · leaves Dec 31'],
+  'feeling-good-seaside':['Walkable Seaside village','All eight en-suite bedrooms sit inside the main house on Seaside Avenue, three minutes from private beach access and within five minutes of 23 cafés, restaurants and Airstream food trucks.','Nonrefundable · pool pass $280/day · 1 Indian delivery (Holi)'],
+  'selah-seaside':['Pool and Gulf tower in Seaside','Two minutes from Seaside’s beach pavilion and steps from 23 Town Center stops, with a private covered ground-floor pool and a Gulf-view rooftop tower porch.','3 main BR + carriage house · 2 cars max · 1 Indian delivery']
 }

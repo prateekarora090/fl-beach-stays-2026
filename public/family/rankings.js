@@ -1,5 +1,5 @@
-import {shortlist,topPick,pending} from './shortlist.js?v=gulf4'
-import {label,source} from './evidence.js?v=vrbo4'
+import {shortlist,topPick,pending} from './shortlist.js?v=picks2'
+import {label,source} from './evidence.js?v=lively6'
 import {locator,mapRow} from './locator.js?v=deliv1'
 import {deliveryPlain,deliveryShort,deliveryTier} from './delivery.js?v=deliv1'
 import {trace} from './trace.js'
@@ -25,6 +25,12 @@ export const dimensions = {
   "le-fortune":{"beach":0,"beachNote":"Direct Miramar Beach sand access from beachfront row (~24 m from The Brookie), private elevator, splash pool, sunset dining porch and 4 mapped stops.","space":2500,"source":"Vrbo checkout preview specifies 2,500 ft²."},
   "el-dorado-clearwater":{"beach":1,"beachNote":"Across a quiet residential North Clearwater Beach street (1–2 min walk to sand) with private backyard heated pool.","space":3300,"source":"Vrbo listing and checkout preview specify 3,300 ft².","foodUnknown":true,"foodNote":"No OSM restaurants mapped within 800 m of the North Clearwater Beach residential pin; Mandalay Ave dining and Pier 60 are a ~3 min drive (~15–20 min walk) south."},
   "modern-oceana":{"beach":0,"beachNote":"Direct Treasure Island beachfront building with wide white sand and beachfront sun deck; two side-by-side units joined by an internal pass-through door.","space":3804,"source":"Vrbo checkout preview lists 3,804 ft² across both connected units (listing text quotes 1,902 ft²)."},
+  "hollywood-broadwalk-pool":{"beach":1,"beachNote":"Aerial confirms detached house half a block (~1 min flat walk) off the Hollywood Beach Broadwalk and Atlantic sand, with 21 mapped Broadwalk food stops.","space":2992,"source":"Vrbo checkout preview specifies 2,992 ft²."},
+  "toast-to-the-coast":{"beach":0,"beachNote":"Direct Gulf-front estate at 323 Pompano St with private wooden boardwalk onto sand, covered oceanfront porch and private Gulf-view swimming pool.","space":5239,"source":"Vrbo listing and checkout preview specify 5,239 ft²."},
+  "winston-at-rosemary":{"beach":4,"beachLabel":"2–5 min","beachNote":"Listing advertises 1–2 min walk to public beach access, though 32 Winston Ln sits ~380–410 m north of the Gulf shoreline (~4–5 min on foot).","space":3131,"source":"Vrbo listing and checkout preview specify 3,131 ft²."},
+  "white-haven-rosemary":{"beach":5,"beachNote":"Aerial proves White Haven sits inland inside gated Pinecrest beside the shared pool (~325 m / ~5 min walk to beach boardwalk, not direct beachfront despite listing title).","space":3002,"source":"Vrbo checkout preview specifies 3,002 ft²."},
+  "feeling-good-seaside":{"beach":3,"beachNote":"Flat ~3 min walk down Seaside Avenue to Seaside’s private East Ruskin beach pavilions (18 RFID cards included); 23 Seaside Town Center stops within 400 m.","space":3772,"source":"Vrbo checkout preview specifies 3,772 ft² for the main 8BR house."},
+  "selah-seaside":{"beach":2,"beachNote":"Flat ~2 min walk down E Ruskin St to Seaside’s Ruskin beach pavilion, with ocean views from the covered rooftop tower and 23 Town Center stops within 400 m.","space":3224,"source":"Vrbo checkout preview specifies 3,224 ft²."},
   "dune-allen-4kings":{"beach":0,"beachNote":"Direct access onto 64 ft of private beach with Gulf-front balconies on every bedroom.","space":3000,"source":"Airbnb listing specifies 3,000 ft².","foodUnknown":true,"foodNote":"No named stops mapped within 800 m on OSM. Vrbo twin lists Tom Thumb 6 min walk, Renaissance French 16 min, Stinky’s 17 min. Vue on 30a has closed."},
   "winston-224":{"beach":0,"beachNote":"Direct private beach access off the 1st-floor fire-pit patio with stairs to sand; 7 mapped Rosemary Beach dining stops within 785 m.","space":3409,"source":"Vrbo checkout preview lists 3,409 ft²."},
   "the-brookie":{"beach":0,"beachNote":"Direct wooden boardwalk to Miramar Beach sand; elevator and 4 food stops within 732 m across Scenic Gulf Drive.","space":2500,"source":"Vrbo checkout preview lists 2,500 ft²."},

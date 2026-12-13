@@ -107,7 +107,8 @@ for(const {s:home,dates,indian,walk,tests,r} of items){
     const vegExpected=u.veg_results!=null?u.veg_results+' results':(u.veg_breadth_note||u.breadth)
     assert(article.includes('Uber Eats')&&article.includes(vegExpected),home.id+' veg line')
     const featured=u.indian.find(x=>x.status==='open')||u.indian[0]
-    assert(article.includes(featured.name.replaceAll('&','&amp;').replaceAll("'",'&#39;'))||article.includes(featured.name.replaceAll('&','&amp;')),home.id+' indian restaurant')
+    if(featured)assert(article.includes(featured.name.replaceAll('&','&amp;').replaceAll("'",'&#39;'))||article.includes(featured.name.replaceAll('&','&amp;')),home.id+' indian restaurant')
+    else assert(article.includes('No Indian options confirmed'),home.id+' zero indian line')
   }else if(delivery[home.id]){
     assert.equal(indian,delivery[home.id].indian.length)
     assert(article.includes('DoorDash'))
@@ -125,7 +126,7 @@ for(const {s,tests} of items){
   assert.equal(tests.includes('lively'),neighborhoods[s.id].lively)
 }
 assert.match(preview,/option value="lively"/)
-assert.deepEqual(items.filter(x=>x.tests.includes('miami')).map(x=>x.s.id).sort(),['bw6','surfside-house'])
+assert.deepEqual(items.filter(x=>x.tests.includes('miami')).map(x=>x.s.id).sort(),['bw6','hollywood-broadwalk-pool','surfside-house'])
 assert(items.some(x=>x.s.id==='gritz-carlton'&&x.tests.includes('shore')))
 assert(preview.includes('Kids’ beach ball drop')&&preview.includes('Johnson Street stage'))
 const {outlook}=await import('../public/family/shore.js')

@@ -426,5 +426,23 @@
       "nights": 7,
       "note": "Warm ~72F Treasure Island direct beachfront 2 side-by-side connected units via pass-through door (4BR/4BA, 2K+2Q, 0 rev, 5 Indian UE)."
     }
-  ]
+  ],
+  "lively_city_vrbo_sweep_dec13": {
+    "checked_local_date": "2026-12-13",
+    "method": "100%-capture live Chrome Vrbo sweep across 12 lively city-proximate & walkable beach-village hubs (30 search pages across Dec 26\u2013Jan 1, Dec 26\u2013Jan 2, and Dec 27\u2013Jan 2, adults=9, children=1_1, 4+BR) targeting the $10k\u2013$26.5k lively beach tier. Zero bot blocks, zero bookings submitted.",
+    "hubs_scanned": 12,
+    "registered_candidates": [
+      "hollywood-broadwalk-pool",
+      "toast-to-the-coast",
+      "winston-at-rosemary",
+      "white-haven-rosemary",
+      "feeling-good-seaside",
+      "selah-seaside"
+    ],
+    "notable_exclusions": [
+      "Miami Beach / South Beach / Sunny Isles: zero single-roof 4+BR beachfront houses under $26.5k for NYE week (single-roof villas started at $36k\u2013$113k; cheaper results were multi-room hotel packs or 5-min inland drives).",
+      "Fort Lauderdale Mango Key (vrbo/5434660): $18,451.93 verified checkout for 7 nts (Dec 26\u2013Jan 2), 5BR (4K+2Q), heated pool + hot tub, 7.4/10 (3 external reviews), excluded from beachfront registration because it sits an 11-min inland walk from Fort Lauderdale Beach.",
+      "Delray / West Palm / Pinellas / Naples: all $12k\u2013$20k 4+BR hits were 10\u201320 min inland/intracoastal walks, hotel packs, or timeshare resorts; Anna Maria vrbo/5110734 ($14.5k) confirmed as existing Top Pick Villa Del Sol."
+    ]
+  }
 }
