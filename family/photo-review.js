@@ -140,11 +140,11 @@ const additions=[
   {id:'feeling-good-seaside',shots:[0,37,2,18,11,36],tag:'23 Seaside walks in 5 min · 8 BR',short:'Feeling Good · Seaside',extra:'Rooftop',route:'Aerial',access:'3 min to sand',
     take:'Unbeatable Seaside Town Center walkability (23 cafés, food trucks and shops within 5 min!) in a 3,772 ft² 8-en-suite main house with wraparound porch, Gulf rooftop deck and private Seaside beach cards.',
     beds:'All 8 en-suite bedrooms (3 Kings, 3 Queens, 2 twin/bunk rooms, incl. 1st-floor accessible suite) sit inside the main house.',
-    caveat:'0 Indian Uber Eats delivery to Seaside, 3 min walk off the sand, Seaside pool passes cost $280/day extra, adjacent 2BR guest cottage can rent separately, steep ladder to rooftop, nonrefundable.',stops:[2,5,6]},
+    caveat:'1 Indian delivery option only (Holi Miramar Beach ~17 mi west, lunch/dinner hours; no walkable Indian), 3 min walk off sand, Seaside pool passes cost $280/day extra, adjacent 2BR guest cottage can rent separately, steep ladder to rooftop, nonrefundable.',stops:[2,5,6]},
   {id:'selah-seaside',shots:[0,20,1,19,17,10],tag:'23 Seaside walks · Pool + Gulf tower',short:'Selah · Seaside',extra:'Pool',route:'Aerial',access:'2 min to sand',
     take:'Steps from Seaside Square (23 stops inside 5 min) and ~2 min flat walk to Ruskin beach pavilion, featuring a private covered ground-floor pool and a Gulf-view rooftop tower porch.',
     beds:'Three King en-suites in the main house + 1 Queen en-suite in the detached Carriage House + four 3rd-floor daybeds for adult nine.',
-    caveat:'0 Indian Uber Eats delivery, only 3 main-house bedrooms (couple four uses Carriage House, adult nine uses daybed), spiral staircase in tower, indoor pool safety, strict 2-car max, nonrefundable.',stops:[2,5,8]}
+    caveat:'1 Indian delivery option only (Holi Miramar Beach ~17 mi west, lunch/dinner hours), only 3 main-house bedrooms (couple four uses Carriage House, adult nine uses daybed), spiral staircase in tower, indoor pool safety, strict 2-car max, nonrefundable.',stops:[2,5,8]}
 ]
 
 const earlier=[
@@ -265,7 +265,7 @@ const flags={
   'el-dorado-clearwater':'Across street · older home','modern-oceana':'0 reviews · 2 joined units',
   'hollywood-broadwalk-pool':'$1,520 over $25k','toast-to-the-coast':'0 reviews · elevator check',
   'winston-at-rosemary':'2–5 min walk · carriage house','white-haven-rosemary':'Not beachfront · spiral stair',
-  'feeling-good-seaside':'0 Indian UE · 3 min walk','selah-seaside':'0 Indian UE · 3 main BR + carriage'
+  'feeling-good-seaside':'1 Indian (Holi) · 3 min walk','selah-seaside':'1 Indian (Holi) · 3 main BR + carriage'
 }
 function tile({s,r,dates,walk,indian,tests,isRef}){
   const flag=flags[s.id]
