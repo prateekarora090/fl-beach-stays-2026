@@ -37,6 +37,12 @@ statewide={
     'le-fortune':('20217459ha',30.37699,-86.37852),
     'el-dorado-clearwater':('291228',27.99495,-82.82753),
     'modern-oceana':('1286128',27.76139,-82.76649),
+    'hollywood-broadwalk-pool':('3003845',26.01372,-80.11627),
+    'toast-to-the-coast':('5360356',30.27507,-86.00703),
+    'winston-at-rosemary':('5057410',30.27928,-86.01188),
+    'white-haven-rosemary':('4997772',30.27852,-86.0109),
+    'feeling-good-seaside':('1561103',30.32029,-86.13651),
+    'selah-seaside':('4504082',30.31964,-86.13625),
 }
 # Independently named businesses at mapped addresses. See links on the records.
 miramar={('node',8616138218):[('Bad Ass Coffee of Hawaii','cafe')],

@@ -102,7 +102,9 @@ for(const {s:home,dates,indian,walk,tests,r} of items){
     const u=uber[home.id]
     assert.equal(indian,u.indian_open)
     assert(article.includes('Uber Eats')&&article.includes(u.veg_results+' results'))
-    assert(article.includes(u.indian.find(x=>x.status==='open').name.replaceAll('&','&amp;')))
+    const firstOpen=u.indian.find(x=>x.status==='open')
+    if(firstOpen)assert(article.includes(firstOpen.name.replaceAll('&','&amp;')))
+    else assert(article.includes('No Indian options open at the check'))
   }else if(delivery[home.id]){
     assert.equal(indian,delivery[home.id].indian.length)
     assert(article.includes('DoorDash'))
@@ -120,7 +122,7 @@ for(const {s,tests} of items){
   assert.equal(tests.includes('lively'),neighborhoods[s.id].lively)
 }
 assert.match(preview,/option value="lively"/)
-assert.deepEqual(items.filter(x=>x.tests.includes('miami')).map(x=>x.s.id).sort(),['bw6','surfside-house'])
+assert.deepEqual(items.filter(x=>x.tests.includes('miami')).map(x=>x.s.id).sort(),['bw6','hollywood-broadwalk-pool','surfside-house'])
 assert(items.some(x=>x.s.id==='gritz-carlton'&&x.tests.includes('shore')))
 assert(preview.includes('Kids’ beach ball drop')&&preview.includes('Johnson Street stage'))
 const {outlook}=await import('../public/family/shore.js')
