@@ -1,3 +1,4 @@
+import {locationLine} from './neighborhoods.js?v=walk1'
 import {label} from './evidence.js?v=coast1'
 import {locator,mapRow} from './locator.js?v=tide3'
 import {shortlist,together} from './shortlist.js?v=gulf4'
@@ -43,7 +44,7 @@ export function showMap(page,stays,id){
           <small>${s.town} · ${s.sand}</small><small>${price(s)} · ${layout(s)}</small><small>${label(s)}</small></div>
         </button>`).join('')}</div>
     </section>
-    <p class="fine">Pins are approximate. Food counts cover mapped stops within an estimated 10-minute walk. Price dates refer to saved quotes for the group.</p>`
+    <p class="fine">Pins and drives to Miami are approximate. Allow extra time in holiday traffic. Food counts cover mapped stops within an estimated 10-minute walk. Price dates refer to saved quotes for the group.</p>`
   const el=page.querySelector('#stay-map'),listEl=page.querySelector('.map-list')
   const places=[...listEl.querySelectorAll('button')]
   const note=page.querySelector('#map-note')
@@ -51,8 +52,8 @@ export function showMap(page,stays,id){
     const s=selected
     history.replaceState(null,'',mode==='all'?'#map':'#map/'+s.id+(mode==='region'?'/region':''))
     note.innerHTML=`<div><a href="#stay/${s.id}">${s.name} →</a><b>${price(s)}</b></div>
-      <p>${s.town} · ${s.rooms.split(' · ')[0]} · ${s.sand} · ${s.local.food.length} ${s.id==='alexander'?'on-site food stops':'food stops nearby'}</p>
-      <small>${s.date} · ${label(s)}${s.drive?' · '+s.drive+' to Miami':''}</small>`
+      <p>${s.town} · ${s.rooms.split(' · ')[0]} · ${s.sand} · ${s.local.food.length?s.local.food.length+' food stops nearby':'food walk unconfirmed'}</p>
+      <small class="nearby-line">${locationLine(s)}</small><small>${s.date} · ${label(s)}</small>`
     for(const b of places)b.setAttribute('aria-pressed',b.dataset.place===s.id)
     for(const b of el.querySelectorAll('.atlas-pin'))b.setAttribute('aria-pressed',b.dataset.stay===s.id)
   }
