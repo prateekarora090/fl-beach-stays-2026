@@ -1,0 +1,480 @@
+{
+  "checked": "2026-12-12",
+  "timezone": "America/New_York",
+  "source": "Vrbo US consumer map, Recommended",
+  "area": "North Beach through Surfside, Bal Harbour, Haulover, all Sunny Isles Beach and Golden Beach, with Hallandale and Hollywood overlap",
+  "mapBounds": {
+    "south": 25.85138,
+    "west": -80.13918,
+    "north": 26.09164,
+    "east": -79.96065
+  },
+  "party": {
+    "adults": 9,
+    "infants": 1,
+    "age": 1
+  },
+  "minimumBedrooms": 0,
+  "maximumPrice": null,
+  "currency": "USD",
+  "method": "Opened the recorded Dec 26 map, inspected guests, cleared Rooms & Spaces, confirmed zero minimum bedrooms and no filters. Used date-picker controls. Retained exact bounds, 9 adults and child age 1 in all URLs. Each search exposed one page with 50 markers including sold-out alternatives. Priced markers matched the displayed property counts. Hotel bundles retained.",
+  "limits": "This covers every priced result shown on this map, including overlapping Hollywood entries. Counts are not exclusive homes. A missing result does not prove unavailability. The map may suppress inventory. An optional follow-up reload showed human verification after all five searches were complete. No challenge was attempted. Dec 27 IDs verified on individual result cards. Three titles returned only on other dates were linked by exact title and price matches in vrbo-south.json.",
+  "prices": "Each nightly array follows windows order. Null means no priced marker. Dec 27 stay totals include fees but do not establish final taxes or availability at checkout.",
+  "totals": {
+    "pages": 5,
+    "pricedPins": 86,
+    "soldOutPins": 164,
+    "distinctPricedTitles": 21,
+    "additionalTitlesVsFourBedroomSearch": 1
+  },
+  "finding": "Surf Side Beach House is the only added title compared with the four-bedroom run and was already identified by the overlapping Hollywood search. No new adjoining layout or separate 4+ bedroom beachfront option verified.",
+  "windows": [
+    {
+      "start": "2026-12-25",
+      "end": "2026-12-31",
+      "nights": 6,
+      "url": "https://www.vrbo.com/search?startDate=2026-12-25&endDate=2026-12-31&adults=9&children=1_1&sort=RECOMMENDED&latLong=25.97157%2C-80.04991&dateSelectedByUser=true&mapBounds=25.85138%2C-80.13918&mapBounds=26.09164%2C-79.96065",
+      "priced": 14,
+      "pages": [
+        14
+      ],
+      "soldOutPins": 36,
+      "titles": [
+        "Waterfront Paradise w/pool and hot tub 5 minutes to the beach",
+        "Waterfront 7BR | Pool | Beach 7 Min Walk",
+        "Luxe Modern Design 5000sf/Heated pool/Gameroom",
+        "Lifestyle Villa on the water",
+        "Charming Waterfront 5BR/4BTH Villa North of Miami",
+        "8500sf Intracoastal Mansion/Cinema/Dock/Pool",
+        "Beachfront by Boardwalk, Heated Pool/Gameroom",
+        "3 Grande Deluxe 2BR Suite With Balcony at The Altair Hotel Bay Harbor Miami!",
+        "★★★★★ A Designers 5 Bedroom Home - Heated Pool/BBQ/ Boat Dock 55ft",
+        "Beautiful House w/Pool Near The Beach",
+        "5 Million Dollar Villa!",
+        "Beachfront by Boardwalk/Heated Pool/Gameroom - N",
+        "Luxury 6BR Near Beach w/ Pool & Game Room",
+        "Spacious 5bedroom house in amazing Hollywood with AC and Heated Pool"
+      ]
+    },
+    {
+      "start": "2026-12-25",
+      "end": "2027-01-01",
+      "nights": 7,
+      "url": "https://www.vrbo.com/search?startDate=2026-12-25&endDate=2027-01-01&adults=9&children=1_1&sort=RECOMMENDED&latLong=25.97157%2C-80.04991&dateSelectedByUser=true&mapBounds=25.85138%2C-80.13918&mapBounds=26.09164%2C-79.96065",
+      "priced": 17,
+      "pages": [
+        17
+      ],
+      "soldOutPins": 33,
+      "titles": [
+        "Waterfront Paradise w/pool and hot tub 5 minutes to the beach",
+        "Waterfront 7BR | Pool | Beach 7 Min Walk",
+        "Luxe Modern Design 5000sf/Heated pool/Gameroom",
+        "Lifestyle Villa on the water",
+        "Charming Waterfront 5BR/4BTH Villa North of Miami",
+        "8500sf Intracoastal Mansion/Cinema/Dock/Pool",
+        "5 minutes to sunny isles beach",
+        "Beachfront by Boardwalk, Heated Pool/Gameroom",
+        "3 Grande Deluxe 2BR Suite With Balcony at The Altair Hotel Bay Harbor Miami!",
+        "★★★★★ A Designers 5 Bedroom Home - Heated Pool/BBQ/ Boat Dock 55ft",
+        "Furnished Waterfront Rental House with Dock and Boat Access",
+        "Beautiful House w/Pool Near The Beach",
+        "5 Million Dollar Villa!",
+        "Beachfront by Boardwalk/Heated Pool/Gameroom - N",
+        "Luxury 6BR Near Beach w/ Pool & Game Room",
+        "Private Hollywood Oasis, Heated Pool, Spa and BBQ",
+        "Spacious 5bedroom house in amazing Hollywood with AC and Heated Pool"
+      ]
+    },
+    {
+      "start": "2026-12-26",
+      "end": "2027-01-01",
+      "nights": 6,
+      "url": "https://www.vrbo.com/search?startDate=2026-12-26&endDate=2027-01-01&adults=9&children=1_1&sort=RECOMMENDED&latLong=25.97157%2C-80.04991&dateSelectedByUser=true&mapBounds=25.85138%2C-80.13918&mapBounds=26.09164%2C-79.96065",
+      "priced": 17,
+      "pages": [
+        17
+      ],
+      "soldOutPins": 33,
+      "titles": [
+        "Waterfront Paradise w/pool and hot tub 5 minutes to the beach",
+        "Waterfront 7BR | Pool | Beach 7 Min Walk",
+        "Luxe Modern Design 5000sf/Heated pool/Gameroom",
+        "Lifestyle Villa on the water",
+        "Charming Waterfront 5BR/4BTH Villa North of Miami",
+        "8500sf Intracoastal Mansion/Cinema/Dock/Pool",
+        "Beachfront by Boardwalk, Heated Pool/Gameroom",
+        "3 Grande Deluxe 2BR Suite With Balcony at The Altair Hotel Bay Harbor Miami!",
+        "★★★★★ A Designers 5 Bedroom Home - Heated Pool/BBQ/ Boat Dock 55ft",
+        "Beautiful House w/Pool Near The Beach",
+        "5 Million Dollar Villa!",
+        "Luxury 5BR | Heated pool | Playground",
+        "Great Location Heated Pool near Hollywood Beach",
+        "Beachfront by Boardwalk/Heated Pool/Gameroom - N",
+        "Luxury 6BR Near Beach w/ Pool & Game Room",
+        "Waterfront Hallendale Beach Modern Stylish Home, Grill & Pool",
+        "Spacious 5bedroom house in amazing Hollywood with AC and Heated Pool"
+      ]
+    },
+    {
+      "start": "2026-12-26",
+      "end": "2027-01-02",
+      "nights": 7,
+      "url": "https://www.vrbo.com/search?startDate=2026-12-26&endDate=2027-01-02&adults=9&children=1_1&sort=RECOMMENDED&latLong=25.97157%2C-80.04991&dateSelectedByUser=true&mapBounds=25.85138%2C-80.13918&mapBounds=26.09164%2C-79.96065",
+      "priced": 20,
+      "pages": [
+        20
+      ],
+      "soldOutPins": 30,
+      "titles": [
+        "Waterfront Paradise w/pool and hot tub 5 minutes to the beach",
+        "Waterfront 7BR | Pool | Beach 7 Min Walk",
+        "Luxe Modern Design 5000sf/Heated pool/Gameroom",
+        "Lifestyle Villa on the water",
+        "Charming Waterfront 5BR/4BTH Villa North of Miami",
+        "8500sf Intracoastal Mansion/Cinema/Dock/Pool",
+        "5 minutes to sunny isles beach",
+        "Beachfront by Boardwalk, Heated Pool/Gameroom",
+        "3 Grande Deluxe 2BR Suite With Balcony at The Altair Hotel Bay Harbor Miami!",
+        "★★★★★ A Designers 5 Bedroom Home - Heated Pool/BBQ/ Boat Dock 55ft",
+        "Furnished Waterfront Rental House with Dock and Boat Access",
+        "Beautiful House w/Pool Near The Beach",
+        "5 Million Dollar Villa!",
+        "Luxury 5BR | Heated pool | Playground",
+        "Great Location Heated Pool near Hollywood Beach",
+        "Beachfront by Boardwalk/Heated Pool/Gameroom - N",
+        "Luxury 6BR Near Beach w/ Pool & Game Room",
+        "Waterfront Hallendale Beach Modern Stylish Home, Grill & Pool",
+        "Private Hollywood Oasis, Heated Pool, Spa and BBQ",
+        "Spacious 5bedroom house in amazing Hollywood with AC and Heated Pool"
+      ]
+    },
+    {
+      "start": "2026-12-27",
+      "end": "2027-01-02",
+      "nights": 6,
+      "url": "https://www.vrbo.com/search?startDate=2026-12-27&endDate=2027-01-02&adults=9&children=1_1&sort=RECOMMENDED&latLong=25.97157%2C-80.04991&dateSelectedByUser=true&mapBounds=25.85138%2C-80.13918&mapBounds=26.09164%2C-79.96065",
+      "priced": 18,
+      "pages": [
+        18
+      ],
+      "soldOutPins": 32,
+      "titles": [
+        "Waterfront Paradise w/pool and hot tub 5 minutes to the beach",
+        "Waterfront 7BR | Pool | Beach 7 Min Walk",
+        "Luxe Modern Design 5000sf/Heated pool/Gameroom",
+        "Lifestyle Villa on the water",
+        "Charming Waterfront 5BR/4BTH Villa North of Miami",
+        "8500sf Intracoastal Mansion/Cinema/Dock/Pool",
+        "Beachfront by Boardwalk, Heated Pool/Gameroom",
+        "3 Grande Deluxe 2BR Suite With Balcony at The Altair Hotel Bay Harbor Miami!",
+        "★★★★★ A Designers 5 Bedroom Home - Heated Pool/BBQ/ Boat Dock 55ft",
+        "Beautiful House w/Pool Near The Beach",
+        "5 Million Dollar Villa!",
+        "Luxury 5BR | Heated pool | Playground",
+        "Great Location Heated Pool near Hollywood Beach",
+        "Surf Side Beach House + Steps to sand & free parking!",
+        "Beachfront by Boardwalk/Heated Pool/Gameroom - N",
+        "Luxury 6BR Near Beach w/ Pool & Game Room",
+        "Waterfront Hallendale Beach Modern Stylish Home, Grill & Pool",
+        "Spacious 5bedroom house in amazing Hollywood with AC and Heated Pool"
+      ]
+    }
+  ],
+  "hits": [
+    {
+      "id": "1939581",
+      "title": "Waterfront Paradise w/pool and hot tub 5 minutes to the beach",
+      "url": "https://www.vrbo.com/1939581",
+      "nightly": [
+        2478,
+        2465,
+        2478,
+        2465,
+        2478
+      ],
+      "dec27StayUSD": 14868,
+      "screen": "Four-minute drive to beach."
+    },
+    {
+      "id": "2256764",
+      "title": "Waterfront 7BR | Pool | Beach 7 Min Walk",
+      "url": "https://www.vrbo.com/2256764",
+      "nightly": [
+        4253,
+        3865,
+        4018,
+        3727,
+        3781
+      ],
+      "dec27StayUSD": 22684,
+      "screen": "Seven-bedroom, nine-bed house. Card says 13 minutes walking, longer than the title suggests."
+    },
+    {
+      "id": "2256765",
+      "title": "Luxe Modern Design 5000sf/Heated pool/Gameroom",
+      "url": "https://www.vrbo.com/2256765",
+      "nightly": [
+        4833,
+        4624,
+        4862,
+        4731,
+        4927
+      ],
+      "dec27StayUSD": 29563,
+      "screen": "Hollywood Lakes, over cap."
+    },
+    {
+      "id": "2362854",
+      "title": "Lifestyle Villa on the water",
+      "url": "https://www.vrbo.com/2362854",
+      "nightly": [
+        2370,
+        2357,
+        2370,
+        2357,
+        2370
+      ],
+      "dec27StayUSD": 14217,
+      "screen": "Hallandale, six-minute drive to beach."
+    },
+    {
+      "id": "2540221",
+      "title": "Charming Waterfront 5BR/4BTH Villa North of Miami",
+      "url": "https://www.vrbo.com/2540221",
+      "nightly": [
+        3336,
+        3437,
+        3436,
+        3521,
+        3536
+      ],
+      "dec27StayUSD": 21213,
+      "screen": "5BR, 3,777 square feet, sleeps 10. Vrbo claims beach one minute away while the host describes boating frontage. Ocean access unresolved. Sole review 4/10. Dec 27 nonrefundable. Avoid."
+    },
+    {
+      "id": "2751885",
+      "title": "8500sf Intracoastal Mansion/Cinema/Dock/Pool",
+      "url": "https://www.vrbo.com/2751885",
+      "nightly": [
+        7664,
+        7436,
+        8013,
+        7668,
+        8109
+      ],
+      "dec27StayUSD": 48655,
+      "screen": "Three-minute drive, over cap."
+    },
+    {
+      "id": "2821218",
+      "title": "5 minutes to sunny isles beach",
+      "url": "https://www.vrbo.com/2821218",
+      "nightly": [
+        null,
+        2171,
+        null,
+        2171,
+        null
+      ],
+      "dec27StayUSD": null,
+      "screen": "Four king beds. Card locates the house on a North Miami Beach lake. No verified walk to ocean."
+    },
+    {
+      "id": "3003845",
+      "title": "Beachfront by Boardwalk, Heated Pool/Gameroom",
+      "url": "https://www.vrbo.com/3003845",
+      "nightly": [
+        3963,
+        3843,
+        4167,
+        3993,
+        4235
+      ],
+      "dec27StayUSD": 25409,
+      "screen": "Existing six-bedroom Broadwalk benchmark. Treat #4901775 as a likely duplicate."
+    },
+    {
+      "id": "3168895",
+      "title": "3 Grande Deluxe 2BR Suite With Balcony at The Altair Hotel Bay Harbor Miami!",
+      "url": "https://www.vrbo.com/3168895",
+      "nightly": [
+        4264,
+        3835,
+        4292,
+        3832,
+        4287
+      ],
+      "dec27StayUSD": 25724,
+      "screen": "Three two-bedroom suites at the Altair Hotel, Bay Harbor Islands. Adjacency unverified. Vrbo card gives 15-minute walk to beach. This is a room bundle."
+    },
+    {
+      "id": "3428289",
+      "title": "★★★★★ A Designers 5 Bedroom Home - Heated Pool/BBQ/ Boat Dock 55ft",
+      "url": "https://www.vrbo.com/3428289",
+      "nightly": [
+        5938,
+        5660,
+        5938,
+        5660,
+        5938
+      ],
+      "dec27StayUSD": 35626,
+      "screen": "Eight-minute drive to beach."
+    },
+    {
+      "id": "3499388",
+      "title": "Furnished Waterfront Rental House with Dock and Boat Access",
+      "url": "https://www.vrbo.com/3499388",
+      "nightly": [
+        null,
+        2780,
+        null,
+        2819,
+        null
+      ],
+      "dec27StayUSD": null,
+      "screen": "Hollywood. Five bedrooms, six beds. Six-minute walk per card. Check actual sand route."
+    },
+    {
+      "id": "3720928",
+      "title": "Beautiful House w/Pool Near The Beach",
+      "url": "https://www.vrbo.com/3720928",
+      "nightly": [
+        1125,
+        1046,
+        1052,
+        1046,
+        1125
+      ],
+      "dec27StayUSD": 6752,
+      "screen": "Five bedrooms and six beds. Beach 11 minutes walking on card vs 9 in listing. Billy’s Stone Crab, Taverna Opa and Sardelli’s seven minutes on foot. A 2/10 verified guest alleged missing reservation records, delayed access, dirty linens and a front door that would not lock. Hold."
+    },
+    {
+      "id": "3766687",
+      "title": "5 Million Dollar Villa!",
+      "url": "https://www.vrbo.com/3766687",
+      "nightly": [
+        3853,
+        3838,
+        3932,
+        3905,
+        4012
+      ],
+      "dec27StayUSD": 24070,
+      "screen": "Eight-minute drive to beach."
+    },
+    {
+      "id": "3883624",
+      "title": "Luxury 5BR | Heated pool | Playground",
+      "url": "https://www.vrbo.com/3883624",
+      "nightly": [
+        null,
+        null,
+        1199,
+        1161,
+        1239
+      ],
+      "dec27StayUSD": 7436,
+      "screen": "Eleven-minute drive to beach."
+    },
+    {
+      "id": "4322368",
+      "title": "Great Location Heated Pool near Hollywood Beach",
+      "url": "https://www.vrbo.com/4322368",
+      "nightly": [
+        null,
+        null,
+        1152,
+        1012,
+        1198
+      ],
+      "dec27StayUSD": 7189,
+      "screen": "Hollywood overlap. Ocean walk not verified."
+    },
+    {
+      "id": "4535771",
+      "title": "Surf Side Beach House + Steps to sand & free parking!",
+      "url": "https://www.vrbo.com/4535771",
+      "nightly": [
+        null,
+        null,
+        null,
+        null,
+        1086
+      ],
+      "dec27StayUSD": 6516,
+      "screen": "Dec 27 only. Full listing priced for 10. 3BR, five beds, sleeps 10, crib listed, score 10/10 from 15 reviews. Hollywood Beach and North Broadwalk one minute on foot, four named restaurants one minute. No direct sand entrance verified. Same as vrbo-second-central.json, where a price review found $7,295.96 after tax before damage options. Ninth adult would use the living-room sofa bed."
+    },
+    {
+      "id": "4901775",
+      "title": "Beachfront by Boardwalk/Heated Pool/Gameroom - N",
+      "url": "https://www.vrbo.com/4901775",
+      "nightly": [
+        4156,
+        4030,
+        4167,
+        4187,
+        4441
+      ],
+      "dec27StayUSD": 26647,
+      "screen": "Likely duplicate of #3003845. Do not count as independent inventory."
+    },
+    {
+      "id": "5172416",
+      "title": "Luxury 6BR Near Beach w/ Pool & Game Room",
+      "url": "https://www.vrbo.com/5172416",
+      "nightly": [
+        2605,
+        2533,
+        2721,
+        2636,
+        2792
+      ],
+      "dec27StayUSD": 16750,
+      "screen": "Seven-minute drive to beach."
+    },
+    {
+      "id": "5346502",
+      "title": "Waterfront Hallendale Beach Modern Stylish Home, Grill & Pool",
+      "url": "https://www.vrbo.com/5346502",
+      "nightly": [
+        null,
+        null,
+        2720,
+        2523,
+        2774
+      ],
+      "dec27StayUSD": 16643,
+      "screen": "Eleven-minute drive to beach."
+    },
+    {
+      "id": "5372945",
+      "title": "Private Hollywood Oasis, Heated Pool, Spa and BBQ",
+      "url": "https://www.vrbo.com/5372945",
+      "nightly": [
+        null,
+        1243,
+        null,
+        1269,
+        null
+      ],
+      "dec27StayUSD": null,
+      "screen": "Ten-minute drive to beach."
+    },
+    {
+      "id": "5605366",
+      "title": "Spacious 5bedroom house in amazing Hollywood with AC and Heated Pool",
+      "url": "https://www.vrbo.com/5605366",
+      "nightly": [
+        2022,
+        2009,
+        1932,
+        2009,
+        1932
+      ],
+      "dec27StayUSD": 11592,
+      "screen": "Five-minute drive to the beach."
+    }
+  ]
+}

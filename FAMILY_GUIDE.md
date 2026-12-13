@@ -31,6 +31,16 @@ Use `#rankings` or pin a selection such as `#rankings/bungalow/connected`. Choos
 
 Maintain the area and beach observations and sources in `rankings.js` alongside each new stay. Price ranks the group total for the displayed dates, including estimates marked with ~. The tax filter keeps checkout quotes. Space sums the layout's interior area. Together ranks one home above a connected duplex, then separate units. Food counts the ten-minute samples in walks.json. Beach uses the longer time when sources disagree. Unknowns receive no rank. Ties share a position and the next position skips the tied entries. These ranks remain independent of the seven adjustable editorial scores.
 
+The connecting lines and inline values live in `trace.js`. The chart uses actual rendered marker centres, including offset ties. Hover or focus should change the trace without changing the URL. Click or tap should pin the option and update its link. Leaving a mark restores the pin. When one value is missing, a faint dotted segment passes over that row without drawing a marker. Recheck after changing the window width and with the original planner.
+
+## Full-party search without a bedroom minimum
+
+The first section of [Research](https://prateekarora090.github.io/fl-beach-stays-2026/family/#research) shows the follow-up search. The December 12 Fort Lauderdale barrier, Hollywood/Hallandale, Sunny Isles/Surfside and Miami Beach views each cover the five windows for nine adults plus a one-year-old. No bedroom minimum, price cap or required beach tag. The four maps account for 71, 74, 86 and 135 priced observations, 366 overall. There are 60 distinct exact titles. They include hotel bundles and homes away from the beach. Repeated units, overlapping maps and duplicate advertisements prevent a unique property count. The sample gives no guarantee about missing listings. No universal nine-adult-only or ten-adult-only search was made.
+
+The Pompano–Delray extension adds 23 appearances separately. Key Biscayne had a human verification interruption. Its five earlier searches with a four-bedroom minimum remain in the older ledger only. Do not combine counts with the older pass. Do not infer direct sand access from a beach tag, or occupancy permission for an infant from an adults-only result.
+
+Rebuild `shoreline.json` with `node tools/family-shoreline.mjs` from the repository root. The builder reads the five full-party columns of `vrbo-second-north.json`, three new `vrbo-audit-*.json` files, and screening notes from the earlier coverage data. It keeps observed prices distinct from estimates and leaves mixed-currency northern rates blank. Only links captured for a search are offered for replay. `audit.js` renders the clickable date table, searchable title list and limitations. The independent Fort Lauderdale destination check for Dec 26–Jan 1 showed zero “On the beach” records and one “Oceanfront” result, the three studios in listing 4003034, $12,632 including fees. This cross-check does not add to the counts.
+
 ## Evidence and reproducibility
 
 `public/family/data/vrbo-*.json` are dated research inputs. Treat them as observations. The main pass used the public Vrbo map, 9 adults plus a child aged 1, four or more bedrooms, across eight overlapping views and all five windows. No beachfront or budget filter was needed for the main screen. Search links retain the dates, party, bedroom count, and destination or bounds. Navigate normally, use the map and inspect every priced page, including results below the initial screen. Record sold-out fillers separately and preserve ambiguous, duplicate and rejected leads.
@@ -54,9 +64,12 @@ The northern title files use five-character counts by window. Search cards are f
 
 ```sh
 python3 tools/family_coverage.py
+node tools/family-shoreline.mjs
 node tools/check-family.mjs
 node --check public/family/guide.js
 node --check public/family/rankings.js
+node --check public/family/trace.js
+node --check public/family/audit.js
 node --check public/family/research.js
 ```
 

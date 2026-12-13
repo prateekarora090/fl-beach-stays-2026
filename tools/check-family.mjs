@@ -103,3 +103,44 @@ for(const group of [rows,original]){
 }
 for(const region of ['north','central','south','gulf']) assert(data('vrbo-second-'+region).checked)
 console.log(rows.length+' shortlisted stays, '+original.length+' historical options, five ranking measures and four supplemental records checked.')
+
+// The unfiltered sweep overlaps the older four-bedroom search. Keep counts separate.
+const shore=data('shoreline')
+assert.deepEqual([shore.adults,shore.infants,shore.age,shore.minimumBedrooms],[9,1,1,0])
+const core=shore.areas.filter(a=>a.core)
+assert.deepEqual(core.map(a=>a.key),['barrier','central','sunny','south'])
+let sum=0
+const labels=new Set()
+let southEdge=Infinity
+for(const a of shore.areas){
+  const source=data(a.source.replace('.json',''))
+  assert.equal(a.days.length,5)
+  const tile=source.tiles?.[a.key==='outer'?1:0]
+  assert.equal(source.checked,shore.checked)
+  for(const [i,day] of a.days.entries()){
+    const w=coverage[a.key].windows[i]
+    assert.deepEqual([day.start,day.end],[w.start,w.end])
+    const recorded=source.windows?.[i]?.priced??tile?.counts[i]
+    assert.equal(day.priced,recorded)
+    assert.equal(day.priced,day.results.reduce((n,item)=>n+item.count,0))
+    const bounds=new URL(w.url).searchParams.getAll('mapBounds')
+    if(day.url)assert.deepEqual(new URL(day.url).searchParams.getAll('mapBounds'),bounds)
+    else assert.deepEqual(bounds,[tile.mapBounds.south+','+tile.mapBounds.west,tile.mapBounds.north+','+tile.mapBounds.east])
+    if(!a.core)continue
+    sum+=day.priced
+    for(const r of day.results){
+      assert(r.title&&r.note,r.title)
+      labels.add(r.title)
+      if(r.url)assert.equal(new URL(r.url).hostname,'www.vrbo.com')
+    }
+  }
+  if(a.core){
+    const [sw,ne]=new URL(coverage[a.key].windows[0].url).searchParams.getAll('mapBounds')
+    if(southEdge!==Infinity)assert(+ne.split(',')[0]>=southEdge,'Gap in coastal latitude')
+    southEdge=+sw.split(',')[0]
+  }
+}
+assert.equal(sum,366)
+assert.equal(labels.size,60)
+assert(!shore.areas.some(a=>a.key==='key'))
+console.log('Verified 20 core map searches and 5 northern extension searches. Core totals match 366 pins under 60 titles.')
