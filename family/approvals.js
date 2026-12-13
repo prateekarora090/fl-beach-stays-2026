@@ -11,7 +11,14 @@ export const placements = [
   {id:'lyfe4111', view:'pairs', approved:'2026-12-13'},
   {id:'roami250', view:'pairs', approved:'2026-12-13'},
   {id:'sole_pair', view:'pairs', approved:'2026-12-13'},
-  {id:'alexander', view:'pairs', approved:'2026-12-13'}
+  {id:'alexander', view:'pairs', approved:'2026-12-13'},
+  // Append to preserve the locked order of existing entries in both views.
+  {id:'gritz-carlton', view:'homes', topPick:true, approved:'2026-12-13'},
+  {id:'five-oclock', view:'homes', approved:'2026-12-13'},
+  {id:'esmeralda', view:'homes', approved:'2026-12-13'},
+  {id:'dunes-205', view:'homes', approved:'2026-12-13'},
+  {id:'double-jack', view:'homes', approved:'2026-12-13'},
+  {id:'sea-winds-9', view:'homes', approved:'2026-12-13'}
 ]
 // An exception must name a layout and the specific surface the owner approved.
 // No exceptions have been granted. A Top Pick approval never grants one.

@@ -1,5 +1,13 @@
 // Beach access evidence is separate from a numerical walk estimate.
 export const approaches = {
+  "gritz-carlton":{"photo":55,"second":41,"label":"Porches above the Gulf","note":"The beach view shows the house above the dune. See the second photo for the long dining table just outside the upstairs doors."},
+  "five-oclock":{"photo":1,"second":15,"label":"Private walkover","note":"The house sits above a raised path to the beach. The second photo shows the third-floor table."},
+  "esmeralda":{"photo":4,"second":1,"label":"Patio behind a dune","note":"The aerial shows the beachfront row without a unit marker. Look through the living room doors for the view from this villa."},
+  "dunes-205":{"photo":34,"second":0,"label":"Shared beach access","note":"The boardwalk shows the beach approach. The building photo does not mark this particular condo. The second angle shows the view from its balcony."},
+  "sea-winds-9":{"photo":3,"second":45,"label":"Deck over the sand","note":"The table faces the beach across a dune. The second photo shows the row of attached homes, with no unit marker."},
+  "sunchase-1":{"photo":35,"second":13,"label":"Beachfront row","note":"View of the townhomes from the beach. No unit marker. The second photo shows the table beside the exterior stairs."},
+  "blue-mountain":{"photo":5,"second":2,"label":"Deck and private stairs","note":"The aerial shows a direct flight of steps from the deck to the beach. See the shade sail above the outdoor table."},
+  "beachside-paradise":{"photo":55,"second":19,"label":"Raised walkover","note":"Look back at the home from the walkover. The second view shows how the tables sit above the sand."},
   'double-jack':{photo:0,second:28,label:'Marked aerial',note:'The manager’s pin places the home on the beach side of 30A with no road to cross. The second view shows the table under the covered balcony.'},
   'whale-rested':{photo:15,second:13,label:'Beach stairs',note:'Vrbo shows the sand below the stairs and a covered dining table beside the living room. No marked aerial.'},
   stargazer:{photo:1,second:5,label:'Marked aerial',note:'The green arrow identifies Stargazer in the row on the sand. The second view shows the outdoor table above the Gulf.'},

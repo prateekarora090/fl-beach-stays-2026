@@ -199,7 +199,7 @@
 #statewide input{max-width:100%}
 #page-costs,#statewide{scroll-margin-top:90px}
 @media(max-width:500px){
- .research-only+.heading .price{max-width:none;flex-wrap:wrap;gap:2px 12px;text-align:left}
- .research-only+.heading .price small{white-space:nowrap}
+ .heading .price{max-width:none;flex-wrap:wrap;gap:2px 12px;text-align:left}
+ .heading .price small{flex:0 1 auto;overflow-wrap:break-word}
  #statewide .line{flex-wrap:wrap;gap:5px}
 }

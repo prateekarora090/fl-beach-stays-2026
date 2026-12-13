@@ -1,6 +1,6 @@
-import {label} from './evidence.js?v=tide3'
+import {label} from './evidence.js?v=gulf4'
 import {locator,mapRow} from './locator.js?v=tide3'
-import {shortlist,together} from './shortlist.js?v=tide1'
+import {shortlist,together} from './shortlist.js?v=gulf4'
 
 // Separate overlapping map labels at state scale. Leader lines end on the
 // unmodified stay coordinates. Recompute screen offsets after pan or zoom.

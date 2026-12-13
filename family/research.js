@@ -1,5 +1,5 @@
 import {statewide} from './statewide.js?v=tide3'
-import {pending,shortlist,listed} from './shortlist.js?v=tide1'
+import {pending,shortlist,listed} from './shortlist.js?v=gulf4'
 import {loadAudit} from './audit.js?v=tide1'
 // This view surfaces search evidence. A hit in a date column never means a booking.
 let activeMap
@@ -66,8 +66,8 @@ export function research({site,coverage,stays,axes,weights,page,escape:e,join,li
    <section class="paper wcheck"><div class="kicker">Statewide brief · Dec 13</div>
     <h2>Could we spend the afternoon on the porch?</h2>
     <p>Start with the view from a chair just outside the living room. Can we eat there, see people coming and going on the sand and step back inside for a nap or a call? Look for a table, open doors and a short route to the beach. A high balcony, a quiet dune or a parking lot can change that experience even when a listing says “beachfront.”</p>
-    <p>Any Florida neighborhood can work. Compare the full price for our dates, interior space, sleeping together, food on foot and access to the sand. Check four couples’ rooms, a bed for adult nine, safe crossings and a usable route with a stroller. Flag neighborhood safety, holiday crowds and child barriers for verification.</p>
-    <p><a href="#stay/villa-del-sol">Villa Del Sol</a> sets the benchmark at <b>$13,606.08</b> (SkyRun · Dec 13 · Dec 26–Jan 1). Four king rooms and nine mapped stops, with the Sandbar parking lot between the house and the beach. The Miramar homes put the table closer to the sand. They give up some of that food variety and late-December warmth.</p>
+    <p>The group limit is $25,000 including taxes and required fees. Any Florida neighborhood can work. Compare the full price for our dates, interior space, sleeping together, food on foot and access to the sand. Check four couples’ rooms, a bed for adult nine, safe crossings and a usable route with a stroller. Flag neighborhood safety, holiday crowds and child barriers for verification.</p>
+    <p><a href="#stay/villa-del-sol">Villa Del Sol</a> sets the benchmark at <b>$13,606.08</b> (SkyRun · Dec 13 · Dec 26–Jan 1). Four king rooms and nine mapped stops, with the Sandbar parking lot between the house and the beach. <a href="#stay/gritz-carlton">Gritz Carlton</a> has five mapped stops, direct beach stairs and a covered table above the dune for <b>$13,567</b> (Vrbo · Dec 13 · Dec 26–Jan 1). Choose a $1,500 refundable deposit or $59 coverage. It is nonrefundable and the Panhandle tends to be cooler. <a href="#compare/villa-del-sol,gritz-carlton">Compare the two homes →</a></p>
     <div class="links"><a href="#statewide" data-anchor="statewide">See 52 Vrbo results pages ↓</a>${link('https://github.com/prateekarora090/fl-beach-stays-2026/issues/3','Research follow-up · issue #3')}</div></section>
    ${drafts.length?`<section class="short-checks"><h2>Awaiting review · ${drafts.length} homes</h2><p>Open a home for beach photos, walking routes and cancellation terms. These totals include the displayed fees and taxes for ten. No reservations or requests were submitted. Confirm occupancy, charges and safety with the host before paying.</p>
    ${join(drafts.map(researchLink))}</section>`:''}
