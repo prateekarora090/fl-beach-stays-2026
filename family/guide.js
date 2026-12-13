@@ -6,7 +6,7 @@ import {welcome,ballot,invitation} from './welcome.js?v=coast1'
 import {mapRow,openLocator,metricHints} from './locator.js?v=tide3'
 import {overview,showRankings,dimensions} from './rankings.js?v=coast1'
 import {stays, axes, weights} from './stays.js?v=coast1'
-import {research} from './research.js?v=porch1'
+import {research} from './research.js?v=porch2'
 
 const page = document.querySelector('#page')
 const dialog = document.querySelector('#gallery')
