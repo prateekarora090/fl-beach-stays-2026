@@ -670,7 +670,7 @@
       "usd_tax": 818.75,
       "usd_total": 7368.75,
       "refund": "Free cancellation for 24 hours. Cancel before December 19 for a partial refund.",
-      "stage": "Airbnb request-to-book checkout preview for 9 adults and 1 infant (confirmed same property — Sea + Slate Estate — as Vrbo 4552566, saving $4,612.75 all-in). Nothing submitted.",
+      "stage": "Airbnb request-to-book checkout preview for 9 adults and 1 infant (confirmed same property \u2014 Sea + Slate Estate \u2014 as Vrbo 4552566, saving $4,612.75 all-in). Nothing submitted.",
       "deposit": "No separate security deposit shown on Airbnb checkout.",
       "url": "https://www.airbnb.com/rooms/1339708075630437374?adults=9&infants=1&check_in=2026-12-26&check_out=2027-01-01",
       "checked_local_date": "2026-12-13"
@@ -686,7 +686,7 @@
       "usd_before_tax": 5127.24,
       "usd_tax": 547.7,
       "usd_total": 5674.94,
-      "stage": "Vrbo checkout preview (Request to book · 10 guests · 2,351 sq ft). Not submitted.",
+      "stage": "Vrbo checkout preview (Request to book \u00b7 10 guests \u00b7 2,351 sq ft). Not submitted.",
       "refund": "Non-refundable for your trip dates."
     },
     {
@@ -700,7 +700,7 @@
       "usd_before_tax": 5644.26,
       "usd_tax": 594.28,
       "usd_total": 6238.54,
-      "stage": "Vrbo checkout preview (Instant Book · 10 guests · $390 discount applied · 2,500 sq ft). Not submitted.",
+      "stage": "Vrbo checkout preview (Instant Book \u00b7 10 guests \u00b7 $390 discount applied \u00b7 2,500 sq ft). Not submitted.",
       "refund": "Non-refundable for your trip dates."
     },
     {
@@ -715,7 +715,7 @@
       "usd_tax": 719.55,
       "usd_total": 6726.55,
       "deposit": "Damage clause up to $1,000.",
-      "stage": "Vrbo checkout preview (Request to book · 7 nights Sat–Sat · $714 discount applied · 3,300 sq ft). Not submitted.",
+      "stage": "Vrbo checkout preview (Request to book \u00b7 7 nights Sat\u2013Sat \u00b7 $714 discount applied \u00b7 3,300 sq ft). Not submitted.",
       "refund": "Partial refund if you cancel by Dec 19, 2026. No refund after Sat, Dec 19."
     },
     {
@@ -730,7 +730,7 @@
       "usd_tax": 766.48,
       "usd_total": 7165.41,
       "deposit": "Damage clause up to $750.",
-      "stage": "Vrbo checkout preview (Request to book · 7 nights Sat–Sat · $1,338.44 discount applied · 3,804 sq ft across two connected units). Not submitted.",
+      "stage": "Vrbo checkout preview (Request to book \u00b7 7 nights Sat\u2013Sat \u00b7 $1,338.44 discount applied \u00b7 3,804 sq ft across two connected units). Not submitted.",
       "refund": "Non-refundable for your trip dates."
     },
     {
@@ -774,6 +774,103 @@
       "usd_total": 17415.36,
       "stage": "Vrbo twin checkout preview (Airbnb 1421089690721766842 saves $4,954.19 for identical dates). Not submitted.",
       "refund": "Confirm cancellation terms on Vrbo twin; Airbnb offers 24-hour full refund."
+    },
+    {
+      "id": "hollywood-broadwalk-pool",
+      "channel": "Vrbo",
+      "checkin": "2026-12-26",
+      "checkout": "2027-01-01",
+      "nights": 6,
+      "adults": 9,
+      "children": "1 (age 1)",
+      "usd_before_tax": 23560.52,
+      "usd_tax": 2959.26,
+      "usd_total": 26519.78,
+      "usd_deposit_refundable": 500,
+      "refund": "Nonrefundable for your trip dates; $500 refundable damage deposit ($27,019.78 with deposit).",
+      "stage": "Live Vrbo checkout preview verified Dec 13, 2026 ET ($3,926.75 \u00d7 6 = $23,560.52 + $2,959.26 tax = $26,519.78; +$500 refundable deposit). Not submitted.",
+      "checked_local_date": "2026-12-13",
+      "url": "https://www.vrbo.com/3003845?chkin=2026-12-26&chkout=2027-01-01&adults=9&children=1_1"
+    },
+    {
+      "id": "toast-to-the-coast",
+      "channel": "Vrbo",
+      "checkin": "2026-12-26",
+      "checkout": "2027-01-01",
+      "nights": 6,
+      "adults": 9,
+      "children": "1 (age 1)",
+      "usd_before_tax": 18665.06,
+      "usd_tax": 1961.28,
+      "usd_total": 20626.34,
+      "refund": "Nonrefundable for your trip dates (50% deposit due at booking per Dune Vacation Rentals).",
+      "stage": "Live Vrbo checkout preview verified Dec 13, 2026 ET ($3,110.84 \u00d7 6 = $18,665.06 + $1,961.28 tax = $20,626.34; pool heat optional $65/day). Not submitted.",
+      "checked_local_date": "2026-12-13",
+      "url": "https://www.vrbo.com/5360356?chkin=2026-12-26&chkout=2027-01-01&adults=9&children=1_1"
+    },
+    {
+      "id": "winston-at-rosemary",
+      "channel": "Vrbo",
+      "checkin": "2026-12-26",
+      "checkout": "2027-01-01",
+      "nights": 6,
+      "adults": 9,
+      "children": "1 (age 1)",
+      "usd_before_tax": 11294.26,
+      "usd_tax": 1186.71,
+      "usd_total": 12480.97,
+      "refund": "Nonrefundable for your trip dates (50% deposit due at booking per Dune Vacation Rentals).",
+      "stage": "Live Vrbo checkout preview verified Dec 13, 2026 ET ($1,882.38 \u00d7 6 = $11,294.26 + $1,186.71 tax = $12,480.97; pool heat optional $65/day). Not submitted.",
+      "checked_local_date": "2026-12-13",
+      "url": "https://www.vrbo.com/5057410?chkin=2026-12-26&chkout=2027-01-01&adults=9&children=1_1"
+    },
+    {
+      "id": "white-haven-rosemary",
+      "channel": "Vrbo",
+      "checkin": "2026-12-26",
+      "checkout": "2027-01-01",
+      "nights": 6,
+      "adults": 9,
+      "children": "1 (age 1)",
+      "usd_before_tax": 12678.0,
+      "usd_tax": 1332.12,
+      "usd_total": 14010.12,
+      "refund": "Partial refund if you cancel by Dec 19, 2026.",
+      "stage": "Live Vrbo checkout preview verified Dec 13, 2026 ET ($2,113.00 \u00d7 6 = $12,678.00 + $1,332.12 tax = $14,010.12). Not submitted.",
+      "checked_local_date": "2026-12-13",
+      "url": "https://www.vrbo.com/4997772?chkin=2026-12-26&chkout=2027-01-01&adults=9&children=1_1"
+    },
+    {
+      "id": "feeling-good-seaside",
+      "channel": "Vrbo",
+      "checkin": "2026-12-26",
+      "checkout": "2027-01-01",
+      "nights": 6,
+      "adults": 9,
+      "children": "1 (age 1)",
+      "usd_before_tax": 12198.86,
+      "usd_tax": 1305.6,
+      "usd_total": 13504.46,
+      "refund": "Nonrefundable for your trip dates.",
+      "stage": "Live Vrbo checkout preview verified Dec 13, 2026 ET ($2,033.14 \u00d7 6 = $12,198.86 + $1,305.60 tax = $13,504.46; main 8BR house only; optional Seaside pool passes $280/day). Not submitted.",
+      "checked_local_date": "2026-12-13",
+      "url": "https://www.vrbo.com/1561103?chkin=2026-12-26&chkout=2027-01-01&adults=9&children=1_1"
+    },
+    {
+      "id": "selah-seaside",
+      "channel": "Vrbo",
+      "checkin": "2026-12-26",
+      "checkout": "2027-01-01",
+      "nights": 6,
+      "adults": 9,
+      "children": "1 (age 1)",
+      "usd_before_tax": 14504.2,
+      "usd_tax": 1608.5,
+      "usd_total": 16112.7,
+      "refund": "Nonrefundable for your trip dates (50% deposit due at booking per Dune Vacation Rentals).",
+      "stage": "Live Vrbo checkout preview verified Dec 13, 2026 ET ($2,417.37 \u00d7 6 = $14,504.20 + $1,608.50 tax = $16,112.70; pool heat optional $65/day). Not submitted.",
+      "checked_local_date": "2026-12-13",
+      "url": "https://www.vrbo.com/4504082?chkin=2026-12-26&chkout=2027-01-01&adults=9&children=1_1"
     }
   ],
   "photos_villa_del_sol": {
@@ -832,12 +929,12 @@
       "units": [
         {
           "url": "https://www.vrbo.com/20181042ha?chkin=2026-12-26&chkout=2027-01-01&adults=5&children=1_1",
-          "layout": "3BR · 5 adults + infant",
+          "layout": "3BR \u00b7 5 adults + infant",
           "rate": 5066
         },
         {
           "url": "https://www.vrbo.com/20181037ha?chkin=2026-12-26&chkout=2027-01-01&adults=4",
-          "layout": "2BR · 4 adults",
+          "layout": "2BR \u00b7 4 adults",
           "rate": 4374
         }
       ],
@@ -853,12 +950,12 @@
       "resort_fee_high": 576,
       "units": [
         {
-          "layout": "1415 · 4 adults",
+          "layout": "1415 \u00b7 4 adults",
           "rate": 6756,
           "url": "https://www.vrbo.com/4022328?chkin=2026-12-26&chkout=2027-01-01&adults=4"
         },
         {
-          "layout": "1515 · 5 adults + infant",
+          "layout": "1515 \u00b7 5 adults + infant",
           "rate": 6720,
           "url": "https://www.vrbo.com/4002099?chkin=2026-12-26&chkout=2027-01-01&adults=5&children=1_1"
         }
