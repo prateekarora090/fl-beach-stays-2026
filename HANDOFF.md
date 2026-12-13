@@ -105,3 +105,12 @@ Check across **Dec 26–Jan 1 (6 nts)**, **Dec 26–Jan 2 (7 nts Sat–Sat)**, *
   6. `selah-seaside` (`vrbo/4504082`, **$16,112.70** all-in, 3,224 ft², 3 main Kings + carriage Queen + 4 daybeds, private covered pool + Gulf-view tower, 23 Seaside walks within 5 min, 2 min to sand; **0 Indian Uber Eats**, 2-car max).
 - **Notable non-registered market reality:** Miami Beach / South Beach / Sunny Isles had zero single-roof 4+BR beachfront homes under $26.5k for NYE week ($36k–$113k); Fort Lauderdale *Mango Key* (`vrbo/5434660`, $18,451.93 for 7 nts, 5BR + heated pool, 7.4/10) sits an 11-min inland walk from the beach.
 
+
+## Dec 13 · Vrbo in Chrome, Miami coast
+
+[Photo comparison](https://prateekarora090.github.io/fl-beach-stays-2026/family/?v=south1#research/vrbo) · Research only. Retain the $25k total ceiling. The goal is to see beach activity while sitting outside the living room and walk to a choice of restaurants. Verify four private couple rooms, adult nine, child safety and Indian and vegetarian delivery.
+
+- Broadwalk House, Vrbo 3003845, is the Airbnb house already on Stays. The pictures of the pool and dining area, coordinates and the recorded cross-listing agree. Count it once. Keep the six-night overage. The new five-night Dec 27–Jan 1 quote retains New Year’s Eve but the pool faces away from the beach.
+- 2581017 was in the older screening notes. It surfaced under Near the beach. The prior review raises serious unresolved condition and child-safety questions. 1025702 was a search result with no mapped food walk. It is a distant, quiet alternative. Neither clears the walk and beach brief. Their photos are in the screened gallery, separate from eligible candidates.
+- See public/family/vrbo-coast.js for four checkout previews, date windows, menu checks and map counts. Search totals overlap. The main tight map covered 25.755 to 26.055, west edge −80.154 and east −80.085. The wider Miami pass covered 25.72789 to 26.12533 with west edge −80.15431. The southeast filter passes covered 25.49975 to 26.77416 with west edge −80.84265. Retain sold-out listings as watch items, especially 1 Hotel 1720. Check for cancellations. Do not treat the sweep as a guarantee of all inventory.
+- DoorDash queries for Indian and vegetarian food used approximate listing pins on Dec 13. Only the named menus were checked. No exact address, holiday availability or checkout confirmed. Use the same 800 m network method for future walks. Coordinates and OpenStreetMap extracts are in public/family/data/vrbo-coast-walks.json.
