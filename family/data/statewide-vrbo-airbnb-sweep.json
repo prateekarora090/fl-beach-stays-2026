@@ -1,0 +1,394 @@
+{
+  "checked_local_date": "2026-12-13",
+  "timezone": "America/New_York",
+  "party": {
+    "adults": 9,
+    "infants": 1,
+    "age": 1
+  },
+  "windows": [
+    "2026-12-26..2027-01-01",
+    "2026-12-26..2027-01-02",
+    "2026-12-27..2027-01-02"
+  ],
+  "methodology": "Tight-zoom coastal corridor sweeps on both Vrbo (bedroom_count_gt=4, no restrictive beach/shopping tags on Peninsula & walkable village cores) and Airbnb (min_bedrooms=4, Entire home/apt, zero 270-result caps by slicing dense 30A/Destin/Miramar corridors into narrow longitude bands). Zero bookings, requests or payments submitted.",
+  "vrbo_corridors": [
+    {
+      "id": "G1",
+      "name": "Pinellas Barrier Islands (Pass-a-Grille to Clearwater)",
+      "bounds": "27.67,-82.87 -> 28.02,-82.71",
+      "filter": "untagged 4+BR",
+      "counts": [
+        43,
+        43,
+        43
+      ],
+      "cap_hit": false
+    },
+    {
+      "id": "G2",
+      "name": "Manatee & Sarasota Islands (AMI to Venice)",
+      "bounds": "27.06,-82.76 -> 27.55,-82.43",
+      "filter": "untagged 4+BR",
+      "counts": [
+        19,
+        21,
+        21
+      ],
+      "cap_hit": false
+    },
+    {
+      "id": "G3",
+      "name": "Southwest Florida (Sanibel/FMB/Naples/Marco)",
+      "bounds": "25.90,-82.22 -> 26.54,-81.75 (+Marco)",
+      "filter": "untagged 4+BR",
+      "counts": [
+        12,
+        13,
+        8
+      ],
+      "cap_hit": false
+    },
+    {
+      "id": "A1-S",
+      "name": "Hollywood / FLL / LBTS / Pompano / Deerfield",
+      "bounds": "25.96,-80.15 -> 26.33,-80.06",
+      "filter": "untagged 4+BR",
+      "counts": [
+        37,
+        41,
+        37
+      ],
+      "cap_hit": false
+    },
+    {
+      "id": "A1-N",
+      "name": "Boca / Delray / Palm Beach / Singer Isl. / Jupiter",
+      "bounds": "26.33,-80.13 -> 26.98,-80.00",
+      "filter": "untagged 4+BR",
+      "counts": [
+        20,
+        26,
+        22
+      ],
+      "cap_hit": false
+    },
+    {
+      "id": "A2-S",
+      "name": "Hutchinson Isl. / Vero / Melbourne / Cocoa Beach",
+      "bounds": "27.15,-80.72 -> 28.42,-80.15",
+      "filter": "untagged 4+BR",
+      "counts": [
+        24,
+        22,
+        29
+      ],
+      "cap_hit": false
+    },
+    {
+      "id": "A2-N",
+      "name": "New Smyrna / Ponce Inlet / Daytona / Ormond",
+      "bounds": "28.90,-81.10 -> 29.38,-80.80",
+      "filter": "untagged 4+BR",
+      "counts": [
+        11,
+        14,
+        11
+      ],
+      "cap_hit": false
+    },
+    {
+      "id": "A3",
+      "name": "Flagler / St. Augustine / Vilano / Ponte Vedra / Jax / Amelia",
+      "bounds": "29.40,-81.55 -> 30.72,-81.05",
+      "filter": "untagged 4+BR",
+      "counts": [
+        21,
+        23,
+        29
+      ],
+      "cap_hit": false
+    },
+    {
+      "id": "EC1",
+      "name": "Destin / Holiday Isle / Crystal / Miramar (split W+E)",
+      "bounds": "30.365,-86.52 -> 30.392,-86.31",
+      "filter": "on_the_beach 4+BR",
+      "counts": [
+        51,
+        54,
+        59
+      ],
+      "cap_hit": false
+    },
+    {
+      "id": "EC2",
+      "name": "West 30A (Dune Allen / Gulf Place / Blue Mtn / Grayton / Seaside)",
+      "bounds": "30.312,-86.26 -> 30.355,-86.12",
+      "filter": "on_the_beach + untagged Gulf Place & Seaside",
+      "counts": [
+        20,
+        20,
+        20
+      ],
+      "untagged_village_counts": {
+        "gulf_place": [
+          46,
+          50
+        ],
+        "seaside_watercolor": [
+          13,
+          14
+        ]
+      },
+      "cap_hit": false
+    },
+    {
+      "id": "EC3",
+      "name": "East 30A (Seagrove / WaterSound / Alys / Seacrest / Rosemary / Inlet)",
+      "bounds": "30.265,-86.12 -> 30.320,-85.98",
+      "filter": "on_the_beach + 6-slice untagged Rosemary/Alys/Seacrest",
+      "counts": [
+        21,
+        23,
+        23
+      ],
+      "untagged_village_counts": {
+        "rosemary_alys_seacrest": [
+          139,
+          142
+        ]
+      },
+      "cap_hit": false
+    },
+    {
+      "id": "EC4",
+      "name": "Pensacola Beach (untagged) & PCB Pier Park (on_the_beach)",
+      "bounds": "Pensacola 30.32,-87.175->30.345,-87.095; PCB 30.205,-85.915->30.235,-85.855",
+      "filter": "mixed 4+BR",
+      "counts": [
+        47,
+        48,
+        54
+      ],
+      "cap_hit": false
+    }
+  ],
+  "airbnb_corridors": [
+    {
+      "id": "AB-G1",
+      "name": "Pinellas Barrier Islands",
+      "filter": "untagged 4+BR",
+      "counts": [
+        56,
+        56,
+        59
+      ],
+      "cap_hit": false
+    },
+    {
+      "id": "AB-G2",
+      "name": "Manatee & Sarasota Islands",
+      "filter": "untagged 4+BR",
+      "counts": [
+        34,
+        41,
+        39
+      ],
+      "cap_hit": false
+    },
+    {
+      "id": "AB-G3",
+      "name": "Southwest Florida",
+      "filter": "untagged 4+BR",
+      "counts": [
+        14,
+        17,
+        12
+      ],
+      "cap_hit": false
+    },
+    {
+      "id": "AB-A1S",
+      "name": "Miami Beach to Deerfield",
+      "filter": "untagged 4+BR",
+      "counts": [
+        68,
+        79,
+        76
+      ],
+      "cap_hit": false
+    },
+    {
+      "id": "AB-A1N",
+      "name": "Boca / Delray / Palm Beach / Jupiter",
+      "filter": "untagged 4+BR",
+      "counts": [
+        44,
+        49,
+        49
+      ],
+      "cap_hit": false
+    },
+    {
+      "id": "AB-A2S",
+      "name": "Hutchinson Isl. to Cocoa Beach",
+      "filter": "untagged 4+BR",
+      "counts": [
+        36,
+        36,
+        44
+      ],
+      "cap_hit": false
+    },
+    {
+      "id": "AB-A2N",
+      "name": "NSB / Daytona / Ormond",
+      "filter": "untagged 4+BR",
+      "counts": [
+        16,
+        16,
+        16
+      ],
+      "cap_hit": false
+    },
+    {
+      "id": "AB-A3",
+      "name": "Flagler to Amelia Island",
+      "filter": "untagged 4+BR",
+      "counts": [
+        35,
+        36,
+        47
+      ],
+      "cap_hit": false
+    },
+    {
+      "id": "AB-EC1",
+      "name": "Destin / Crystal / Miramar (6 narrow slices)",
+      "filter": "Beachfront 4+BR",
+      "counts": [
+        359,
+        378,
+        415
+      ],
+      "cap_hit": false
+    },
+    {
+      "id": "AB-EC2",
+      "name": "West 30A (3 slices + untagged Gulf Place & Seaside)",
+      "filter": "Beachfront 4+BR",
+      "counts": [
+        304,
+        306,
+        311
+      ],
+      "untagged_village_counts": {
+        "gulf_place": [
+          49,
+          51
+        ],
+        "seaside_watercolor": [
+          13,
+          14
+        ]
+      },
+      "cap_hit": false
+    },
+    {
+      "id": "AB-EC3",
+      "name": "East 30A (4 slices + 3-slice untagged Rosemary/Alys/Seacrest)",
+      "filter": "Beachfront 4+BR",
+      "counts": [
+        324,
+        330,
+        334
+      ],
+      "untagged_village_counts": {
+        "rosemary_alys_seacrest": [
+          133,
+          133
+        ]
+      },
+      "cap_hit": false
+    },
+    {
+      "id": "AB-EC4",
+      "name": "Pensacola Beach & PCB Pier Park",
+      "filter": "Beachfront 4+BR",
+      "counts": [
+        56,
+        57,
+        63
+      ],
+      "cap_hit": false
+    }
+  ],
+  "arbitrage_highlights": [
+    {
+      "stay_id": "rendon-house",
+      "vrbo_url": "https://www.vrbo.com/4552566",
+      "vrbo_total": 11981.5,
+      "airbnb_url": "https://www.airbnb.com/rooms/1339708075630437374",
+      "airbnb_total": 7368.75,
+      "savings_usd": 4612.75,
+      "dates": "2026-12-26..2027-01-01"
+    },
+    {
+      "stay_id": "dunes-101",
+      "compare_id": "dunes-205",
+      "note": "Same Dunes of Crystal Beach building: Unit 101 ($4,538.67 all-in, 9.8/53 rev) is $4,481.25 cheaper than Unit 205 ($9,019.92, 5 stale 2023 rev)."
+    },
+    {
+      "stay_id": "grand-pelican",
+      "vrbo_url": "https://www.vrbo.com/20092779ha",
+      "vrbo_card_pretax": 15481,
+      "airbnb_url": "https://www.airbnb.com/rooms/1421089690721766842",
+      "airbnb_total": 12461.17,
+      "savings_note": "$3,000+ cheaper all-in on Airbnb vs Vrbo pre-tax card ($15,481)",
+      "dates": "2026-12-27..2027-01-02"
+    },
+    {
+      "stay_id": "dune-allen-4kings",
+      "vrbo_url": "https://www.vrbo.com/4574616",
+      "vrbo_card_pretax": 9121,
+      "airbnb_url": "https://www.airbnb.com/rooms/45013458",
+      "airbnb_total": 6654.33,
+      "savings_note": "$2,902 cheaper pre-tax ($3,500+ est. after tax) on Airbnb vs Vrbo twin 4574616",
+      "dates": "2026-12-26..2027-01-02"
+    },
+    {
+      "stay_id": "quiet-tide",
+      "vrbo_url": "https://www.vrbo.com/5080002",
+      "vrbo_card_pretax": 11802,
+      "airbnb_url": "https://www.airbnb.com/rooms/1605053788144705918",
+      "airbnb_total": 11965.17,
+      "savings_note": "$1,260 cheaper pre-tax on Airbnb ($10,542) vs Vrbo ($11,802)",
+      "dates": "2026-12-26..2027-01-01"
+    }
+  ],
+  "notable_non_registered_audits": [
+    {
+      "name": "Island Girl (Fort Myers Beach)",
+      "airbnb_url": "https://www.airbnb.com/rooms/1666146436660085999",
+      "vrbo_url": "https://www.vrbo.com/5223362",
+      "airbnb_total": 27321.29,
+      "dates": "2026-12-26..2027-01-01",
+      "note": "$2,321 over $25k budget AND verified half-duplex (30/40 sides sharing pool deck, grill, 2-car parking w/ sound transfer) plus ongoing post-hurricane island construction."
+    },
+    {
+      "name": "El Dorado by the Sea (Clearwater Beach)",
+      "vrbo_url": "https://www.vrbo.com/291228?chkin=2026-12-26&chkout=2027-01-02&adults=9&children=1_1",
+      "card_price": 6007,
+      "dates": "2026-12-26..2027-01-02",
+      "note": "5BR/3.5BA w/ private pool, 1 min walk to Clearwater Beach, 9.4/60 rev (Sat-Sat only). Checkout paused by Vrbo DataDome check; needs follow-up checkout verification."
+    },
+    {
+      "name": "Modern Oceana (Treasure Island)",
+      "vrbo_url": "https://www.vrbo.com/1286128?chkin=2026-12-26&chkout=2027-01-02&adults=9&children=1_1",
+      "card_price": 6399,
+      "dates": "2026-12-26..2027-01-02",
+      "note": "Direct shoreline 4BR/4BA (2K+2Q, 1,902 sq ft, 0 rev, Sat-Sat only). Verify 9th adult bed & checkout after Vrbo DataDome clears."
+    }
+  ]
+}

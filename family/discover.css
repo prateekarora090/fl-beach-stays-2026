@@ -189,9 +189,16 @@
  .stay-filters button{padding:6px 10px}
 }
 
-/* Preserve the shore and any marker in the research thumbnails and lead photo. */
-.research-stay.draft>a{background:#d5e8e2;border-radius:10px}
-.research-stay.draft img,.large .lead:is([data-show="stargazer"],[data-show="double-jack"]) img{object-fit:contain}
+/* Multi-photo inline strip for pending Research homes */
+.research-stay.draft{display:block;padding:0;overflow:hidden;background:#ffffff;border:1px solid #cadfd6}
+.research-stay.draft .research-strip{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px;padding:10px 14px;background:#eef6f3;border-bottom:1px solid #d4e6df}
+.research-stay.draft .research-strip .photo{position:relative;aspect-ratio:4/3;height:auto;border-radius:9px}
+.research-stay.draft .research-strip .photo img{position:static;width:100%;height:100%;object-fit:cover;border-radius:0}
+.research-stay.draft .research-body{padding:14px 20px 16px}
+.research-stay.draft .research-body p{max-width:none}
+@media(max-width:1020px){.research-stay.draft .research-strip{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:560px){.research-stay.draft .research-strip{grid-template-columns:repeat(2,minmax(0,1fr));padding:8px}.research-stay.draft .research-body{padding:12px 13px 14px}}
+.large .lead:is([data-show="stargazer"],[data-show="double-jack"]) img{object-fit:contain}
 #statewide summary{cursor:pointer}
 #statewide .audit th:first-child{white-space:normal;min-width:155px;max-width:250px;overflow-wrap:anywhere}
 #statewide .ledger{max-height:500px;overflow:auto}
