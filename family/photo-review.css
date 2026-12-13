@@ -1,10 +1,9 @@
 .porch-review{margin:26px 0 46px;--g:clamp(14px,1.5vw,21px)}
 .porch-head h1{font-size:clamp(34px,3.5vw,49px);margin:5px 0 8px}
-.porch-head p{max-width:104ch;line-height:1.45}
+.porch-head p{max-width:100ch;line-height:1.45}
 .porch-head strong,.porch-copy strong{color:var(--teal)}
-.porch-controls{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:18px 0}
-.porch-controls b{font-size:14px;margin-right:8px}
-.porch-controls button{font-size:14px;padding:8px 16px;background:white;font-weight:600;border:1px solid #cdd9d6;border-radius:24px}
+.porch-controls{display:flex;align-items:center;gap:5px}
+.porch-controls button{font-size:14px;padding:8px 13px;background:white;font-weight:600;border:1px solid #cdd9d6;border-radius:24px}
 .porch-controls button:hover{border-color:var(--teal)}
 .porch-controls button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:white}
 .porch-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px var(--g);align-items:stretch}
@@ -13,64 +12,95 @@
 .porch-title{display:grid;gap:4px}
 .porch-title .kicker{letter-spacing:1.2px;font-size:10.5px}
 .porch-title>div:not(.kicker),.porch-walk{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:2px 7px}
-.porch-title :is(h2,h3){font-size:clamp(24px,2.1vw,30px);margin:0}
+.porch-title :is(h2,h3){font-size:clamp(22px,1.95vw,27px);margin:0}
 .porch-title strong{font-size:clamp(16px,1.35vw,20px);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
 .porch-card small{display:block;font-size:13px;color:var(--sub)}
-.porch-photos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:3px;margin:auto 0 0}
-.porch-photos button{position:relative;display:block;overflow:hidden;background:#e0ede8;aspect-ratio:1.3;width:100%;min-width:0;min-height:0;cursor:zoom-in}
+.porch-photos{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px;margin:0}
+.porch-photos button{position:relative;display:block;overflow:hidden;background:#e0ede8;aspect-ratio:1.06;width:100%;min-width:0;min-height:0;cursor:zoom-in}
 .porch-photos button:focus-visible{outline-offset:-3px;z-index:1}
 .porch-grid:not(.porch-reordered) [data-scene="0"],.porch-photos .porch-focus{order:-1;grid-column:1/-1;aspect-ratio:1.6}
 .porch-photos img{width:100%;height:100%;display:block;object-fit:cover;position:absolute;inset:0}
-.porch-photos span{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,#09181ccb);color:white;text-shadow:0 1px 4px #000;font-weight:650;font-size:11px;line-height:1.12;padding:18px 1px 6px}
+.porch-photos span{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,#09181ccb);color:white;text-shadow:0 1px 4px #000;font-weight:650;font-size:10.5px;line-height:1.12;padding:18px 1px 6px}
 .porch-grid:not(.porch-reordered) [data-scene="0"] span,.porch-photos .porch-focus span{text-align:left;font-size:14px;padding:30px var(--g) 12px}
 .porch-copy{font-size:15px;line-height:1.46;display:flex;flex-direction:column;flex:1;gap:11px}
 .porch-copy p{margin:0}
 .porch-facts{font-weight:650;font-size:14px}
-.porch-walk{border-top:1px solid var(--line);padding-top:12px;font-size:14px;margin-bottom:-6px}
-.porch-walk b{background:var(--soft);color:var(--teal);padding:3px 9px;border-radius:20px;white-space:nowrap}
+.porch-copy .porch-walk{display:block;border-top:1px solid var(--line);padding-top:12px;font-size:14px}
+.porch-food small{margin-top:8px}
 .porch-food{font-size:14px;margin-bottom:2px}
 .porch-food p+p{margin-top:9px}
 .porch-warn{font-size:14px;margin-top:auto;background:#fff4e8;color:#733b1e;padding:11px 13px;border-radius:10px}
 .porch-warn b{display:block;margin-bottom:3px}
 .porch-disclosure{font-size:14px;max-width:107ch;color:var(--sub);margin:15px 0 34px}
 .porch-review>h2{margin-bottom:16px}
-.porch-refs{grid-template-columns:repeat(2,minmax(0,1fr))}
-.porch-refs [data-show="gritz-carlton"]:is([data-scene="0"],[data-scene="4"]) img{object-fit:contain;background:#1d343b}
-.research-stay.draft .prior-shots{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:0}
-.prior-shots .photo.mini{height:auto;aspect-ratio:1.32;border-radius:8px}
-.research-stay.draft .prior-shots img{object-fit:cover;border-radius:0}
-@media(max-width:1130px){
+.porch-review [hidden]{display:none!important}
+.porch-review .porch-card,.porch-summary{scroll-margin-top:92px}
+.porch-card:focus{outline:2px solid var(--teal);outline-offset:2px}
+.porch-head{scroll-margin-top:12px}
+.porch-title{min-height:123px;align-content:center}
+.porch-copy .chips{margin:0;gap:5px}
+.porch-copy .chip{white-space:normal}
+.porch-photos [data-show="gritz-carlton"]:is([data-scene="0"],[data-scene="4"]) img{object-fit:contain;background:#1b3437}
+.porch-links{border-top:1px solid var(--line);padding-top:12px;display:flex;flex-wrap:wrap;gap:6px 12px;justify-content:space-between;font-size:14px}
+.porch-links button,.porch-none button{color:var(--teal);font-weight:650;text-decoration:underline}
+.porch-tools,.porch-filters{display:flex;align-items:center;gap:8px}
+.porch-tools{background:var(--bg);justify-content:space-between;position:sticky;top:0;z-index:4;padding:14px 0 10px}
+.porch-filters select,.porch-filters button{font-size:14px;font-weight:600;padding:8px 10px;min-width:0}
+.porch-filters select{max-width:155px}
+.porch-filters button{color:var(--teal);white-space:nowrap}
+.porch-filters button:disabled{opacity:.45}
+.porch-key{font-size:13px;margin-bottom:12px;color:var(--sub)}
+.porch-none{padding:24px 0}
+.porch-overview{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px var(--g)}
+.porch-tile{min-width:0;line-height:1.3}
+.porch-tile .porch-cover,.porch-cover img{display:block;width:100%;aspect-ratio:1.56;object-fit:cover;border-radius:12px}
+.porch-tile .porch-cover{background:var(--soft);cursor:zoom-in}
+.porch-jump{text-align:left;width:100%;display:block}
+.porch-jump b{display:block;font:600 clamp(19px,1.7vw,24px)/1.1 var(--serif);letter-spacing:-.035em;margin:9px 0 4px}
+.porch-jump:hover b{text-decoration:underline;text-underline-offset:3px}
+.porch-jump b::after{content:' ↓';font:14px sans-serif;color:var(--teal)}
+.porch-jump span{display:block;font-size:15px;color:var(--teal);font-weight:650;font-variant-numeric:tabular-nums}
+.porch-jump small,.porch-jump em{font-size:14px;line-height:1.3;display:block;margin-top:2px}
+.porch-jump em{color:#8c4921;font-style:normal;font-weight:650}
+.porch-jump .porch-ref{color:var(--teal)}
+.porch-summary{border-top:1px solid var(--line);margin:30px 0 10px;padding-top:22px}
+.porch-summary p{max-width:96ch;margin:10px 0 18px}
+@media(max-width:1180px){
  .porch-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .porch-overview{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:990px){
+ .porch-tools{flex-wrap:wrap;justify-content:start;padding:8px 0;gap:6px}
+ .porch-review .porch-card,.porch-summary{scroll-margin-top:114px}
+ .porch-filters select{max-width:185px}
 }
 @media(max-width:735px){
+ .porch-review{display:flex;flex-direction:column;margin-top:11px}
+ .porch-head{display:contents}
+ .porch-head .kicker,.porch-head h1,.porch-tools,.porch-key,.porch-none,.porch-overview{order:-1}
+ .porch-head .kicker{font-size:10px;letter-spacing:.65px}
+ .porch-head h1{font-size:clamp(23px,6.8vw,32px);margin:3px 0 0}
+ .porch-head p{font-size:15px;margin:18px 0 0}
+ .porch-tools{display:grid;grid-template-columns:minmax(0,1fr);gap:6px;padding:8px 0 6px}
+ .porch-controls{gap:3px}
+ .porch-controls button{font-size:clamp(11px,3vw,14px);flex:auto;padding:8px 2px;letter-spacing:-.2px}
+ .porch-filters{display:grid;grid-template-columns:1fr 1fr auto;gap:5px}
+ .porch-filters select,.porch-filters button{font-size:12px;width:100%;max-width:none;padding:6px}
+ .porch-key{font-size:11px;line-height:1.3;margin-bottom:9px}
+ .porch-overview{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px 9px}
+ .porch-jump b{font:650 clamp(13px,3.8vw,17px)/1.25 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;margin:5px 0 1px;letter-spacing:-.02em}
+ .porch-jump b::after{font-size:11px}
+ .porch-jump span{font-size:clamp(11px,3.1vw,14px);letter-spacing:-.17px}
+ .porch-jump small,.porch-jump em{font-size:clamp(11px,3.15vw,14px);margin:1px 0 0}
+ .porch-summary{margin-top:14px;padding-top:14px;font-size:15px}
  .porch-grid{grid-template-columns:minmax(0,1fr);gap:18px}
- .porch-title{padding-block:12px}
- .porch-title .kicker{letter-spacing:.9px}
- .porch-photos span{font-size:clamp(10px,2.8vw,13px)}
+ .porch-title{min-height:0;padding-block:12px}
+ .porch-title .kicker{letter-spacing:.8px}
+ .porch-photos span{font-size:clamp(10px,2.65vw,13px)}
  .porch-title small{font-size:12px}
 }
 @media print{
- .porch-controls{display:none}
+ .porch-tools,.porch-overview,.porch-links{display:none}
  .porch-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
  .porch-card{break-inside:avoid}
-}
-
-.porch-overview{display:none}
-@media(max-width:735px){
- .porch-review{display:flex;flex-direction:column;margin-top:12px}
- .porch-head{display:contents}
- .porch-head .kicker,.porch-head h1,.porch-controls,.porch-overview{order:-1}
- .porch-head .kicker{font-size:10px;letter-spacing:.65px}
- .porch-head h1{font-size:clamp(22px,6.8vw,32px);margin:4px 0 0}
- .porch-head p{font-size:14px;margin:14px 0 18px}
- .porch-controls{display:flex;flex-wrap:nowrap;margin:10px 0;gap:3px}
- .porch-controls button{font-size:clamp(11px,3vw,14px);flex:auto;padding:9px 2px;letter-spacing:-.2px}
- .porch-controls b{display:none}
- .porch-overview{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 8px}
- .porch-tile{min-width:0;line-height:1.3}
- .porch-tile button,.porch-tile img{display:block;width:100%;aspect-ratio:1.52;object-fit:cover;border-radius:10px}
- .porch-tile button{background:#dcece8;cursor:zoom-in}
- .porch-tile b{display:block;font-size:clamp(13px,3.8vw,16px);margin-top:4px}
- .porch-tile span{display:block;font-size:clamp(11.5px,3.25vw,14px);color:var(--teal);font-variant-numeric:tabular-nums}
- .porch-tile small{font-size:12px;display:block;color:var(--ochre);font-weight:650}
 }

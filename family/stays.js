@@ -256,7 +256,7 @@ stays.push({
   links:[['Floor area · Expedia','https://www.expedia.com/Miramar-Beach-Hotels-NEW-Luxury-Home.h57994502.Hotel-Information'],joes,...miramarLinks]
 },{
   ...volusia,id:'rendon-house',folder:'rendon',name:'Beach house by Frank Rendon Park',units:1,rooms:'4 bedrooms + gym · 3 baths',
-  price:11981.50,kind:'Vrbo request preview',date:'Dec 26 – Jan 1',review:'10 / 10 · 7 Vrbo reviews',
+  price:7368.75,primaryChannel:'Airbnb',photoCredit:'Vrbo',kind:'Airbnb request preview',date:'Dec 26 – Jan 1',review:'10 / 10 · 7 Vrbo reviews',
   sand:'Direct beach',walk:'Private walkover with steps across a narrow lawn. Vrbo’s beach landmark is three minutes away. Top of Daytona is about seven minutes away. The other two stops, Azure and the Marketplace, share one resort building. Its map footprint connects to the street network but the door location is uncertain. Check walk-in access, sidewalks and crossings.',
   meal:'Top of Daytona',coffee:'The Shores Marketplace',
   beds:'A king room and a queen room on the beach level. The street level has a queen room and a two-queen room. Four couples get doors. Adult nine can share the two-queen room or use a temporary queen EZ Bed in the gym. Check privacy and setup.',

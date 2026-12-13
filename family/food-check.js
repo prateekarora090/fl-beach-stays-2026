@@ -127,9 +127,9 @@ export function mealResearch(stays,link,dollars){
     <div class="links">${link(split.evidence.url,'Vrbo · Dec 26 to Jan 1')} ${split.links.map(([name,url])=>link(url,name)).join(' ')}</div>
     ${dining(split,link)}
     <p>${split.local.food.map(f=>f.name+' · '+f.m+' m').join(' / ')}</p></details>`:''
-  return `<section id="new-meals" class="paper meal-review"><span class="kicker">Research only · Dec 26 – Jan 1 · 9 adults and one infant</span>
-    <h2>Can we eat well without a car?</h2>
-    <p>Burnt Bottom opens from the kitchen onto the pool deck, with a dining counter facing the beach. Azure 201 has two Indian restaurants within three miles, but adult nine shares a bedroom. A Perfect View has the most food stops and a detached bedroom. Open each entry for its menus, outdoor table and sleeping plan.</p>
+  return `<section id="new-meals" class="paper meal-review"><span class="kicker">DoorDash sample · Dec 26 – Jan 1 · 9 adults and one infant</span>
+    <h2>Six homes checked on DoorDash</h2>
+    <p>Burnt Bottom opens from the kitchen onto the pool deck, with a dining counter facing the beach. Azure 201 has two Indian restaurants within three miles, but adult nine shares a bedroom. A Perfect View has the most food stops and a detached bedroom. The comparison above also includes the ten homes checked on Uber Eats. The scores below apply only to this DoorDash sample.</p>
     <div class="scroll"><table class="audit"><thead><tr><th>New research</th><th>With tax</th><th>Within ten minutes</th><th>Indian delivery at the pin</th><th>Food fit</th></tr></thead><tbody>${checked.map(row).join('')}</tbody></table></div>
     <p>DoorDash delivery and menu checks on Dec 13. All six had at least three additional kitchens with vegetarian options. Food fit combines walking and delivery, each worth five points. Exact addresses and holiday service are unconfirmed. Vrbo quotes are nonrefundable. The Airbnb preview offered a 24-hour refund window.</p>
     <details><summary>What about the Daytona boardwalk?</summary>

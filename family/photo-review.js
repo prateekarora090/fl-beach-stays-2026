@@ -1,150 +1,343 @@
-import {delivery,menus,foodScore} from './food-check.js?v=porch1'
-import {dimensions} from './rankings.js?v=coast1'
+import {delivery,menus,foodScore} from './food-check.js?v=porch3'
+import {dimensions} from './rankings.js?v=coast2'
+import {pending} from './shortlist.js?v=gulf4'
 
 // Same scene order across homes. Each number refers to the credited photo ID.
 export const scenes=['Outside','Beach access','Living room','Beds','Dining']
-export const reviews=[
-  {id:'burnt-bottom',shots:[6,1,3,12,14],tag:'Best indoor–outdoor flow',
+const doorDashNotes=[
+  {id:'burnt-bottom',shots:[6,1,3,12,14,16],extra:'Counter',tag:'Kitchen opens to pool',
     take:'The kitchen opens onto a covered counter beside the pool. The private boardwalk starts right there. For nine, plan to split between the counter and indoor table.',
     beds:'Four couples get separate rooms. Adult nine gets a lower queen in a fifth room. Airbnb’s bed icons and captions disagree.',
     caveat:'The counter has high seats. Check pool gates and the view over the dune from a chair. Check pool heat charges.',
     stops:[0,1],refund:'24-hour refund window'},
-  {id:'perfect-view',shots:[31,28,20,38,19],tag:'Separate room across carport',
+  {id:'perfect-view',shots:[31,28,20,38,19,6],extra:'Carport',tag:'Separate room across carport',
     take:'The covered table faces the pier. This looks closest to watching the beach come alive over breakfast. The table fits a few, with picnic seating farther along the deck.',
     beds:'One booking, two doors. A couple sleeps across the carport. Adult nine shares a room with a couple.',
     caveat:'Consider only if the detached room works. Check Front Beach Road crossings with a stroller and the dune path.',
     stops:[0,6,12],separate:true},
-  {id:'azure-201',shots:[25,33,0,13,3],tag:'Most nearby Indian kitchens',
+  {id:'azure-201',shots:[25,33,0,13,3,26],extra:'Table',tag:'Two Indian kitchens within 3 mi',
     take:'Glass doors lead from the lounge to a second-floor balcony. Two Indian kitchens are within three miles. Getting to the sand means going downstairs through the resort.',
     beds:'Three kings and two full beds. Adult nine would share the fourth room with a couple. Eight seats at the indoor table, plus stools.',
     caveat:'A smaller balcony above the dune. Check the lift, balcony lock and crossing on Santa Rosa Boulevard.',
     stops:[0,2,3]},
-  {id:'reel-lucky',shots:[12,4,16,38,5],tag:'Four private king rooms',
+  {id:'reel-lucky',shots:[12,4,16,38,5,18],extra:'Pool',tag:'Four private king rooms',
     take:'Eat just outside the living room on the second floor. It’s a small table with a clear Gulf view. Go down one level for the pool and private boardwalk.',
     beds:'Four kings for the couples. Adult nine can take a lower queen in a separate room. One more bedroom is free.',
     caveat:'Just one food stop mapped. The lift stops at the living floor. Check gates, door alarms and the last beach steps.',
     stops:[0]},
-  {id:'pugsys-paradise',shots:[0,8,10,32,27],tag:'Check the child policy first',
+  {id:'pugsys-paradise',shots:[0,8,10,32,27,4],extra:'Kitchen',tag:'Check the child policy first',
     take:'Wide glass doors face a raised deck with a small table. The manager says zero steps to the beach. The photos show railings and a dune path, so the final stretch needs checking.',
     beds:'Three king rooms and one room with stacked queens. Adult nine shares. Verify bunk sizes and weight limits.',
     caveat:'Hold off until the host confirms that the 25+ wording allows a toddler. Check the deck gate. Host acceptance is required.',
     stops:[0,1]},
-  {id:'french-kiss',shots:[0,18,4,25,30],tag:'Ten at one indoor table',
+  {id:'french-kiss',shots:[0,18,4,25,30,28],extra:'Inside',tag:'Ten at one indoor table',
     take:'The main lounge opens to the pool and Gulf view. Outdoor dining is downstairs under the deck. Moving dinner outside means taking the stairs.',
     beds:'Three kings and a queen give couples separate bedrooms. Adult nine can take the lower king in a fifth room.',
     caveat:'The pool is directly outside the living room. Verify door alarms, barriers and stair gates before booking.',
     stops:[0,1]}
 ]
-const refs=[
-  {id:'gritz-carlton',shots:[41,55,31,26,34],text:'A long covered table faces the Gulf above the dune. Four couples have separate rooms and adult nine has a real bed in room five. Private stairs lead to the sand. The table is elevated, so you see beachgoers from above. Five food stops include Pizza by the Sea (388 m) and Amor Cafe (438 m). Check the 30A crossing and pool barriers. Nonrefundable, with a $1,500 refundable deposit or $59 coverage.'},
-  {id:'villa-del-sol',shots:[41,2,1,21,57],text:'Nine food stops include The Sandbar (84 m) and Ginny’s & Jane E’s Cafe (274 m). Four rooms have kings. The fifth room has a lower queen bunk. The Sandbar parking lot separates the house from the sand. It’s a short walk, but you lose the direct porch view. Verify occupancy and refund terms.'}
+const benchmarks=[
+  {id:'gritz-carlton',shots:[41,55,31,26,34,53],tag:'Covered table for nine',extra:'Dune',
+    take:'The long table is just outside the upstairs living room. It faces the Gulf above the pool and dune. You see the action from above, with private steps down to the sand.',
+    beds:'Three kings and a queen for the couples. The ninth adult gets a room with two queens.',
+    caveat:'Add $59 for coverage or pay a refundable $1,500 deposit. Confirm elevator fees, pool heat ($75/day reported), barriers and the 30A crossing.'},
+  {id:'villa-del-sol',shots:[41,2,1,21,57,6],tag:'Anna Maria cafés',extra:'Spa',access:'Across a parking lot',
+    take:'Breakfast is easy on foot. The Sandbar parking lot separates the balcony from the beach. The indoor table looks tight for nine, with four more seats at the island.',
+    beds:'Four king rooms and a lower queen bunk in the fifth. Confirm its weight limit.',
+    caveat:'Verify occupancy for the infant, balcony locks and the route across the lot. The manager’s cancellation terms are unclear.',stops:[0,2,3]}
 ]
-const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
-const price=n=>n.toLocaleString('en-US',{style:'currency',currency:'USD'})
-const walkCount=s=>s.local.food.length
-const label=(s,entry)=>entry.separate?'Detached fourth bedroom':s.id==='azure-201'?'One condo':'One house'
 
-function strip(s,entry){
-  return `<div class="porch-photos">${entry.shots.map((id,i)=>{
+// Matched shots are intentional. Aerials and approach photos can reveal a second row
+// or a dune that is easy to miss in the view from a balcony.
+const additions=[
+  {id:'the-brookie',shots:[12,49,20,18,21,0],tag:'Four kings and a beach view',extra:'Row',
+    take:'The turquoise chairs face the sand from a covered balcony. A private boardwalk leads down. The indoor table seats six, plus two stools. There’s no clear table for nine outside.',
+    beds:'Four couples get private king rooms. The ninth adult gets a queen bunk in a converted garage room. The elevator serves all three floors.',
+    caveat:'Check the crossing on Scenic Gulf Drive with the stroller, splash pool gate, bunk rating and occupancy. The townhouse shares a wall.',stops:[0,1,2]},
+  {id:'great-expectations',shots:[0,10,5,36,42,1],tag:'Gulf Place for seven nights',extra:'House',
+    take:'Two covered porches face the Gulf, with a private boardwalk over the dune. Great for sitting together. The pictures show sofas outside and the large dining table indoors.',
+    beds:'Five en suite rooms, with three kings, three queens and bunks. Confirm how the queens are divided among rooms.',
+    caveat:'Jan 2 checkout and host approval required. No elevator. Check pool fencing, heat charge, and guest limit for ten.',stops:[0,2,5]},
+  {id:'quiet-tide',shots:[42,43,0,7,2,44],tag:'Patio for twelve',extra:'Lawn',short:'The Quiet Tide',
+    take:'The sunroom opens to a shaded table on the lawn. A dune interrupts the view of people on the sand. A better fit for big family meals than for café walks or beach crowds.',
+    beds:'Two kings and two queens in separate rooms. Adult nine gets a twin room. The listing includes a full-size crib.',
+    caveat:'Verify the path over the dune, hot tub cover, parking and crib. Quiet hours start at 8 pm. Only two Airbnb reviews.'},
+  {id:'dunes-101',shots:[14,18,5,9,7,13],tag:'Single-level condo',extra:'Plan',short:'Dunes 101',
+    take:'A 38-foot balcony faces Crystal Beach. The boardwalk and pool are shared. Compare with Dunes 205 in the same building. This quote saves $4,481.25 for the same dates.',
+    beds:'Two king rooms and two queen rooms for couples. The ninth adult has a twin bunk or trundle.',
+    caveat:'Two parking spaces only. Verify smoke and CO alarms, sliders, bunk weight rating and the route to the shared pool.'},
+  {id:'winston-224',shots:[21,1,5,32,34,37],tag:'Walk to Rosemary Beach',extra:'Doors',short:'224 Winston',
+    take:'A low patio with a fire pit leads to private beach steps. The main kitchen is up a floor, with a small outdoor table overlooking the sand.',
+    beds:'Two kings, a queen and an office with a double for the fourth couple. Adult nine takes a bunk. Three floors, no elevator.',
+    caveat:'Add a refundable $1,000 deposit. Older reviews cite pests, worn seating and a tiny kitchen fridge. Recent ratings improved. Check the current setup and stairs.',stops:[0,2,5]},
+  {id:'sea-turtle-cottage',shots:[6,1,0,23,5,40],tag:'Dune blocks the seated view',extra:'Walkover',
+    take:'Living room to porch to lawn, with a private walkover. An October guest could see water from the porch but needed the bench on the dune to watch beachgoers.',
+    beds:'Four private king rooms and a twin bunk room. The dining table seats six, with four more seats at the island.',
+    caveat:'Check the crossing for food, bunk rating, fire pit and stair gates. No elevator or pool.'},
+  {id:'dune-allen-4kings',shots:[33,34,17,4,3,30],tag:'Four Gulf-facing king suites',short:'Dune Allen',extra:'View',route:'Shoreline',
+    take:'Balconies look out over a private stretch of sand. The shore photo shows the beach itself. Confirm stairs and the path from the house. Listed restaurants are roughly 11–17 minutes away.',
+    beds:'Each couple gets a king suite. The ninth adult takes a bunk or sofa bed in a second lounge.',
+    caveat:'Seven nights, host approval and age rules. No Airbnb reviews yet. The ten reviews shown are from the matching Vrbo listing.'},
+  {id:'grand-pelican',shots:[50,58,0,7,2,47],tag:'Short walk behind the first row',access:'Second row',extra:'Table',
+    take:'Wide covered balconies and quick Indian delivery in the sample. Two oceanfront houses stand between the balcony and the water. The beach path is beside the house.',
+    beds:'Three kings and a queen. Verify whether the ninth adult gets a real bed or a sleeper sofa, and whether the studio connects indoors.',
+    caveat:'Dec 27 arrival. Confirm the studio entrance, elevator and child locks. Only one food stop mapped.'},
+  {id:'turquoise-turtle',shots:[17,19,0,8,4,29],tag:'Two villas with a common foyer',short:'Turquoise Turtle',extra:'Foyer',access:'One house back',route:'Exterior',
+    take:'Two covered porches with a sliver of ocean, a short walk from the sand. The exterior photo shows the house. No photo establishes the full route.',
+    beds:'One king and three queens for couples, plus a twin room for adult nine. Two kitchens and two living spaces across the two levels.',
+    caveat:'Check the enclosed foyer connection, spiral stairs and gates. A guest flagged toddler safety. Treat the villas as a separate layout.'},
+  {id:'astral-weeks',shots:[27,19,13,9,6,1],tag:'Hold · 30-day minimum listed',short:'Astral Weeks',extra:'Pond',
+    take:'A glass table beside the ocean-facing doors, two terraces and a private boardwalk. The listing states a 30-day minimum despite a seven-night checkout preview.',
+    beds:'One king, a pull-out king and two queens. The fifth bed is unspecified.',
+    caveat:'Do not rely on the quote until the host resolves the minimum stay. Unprotected pond and pool, uncertain linens and zero reviews.'}
+]
+
+const earlier=[
+  {id:'whale-rested',shots:[13,15,6,37,8,0],tag:'Covered Gulf dining',extra:'Pool'},
+  {id:'stargazer',shots:[0,6,21,12,5,1],tag:'Small table above the sand',extra:'Row'},
+  {id:'rendon-house',shots:[13,0,14,29,22,31],tag:'Two quotes for the same house',short:'Sea + Slate · Daytona',extra:'Lawn',
+    caveat:'Host approval required. The outdoor kitchen is closed in winter. Check beach traffic, stair rails and the conflicting gym bed descriptions.'},
+  {id:'little-house',shots:[20,43,9,33,12,4],tag:'Breakfast by the slider',extra:'Row'},
+  {id:'flagler-patio',shots:[22,8,2,51,3,27],tag:'Three bedrooms only',short:'Flagler Avenue',extra:'Shore'},
+  {id:'ocean-vistas-502',shots:[2,23,0,17,4,3],tag:'Above the shared pool',extra:'Balcony'},
+  {id:'sunchase-1',shots:[32,35,0,24,13,2],tag:'Shared bunk room',extra:'Dune'},
+  {id:'blue-mountain',shots:[17,5,3,38,2,6],tag:'Check the separate suite',extra:'Passage'},
+  {id:'beachside-paradise',shots:[2,55,7,23,19,61],tag:'Five king rooms',extra:'Exterior'}
+]
+
+const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const price=(n,precise=true)=>n.toLocaleString('en-US',{style:'currency',currency:'USD',maximumFractionDigits:precise?2:0})
+const notes=[...benchmarks,...additions,...doorDashNotes,...earlier]
+const referenceIds=new Set(benchmarks.map(r=>r.id))
+const newIds=new Set(additions.map(r=>r.id))
+const first=['gritz-carlton','the-brookie','great-expectations','quiet-tide','villa-del-sol','burnt-bottom','perfect-view','dunes-101','rendon-house','azure-201','winston-224']
+const order=id=>first.includes(id)?first.indexOf(id):first.length
+const dateLabel=q=>[q.checkin,q.checkout].map(d=>new Date(d+'T12:00:00Z').toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'America/New_York'})).join('–')
+
+// Use the same registered homes as the Research gallery. Never add an unapproved
+// split to the main selector. A Perfect View keeps its research-only annex note.
+export function comparisons(stays,uber={}){
+  return stays.filter(s=>referenceIds.has(s.id)||pending(s)&&(s.units===1||s.joined||s.id==='perfect-view')).map(s=>{
+    const [beach,room,dining,bed,outside]=s.compare
+    const base=[outside,beach,room,bed,dining]
+    const r=notes.find(n=>n.id===s.id)||{
+      id:s.id,tag:'New research',shots:[...base,s.pics.find(p=>!base.includes(p.id)).id]
+    }
+    const u=uber[s.id],dd=delivery[s.id],d=dimensions[s.id]
+    const count=s.local.food.length
+    const indian=u?.indian_open??dd?.indian.length??null
+    const walk=d.foodUnknown&&!count?'Walk unclear':count+' on foot'
+    const access=r.access||s.sand
+    const isRef=referenceIds.has(s.id)
+    const dates=s.evidence?.checkin?dateLabel(s.evidence):s.date
+    const tests=['all']
+    if(newIds.has(s.id))tests.push('latest')
+    if(count>=5)tests.push('walk')
+    if(indian>=4)tests.push('indian')
+    if(!r.access&&d.beach===0&&s.units===1&&count>=4&&indian>=2)tests.push('both')
+    const nearby=s.id==='gritz-carlton'?uber['great-expectations']:null
+    return {s,r,d,dd,u,indian,walk,access,isRef,dates,tests,nearby}
+  }).sort((a,b)=>order(a.s.id)-order(b.s.id))
+}
+
+function strip({s,r}){
+  const extra=r.extra||'More'
+  return `<div class="porch-photos">${r.shots.map((id,i)=>{
     const shot=s.pics.find(p=>p.id===id)
-    return `<button type="button" data-show="${s.id}" data-index="${id}" data-scene="${i}" aria-label="${esc(s.name+' · '+scenes[i]+' · '+shot.cap)}">
-      <img src="${esc(shot.thumb)}" alt="${esc(shot.cap)}" loading="${i===0?'eager':'lazy'}" decoding="async">
-      <span>${scenes[i]}</span></button>`
+    const caption=i===1&&r.route?r.route:scenes[i]||extra
+    return `<button type="button" data-show="${s.id}" data-index="${id}" data-scene="${i}" aria-label="${esc(s.name+' · '+caption+' · '+shot.cap)}">
+      <img src="${esc(shot.thumb)}" alt="${esc(shot.cap)}" loading="lazy" decoding="async">
+      <span>${esc(caption)}</span></button>`
   }).join('')}</div>`
 }
 
-function mealLines(s){
-  const {indian,other}=delivery[s.id]
-  const choices=indian.map(([store,d])=>esc(menus[store][0])+' ('+d+' mi)').join(' · ')
-  const veg=other.map(([store])=>menus[store]).filter(([name])=>!['Oishi Thai','Fire Thai Fusion'].includes(name))
-  return `<div class="porch-food">
-    <p><strong>Indian delivery near the pin</strong> ${choices}. Options include ${esc(menus[indian[0][0]][1])}.</p>
-    <p><strong>Also vegetarian</strong> ${esc(veg.slice(0,2).map(([name,dish])=>name+' — '+dish.split(',')[0]).join(' · '))}.</p>
+function meals({u,dd,s,nearby}){
+  if(u){
+    const open=u.indian.filter(x=>x.status==='open')
+    const named=open.slice(0,3).map(x=>esc(x.name)+' ('+esc(x.eta)+')')
+    const options=(u.veg||[]).slice(0,2).map(v=>esc(v.name))
+    return `<div class="porch-food">
+      <p><strong>Uber Eats</strong> ${named.join(' · ')||'No Indian options open at the check'}${open.length>3?' and '+(open.length-3)+' more':''}.${u.indian_later?' Another '+u.indian_later+' available to schedule.':''}</p>
+      <p><strong>Vegetarian filter</strong> ${u.veg_results} results${options.length?', including '+options.join(' and '):''}. Confirm dishes.</p>
+      <small>${esc(u.address_note)}</small>
+    </div>`
+  }
+  if(dd){
+    const indian=dd.indian.map(([id,d])=>esc(menus[id][0])+' ('+d+' mi)').join(' · ')
+    const veg=dd.other.map(([id])=>menus[id]).filter(([name])=>!['Oishi Thai','Fire Thai Fusion'].includes(name))
+    const score=foodScore(s)
+    return `<div class="porch-food">
+      <p><strong>DoorDash</strong> ${indian}. Options include ${esc(menus[dd.indian[0][0]][1])}.</p>
+      <p><strong>Also vegetarian</strong> ${esc(veg.slice(0,2).map(([name,dish])=>name+' — '+dish.split(',')[0]).join(' · '))}.</p>
+      <small>Food ${score.total}/10 · ${score.walk}/5 walk + ${score.order}/5 delivery. DoorDash group only.</small>
+    </div>`
+  }
+  if(nearby?.indian_open===1&&nearby.indian[0]?.status==='open')return `<p class="porch-food"><strong>Delivery unverified here.</strong> The nearby Gulf Place check for Great Expectations returned only ${nearby.indian_open} open Indian option, ${esc(nearby.indian[0].name)} (${esc(nearby.indian[0].eta)}). Confirm service to this house.</p>`
+  return '<p class="porch-food"><strong>Delivery unverified.</strong> No separate Indian or vegetarian delivery check for this home in the two searches.</p>'
+}
+const refund=s=>{
+  const terms=s.evidence.refund||''
+  if(/nonrefundable/i.test(terms))return 'Nonrefundable'
+  if(/24 hours/i.test(terms))return '24-hour refund window'
+  return 'Confirm cancellation terms'
+}
+const flags={
+  'perfect-view':'Detached fourth room','pugsys-paradise':'Check child policy','grand-pelican':'Second row',
+  'turquoise-turtle':'Two villas off sand','villa-del-sol':'Across a parking lot','astral-weeks':'30-day minimum listed',
+  'winston-224':'Review concerns','blue-mountain':'Separate entrance','flagler-patio':'Only three bedrooms'
+}
+function tile({s,r,dates,walk,indian,tests,isRef}){
+  const flag=flags[s.id]
+  return `<div class="porch-tile" data-home="${s.id}" data-date="${dates}" data-tests="${tests.join(' ')}">
+    <button type="button" class="porch-jump" data-notes="${s.id}" aria-label="Read the comparison for ${esc(s.name)}">
+      <b>${esc(r.short||s.name)}</b>
+      <span>${price(s.price,false)} · ${dates}</span>
+      <small>${walk} · ${indian==null?'Indian ?':indian+' Indian'}</small>
+      ${flag?`<em>${flag}</em>`:isRef?'<em class="porch-ref">Existing pick</em>':''}
+    </button>
   </div>`
 }
-
-export function photoReview(stays){
-  const get=id=>stays.find(s=>s.id===id)
-  // Match the two reference homes with their closest challengers on small screens.
-  const quick=[refs[0],reviews[0],refs[1],...reviews.slice(1)]
-  const card=r=>{
-    const s=get(r.id),d=dimensions[s.id]
-    const area=d.space?'~'+d.space.toLocaleString('en-US')+' ft²':'Area unknown'
-    const score=foodScore(s)
-    const places=r.stops.map(i=>s.local.food[i]).map(f=>esc(f.name)+' ('+f.m+' m)')
-    const more=walkCount(s)-places.length
-    return `<article class="porch-card" id="review-${s.id}">
-      <div class="porch-title"><div class="kicker">${r.tag}</div>
-        <div><h2>${esc(s.name)}</h2><strong>${price(s.price)}</strong></div>
-        <small>${esc(s.town)} · ${esc(s.evidence.channel)}</small></div>
-      ${strip(s,r)}
-      <div class="porch-copy">
-        <p class="porch-facts">${label(s,r)} · ${area}<br>${esc(s.rooms)}</p>
-        <p>${esc(r.take)}</p>
-        <p><strong>Sleeping</strong> ${esc(r.beds)}</p>
-        <div class="porch-walk"><strong>${walkCount(s)} food stop${walkCount(s)===1?'':'s'} in 10 min</strong><b>Food ${score.total}/10</b></div>
-        <p>${places.join(' · ')}${more?' and '+more+' other stops':''}.</p>
-        ${mealLines(s)}
-        <div class="porch-warn"><b>${r.refund||'Nonrefundable'}</b> ${esc(r.caveat)}</div>
-        <small>${esc(s.review)} · Photos from ${esc(s.photoCredit||s.evidence.channel)}</small>
+function card(item,offline){
+  const {s,r,d,walk,access,dates,indian,tests,isRef}=item
+  const area=d.space?(d.estimated?'~':'')+d.space.toLocaleString('en-US')+' ft²':'Area unknown'
+  const places=(r.stops||[0,1,2]).map(i=>s.local.food[i]).filter(Boolean)
+  const more=s.local.food.length-places.length
+  const costs=s.quotes.filter(q=>q!==s.evidence&&q.checkin===s.evidence.checkin&&q.checkout===s.evidence.checkout&&q.usd_total>s.price&&q.usd_tax!=null)
+  const label=r.separate?'Detached fourth room':s.joined?'Two villas':s.units===1?'One rental':'Separate units'
+  const stamp=isRef?'Existing pick':newIds.has(s.id)?'New search':'Research'
+  const paired=s.units>1
+  return `<article class="porch-card" tabindex="-1" id="review-${s.id}" data-date="${dates}" data-tests="${tests.join(' ')}">
+    <div class="porch-title"><div class="kicker">${stamp} · ${esc(r.tag)}</div>
+      <div><h2>${esc(s.name)}</h2><strong>${price(s.price)}</strong></div>
+      <small>${esc(s.town)} · ${esc(s.evidence.channel)} · <b>${dates} · ${s.nights} nights</b></small></div>
+    ${strip(item)}
+    <div class="porch-copy">
+      <div class="chips" aria-label="Key tradeoffs">
+        <span class="chip ${r.access?'warn':'good'}">${esc(access)}</span>
+        <span class="chip ${s.local.food.length>=5?'good':'warn'}">${walk}</span>
+        <span class="chip ${indian>=2?'good':'warn'}">${indian==null?'Indian unverified':indian+' Indian'}</span>
+        ${flags[s.id]&&flags[s.id]!==access?`<span class="chip bad">${esc(flags[s.id])}</span>`:''}
       </div>
-    </article>`
-  }
+      <p class="porch-facts">${label} · ${area}<br>${esc(s.rooms)}</p>
+      ${costs.map(q=>`<p><strong>Save ${price(q.usd_total-s.price)} on ${esc(s.evidence.channel)}.</strong> ${esc(q.channel)} quoted ${price(q.usd_total)} for the same house and dates.</p>`).join('')}
+      <p>${esc(r.take||s.note)}</p>
+      <p><strong>Sleeping</strong> ${esc(r.beds||s.beds)}</p>
+      <p class="porch-walk"><strong>On foot in 10 min</strong> ${places.length?places.map(f=>esc(f.name)+' ('+f.m+' m)').join(' · '):'No stops mapped. Check the route.'}${more?' and '+more+' more':''}</p>
+      ${meals(item)}
+      <div class="porch-warn"><b>${refund(s)}${/request/i.test(s.evidence.stage||'')?' · Host approval':''}</b> ${esc(r.caveat||s.catch)}</div>
+      <small>${esc(s.review)} · Photos from ${esc(s.photoCredit||s.evidence.channel)}</small>
+      ${offline?'':`<div class="porch-links">${paired?`<button type="button" data-show="${s.id}" data-index="${r.shots[0]}">All ${s.pics.length} photos</button>`:`<a href="#stay/${s.id}">Map &amp; ${s.pics.length} photos</a>`}
+        <a href="${esc(s.evidence.url)}" target="_blank" rel="noreferrer">${esc(s.evidence.channel)} ↗</a></div>`}
+    </div>
+  </article>`
+}
+
+export function photoReview(stays,uber={},offline=false){
+  const items=comparisons(stays,uber)
+  const dates=[...new Set(items.map(item=>item.dates))].sort()
+  const groups=[['all','All homes'],['latest','New search'],['both','Beach + food'],['walk','5+ on foot'],['indian','4+ Indian']]
+  const get=id=>stays.find(s=>s.id===id)
   return `<section class="porch-review" aria-labelledby="porch-heading">
     <div class="porch-head">
-      <div class="kicker">Research · Dec 26 – Jan 1 · 9 adults + 1 infant · Six nights with tax · $25,000 limit</div>
-      <h1 id="porch-heading">Six new stays, two favorites</h1>
-      <p><strong>Gritz Carlton still has the best table for nine.</strong> You can eat together facing the Gulf and walk to five food stops. <strong>Burnt Bottom</strong> saves ${price(get('gritz-carlton').price-get('burnt-bottom').price)} and opens straight onto the pool deck, but drops to two walkable stops.</p>
+      <div class="kicker">Research · 9 adults + 1 infant · $25,000 limit</div>
+      <h1 id="porch-heading">${items.length-benchmarks.length} stays and two favorites</h1>
+      <p><strong>The Brookie</strong> saves ${price(get('gritz-carlton').price-get('the-brookie').price)} over Gritz for Dec 26–Jan 1, with four king rooms and four Indian delivery options in a nearby check. <strong>Gritz Carlton</strong> has the clearest photo of a covered table for nine facing the beach.</p>
     </div>
-    <div class="porch-controls" role="group" aria-label="Show the same view for all homes">
-      <b>Compare photos</b>
-      ${scenes.map((title,i)=>`<button type="button" data-focus-scene="${i}" aria-pressed="${i===0}">${title}</button>`).join('')}
+    <div class="porch-tools">
+      <div class="porch-controls" role="group" aria-label="Show the same view for all homes">
+        ${scenes.map((title,i)=>`<button type="button" data-focus-scene="${i}" aria-pressed="${i===0}">${title}</button>`).join('')}
+      </div>
+      <div class="porch-filters">
+        <select aria-label="Trip dates" data-porch-date><option value="all">All dates</option>${dates.map(date=>`<option>${date}</option>`).join('')}</select>
+        <select aria-label="Compare by" data-porch-group>${groups.map(([value,title])=>`<option value="${value}">${title}</option>`).join('')}</select>
+        <button type="button" data-to-notes>Details ↓</button>
+      </div>
     </div>
-    <div class="porch-overview" role="group" aria-label="Quick comparison with rounded prices and ten-minute food counts">
-      ${quick.map(r=>{
-        const s=get(r.id),count=walkCount(s)
-        const tag=r.separate?'Detached room':s.id==='pugsys-paradise'?'Check child policy':''
-        return `<div class="porch-tile" data-home="${s.id}">
-          <b>${esc(s.name)}</b>
-          <span>${Math.round(s.price).toLocaleString('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0})} · ${count} food stop${count===1?'':'s'}</span>${tag?'<small>'+tag+'</small>':''}
-        </div>`
-      }).join('')}
+    <div class="porch-key"><b data-result-count role="status">${items.length} homes</b> · <span data-key>10-min walks · Indian delivery · ? = unknown</span></div>
+    <div class="porch-none" hidden>No homes matched both filters. <button type="button" data-reset-porch>Show all homes</button></div>
+    <div class="porch-overview" aria-label="Photos, rounded group prices, walking and delivery">
+      ${items.map(tile).join('')}
     </div>
-    <div class="porch-grid">${reviews.map(card).join('')}</div>
-    <p class="porch-disclosure">Checked Dec 13, 2026. Walking estimates cover 800 m and include cafés and snacks. Food scores allow five points for walking and five for delivery. DoorDash listed these kitchens at approximate map pins. Holiday delivery to the door, neighborhood safety, crossings and December crowds are unconfirmed. Ask about egg, stock and fish sauce for strict vegetarian meals.</p>
-    <h2>How they compare with the two benchmarks</h2>
-    <div class="porch-grid porch-refs">${refs.map(r=>{
-      const s=get(r.id)
-      return `<article class="porch-card"><div class="porch-title"><div><h3>${esc(s.name)}</h3><strong>${price(s.price)}</strong></div><small>${esc(s.town)} · ${esc(s.evidence.channel)} photos</small></div>
-        ${strip(s,r)}<div class="porch-copy"><p>${esc(s.rooms)} · ${dimensions[s.id].space.toLocaleString('en-US')} ft²</p><p>${esc(r.text)}</p></div></article>`
-    }).join('')}</div>
-    <p class="porch-disclosure">These two are existing picks. Indian delivery at these two is still under review. The six new quotes are for comparison. No action is needed.</p>
+    <div class="porch-summary" tabindex="-1">
+      <h2>What you gain and give up</h2>
+      <p>For a livelier breakfast view, A Perfect View faces the pier and has 18 food stops, with one room across the carport. Great Expectations has seven stops near Gulf Place, but needs seven nights. The Quiet Tide has a table for twelve and seven Indian delivery options, with no cafés mapped in a ten-minute walk.</p>
+      <p class="porch-disclosure">Group totals include tax for the dates shown. Checked Dec 13, 2026. Food stops include cafés and snacks within 800 m. DoorDash counts sampled Indian menus with vegetarian dishes. Uber Eats counts Indian results open at the check. Vegetarian filter results can include mixed menus. The platforms cover different locations and times. Holiday delivery, availability, safe crossings and neighborhood conditions need confirmation.</p>
+    </div>
+    <div class="porch-grid">${items.map(item=>card(item,offline)).join('')}</div>
+    <p class="porch-disclosure">These are comparison notes. Only Gritz Carlton and Villa Del Sol from this group are already on Stays. The detached bedroom and the two-villa layout are research notes only.</p>
   </section>`
 }
+
 export function wireReview(root){
-  const grids=root.querySelectorAll('.porch-grid')
-  const controls=root.querySelectorAll('[data-focus-scene]')
-  // Reuse the same five credited shots and gallery actions as the detailed cards.
+  const panel=root.querySelector('.porch-review')
+  const tiles=panel.querySelectorAll('.porch-tile')
+  const grid=panel.querySelector('.porch-grid')
+  const controls=panel.querySelectorAll('[data-focus-scene]')
+  const date=panel.querySelector('[data-porch-date]'),group=panel.querySelector('[data-porch-group]')
+  const summary=panel.querySelector('.porch-summary')
+  const key=panel.querySelector('[data-key]')
+  const defaultKey=key.textContent
+  const guidance={
+    both:'One rental on the beach · 4+ food stops in 10 min · 2+ Indian delivery options',
+    indian:'4+ Indian delivery options at the time of the check',
+    latest:'Latest additions · Uber Eats delivery checks',
+    walk:'5+ food stops within 800 m · Indian delivery counts are separate'
+  }
+  const jump=panel.querySelector('[data-to-notes]')
+  const top=panel.querySelector('.porch-head .kicker')
+  const go=el=>{el.focus({preventScroll:true});el.scrollIntoView({block:'start'})}
+  // Reuse exactly the same gallery IDs, captions and thumbnails in both views.
   function updateTiles(scene){
-    for(const tile of root.querySelectorAll('.porch-tile')){
-      const source=root.querySelector(`.porch-photos [data-show="${tile.dataset.home}"][data-scene="${scene}"]`)
+    for(const tile of tiles){
+      const source=grid.querySelector(`.porch-photos [data-show="${tile.dataset.home}"][data-scene="${scene}"]`)
       const photo=source.cloneNode(true)
       photo.removeAttribute('data-scene')
-      photo.className=''
+      photo.className='porch-cover'
       photo.querySelector('span').remove()
-      photo.querySelector('img').loading='eager'
-      const prior=tile.querySelector('button')
+      const prior=tile.querySelector('.porch-cover')
       if(prior)prior.replaceWith(photo)
       else tile.prepend(photo)
     }
   }
+  function filter(){
+    let count=0
+    for(const el of panel.querySelectorAll('[data-tests]')){
+      const show=(date.value==='all'||date.value===el.dataset.date)&&el.dataset.tests.split(' ').includes(group.value)
+      el.hidden=!show
+      if(show&&el.dataset.home)count++
+    }
+    panel.querySelector('[data-result-count]').textContent=count+(count===1?' home':' homes')
+    panel.querySelector('.porch-none').hidden=count!==0
+    jump.disabled=!count
+    summary.hidden=!count
+    const filtered=date.value!=='all'||group.value!=='all'
+    key.textContent=guidance[group.value]||defaultKey
+    panel.querySelector('.porch-head p').hidden=filtered
+    summary.querySelector('p').hidden=filtered
+    if(top.getBoundingClientRect().top<0)top.scrollIntoView({block:'start'})
+  }
+  date.onchange=group.onchange=filter
+  panel.querySelector('[data-reset-porch]').onclick=()=>{date.value=group.value='all';filter();date.focus()}
+  for(const tile of tiles){
+    tile.querySelector('[data-notes]').onclick=()=>go(grid.querySelector('#review-'+tile.dataset.home))
+  }
+  const atNotes=()=>panel.querySelector('.porch-overview').getBoundingClientRect().bottom<=110
+  jump.onclick=()=>{
+    if(atNotes())top.scrollIntoView({block:'start'})
+    else go(summary)
+  }
+  const watch=new IntersectionObserver(()=>{
+    jump.textContent=atNotes()?'Photos ↑':'Details ↓'
+  },{rootMargin:'-110px 0px 0px'})
+  watch.observe(panel.querySelector('.porch-overview'))
+  window.addEventListener('hashchange',()=>watch.disconnect(),{once:true})
   updateTiles(0)
   for(const b of controls)b.onclick=()=>{
     for(const control of controls)control.setAttribute('aria-pressed',String(b===control))
-    for(const shot of root.querySelectorAll('[data-scene]')){
+    for(const shot of grid.querySelectorAll('[data-scene]')){
       shot.classList.toggle('porch-focus',shot.dataset.scene===b.dataset.focusScene)
     }
-    for(const grid of grids)grid.classList.add('porch-reordered')
+    grid.classList.add('porch-reordered')
     updateTiles(b.dataset.focusScene)
   }
 }
