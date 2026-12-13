@@ -43,6 +43,11 @@ statewide={
     'white-haven-rosemary':('4997772',30.27852,-86.0109),
     'feeling-good-seaside':('1561103',30.32029,-86.13651),
     'selah-seaside':('4504082',30.31964,-86.13625),
+    'seven-isles-8br':('4069383',26.12264,-80.111661),
+    'saltaire-key':('47710123',26.1463,-80.1098),
+    'hollywood-north-lake-7br':('48733369',26.0105,-80.1201),
+    'luna-seven-isles':('826618785075634791',26.12077,-80.11071),
+    'all-glass-las-olas':('1729634358343037172',26.12212,-80.11306),
 }
 # Independently named businesses at mapped addresses. See links on the records.
 miramar={('node',8616138218):[('Bad Ass Coffee of Hawaii','cafe')],

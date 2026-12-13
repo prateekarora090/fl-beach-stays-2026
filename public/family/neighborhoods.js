@@ -37,7 +37,8 @@ const sources={
   sandbar:'https://www.visitpanamacitybeach.com/listings/sandbar-seafood-%26-deli/397/',
   clearwater:'https://www.visitstpeteclearwater.com/communities/clearwater-beach',
   treasure:'https://www.visitstpeteclearwater.com/communities/treasure-island',
-  seaside:'https://www.visitsouthwalton.com/neighborhoods/seaside/'
+  seaside:'https://www.visitsouthwalton.com/neighborhoods/seaside/',
+  lasolas:'https://lasolasboulevard.com/dining/'
 }
 const spot=(label,source,note,lively=false,drive)=>({label,url:sources[source],note,lively,drive})
 export const neighborhoods={
@@ -96,7 +97,12 @@ export const neighborhoods={
   'winston-at-rosemary':spot('Rosemary Town Square','rosemary','Bordering Rosemary Beach with 10 mapped restaurants inside 10 min (Shades 4 min, Restaurant Paradis 7 min, Amavida Coffee & La Crema 8 min). Allow 2–5 min on foot south to sand.',true),
   'white-haven-rosemary':spot('Rosemary Town Square','rosemary','Bordering Rosemary Beach inside Pinecrest with 10 mapped stops (Shades 3 min, Paradis 7 min, La Crema & Amavida 9 min). Aerial confirms an inland ~5 min walk to sand.',true),
   'feeling-good-seaside':spot('Seaside Town Center','seaside','Right on Seaside Ave with 23 Town Center cafés, food trucks and shops within 5 min (Black Bear Bread Co. 2 min, Great Southern Café 2 min). Flat ~3 min walk to Seaside’s private beach.',true),
-  'selah-seaside':spot('Seaside Town Center','seaside','Steps off the amphitheater on E Ruskin St with 23 Town Center stops inside 5 min (Black Bear Bread Co. & Pickle’s 2–3 min) and a flat ~2 min walk down to Ruskin beach pavilion.',true)
+  'selah-seaside':spot('Seaside Town Center','seaside','Steps off the amphitheater on E Ruskin St with 23 Town Center stops inside 5 min (Black Bear Bread Co. & Pickle’s 2–3 min) and a flat ~2 min walk down to Ruskin beach pavilion.',true),
+  'seven-isles-8br':spot('Seven Isles · Las Olas','lasolas','Gated Seven Isles waterfront ~10 min walk to Fort Lauderdale Beach and ~10–12 min out the bridge to Las Olas Blvd dining (2 min Uber). 23 open Indian Uber Eats spots incl. Bombay DARBAR on Las Olas.',true,'~35 min'),
+  'saltaire-key':spot('Coral Ridge canals','a1a','Secluded Coral Ridge waterfront canal (~8 min drive to Fort Lauderdale Beach and ~10 min to Las Olas Blvd). 23 open Indian Uber Eats spots deliver.',false,'~42 min'),
+  'hollywood-north-lake-7br':spot('North Lake · Broadwalk','broadwalk','Waterfront dock on Hollywood’s North Lake, ~7–10 min walk over the bridge to Hollywood Beach Broadwalk restaurants and sand. 20 open Indian Uber Eats spots.',true,'~35 min'),
+  'luna-seven-isles':spot('Seven Isles · Las Olas','lasolas','Closest Seven Isles waterfront home to Fort Lauderdale Beach (~8 min walk) with 3 mapped Las Olas Beach spots inside 800 m and 23 open Indian Uber Eats options.',true,'~35 min'),
+  'all-glass-las-olas':spot('Seven Isles · Las Olas','lasolas','All-glass canal villa in Seven Isles ~12 min walk to Fort Lauderdale Beach and a 2-min Uber to Las Olas Blvd dining & nightlife. 23 open Indian Uber Eats spots.',true,'~35 min')
 }
 
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;')

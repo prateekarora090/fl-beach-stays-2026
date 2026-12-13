@@ -1,16 +1,16 @@
-import {locationLine,neighborhoodNote} from './neighborhoods.js?v=lively6'
+import {locationLine,neighborhoodNote} from './neighborhoods.js?v=fll5'
 import {dining,delivery} from './food-check.js?v=porch3'
-import {pricing,source,checked,warning,overage,approaches} from './evidence.js?v=lively6'
+import {pricing,source,checked,warning,overage,approaches} from './evidence.js?v=fll5'
 import {shortlist,filters,highlights,listed,pending,topPick,placement,together} from './shortlist.js?v=picks3'
-import {showMap} from './explore.js?v=picks3'
+import {showMap} from './explore.js?v=fll5'
 import {welcome,ballot,invitation} from './welcome.js?v=picks3'
 import {MAX_VOTES,getActiveVoter,toggleVote,stayVoteStripHtml,voterStatusBarHtml,syncVotesFromHash,openVoterDialog,shareVoteUrl,formatMemberVoteMessage,onVotesChange,showVoteToast} from './votes.js?v=vote2'
 import {mapRow,openLocator,metricHints,registerFoodHints} from './locator.js?v=deliv1'
-import {overview,showRankings,dimensions} from './rankings.js?v=picks3'
+import {overview,showRankings,dimensions} from './rankings.js?v=fll5'
 import {deliveryChipHtml,deliveryChipInfo,deliveryPlain,deliveryShort,deliveryTier,foodHoverHtml,deliverySectionHtml,deliveryCompareHtml} from './delivery.js?v=deliv1'
-import {poolChipHtml,poolInfo} from './pools.js?v=lively6'
-import {stays, axes, weights} from './stays.js?v=seaside1'
-import {research} from './research.js?v=picks3'
+import {poolChipHtml,poolInfo} from './pools.js?v=fll5'
+import {stays, axes, weights} from './stays.js?v=fll5'
+import {research} from './research.js?v=fll5'
 
 const page = document.querySelector('#page')
 const dialog = document.querySelector('#gallery')
@@ -30,7 +30,7 @@ const isPair=s=>placement(s)?.view==='pairs'
 const homeHref=s=>isPair(s)?'#stays/pairs/'+s.id:'#stay/'+s.id
 const categories = {'Beach and location':'Beach & area','Living and kitchen':'Living','Pool and outdoor':'Outdoors','Dining and amenities':'Meals'}
 async function start(){
-  ;[site,quotes,walks,photos,coverage,screened,uberDelivery]=await Promise.all(['../data/site_data.json','data/quotes.json?v=lively6','data/walks.json?v=lively6','data/photos.json?v=lively6','data/coverage.json','data/screened-photos.json?v=south1','data/delivery.json?v=seaside1'].map(file))
+  ;[site,quotes,walks,photos,coverage,screened,uberDelivery]=await Promise.all(['../data/site_data.json','data/quotes.json?v=fll5','data/walks.json?v=fll5','data/photos.json?v=fll5','data/coverage.json','data/screened-photos.json?v=fll5','data/delivery.json?v=fll5'].map(file))
   for(const s of stays){
     s.pics = s.folder ? photos[s.folder].map(p=>{
       const path = 'photos/'+s.folder+'/'+String(p.id).padStart(2,'0')

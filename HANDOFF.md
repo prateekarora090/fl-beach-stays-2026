@@ -105,6 +105,18 @@ Check across **Dec 26–Jan 1 (6 nts)**, **Dec 26–Jan 2 (7 nts Sat–Sat)**, *
   6. `selah-seaside` (`vrbo/4504082`, **$16,112.70** all-in, 3,224 ft², 3 main Kings + carriage Queen + 4 daybeds, private covered pool + Gulf-view tower, 23 Seaside walks within 5 min, 2 min to sand; **0 Indian Uber Eats**, 2-car max).
 - **Notable non-registered market reality:** Miami Beach / South Beach / Sunny Isles had zero single-roof 4+BR beachfront homes under $26.5k for NYE week ($36k–$113k); Fort Lauderdale *Mango Key* (`vrbo/5434660`, $18,451.93 for 7 nts, 5BR + heated pool, 7.4/10) sits an 11-min inland walk from the beach.
 
+## 4. Dec 13, 2026 — Fort Lauderdale & Hollywood Waterfront (Intracoastal / Las Olas) Sweep
+- Swept both **Vrbo** and **Airbnb** across Fort Lauderdale's walkable waterfront corridors (Las Olas Isles / Seven Isles / Victoria Park / Coral Ridge / LBTS / Hollywood North Lake) across `Dec 26–Jan 1`, `Dec 26–Jan 2`, and `Dec 27–Jan 2` (zero bot blocks).
+- Verified live Fort Lauderdale / Las Olas Uber Eats (`600 Isle of Palms Dr`): **23 open Indian restaurants** (led by *Bombay DARBAR* right on Las Olas Blvd, *The Indian Harbor*, *Moksha*, *Bombay Cafe*, *Golden Chariot*, *Arun's*) + **295 vegetarian-filter results**.
+- **Registered 5 distinct Fort Lauderdale / Hollywood waterfront contenders into Research** (all under $25k all-in with cent-exact checkout quotes and cross-platform arbitrage checks):
+  1. `seven-isles-8br` — **$18,896.50** on Vrbo (`4069383`, saves **$1,309** vs Airbnb `50624136` $20,205.53): 7,100 ft², 8BR/9BA, elevator, heated saltwater pool, 360° rooftop terrace, 100-ft dock, 14-seat dining, 4.95★ (41 rev), ~10 min walk to FLL Beach & Las Olas.
+  2. `saltaire-key` — **$19,504.83** on Vrbo (`3156541`, saves **$568** vs Airbnb `47710123` $20,073.09) for **7 nights** (`Dec 26–Jan 2`): 5.0★/28 rev Coral Ridge waterfront 4-suite compound (6BR/6BA split across 4 exterior suites around heated pool & dock, 8 min drive to beach).
+  3. `hollywood-north-lake-7br` — **$24,744.97** on Airbnb (`48733369`, saves **$1,824** vs Vrbo `2256764` $26,568.90): 7BR/5.5BA (5K + four Queens), **fenced** heated pool + dock, 12-seat dining, 4.82★ (108 rev), 7–10 min walk to Hollywood Broadwalk.
+  4. `luna-seven-isles` — **$21,731.03** on Airbnb (`826618785075634791`): gated Seven Isles waterfront, heated pool + hot tub + outdoor kitchen + billiards, **3 OSM walks inside 800 m** & 8 min walk to FLL Beach (BR2–4 use convertible XL twins).
+  5. `all-glass-las-olas` — **$20,745.67** (6 nts, `1263884833572462317`) or **$22,033.87** (7 nts, `1729634358343037172`), same all-glass Seven Isles waterfront pavilion with **Free Cancellation before Dec 25** (0 listing reviews yet).
+- **Red-flag budget exclusion:** `airbnb/1630079786752239874` ($6,832 pre-tax, Coral Ridge) had a guest review reporting active bugs, roaches, and black mold + 2 mi drive to beach.
+
+
 
 ## Dec 13 · Vrbo in Chrome, Miami coast
 

@@ -126,7 +126,7 @@ for(const {s,tests} of items){
   assert.equal(tests.includes('lively'),neighborhoods[s.id].lively)
 }
 assert.match(preview,/option value="lively"/)
-assert.deepEqual(items.filter(x=>x.tests.includes('miami')).map(x=>x.s.id).sort(),['bw6','hollywood-broadwalk-pool','surfside-house'])
+assert.deepEqual(items.filter(x=>x.tests.includes('miami')).map(x=>x.s.id).sort(),['all-glass-las-olas','bw6','hollywood-broadwalk-pool','hollywood-north-lake-7br','luna-seven-isles','saltaire-key','seven-isles-8br','surfside-house'])
 assert(items.some(x=>x.s.id==='gritz-carlton'&&x.tests.includes('shore')))
 assert(preview.includes('Kids’ beach ball drop')&&preview.includes('Johnson Street stage'))
 const {outlook}=await import('../public/family/shore.js')
