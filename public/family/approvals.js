@@ -18,7 +18,9 @@ export const placements = [
   {id:'esmeralda', view:'homes', approved:'2026-12-13'},
   {id:'dunes-205', view:'homes', approved:'2026-12-13'},
   {id:'double-jack', view:'homes', approved:'2026-12-13'},
-  {id:'sea-winds-9', view:'homes', approved:'2026-12-13'}
+  {id:'sea-winds-9', view:'homes', approved:'2026-12-13'},
+  {id:'feeling-good-seaside', view:'homes', topPick:true, approved:'2026-12-13'},
+  {id:'selah-seaside', view:'homes', topPick:true, approved:'2026-12-13'}
 ]
 // An exception must name a layout and the specific surface the owner approved.
 // No exceptions have been granted. A Top Pick approval never grants one.
