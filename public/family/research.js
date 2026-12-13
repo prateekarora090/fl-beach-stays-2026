@@ -1,6 +1,7 @@
 import {mealResearch} from './food-check.js?v=porch3'
-import {photoReview,wireReview} from './photo-review.js?v=picks3'
-import {vrboReview} from './vrbo-coast.js?v=south1'
+import {photoReview,wireReview} from './photo-review.js?v=wf1'
+import {vrboReview} from './vrbo-coast.js?v=wf1'
+import {waterfrontReview} from './waterfront.js?v=wf1'
 import {showSweep} from './food-sweep.js?v=coast1'
 import {statewide} from './statewide.js?v=tide3'
 import {shortlist,listed} from './shortlist.js?v=picks3'
@@ -56,6 +57,17 @@ function coast(groups,focus){
   }catch{el.textContent='Map unavailable. The same search areas are listed alongside.'}
 }
 export function research({site,coverage,screened,uberDelivery,stays,axes,weights,page,escape:e,join,link,fit,tile,dollars,researchLink}){
+  if(location.hash==='#research/waterfront'){
+    page.innerHTML=waterfrontReview(screened)
+    page.querySelector('#wf-jump').onchange=event=>{
+      const card=document.getElementById(event.target.value)
+      if(!card)return
+      card.focus({preventScroll:true})
+      card.scrollIntoView({block:'start'})
+      event.target.selectedIndex=0
+    }
+    return
+  }
   if(location.hash==='#research/vrbo'){
     page.innerHTML=vrboReview(stays,screened)
     return
