@@ -5,6 +5,7 @@ export const weights = [25,25,20,10,10,5,5]
 export const stays = [
   {
     id:'bw6', name:'The Broadwalk House', town:'Hollywood Beach', tag:'Near Miami', rooms:'6 bedrooms · 4 baths', units:1,
+    extraQuote:{channel:'Vrbo',usd_total:25001,checked_local_date:'2026-12-12',url:'https://www.vrbo.com/3003845',note:'Dec 26 – Jan 1. Fees included, tax unverified. Two ads appear to show this same home.'},
     price:26203.12, kind:'Airbnb checkout', date:'Dec 26 – Jan 1', review:'4.71 / 5 · 56 Airbnb reviews',
     sand:'2 min to sand', walk:'118 m via North Surf Road. Cross a residential lane and the Broadwalk. The house sits behind the oceanfront row.',
     meal:'Taco Beach Shack', coffee:'El Aleph Coffee Haus', table:'Seven at the table. Two living areas, a kitchen island and a game room give everyone space.',
@@ -34,7 +35,7 @@ export const stays = [
   {
     id:'southern-exposure', folder:'sou', name:'Southern Exposure', town:'Siesta Key', tag:'Gulf getaway', drive:'~4 h', rooms:'5–6 bedrooms · 4 baths', units:1,
     price:18413.35, kind:'Airbnb checkout', date:'Dec 27 – Jan 2', review:'4.94 / 5 · 36 Airbnb reviews',
-    sand:'2 min to sand',walk:'The host puts it two homes back. Vrbo estimates two minutes to the beach and five to Village restaurants. Ask which access has the best stroller path.',
+    sand:'2 min to sand',walk:'The host puts it two homes back. Vrbo estimates 0.2 km or two minutes to Siesta Key Beach and five minutes to Village restaurants. The exact route to the sand is unverified. Ask which access has the best stroller path.',
     meal:'The Hub Baja Grill', coffee:'Bean Coffeehouse',table:'One open lounge with a dining table beside it, three counter stools and a separate patio table. Verify seats for nine together.',
     beds:'Three kings, one queen, a room with two full beds and a bunk room in the Airbnb tour. Vrbo lists five bedrooms. Verify the sixth door.',
     baby:'Steps run down toward the water. A yard fence alone leaves the pool accessible. Ask about a separate barrier.',
@@ -42,7 +43,7 @@ export const stays = [
     note:'A real bed for the ninth adult and an easy walk into Siesta Key Village. The strongest set of guest reviews among the three Gulf homes.',
     catch:'Shift both dates a day later. The original six nights were unavailable. The two listings disagree about the sixth room.',
     risk:'Full payment up front. Verify the private pool barrier and access to the upstairs rooms before deciding.',
-    scores:[8.5,9,8.5,9,9,4.5,7.5], hero:[0,44,13], compare:[43,1,36,34,3],
+    scores:[8.5,9,8.5,9,9,4.5,7.5], hero:[13,0,44], compare:[13,1,36,34,3],
     links:[['Vrbo','https://www.vrbo.com/5083430'],['Village breakfast','https://sungardencafe.com/'],['Drive to Miami','https://www.rome2rio.com/s/Siesta-Key/Miami']]
   },
   {
@@ -61,7 +62,7 @@ export const stays = [
   },
   {
     id:'lyfe4111',name:'Lyfe Residences',town:'Hollywood Beach',tag:'On the beach',rooms:'2 + 2 bedrooms · 4 baths',units:2,
-    price:10345,kind:'Prior card estimate',date:'Dec 26 – Jan 1',review:'8.4 / 10 · building rating in original guide',
+    price:10345,priorQuote:{channel:'Ocean Miami',checked_local_date:'2026-12-13',nights:6},kind:'Prior card estimate',date:'Dec 26 – Jan 1',review:'8.4 / 10 · building rating in original guide',
     sand:'Direct beach',walk:'Oceanfront tower. Elevators down to the beach level, no public road to cross. Check beach chair inclusions and elevator waits.',
     meal:'Terrazas at Hyde',coffee:'Patagonia Nahuen',table:'Two furnished kitchens. Ask whether one living room can seat nine. Tower photos illustrate the property, specific apartments can differ.',
     beds:'Units 3611 and 3711 are one floor apart. Four bedrooms total. Confirm bed types, the ninth adult’s bed and the infant allowance.',
@@ -106,7 +107,7 @@ export const stays = [
 // Reference layouts never enter the ready-to-price shortlist.
 stays.push(
   {
-    id:'w',name:'W Residences',town:'Fort Lauderdale',tag:'Original pair',rooms:'2 + 2 bedrooms · 4 baths',units:2,status:'Unavailable',
+    id:'w',compareIds:['lyfe4111','alexander'],name:'W Residences',town:'Fort Lauderdale',tag:'Original pair',rooms:'2 + 2 bedrooms · 4 baths',units:2,status:'Unavailable',
     price:14859.50,kind:'Old quote only',date:'Dec 26 – Jan 1',review:'4.91 / 5 for 602 · 4.89 for 709',
     sand:'~3 min to sand',walk:'About 239 m via a crossing on busy A1A. The beach looks closer from the balcony than the route on foot.',
     meal:'El Vez',coffee:'Village Café',table:'Two kitchens on different floors. Both living rooms can work as a gathering space until the sofa bed opens.',
@@ -152,9 +153,9 @@ stays.push({
 // This home can take the full family on its own. The separate second address
 // from the original pass is retained as an unselected research alternative.
 stays.splice(2,0,{
-  id:'surfside-house',folder:'surf',name:'Surf Side Beach House',town:'Hollywood Beach',tag:'New · one home',rooms:'3 bedrooms · 3 baths',units:1,
+  id:'surfside-house',compareIds:['bw6','bungalow'],folder:'surf',name:'Surf Side Beach House',town:'Hollywood Beach',tag:'New · one home',rooms:'3 bedrooms · 3 baths',units:1,
   price:7295.96,kind:'Vrbo checkout',date:'Dec 27 – Jan 2',review:'10 / 10 · 15 Vrbo reviews',
-  sand:'1 min to sand',walk:'Vrbo puts both sand and the Broadwalk a minute away, Nick’s two minutes away and Margaritaville Coffee four. Charnow Park is close by. The map starts at an approximate pin near Broadwalk Restaurant. Verify the entrance and stroller route.',
+  sand:'1 min to sand',walk:'The white pin marks the house behind the beachfront row. Vrbo puts both sand and the Broadwalk a minute away, Nick’s two minutes away and Margaritaville Coffee four. Charnow Park is close by. The map starts at an approximate pin near Broadwalk Restaurant. Verify the entrance and stroller route.',
   meal:'Broadwalk Restaurant',coffee:'Margaritaville Coffee',table:'One kitchen, living room and outdoor dining patio. Confirm whether the group can eat at one table. More crowded than the six-bedroom house.',
   beds:'Two king rooms and a third room with two queens. Four couples would fill those beds, with two couples sharing one bedroom. Adult nine needs the queen sofa bed. Check crib space.',
   baby:'Short walks make naps practical. Ask about steps, the crib and door latches before relying on an easy stroller route.',
@@ -162,12 +163,12 @@ stays.splice(2,0,{
   note:'One house for all ten and a short walk to breakfast and the sand. The Dec 27 arrival keeps New Year’s Eve. This is the value choice if the whole family is comfortable sharing bedrooms.',
   catch:'Three bedrooms for nine adults. Two couples share the two-queen room, and another adult sleeps on the sofa.',
   risk:'Choose a $3,000 refundable deposit ($10,295.96 including the deposit) or $89 damage protection ($7,384.96 total). Vrbo showed a full refund before Dec 13 and a partial refund before Dec 20. Check the current deadline.',
-  scores:[9,6.5,9.5,10,8.5,6,4.5],hero:[0,3,2],compare:[0,3,1,4,2],
+  scores:[9,6.5,9.5,10,8.5,6,4.5],hero:[34,3,2],compare:[34,3,1,4,2],
   links:[['Property details and size','https://www.travelocity.com/Fort-Lauderdale-Hotels-Sea-Suite.h114943434.Hotel-Information']]
 })
 
 stays.splice(3,0,{
-  id:'bungalow',folder:'bungalow',name:'Beachside Bungalow',town:'South Siesta Key',tag:'New · connected',drive:'~4 h',rooms:'4 bedrooms · 2 baths',units:2,joined:true,
+  id:'bungalow',compareIds:['bw6','surfside-house'],folder:'bungalow',name:'Beachside Bungalow',town:'South Siesta Key',tag:'New · connected',drive:'~4 h',rooms:'4 bedrooms · 2 baths',units:2,joined:true,
   price:17410.87,kind:'Vrbo checkout · 7 nights',date:'Dec 26 – Jan 2',review:'Review history for the full duplex is limited',
   sand:'3 min to sand',walk:'Vrbo gives three minutes to Crescent Beach and 14 to Siesta Key Beach. Toasted Mango Cafe and Miguel’s are listed at one minute, Anna’s Deli at two and Captain Curt’s at three. Allow a few extra minutes from the approximate map pin.',
   meal:'Captain Curt’s',coffee:'Toasted Mango Cafe',table:'Two kitchens and two living rooms. The shared yard has outdoor dining, grills and shaded seating. Confirm whether ten people can eat together indoors.',
@@ -181,11 +182,10 @@ stays.splice(3,0,{
   links:[['Manager · full duplex','https://www.thecottagesonthekey.com/vacation-rentals/rental/beachside-bungalow-1136/'],['Area estimate','https://www.realtor.com/realestateandhomes-detail/1136-Seaside-Dr_Sarasota_FL_34242_M56225-43473'],['Drive to Miami','https://www.rome2rio.com/s/Siesta-Key/Miami']]
 })
 
-// A priced alternative outside the regular date windows. A status keeps it
-// in Research and Compare, separate from the six- and seven-night choices.
+// The shorter quote is an approved candidate. Keep it out of six-night pricing.
 stays.push({
   id:'happy-ours',folder:'happy-ours',name:'Happy Ours',town:'Anna Maria',tag:'Gulf front',drive:'~4½ h',rooms:'5 bedrooms · 3 baths',units:1,
-  status:'5 nights only',compareWith:'villa-del-sol',photoCredit:'Once Upon a Beach',
+  restriction:'5 nights only',compareWith:'villa-del-sol',photoCredit:'Once Upon a Beach',
   price:17768.12,kind:'Direct quote · 5 nights',date:'Dec 26 – 31',review:'Manager listing · review count unverified',
   sand:'Direct beach',walk:'A private path leads over the dunes to the Gulf. There are steps along the way. Vrbo estimates three minutes to Harry’s Grill and five to Mademoiselle Paris bakery. The mapped walks below start at the manager’s approximate pin.',
   coffee:'Mademoiselle Paris',meal:'Harry’s Grill',
@@ -196,6 +196,6 @@ stays.push({
   note:'The covered porch looks straight out onto the Gulf. Downstairs, a second lounge opens toward the beach path. The manager confirms the whole house is ours despite “Unit A” in the address.',
   catch:'Checkout is Dec 31, before New Year’s Eve. Two bedrooms are bunk rooms. Villa Del Sol gives us four kings, an elevator and an extra night for $4,162 less.',
   risk:'The direct price was due in full. The manager advertises room for 12 and lists license VR22-000002. Confirm the current permitted occupancy for nine adults and the baby in writing.',
-  scores:[10,8,8.5,6,7,5,7.5],hero:[0,41,2],compare:[4,24,11,20,39],
+  scores:[10,8,8.5,6,7,5,7.5],hero:[41,0,2],compare:[41,24,11,20,39],
   links:[['Manager and photos','https://www.onceuponabeachami.com/rentals/happy-ours'],['Cancellation terms','https://www.onceuponabeachami.com/cancellation-policy-trip-insurance'],['City rental information','https://www.cityofannamaria.com/240/Vacation-Rental-Ordinances-Previous-Reso']]
 })

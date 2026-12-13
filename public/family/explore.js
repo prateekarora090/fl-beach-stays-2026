@@ -1,5 +1,6 @@
-import {locator,mapRow} from './locator.js?v=coast3'
-import {shortlist,together} from './shortlist.js?v=coast3'
+import {label} from './evidence.js?v=tide1'
+import {locator,mapRow} from './locator.js?v=tide1'
+import {shortlist,together} from './shortlist.js?v=tide1'
 
 // Separate overlapping map labels at state scale. Leader lines end on the
 // unmodified stay coordinates. Recompute screen offsets after pan or zoom.
@@ -25,7 +26,7 @@ export function spread(points,width,height){
 }
 
 export function showMap(page,stays,id){
-  const list=shortlist(stays)
+  const list=shortlist(stays,'all','map')
   const coords=list.map(s=>[s.local.origin[1],s.local.origin[0]])
   const photo=s=>s.pics.find(p=>p.id===s.hero[0]).thumb
   const price=s=>(together(s)?'$':'~$')+Math.round(s.price).toLocaleString('en-US')
@@ -36,13 +37,13 @@ export function showMap(page,stays,id){
     <section class="atlas">
       <div class="map-pane"><div class="location" id="stay-map"></div><div id="map-note" aria-live="polite"></div></div>
       <div class="map-list" aria-label="Shortlisted stays">${list.map((s,i)=>`
-        ${i===0||together(s)!==together(list[i-1])?`<h3>${together(s)?'Top picks':'Two-unit alternatives'}</h3>`:''}
+        ${i===0||together(s)!==together(list[i-1])?`<h3>${together(s)?'Stay together':'Two-unit alternatives'}</h3>`:''}
         <button type="button" data-place="${s.id}">
           <span>${i+1}</span><img src="${photo(s)}" alt=""><div><strong>${s.name}</strong>
-          <small>${s.town} · ${s.sand}</small><small>${price(s)} · ${layout(s)}</small></div>
+          <small>${s.town} · ${s.sand}</small><small>${price(s)} · ${layout(s)}</small><small>${label(s)}</small></div>
         </button>`).join('')}</div>
     </section>
-    <p class="fine">Pins are approximate. Food counts cover mapped stops within an estimated 10-minute walk. Two-unit prices are estimates and can exclude tax or fees.</p>`
+    <p class="fine">Pins are approximate. Food counts cover mapped stops within an estimated 10-minute walk. Price dates refer to saved quotes for the group.</p>`
   const el=page.querySelector('#stay-map'),listEl=page.querySelector('.map-list')
   const places=[...listEl.querySelectorAll('button')]
   const note=page.querySelector('#map-note')
@@ -51,7 +52,7 @@ export function showMap(page,stays,id){
     history.replaceState(null,'',mode==='all'?'#map':'#map/'+s.id+(mode==='region'?'/region':''))
     note.innerHTML=`<div><a href="#stay/${s.id}">${s.name} →</a><b>${price(s)}</b></div>
       <p>${s.town} · ${s.rooms.split(' · ')[0]} · ${s.sand} · ${s.local.food.length} ${s.id==='alexander'?'on-site food stops':'food stops nearby'}</p>
-      <small>${s.date} · ${s.kind}${s.drive?' · '+s.drive+' to Miami':''}</small>`
+      <small>${s.date} · ${label(s)}${s.drive?' · '+s.drive+' to Miami':''}</small>`
     for(const b of places)b.setAttribute('aria-pressed',b.dataset.place===s.id)
     for(const b of el.querySelectorAll('.atlas-pin'))b.setAttribute('aria-pressed',b.dataset.stay===s.id)
   }
@@ -70,7 +71,7 @@ export function showMap(page,stays,id){
   function mount(gl){
     const layer=document.createElement('div')
     layer.className='atlas-pins'
-    layer.innerHTML=list.map((s,i)=>`<i></i><button class="atlas-pin" data-stay="${s.id}" aria-pressed="${selected===s}" aria-label="${i+1}. ${s.name}" title="${s.name} · ${price(s)}">${i+1}</button>`).join('')
+    layer.innerHTML=list.map((s,i)=>`<i></i><button class="atlas-pin" data-stay="${s.id}" aria-pressed="${selected===s}" aria-label="${i+1}. ${s.name}" title="${s.name} · ${price(s)} · ${label(s)}">${i+1}</button>`).join('')
     el.querySelector('.loc-canvas').append(layer)
     const pins=Array.from(layer.querySelectorAll('button'))
     pins.forEach((b,i)=>b.onclick=()=>choose(i,false))

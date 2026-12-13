@@ -1,3 +1,5 @@
+import './verify-stays.mjs'
+import {pricing,label,approaches,overage} from '../public/family/evidence.js'
 // Run with node tools/check-family.mjs from the project root (Node 22+).
 import {stays,axes,weights} from '../public/family/stays.js'
 import assert from 'node:assert/strict'
@@ -39,10 +41,10 @@ for(const s of stays){
   for(const i of [...s.hero,...s.compare])assert(i==null||ids.has(i),id+' photo '+i)
   assert.equal(s.scores.length,axes.length)
   assert(s.scores.every(n=>Number.isFinite(n)&&n>=0&&n<=10))
-  assert(walks[id].food.length&&walks[id].food.every(f=>f.m<=800&&f.path.length>0))
+  assert((walks[id].food.length||dimensions[id]?.foodUnknown)&&walks[id].food.every(f=>f.m<=800&&f.path.length>0))
   const q=market.quotes.filter(o=>o.id===id)
   const pair=market.vrbo_pairs.find(x=>x.id===id)
-  if(q.length) assert.equal((q.find(o=>o.checkin==='2026-12-26')||q[0]).usd_total,s.price)
+  if(q.length)assert(q.some(o=>o.usd_total===s.price),id+' no matching primary quote')
   if(pair) assert.equal(pair.sum+(pair.resort_fee_high||0),s.price)
 }
 assert.equal(readdirSync(root+'photos',{recursive:true}).filter(n=>n.endsWith('.webp')).length,assets.size)
@@ -50,11 +52,9 @@ for(const q of market.quotes){
   const stay=stays.find(s=>s.id===q.id)
   assert(stay,'Unregistered quote for '+q.id)
   assert.equal(q.nights,(Date.parse(q.checkout)-Date.parse(q.checkin))/86400000,q.id)
-  if(!market.nights_supported.includes(q.nights))assert(q.research_only,q.id+' is outside the shortlist windows')
-  if(q.research_only){
-    assert(stay.status,q.id+' must stay out of the shortlist')
-    assert(q.refund&&q.checked_local_date&&q.url.startsWith('https://'),q.id)
-  }
+  if(!market.nights_supported.includes(q.nights))assert(q.short_stay||q.research_only,q.id+' missing date warning')
+  assert(q.checked_local_date&&q.url.startsWith('https://')&&q.channel,q.id)
+  if(q.research_only)assert(!listed(stay),q.id)
   const base=q.usd_before_tax??(q.usd_rent+q.usd_reservation_fees+q.usd_processing_fee+q.usd_linen_fee)
   assert.equal(cents(base+q.usd_tax),cents(q.usd_total))
 }
@@ -84,16 +84,14 @@ for(let i=1;i<bounds.length;i++)assert(bounds[i-1][1]>=bounds[i][0],'Gap in lati
 console.log(stays.length+' layouts, '+pics+' gallery images, '+assets.size/2+' new originals with thumbnails, '+Object.keys(coverage).length*5+' search links checked.')
 
 // Validate the five displayed measures separately from the adjustable fit scores.
-import {liveRows,baselineRows,place,pack,measures,overview,dimensions} from '../public/family/rankings.js'
-const populated=stays.map(s=>({...s,pics:[],quotes:market.quotes.filter(q=>q.id===s.id),local:walks[s.id]}))
+import {priceRows,measuredStay,liveRows,baselineRows,place,pack,measures,overview,dimensions} from '../public/family/rankings.js'
+const populated=stays.map(s=>({...s,pics:[],...pricing(s,market),local:walks[s.id]}))
 const rows=liveRows(populated)
 const row=id=>rows.find(r=>r.id===id)
 for(const s of populated.filter(s=>s.compareWith)){
-  assert(s.status&&!row(s.id)&&row(s.compareWith),s.id+' must reference a shortlisted stay')
-  assert(s.photoCredit&&s.quotes.some(q=>q.research_only),s.id)
+  assert(row(s.compareWith),s.id+' must reference a main stay')
   const panel=overview(populated,s.id,true)
   assert.equal((panel.match(/data-hint=/g)||[]).length,5,s.id)
-  assert(!panel.includes('#rankings/'),s.id)
 }
 const happy=populated.find(s=>s.id==='happy-ours')
 assert.equal(happy.compareWith,'villa-del-sol')
@@ -106,15 +104,27 @@ assert.deepEqual(row('surfside-house').values,[7295.96,1440,4,20,1])
 assert.deepEqual(row('bungalow').values,[17410.87,1249,3,8,3])
 assert.equal(row('surfside-house').uncertain,false)
 assert.equal(row('bungalow').uncertain,false)
-assert.equal(row('roami250').uncertain,true)
+assert(!row('roami250')&&!row('alexander'))
 assert.equal(place(rows,row('surfside-house'),0).rank,1)
 assert.equal(place(rows,row('bw6'),2).tie,true)
 assert.equal(place(rows,row('bw6'),2).rank,1)
-assert(place(rows,row('bungalow'),2).rank<place(rows,row('alexander'),2).rank)
+assert(place(rows,row('bungalow'),2).rank>1)
 assert.equal(place(rows,row('southern-exposure'),1),null)
 assert.equal(place(rows,row('bw6'),1).n,rows.filter(r=>r.values[1]!=null).length)
-assert.equal(place(rows,row('roami250'),3).rank,1)
-assert.equal(place(rows,row('alexander'),4).rank,1)
+assert.equal(place(rows,row('surfside-house'),3).rank,1)
+assert.equal(place(rows,row('happy-ours'),4).rank,1)
+assert.equal(place(rows,row('happy-ours'),0),null)
+assert.equal(place(rows,row('bungalow'),0),null)
+const six=priceRows(rows,'6'),nightly=priceRows(rows,'nightly')
+assert.equal(six.filter(r=>r.values[0]!=null).length,5)
+assert(six.filter(r=>r.id==='happy-ours'||r.id==='bungalow').every(r=>r.values[0]==null))
+assert.deepEqual(six.map(r=>r.values.slice(1)),nightly.map(r=>r.values.slice(1)))
+assert.equal(nightly.find(r=>r.id===happy.id).values[0],happy.price/5)
+assert.equal(overage(26203.12),'$1,203 over $25k')
+assert.match(label(populated.find(s=>s.id==='villa-del-sol')),/SkyRun · Checked Dec 13/)
+assert.match(label(happy),/Once Upon a Beach · Checked Dec 13.*No New Year/)
+assert.equal(approaches['surfside-house'].photo,34)
+assert.equal(populated.find(s=>s.id==='surfside-house').hero[0],34)
 const original=baselineRows(site)
 assert.equal(original.length,site.options.length)
 for(const group of [rows,original]){
@@ -168,7 +178,7 @@ console.log('Verified 20 core map searches and 5 northern extension searches. Co
 
 import {meaning} from '../public/family/rankings.js'
 assert.match(meaning(row('bw6'),3),/16 restaurants, cafés.*10-minute/)
-assert.match(meaning(row('alexander'),3),/on-site/)
+assert.match(meaning(measuredStay(populated.find(s=>s.id==='alexander'),0),3),/on-site/)
 for(const r of [...rows,...original]){
   assert(r.origin.every(Number.isFinite))
   assert(r.origin[0]>24&&r.origin[0]<29&&r.origin[1]<-79&&r.origin[1]>-84)
@@ -179,17 +189,22 @@ import {countVotes} from '../public/family/welcome.js'
 assert.deepEqual(countVotes('🌊 Guest → The Broadwalk House\n🌸 Tiny → Villa Del Sol\n🌊 Guest → Villa Del Sol\nOther text',stays),[{name:'Villa Del Sol',n:2}])
 assert.deepEqual(countVotes('🌊 Alex → A missing home',stays),[])
 
-import {shortlist,highlights} from '../public/family/shortlist.js'
+import {shortlist,listed,pending,highlights} from '../public/family/shortlist.js'
 import {spread} from '../public/family/explore.js'
 const picks=shortlist(stays,'picks'), pairs=shortlist(stays,'pairs')
-assert.equal(picks.filter(s=>s.units===1).length,5)
-assert.equal(picks.filter(s=>s.joined).length,1)
+assert.deepEqual(picks.map(s=>s.id),['bw6','villa-del-sol'])
 assert(picks.every(s=>highlights[s.id]&&s.hero.length))
-assert.equal(pairs.length,4)
+assert.deepEqual(pairs.map(s=>s.id),['lyfe4111','roami250','sole_pair','alexander'])
 assert(pairs.every(s=>s.units===2&&!s.joined))
-assert.deepEqual([...picks,...pairs].map(s=>s.id),rows.map(r=>r.id))
-assert.deepEqual(shortlist(stays).map(s=>s.id),rows.map(r=>r.id))
-assert.equal(shortlist(stays,'beach').length,3)
+const mainIds=['bw6','villa-del-sol','surfside-house','bungalow','southern-exposure','summer-house','happy-ours']
+const testLead={...stays[0],id:'future-candidate'}
+assert(pending(testLead))
+for(const tab of ['stays','home','map','rankings','compare','vote']){
+  assert.deepEqual(shortlist([testLead,...stays.toReversed()],'all',tab).map(s=>s.id),mainIds,tab)
+}
+assert.deepEqual(rows.map(r=>r.id),mainIds)
+assert.deepEqual(shortlist(stays,'beach').map(s=>s.id),['happy-ours'])
+assert.equal(shortlist(populated,'new').length,3)
 for(const [width,height] of [[275,255],[357,329],[397,272],[745,423]]){
   const points=rows.map(r=>r.gulf?{x:60,y:50}:{x:width-73,y:height-86})
   const pins=spread(points,width,height)
@@ -198,4 +213,4 @@ for(const [width,height] of [[275,255],[357,329],[397,272],[745,423]]){
     for(const q of pins.slice(0,i))assert(Math.hypot(q.x-p.x,q.y-p.y)>=35)
   }
 }
-console.log('Verified all six top picks, four alternatives and 10 separate map targets across four map sizes.')
+console.log('Verified two approved picks, seven main stays, four isolated pairs and map targets across four map sizes.')

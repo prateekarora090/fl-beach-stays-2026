@@ -1,4 +1,6 @@
-import {locator,mapRow} from './locator.js?v=coast3'
+import {shortlist,topPick,pending} from './shortlist.js?v=tide1'
+import {label,source} from './evidence.js?v=tide1'
+import {locator,mapRow} from './locator.js?v=tide1'
 import {trace} from './trace.js'
 // Direct measurements for the reader. Keep these independent of editorial scores.
 // Area in square feet. Beach time in minutes, zero denotes direct frontage.
@@ -16,8 +18,8 @@ export const dimensions = {
   'surfside-house':{space:1440,source:'Travelocity lists 1,440 sq ft for this house.',beach:1},
   bw6:{space:2814,estimated:true,source:'Property records show 2,814 sq ft. Google Travel advertises 3,000. The original planner used 2,901. Ranked using the lower estimate.',beach:2},
   'villa-del-sol':{space:2925,source:'SkyRun lists 2,925 sq ft.',beach:1},
-  'southern-exposure':{beach:2},
-  'summer-house':{beach:12,beachLabel:'2–12 min',beachNote:'Host 2 min, alternate listing 5 min, Vrbo results 12 min. Ranked at 12 until the route is confirmed.'},
+  'southern-exposure':{beach:2,spaceNote:'Interior size is unconfirmed. Ask the manager for heated square footage.'},
+  'summer-house':{spaceNote:'Interior size is unconfirmed. Request a verified floor plan.',beach:12,beachLabel:'2–12 min',beachNote:'Host 2 min, alternate listing 5 min, Vrbo results 12 min. Ranked at 12 until the route is confirmed.'},
   lyfe4111:{space:2400,estimated:true,source:'Estimated at 1,200 sq ft per apartment in the original guide.',beach:0},
   roami250:{space:2008,estimated:true,source:'Estimated from corresponding Expedia room types at 1,110 and 898 sq ft. Actual unit assignments may differ.',beach:4},
   sole_pair:{space:1910,estimated:true,source:'Two 908–1,005 sq ft suites. Approximate combined midpoint.',beach:0},
@@ -32,15 +34,24 @@ const level=(n,joined=false)=>joined?3:n==null?null:n===1?4:n===2?2:n===3?1:0
 const together=['Separate rooms','3 units','2 units','2 joined','One home']
 const marker=row=>row.values[2]===4?'home':row.values[2]===3?'joined':row.values[2]===0?'rooms':'units'
 const palette=['#096960','#af5e0b','#1e6ba6','#9052b5','#ac4363','#457239','#4a509a','#965912','#19768d','#a14820','#4a7772','#a85185']
-function measuredStay(s,i){
+export function measuredStay(s,i){
   const d=dimensions[s.id]||{}
   const food=d.foodUnknown?null:s.local.food.length
   return {...mapRow(s),date:s.date,values:[s.price,d.space??null,level(s.units,s.joined),food,d.beach??null],
-    kind:s.kind,uncertain:!s.quotes?.length,notes:d,rooms:s.rooms,color:palette[i%palette.length],
+    kind:label(s),priceSource:source(s),picked:topPick(s),nights:s.nights,total:s.price,uncertain:!s.taxIncluded,notes:d,rooms:s.rooms,color:palette[i%palette.length],
     img:s.pics.find(p=>p.id===s.hero[0])?.thumb,href:'#stay/'+s.id}
 }
 export function liveRows(stays){
-  return stays.filter(s=>!s.status).map(measuredStay)
+  return shortlist(stays,'all','rankings').map(measuredStay)
+}
+// Change only the price axis. Other measures and the selected map pin stay visible.
+export function priceRows(rows,basis){
+  return rows.map(r=>{
+    const nightly=basis==='nightly'
+    const comparable=!r.uncertain&&r.nights>0&&(nightly||r.nights===Number(basis))
+    const price=comparable?(nightly?r.total/r.nights:r.total):null
+    return {...r,nightly,basis,values:[price,...r.values.slice(1)]}
+  })
 }
 export function baselineRows(site){
   return site.options.map(s=>{
@@ -56,7 +67,9 @@ export function baselineRows(site){
 }
 export function place(rows,row,i){
   const v=row.values[i]
-  const known=rows.filter(r=>r.values[i]!=null)
+  if(i===0&&row.total!=null&&row.uncertain)return null
+  const known=rows.filter(r=>r.values[i]!=null&&(i!==0||row.total==null||(!r.uncertain&&(row.nightly||r.nights===row.nights))))
+  if(i===0&&row.total!=null&&known.length<2)return null
   if(v==null)return null
   const rank=1+known.filter(r=>measures[i].dir>0?r.values[i]<v:r.values[i]>v).length
   const tie=known.filter(r=>r.values[i]===v).length>1
@@ -64,8 +77,9 @@ export function place(rows,row,i){
 }
 function value(row,i,short=false){
   const v=row.values[i]
+  if(i===0&&v==null&&row.total!=null)return dollars(row.total)+' · '+row.nights+' nt'
   if(v==null)return 'Unknown'
-  if(i===0)return (row.uncertain?'~':'')+dollars(v)
+  if(i===0)return (row.uncertain?'~':'')+dollars(v)+(row.nightly?'/nt':'')
   if(i===1)return (row.notes.estimated?'~':'')+v.toLocaleString('en-US')+(short?'':' ft²')
   if(i===2)return together[v]
   if(i===3)return String(v)+(short?'':row.id==='alexander'&&row.local?' on site':' places')
@@ -73,6 +87,10 @@ function value(row,i,short=false){
 }
 export function meaning(r,i){
   const v=r.values[i],amount=value(r,i)
+  if(i===0&&r.total!=null){
+    const full=dollars(r.total)+' for the group · '+r.date+' · '+(r.nights||'?')+' nights. '
+    return (r.nightly&&v!=null?dollars(v)+' per night for the group. ':'')+full+r.kind+'. '+(r.uncertain?'Estimate. Check taxes and fees.':'Includes tax.')+(v==null?' Excluded from this price comparison.':'')
+  }
   if(v==null)return measures[i].name+' is unknown and excluded from the ranking.'
   if(i===0)return amount+' for the entire group · '+r.date+'. '+(r.uncertain?'Estimate. Taxes or fees may be extra.':'Includes tax. Refundable deposits are separate.')
   if(i===1)return amount+' of interior space'+(r.values[2]===4?'':' across the group’s units')+'.'+(r.notes.estimated?' Estimated.':'')
@@ -97,20 +115,27 @@ export function overview(stays,id,detail=false){
   const rows=liveRows(stays),row=rows.find(r=>r.id===id)
   if(!row){
     const stay=stays.find(s=>s.id===id)
-    if(!stay?.compareWith)return ''
+    if(!stay||stay.status)return ''
     const r=measuredStay(stay,0)
-    return `<section class="at-a-glance"><div><b>Research only · ${text(stay.status)}</b><button type="button" class="map-jump" data-locate="${id}">Map ↗</button></div>
+    return `<section class="at-a-glance"><div><b>${pending(stay)?'Awaiting review':'Separate units'}</b><button type="button" class="map-jump" data-locate="${id}">Map ↗</button></div>
       <div class="rank-strip">${join(measures.map((m,i)=>`<button class="measured" type="button" data-hint="${text(meaning(r,i))}" aria-label="${text(m.name+' · '+meaning(r,i))}"><span><small>${m.name}</small><em>${value(r,i,true)}${i===1&&r.values[i]!=null?' ft²':''}</em></span></button>`))}</div>
-      ${detail?`<p class="fine">${text(r.notes.source||'')} ${text(r.notes.beachNote||'')} Only shortlisted stays receive a rank.</p>`:''}</section>`
+      ${detail?`<p class="fine">${text(r.notes.source||'')} ${text(r.notes.beachNote||'')} Excluded from the main rankings.</p>`:''}</section>`
   }
   return `<section class="at-a-glance"><div><b>How it ranks</b><button type="button" class="map-jump" data-locate="${id}">Map ↗</button><a href="#rankings/${id}">See all ${rows.length} stays →</a></div>${familyRanks(rows,id)}
-  ${detail?`<p class="fine">${text(row.notes.source||'Floor area is unconfirmed.')} ${text(row.notes.beachNote||'')} T denotes a tie. Price estimates include only the charges shown. Food counts are samples.</p>`:''}</section>`
+  ${detail?`<p class="fine">${text(row.notes.source||row.notes.spaceNote||'Floor area is unconfirmed.')} ${text(row.notes.beachNote||'')} T denotes a tie. Price ranks use tax-inclusive totals for the same number of nights. A dash means no comparable rank. Food counts are samples.</p>`:''}</section>`
 }
 function scale(rows,i,archive,narrow){
   const vals=rows.map(r=>r.values[i]).filter(Number.isFinite)
   const max=Math.max(...vals,1)
   const edge=(a,b)=>Math.max(0,Math.min(1,a/b))
   if(i===0){
+    if(rows[0]?.nightly){
+      const end=Math.max(1000,Math.ceil(max/1000)*1000), step=Math.ceil(end/(narrow?3000:5000))*1000
+      const ticks=[[end,dollars(end)]]
+      for(let n=end-step;n>0;n-=step)ticks.push([n,dollars(n)])
+      ticks.push([0,'$0'])
+      return {pos:v=>edge(end-v,end),ticks}
+    }
     const top=Math.max(30000,Math.ceil(max/10000)*10000)
     const lo=Math.max(0, Math.min(5000,Math.floor(Math.min(...vals)/5000)*5000))
     const step=top>40000?Math.ceil(top/40000)*10000:narrow?10000:5000
@@ -161,17 +186,19 @@ export function pack(rows,i,scale,width,spacing){
 }
 const symbol=(r)=>`<i class="symbol ${marker(r)}" style="--swatch:${r.color}"></i>`
 export function showRankings(page,stays,site,selected,scope='all'){
-  const choices={all:'Shortlist',house:'One home',connected:'One booking',near:'Near Miami',gulf:'Gulf Coast',original:'Original '+site.options.length}
+  const choices={all:'All stays',picks:'Top picks',house:'One home',connected:'One booking',near:'Near Miami',gulf:'Gulf Coast',original:'Original '+site.options.length}
   if(!Object.hasOwn(choices,scope))scope='all'
   const archive=scope==='original'
   const all=liveRows(stays)
   let pin=selected
+  let basis='6'
+  const lengths=[...new Set(all.map(r=>r.nights).filter(Boolean))].sort((a,b)=>a-b)
   let order=2
   let rows=[],taxOnly=false,mainDates=false
   page.innerHTML=`<section class="rank-head"><h1>How the stays rank</h1>
     <p>Farther right is better. Hover to trace a stay across all five rows. Click or tap to pin it.</p>
     <div class="rank-controls"><div class="filters">${join(Object.entries(choices).map(([key,label])=>`<button data-group="${key}" aria-pressed="${scope===key}">${label}</button>`))}</div>
-    ${archive?'':`<div class="checks"><label><input type="checkbox" id="mainDate"> Dec 26 – Jan 1</label><label><input type="checkbox" id="taxOnly"> Tax included only</label></div>`}</div>
+    ${archive?'':`<div class="checks"><label>Price <select id="price-basis" aria-label="Price comparison">${join(lengths.map(n=>`<option value="${n}" ${n===6?'selected':''}>${n} nights</option>`))}<option value="nightly">Per night · all stays</option></select></label><label><input type="checkbox" id="mainDate"> Dec 26 – Jan 1</label><label><input type="checkbox" id="taxOnly"> Tax included only</label></div>`}</div>
     </section><div class="rank-surface"><div id="picked"></div><div class="chart-and-map"><div id="tracks"></div><aside class="location" id="rank-location" aria-label="Highlighted stay map"></aside></div><div id="chart-notes"></div>
     <div class="line"><h2>${archive?'Original planner':'All five at a glance'}</h2><small>Select a column to rank by it. T = tied.</small></div><div id="standings"></div></div>`
   const tracks=page.querySelector('#tracks'), picked=page.querySelector('#picked'), table=page.querySelector('#standings')
@@ -185,13 +212,14 @@ export function showRankings(page,stays,site,selected,scope='all'){
     const space=archive?17:narrow?27:compact?20:23
     tracks.classList.toggle('archive',archive)
     tracks.innerHTML=join(measures.map((m,i)=>{
+      const help=!archive&&i===0?(basis==='nightly'?'Group · USD per night':basis+' nights · tax included'):m.help
       const transform=scale(rows,i,archive,narrow)
       const {marks,lanes}=pack(rows,i,transform,width,space)
       const h=Math.max(narrow?44:compact?36:50,lanes*space+4)
       const missing=rows.length-marks.length
-      const budget=i===0?`<span class="target" style="left:${transform.pos(transform.band)*100}%"></span>`:''
+      const budget=i===0&&transform.band!=null?`<span class="target" style="left:${transform.pos(transform.band)*100}%"></span>`:''
       const buttons=join(marks.map(({row,x,lane})=>`<button type="button" data-point="${row.id}" style="left:${100*x/width}%;top:${(h-(lanes-1)*space)/2+lane*space}px;--dot:${row.color}" aria-label="${text(row.name)} · ${m.name} · ${text(meaning(row,i))} · ${rank(rows,row,i)}">${symbol(row)}</button>`))
-      return `<div class="track"><div class="track-label"><div><b>${m.name}</b><small>${m.help}${missing?' · '+missing+' unknown':''}</small></div><output></output></div>
+      return `<div class="track"><div class="track-label"><div><b>${m.name}</b><small>${help}${missing?' · '+missing+(i===0&&!archive?' outside price group':' unknown'):''}</small></div><output></output></div>
         <div class="plot" style="height:${h}px">${budget}${buttons}${join(transform.ticks.map(([v,l])=>{
           const x=transform.pos(v)
           return `<span class="tick" style="left:${x*100}%"><small style="transform:translateX(-${x<.04?0:x>.96?100:50}%)">${l}</small></span>`
@@ -211,12 +239,13 @@ export function showRankings(page,stays,site,selected,scope='all'){
     })
     map.show(r)
     tracks.querySelectorAll('.track-label').forEach((node,i)=>node.dataset.hint=meaning(r,i))
-    if(picked.dataset.id!==r.id||!picked.firstChild||picked.querySelector('small')?.dataset.explained){
+    if(picked.dataset.id!==r.id||!picked.firstChild){
       picked.dataset.id=r.id
       picked.innerHTML=`${r.img?`<img alt="" src="${text(r.img)}">`:''}<div><h3>${symbol(r)} ${text(r.name)}</h3>
-        <small>${text([r.town,r.date,r.kind].filter(Boolean).join(' · '))}</small></div>
+        <small>${text([r.town,r.date,r.kind].filter(Boolean).join(' · '))}</small><small class="hover-description"></small></div>
         <button type="button" class="map-jump picked-map">Map ↗</button><a class="text" href="${text(r.href)}" ${archive?'target="_blank" rel="noreferrer"':''}>${archive?'Source ↗':'Explore stay →'}</a>`
     }
+    picked.querySelector('.hover-description').textContent=''
     picked.querySelector('.picked-map').onclick=()=>page.querySelector('.loc-expand').click()
     trace(tracks)
     page.querySelectorAll('#standings tr[data-row]').forEach(t=>t.classList.toggle('current-row',t.dataset.row===r.id))
@@ -224,19 +253,19 @@ export function showRankings(page,stays,site,selected,scope='all'){
   function standings(){
     const sorted=[...rows].sort((a,b)=>(place(rows,a,order)?.rank??999)-(place(rows,b,order)?.rank??999)||b.values[2]-a.values[2]||a.name.localeCompare(b.name))
     table.innerHTML=`<table><thead><tr><th>${rows.length} stays</th>${join(measures.map((m,i)=>`<th><button data-order="${i}" aria-pressed="${order===i}">${m.name} ${order===i?'↓':'↕'}</button></th>`))}</tr></thead>
-    <tbody>${join(sorted.map(r=>`<tr data-row="${r.id}"><th><button data-pick="${r.id}">${symbol(r)} ${text(r.name)}</button><small>${text(r.town||'')} · ${text(r.date)}</small></th>
+    <tbody>${join(sorted.map(r=>`<tr data-row="${r.id}"><th><button data-pick="${r.id}">${symbol(r)} ${text(r.name)}</button><small>${text(r.town||'')} · ${text(r.date)}</small>${r.priceSource?`<small>${text(r.kind)}</small>`:''}</th>
       ${join(measures.map((m,i)=>`<td class="${place(rows,r,i)?.rank===1?'first':''}" data-hint="${text(meaning(r,i))}">${value(r,i)}<small>${rank(rows,r,i)}</small></td>`))}
     </tr>`))}</tbody></table>`
   }
   function populate(){
-    rows=archive?baselineRows(site):all.filter(r=>(scope==='all'||scope==='house'&&r.values[2]===4||scope==='connected'&&r.values[2]>=3||scope==='near'&&!r.gulf||scope==='gulf'&&r.gulf)&&(!taxOnly||!r.uncertain)&&(!mainDates||r.date==='Dec 26 – Jan 1'))
+    rows=archive?baselineRows(site):priceRows(all,basis).filter(r=>(scope==='all'||scope==='picks'&&r.picked||scope==='house'&&r.values[2]===4||scope==='connected'&&r.values[2]>=3||scope==='near'&&!r.gulf||scope==='gulf'&&r.gulf)&&(!taxOnly||!r.uncertain)&&(!mainDates||r.date==='Dec 26 – Jan 1'))
     picked.innerHTML=''
     if(!rows.length){tracks.innerHTML='';table.innerHTML='';picked.innerHTML='<p>No stays match both filters. Try including estimated rates.</p>';return}
     pin=current().id
     if(selected&&selected!==pin)history.replaceState(null,'',href(pin))
     standings();draw()
     page.querySelector('#chart-notes').innerHTML=`<div class="key"><span><i class="symbol home"></i>One home</span><span><i class="symbol units"></i>Multiple units</span><span><i class="symbol joined"></i>Joined</span>${archive?'<span><i class="symbol rooms"></i>Rooms</span>':''}<span>~ Estimate</span><span>T = tied</span></div>
-    <p class="fine">${archive?'Earlier planner snapshot. These price and food records use their original sources and may refer to different dates, rooms or availability.':'Full stay for all ten. Beachside Bungalow covers seven nights. Other stays cover six. The shaded band is at or below $25k. Estimates can exclude taxes and resort fees. Food counts are mapped samples, with on-site venues only for The Alexander. Walk ranges use the longer time.'} Unreported values are excluded from that row. Space combines both units for pairs. A dotted line skips an unknown value.</p>`
+    <p class="fine">${archive?'Earlier planner snapshot. These price and food records use their original sources and may refer to different dates, rooms or availability.':'Price ranks compare tax-inclusive quotes of the selected length for all ten. Choose per night to compare different lengths. Single quotes have no price rank. Shading marks totals at or below $25k. Food counts are samples. Walk ranges use the longer time.'} Unreported values are excluded from that row. Space combines both units for pairs. A dotted line skips an unknown value.</p>`
   }
   function select(id){
     pin=selected=id
@@ -249,8 +278,17 @@ export function showRankings(page,stays,site,selected,scope='all'){
     if(group!==scope)location.hash='#rankings/'+desired+'/'+group
   }
   if(!archive){
+    page.querySelector('#price-basis').onchange=e=>{
+      basis=e.target.value
+      if(!['6','nightly'].includes(basis))page.querySelector('#mainDate').checked=mainDates=false
+      populate()
+    }
     page.querySelector('#taxOnly').onchange=e=>{taxOnly=e.target.checked;populate()}
-    page.querySelector('#mainDate').onchange=e=>{mainDates=e.target.checked;populate()}
+    page.querySelector('#mainDate').onchange=e=>{
+      mainDates=e.target.checked
+      if(mainDates&&basis!=='nightly')page.querySelector('#price-basis').value=basis='6'
+      populate()
+    }
   }
   const preview=e=>{
     const id=e.target.closest('[data-point]')?.dataset.point
@@ -259,9 +297,8 @@ export function showRankings(page,stays,site,selected,scope='all'){
       highlight(r)
       const index=[...tracks.querySelectorAll('.track')].indexOf(e.target.closest('.track'))
       if(index>=0){
-        const note=picked.querySelector('small')
-        note.dataset.explained='yes'
-        note.textContent=meaning(r,index)
+        const note=picked.querySelector('.hover-description')
+        note.textContent=index===0&&r.total!=null?dollars(r.total)+' total for '+r.nights+' nights'+(r.nightly?' · '+dollars(r.total/r.nights)+' per night':'')+(r.values[0]==null?' · outside this price group':''):meaning(r,index)
       }
     }
   }

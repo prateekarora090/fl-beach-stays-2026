@@ -1,5 +1,7 @@
 # Local / Non-Remote Conversation Handoff (Bot-Gated OTA & Arbitrage Queue)
 
+**Before adding a house**, read [AGENTS.md](AGENTS.md) and [house registration](HOUSE_REGISTRATION.md). Research can proceed independently. Stays edits need explicit approval. Only Broadwalk and Villa Del Sol are Top Picks. Southern Exposure is a Candidate. Beachside Bungalow is the approved connected duplex. Other split plans stay in Two units unless separately authorized. Run `node tools/check-release.mjs` before merging.
+
 This file lists the exact websites and URLs that blocked our remote sandbox browser with CAPTCHAs / WAF challenges on **Dec 12–13, 2026** (never bypassed), plus the active search brief so any local or remote session can pick up seamlessly.
 
 ## Active Discovery Brief (Dec 13 — Statewide Warm Florida · "San Diego Porch-on-the-Beach")
@@ -14,7 +16,7 @@ See **[GitHub Issue #3](https://github.com/prateekarora090/fl-beach-stays-2026/i
 
 ## Dec 12 local browser follow-up
 
-Use [the house registration checklist](FAMILY_GUIDE.md#register-a-researched-house) to add an alternative under Research. Happy Ours (Vrbo 5157395) is already registered as a five-night stay ending Dec 31. Keep its quotes out of the standard five windows.
+Use [the house registration checklist](HOUSE_REGISTRATION.md) to stage an alternative for review. Happy Ours (Vrbo 5157395) is approved as the seventh main stay for five nights ending Dec 31. Keep its quotes out of the standard five windows.
 
 Read [the family guide handoff](FAMILY_GUIDE.md) and [Vrbo evidence](https://prateekarora090.github.io/fl-beach-stays-2026/family/#research) before repeating the earlier queue. Vrbo was accessible in the local browser. Eight overlapping map views across five windows produced 858 full-party priced appearances. The newer no-minimum search for the full party has 20 core area/date checks, 366 appearances and 60 distinct titles. Do not add overlapping searches. The northern extension is separate. The Key Biscayne extension hit a verification screen. See the three vrbo-audit-*.json files and the first five columns of vrbo-second-north.json. The family reader compares ten layouts across five measures. The four vrbo-second-*.json logs are supplemental. The reader now includes the Surf Side whole house and Beachside Bungalow connected duplex with full-party checkout prices. Preserve the Rankings link in the main header and the separate family/ directory on gh-pages. Save new observations by date, listing ID, party and room plan. Exclude personal messages and session data.
 
