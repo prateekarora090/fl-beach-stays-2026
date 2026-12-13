@@ -1,4 +1,4 @@
-import {shortlist,topPick,pending} from './shortlist.js?v=gulf4'
+import {shortlist,topPick,pending} from './shortlist.js?v=picks2'
 import {label,source} from './evidence.js?v=lively6'
 import {locator,mapRow} from './locator.js?v=deliv1'
 import {deliveryPlain,deliveryShort,deliveryTier} from './delivery.js?v=deliv1'
