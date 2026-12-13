@@ -180,3 +180,22 @@ stays.splice(3,0,{
   scores:[8,8,9,9,7,5,7.5],hero:[0,3,10],compare:[10,3,20,2,47],
   links:[['Manager · full duplex','https://www.thecottagesonthekey.com/vacation-rentals/rental/beachside-bungalow-1136/'],['Area estimate','https://www.realtor.com/realestateandhomes-detail/1136-Seaside-Dr_Sarasota_FL_34242_M56225-43473'],['Drive to Miami','https://www.rome2rio.com/s/Siesta-Key/Miami']]
 })
+
+// A priced alternative outside the regular date windows. A status keeps it
+// in Research and Compare, separate from the six- and seven-night choices.
+stays.push({
+  id:'happy-ours',folder:'happy-ours',name:'Happy Ours',town:'Anna Maria',tag:'Gulf front',drive:'~4½ h',rooms:'5 bedrooms · 3 baths',units:1,
+  status:'5 nights only',compareWith:'villa-del-sol',photoCredit:'Once Upon a Beach',
+  price:17768.12,kind:'Direct quote · 5 nights',date:'Dec 26 – 31',review:'Manager listing · review count unverified',
+  sand:'Direct beach',walk:'A private path leads over the dunes to the Gulf. There are steps along the way. Vrbo estimates three minutes to Harry’s Grill and five to Mademoiselle Paris bakery. The mapped walks below start at the manager’s approximate pin.',
+  coffee:'Mademoiselle Paris',meal:'Harry’s Grill',
+  table:'The kitchen and table for eight are upstairs beside sliding doors to the covered porch. Plan an extra seat for the ninth adult and check for a high chair.',
+  beds:'One king and two queen rooms for three couples. The fourth couple would use a bunk room. The ninth adult could take a separate twin in the second bunk room. Verify adult weight limits and bed sizes before paying.',
+  baby:'A spiral stair connects the two living rooms. Stairs are required, including on the beach path. Ask about child gates, railing gaps and crib placement.',
+  work:'Two lounges give us space for calls and naps on separate floors. There’s a desk in the upstairs hall. Check Wi-Fi speed.',
+  note:'The covered porch looks straight out onto the Gulf. Downstairs, a second lounge opens toward the beach path. The manager confirms the whole house is ours despite “Unit A” in the address.',
+  catch:'Checkout is Dec 31, before New Year’s Eve. Two bedrooms are bunk rooms. Villa Del Sol gives us four kings, an elevator and an extra night for $4,162 less.',
+  risk:'The direct price was due in full. The manager advertises room for 12 and lists license VR22-000002. Confirm the current permitted occupancy for nine adults and the baby in writing.',
+  scores:[10,8,8.5,6,7,5,7.5],hero:[0,41,2],compare:[4,24,11,20,39],
+  links:[['Manager and photos','https://www.onceuponabeachami.com/rentals/happy-ours'],['Cancellation terms','https://www.onceuponabeachami.com/cancellation-policy-trip-insurance'],['City rental information','https://www.cityofannamaria.com/240/Vacation-Rental-Ordinances-Previous-Reso']]
+})

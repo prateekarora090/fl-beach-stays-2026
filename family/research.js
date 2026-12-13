@@ -49,16 +49,20 @@ function coast(groups,focus){
     window.addEventListener('hashchange',()=>{activeMap?.remove();activeMap=null},{once:true})
   }catch{el.textContent='Map unavailable. The same search areas are listed alongside.'}
 }
-export function research({site,coverage,stays,axes,weights,page,escape:e,join,link,fit,tile,dollars}){
+export function research({site,coverage,stays,axes,weights,page,escape:e,join,link,fit,tile,dollars,researchLink}){
   const groups=Object.entries(coverage).sort(([a],[b])=>areas[b][1]-areas[a][1])
   const priced=groups.reduce((sum,[,g])=>sum+g.windows.reduce((n,w)=>n+w.priced,0),0)
   const evidence=groups.flatMap(([key,g])=>(g.candidates||[]).map(c=>({...c,key})))
   const archive=groups.flatMap(([key,g])=>Object.entries(g.titles||{}).map(([name,sequence])=>({key,name,sequence})))
-  const reference=stays.filter(s=>s.status)
+  const reference=stays.filter(s=>s.status&&!s.compareWith)
+  const alternatives=stays.filter(s=>s.status&&s.compareWith)
   const shots=(folder,n)=>join(Array.from({length:n},(_,i)=>`<button class="photo" data-screen="${folder}" data-index="${i}"><img src="photos/${folder}/0${i}_t.webp" alt="${folder} · listing image ${i+1}"></button>`))
-  page.innerHTML=`<section class="intro"><div><span class="kicker">Research · Dec 12, 2026 ET</span><h1>What did we actually check?</h1>
-   <p>Vrbo searches for nine adults and a one-year-old. See the dates, prices and titles behind the shortlist.</p></div><a href="../">Full original explorer ↗</a></section>
+  page.innerHTML=`<section class="intro"><div><span class="kicker">Research · Dec 12–13, 2026 ET</span><h1>What did we actually check?</h1>
+   <p>Direct quotes and Vrbo searches for nine adults and a one-year-old. See the dates, prices and titles behind the shortlist.</p></div><a href="../">Full original explorer ↗</a></section>
    <div class="links subnav"><a href="#full-party" data-anchor="full-party">All bedroom counts</a><a href="#zones" data-anchor="zones">4+ bedrooms</a><a href="#leads" data-anchor="leads">Vrbo listings</a><a href="#watch" data-anchor="watch">Near misses</a><a href="#rank" data-anchor="rank">Ratings</a><a href="#index" data-anchor="index">Original index</a></div>
+   ${alternatives.length?`<section class="short-checks"><h2>Beyond the shortlist</h2>
+    ${join(alternatives.map(researchLink))}
+    ${alternatives.some(s=>s.town==='Anna Maria')?`<p class="fine"><a href="https://www.annamarialifevacationrentals.com/area-guide/getting-here/" target="_blank" rel="noreferrer">Sarasota Bradenton (SRQ)</a> is the nearest airport for Anna Maria. <a href="https://weatherspark.com/m/16814/12/Average-Weather-in-December-in-Anna-Maria-Florida-United-States" target="_blank" rel="noreferrer">Late December averages</a> are about 70°F by day and 57°F at night.</p>`:''}</section>`:''}
    <section id="full-party" aria-label="Full party, all bedroom counts"><p>Loading full-party search records…</p></section>
    <section id="zones" class="zones"><div id="coast" aria-label="Map of regional search centers"></div><div>
    <div class="kicker">Initial search · 4+ bedrooms only</div>
@@ -72,7 +76,7 @@ export function research({site,coverage,stays,axes,weights,page,escape:e,join,li
    <details class="paper wcheck"><summary>W Fort Lauderdale · 10 additional searches · no confirmed pair</summary><p>We searched the block around 401 N Fort Lauderdale Beach Blvd for two-bedroom units, once for five adults and the infant and once for four adults, on all five dates. 56 appearances across nine titles. None was clearly at the W. Owners can omit the building name and pins can be approximate. ${link('data/vrbo-w.json','All W searches')}</p></details>
    <section class="paper wcheck"><h3>Next discovery pass (Dec 13) · Statewide warm Florida &amp; “San Diego porch-on-the-beach” brief</h3>
     <p>Location is no longer restricted to Fort Lauderdale–Miami or Anna Maria Island. Any safe, walkable warm-Florida beach town qualifies if it hits our five core needs — especially a home <strong>directly on the beach or boardwalk</strong> where an indoor-outdoor dining porch right off the living room feels part of the beach community (easy default hangout with a one-year-old, rather than sitting behind a parking lot or road).</p>
-    <p>Strictly one roof or at most two real multi-bedroom units (no 3×1BR splits). Note on Anna Maria Island: local VRC occupancy permits strictly cap most beach homes at 8 guests, making Villa Del Sol’s 10-guest permit rare; four AMI direct agencies (<code>annamaria.com</code>, <code>islandreal.com</code>, <code>amilocals.com</code>, <code>beachhouseami.com</code>) plus TripAdvisor/FlipKey and Priceline require local checks.</p>
+    <p>Strictly one roof or at most two real multi-bedroom units (no 3×1BR splits). For Anna Maria, confirm the current permitted guest count with each manager before paying. Villa Del Sol and Happy Ours both priced nine adults and one child. Four AMI direct agencies (<code>annamaria.com</code>, <code>islandreal.com</code>, <code>amilocals.com</code>, <code>beachhouseami.com</code>) plus TripAdvisor/FlipKey and Priceline require local checks.</p>
     <div class="links">${link('https://github.com/prateekarora090/fl-beach-stays-2026/issues/3','Statewide 6-zone brief (Issue #3)')}${link('https://github.com/prateekarora090/fl-beach-stays-2026/issues/1','Platform coverage ledger (Issue #1)')}</div></section>
    <section class="paper wcheck"><h3>Second Vrbo pass · whole properties</h3>
     <p>Two checkout previews for 9 adults and one infant. <a href="#stay/surfside-house">Surf Side · $7,295.96</a> has three bedrooms. <a href="#stay/bungalow">Beachside Bungalow · $17,410.87</a> reserves both connecting halves for seven nights. <a href="#compare/surfside-house,bungalow,bw6">Compare with Broadwalk →</a></p>
@@ -111,12 +115,14 @@ export function research({site,coverage,stays,axes,weights,page,escape:e,join,li
   input.oninput=()=>{
     const q=input.value.toLowerCase().trim()
     const matches=c=>(c.name+' '+c.url+' '+areas[c.key][0]+' '+(c.area||'')).toLowerCase().includes(q)
-    page.querySelector('#matches').innerHTML=listingTable(evidence.filter(matches),c=>{
+    const other=alternatives.filter(s=>[s.name,s.id,s.town,...s.quotes.map(o=>o.url)].join(' ').toLowerCase().includes(q))
+    const standard=evidence.filter(matches)
+    page.querySelector('#matches').innerHTML=(q?join(other.map(researchLink)):'')+(q&&other.length&&!standard.length?'':listingTable(standard,c=>{
       const amounts=c.stay||c.nightly||[]
       return `<tr><th><details><summary>${e(c.name)} <small>${areas[c.key][0]} ${c.nightly&&!c.stay?'· nightly':''}</small></summary>
       ${join(['decision','screen','layout','beach','food','rating','stage'].filter(k=>c[k]).map(k=>`<p>${e(c[k])}</p>`))}${c.url?link(c.url,'Vrbo listing'):''}</details></th>
       ${join(dates.map((_,i)=>`<td>${Array.isArray(amounts[i])?'from '+dollars(Math.min(...amounts[i])):amounts[i]?dollars(amounts[i]):'–'}</td>`))}</tr>`
-    })
+    }))
     page.querySelector('#titles').innerHTML=listingTable(archive.filter(matches),c=>`<tr><th>${e(c.name)} <small>${areas[c.key][0]}</small></th>${join([...c.sequence].map(n=>`<td>${n}</td>`))}</tr>`)
   }
   input.oninput()
