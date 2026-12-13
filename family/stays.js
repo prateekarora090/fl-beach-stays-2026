@@ -15,7 +15,7 @@ export const stays = [
     catch:'$1,203 over target for New Year’s. Arrive Dec 25 and leave Dec 31 for $25,045, missing New Year’s Eve.',
     risk:'Separate $500 security deposit. A September guest reported leaks and appliance issues. Ask what was fixed and how much late-night noise reaches the bedrooms.',
     scores:[9,9.5,9,5,7,5,8], hero:[0,2,1], compare:[20,3,6,11,17],
-    links:[['Vrbo cross-listing','https://www.vrbo.com/3003845']]
+    links:[['Floor area','https://www.realtor.com/rentals/details/320-Polk-St_Hollywood_FL_33019_M61218-17224'],['Vrbo cross-listing','https://www.vrbo.com/3003845']]
   },
   {
     id:'villa-del-sol', folder:'villa', name:'Villa Del Sol', town:'Anna Maria', tag:'Gulf getaway', drive:'~4½ h', rooms:'5 bedrooms · 4½ baths', units:1,
@@ -48,7 +48,7 @@ export const stays = [
   {
     id:'summer-house', folder:'sum', name:'Summer House', town:'Siesta Key', tag:'Gulf getaway', drive:'~4 h', rooms:'6 bedrooms · 6 baths', units:1,
     price:23682.60, kind:'Airbnb checkout', date:'Dec 26 – Jan 1', review:'4.84 / 5 · 25 Airbnb reviews',
-    sand:'2–5 min to sand',walk:'Host estimates two minutes to beach and Village. The alternate listing estimates five minutes to sand and up to ten to some restaurants. Plan on the longer walk.',
+    sand:'2–12 min to sand',walk:'Host estimates two minutes to beach and Village. The alternate listing estimates five minutes to sand and up to ten to some restaurants. The Vrbo search card shows 12 minutes to the beach. Verify the public entrance before relying on the shorter walk.',
     meal:'The Hub Baja Grill',coffee:'Bean Coffeehouse',table:'Open kitchen, a long dining table with a bench, and a porch with its own lounge. Check chair count.',
     beds:'Four king rooms plus two full-over-full bunk rooms. All six have a private bath. Confirm adult use of a lower bunk.',
     baby:'One level makes naps simpler. Pool, slide and spa sit close to the living area. Check door alarms and pool separation.',
@@ -56,7 +56,7 @@ export const stays = [
     note:'The most privacy under one roof. Six en suites and a ground-level layout make it easy to disappear for a nap or a call.',
     catch:'It costs $10,077 more than Villa Del Sol. The dining options are farther on foot and the ninth adult still gets a bunk.',
     risk:'Full payment up front. Before booking, verify the pool barrier and where a crib fits.',
-    scores:[8,9.5,7.5,7,8.5,6,8],hero:[4,2,22],compare:[null,2,22,37,0],
+    scores:[6,9.5,7.5,7,8.5,6,8],hero:[4,2,22],compare:[null,2,22,37,0],
     links:[['Alternate listing','https://www.bookabach.co.nz/holiday-accommodation/p5231174vb'],['Village breakfast','https://sungardencafe.com/'],['Drive to Miami','https://www.rome2rio.com/s/Siesta-Key/Miami']]
   },
   {
@@ -85,11 +85,11 @@ export const stays = [
     catch:'No elevator. Separate reservations, unknown floors and a partial refund only before Dec 19.',
     risk:'Each unit lists a $250 hold or $40 waiver. Ask about the stoves and cooling after one poor review. Check both bookings together, tax and placement.',
     scores:[7,7.5,10,9,6.5,4,8],hero:[0,1,5],compare:[1,0,50,45,5],
-    links:[['Three-bedroom details','https://www.vacasa.com/unit/1043106'],['Pura Vida','https://www.puravidamiami.com/locations/florida/southbeach']]
+    links:[['Room size estimates','https://www.expedia.com/Miami-Hotels-Roami-At-250-Collins.h55307250.Hotel-Information'],['Three-bedroom details','https://www.vacasa.com/unit/1043106'],['Pura Vida','https://www.puravidamiami.com/locations/florida/southbeach']]
   },
   {
     id:'sole_pair',name:'Solé Miami',town:'Sunny Isles Beach',tag:'On the beach',rooms:'2 + 2 bedrooms · 4 baths',units:2,
-    price:14484.34,kind:'Room rate estimate',date:'Dec 26 – Jan 1',review:'3BR 8.6 / 10 · 4 Vrbo reviews. 2BR unrated',
+    price:14484.34,kind:'Room rate estimate',date:'Dec 26 – Jan 1',review:'8.6 / 10 · hotel rating in original guide',
     sand:'Direct beach',walk:'Straight from the tower to the sand. The price is for city views. Many independent dining options require crossing busy Collins Avenue.',
     meal:'BALEENkitchen',coffee:'Wolsen Caffè',table:'Two kitchens, with breakfast downstairs. Ask if one living area can seat the whole family.',
     beds:'Four king rooms across two City View suites. The ninth adult uses a sleeper sofa, taking one living room out of use at night.',
@@ -146,5 +146,37 @@ stays.push({
   catch:'Both Vrbo rates were nonrefundable. Exact floors and the walk between 1415 and 1515 need confirmation.',
   risk:'$13,476 displayed plus $528–576 in projected resort fees over six days. Unit 1515 lists both $40 and $48 a day. That gives $14,004–$14,052 before tax. Allow $250 refundable hold per unit and extra for parking.',
   scores:[10,6,6,8,7,6.5,7],hero:[3,0,48],compare:[52,42,10,51,2],
-  links:[['Hotel amenities','https://www.alexanderhotel.com/'],['Silan','https://www.alexanderhotel.com/silan']]
+  links:[['1415 area','https://www.thecondoroom.com/miami/mid-beach/the-alexander/unit-1415/'],['1515 area','https://www.realtor.com/realestateandhomes-detail/5225-Collins-Ave-Apt-1515_Miami-Beach_FL_33140_M67173-02314'],['Hotel amenities','https://www.alexanderhotel.com/'],['Silan','https://www.alexanderhotel.com/silan']]
+})
+
+// This home can take the full family on its own. The separate second address
+// from the original pass is retained as an unselected research alternative.
+stays.splice(2,0,{
+  id:'surfside-house',folder:'surf',name:'Surf Side Beach House',town:'Hollywood Beach',tag:'New · one home',rooms:'3 bedrooms · 3 baths',units:1,
+  price:7295.96,kind:'Vrbo checkout',date:'Dec 27 – Jan 2',review:'10 / 10 · 15 Vrbo reviews',
+  sand:'1 min to sand',walk:'Vrbo puts both sand and the Broadwalk a minute away, Nick’s two minutes away and Margaritaville Coffee four. Charnow Park is close by. The map starts at an approximate pin near Broadwalk Restaurant. Verify the entrance and stroller route.',
+  meal:'Broadwalk Restaurant',coffee:'Margaritaville Coffee',table:'One kitchen, living room and outdoor dining patio. Confirm whether the group can eat at one table. More crowded than the six-bedroom house.',
+  beds:'Two king rooms and a third room with two queens. Four couples would fill those beds, with two couples sharing one bedroom. Adult nine needs the queen sofa bed. Check crib space.',
+  baby:'Short walks make naps practical. Ask about steps, the crib and door latches before relying on an easy stroller route.',
+  work:'A desk is visible in one bedroom. With three full rooms and the sofa in use, quiet calls will need planning.',
+  note:'One house for all ten and a short walk to breakfast and the sand. The Dec 27 arrival keeps New Year’s Eve. This is the value choice if the whole family is comfortable sharing bedrooms.',
+  catch:'Three bedrooms for nine adults. Two couples share the two-queen room, and another adult sleeps on the sofa.',
+  risk:'Choose a $3,000 refundable deposit ($10,295.96 including the deposit) or $89 damage protection ($7,384.96 total). Vrbo showed a full refund before Dec 13 and a partial refund before Dec 20. Check the current deadline.',
+  scores:[9,6.5,9.5,10,8.5,6,4.5],hero:[0,3,2],compare:[0,3,1,4,2],
+  links:[['Property details and size','https://www.travelocity.com/Fort-Lauderdale-Hotels-Sea-Suite.h114943434.Hotel-Information']]
+})
+
+stays.splice(3,0,{
+  id:'bungalow',folder:'bungalow',name:'Beachside Bungalow',town:'South Siesta Key',tag:'New · connected',drive:'~4 h',rooms:'4 bedrooms · 2 baths',units:2,joined:true,
+  price:17410.87,kind:'Vrbo checkout · 7 nights',date:'Dec 26 – Jan 2',review:'Review history for the full duplex is limited',
+  sand:'3 min to sand',walk:'Vrbo gives three minutes to Crescent Beach and 14 to Siesta Key Beach. Toasted Mango Cafe and Miguel’s are listed at one minute, Anna’s Deli at two and Captain Curt’s at three. Allow a few extra minutes from the approximate map pin.',
+  meal:'Captain Curt’s',coffee:'Toasted Mango Cafe',table:'Two kitchens and two living rooms. The shared yard has outdoor dining, grills and shaded seating. Confirm whether ten people can eat together indoors.',
+  beds:'Each half has a king room and a queen room. Four couples get private rooms. The ninth adult gets a sleeper sofa. The listing calls it a double in the bed grid and a queen in the description. Confirm mattress size.',
+  baby:'Two private hot tubs near the doors plus a community pool. Verify covers, locks and crib placement. Check the sidewalk and stroller access to Crescent Beach.',
+  work:'One lounge can stay available for work while the family uses the other. Wi-Fi is listed. Check desks and upload speed.',
+  note:'One booking reserves the entire duplex. The host explicitly says the two sides can open into each other. That gives everyone two kitchens, two lounges and a common yard near breakfast and the beach.',
+  catch:'Seven nights, nonrefundable. Two bathrooms for nine adults and a sleeper sofa for the ninth adult. Confirm the connecting doors will be unlocked.',
+  risk:'Vrbo showed $16,800.60 less a $1,260 discount, plus $1,870.27 tax. Nonrefundable. The full duplex is the relevant listing. Individual Sea Turtle or Crabby Bungalow bookings only cover one side.',
+  scores:[8,8,9,9,7,5,7.5],hero:[0,3,10],compare:[10,3,20,2,47],
+  links:[['Manager · full duplex','https://www.thecottagesonthekey.com/vacation-rentals/rental/beachside-bungalow-1136/'],['Area estimate','https://www.realtor.com/realestateandhomes-detail/1136-Seaside-Dr_Sarasota_FL_34242_M56225-43473'],['Drive to Miami','https://www.rome2rio.com/s/Siesta-Key/Miami']]
 })

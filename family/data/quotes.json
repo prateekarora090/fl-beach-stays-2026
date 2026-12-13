@@ -7,7 +7,6 @@
     "age": 1
   },
   "currency": "USD",
-  "nights": 6,
   "submissions": 0,
   "quotes": [
     {
@@ -24,7 +23,8 @@
       "usd_due_at_booking": 13606.08,
       "refund": "Unresolved. FAQ mentions a nonrefundable deposit and a 14-day cutoff. Obtain the property-specific terms.",
       "stage": "itemized manager quote, 9 adults and 1 child (no age input)",
-      "url": "https://skyrun.com/anna-maria-island/vrp/unit/Villa-Del-Sol--AMIS--67--15/"
+      "url": "https://skyrun.com/anna-maria-island/vrp/unit/Villa-Del-Sol--AMIS--67--15/",
+      "nights": 6
     },
     {
       "id": "villa-del-sol",
@@ -36,7 +36,8 @@
       "usd_before_tax": 14251.2,
       "refund": "Full refund within 24 hours of booking as displayed. Recheck before paying.",
       "stage": "checkout preview",
-      "url": "https://www.airbnb.com/rooms/1624164664663257053?check_in=2026-12-26&check_out=2027-01-01&adults=9&infants=1"
+      "url": "https://www.airbnb.com/rooms/1624164664663257053?check_in=2026-12-26&check_out=2027-01-01&adults=9&infants=1",
+      "nights": 6
     },
     {
       "id": "southern-exposure",
@@ -48,7 +49,8 @@
       "usd_before_tax": 16295,
       "refund": "Full refund within 24 hours of booking as displayed. Recheck before paying.",
       "stage": "checkout preview",
-      "url": "https://www.airbnb.com/rooms/1547799614557075231?check_in=2026-12-27&check_out=2027-01-02&adults=9&infants=1"
+      "url": "https://www.airbnb.com/rooms/1547799614557075231?check_in=2026-12-27&check_out=2027-01-02&adults=9&infants=1",
+      "nights": 6
     },
     {
       "id": "summer-house",
@@ -60,7 +62,8 @@
       "usd_before_tax": 20070,
       "refund": "Full refund within 24 hours of booking as displayed. Recheck before paying.",
       "stage": "checkout preview",
-      "url": "https://www.airbnb.com/rooms/1656157346769137239?check_in=2026-12-26&check_out=2027-01-01&adults=9&infants=1"
+      "url": "https://www.airbnb.com/rooms/1656157346769137239?check_in=2026-12-26&check_out=2027-01-01&adults=9&infants=1",
+      "nights": 6
     },
     {
       "id": "bw6",
@@ -73,7 +76,8 @@
       "refund": "Full refund within 24 hours of booking as displayed. Recheck before paying.",
       "usd_separate_security_deposit": 500,
       "stage": "checkout preview",
-      "url": "https://www.airbnb.com/rooms/655730077588511829?check_in=2026-12-25&check_out=2026-12-31&adults=9&infants=1"
+      "url": "https://www.airbnb.com/rooms/655730077588511829?check_in=2026-12-25&check_out=2026-12-31&adults=9&infants=1",
+      "nights": 6
     },
     {
       "id": "bw6",
@@ -86,7 +90,8 @@
       "refund": "Full refund within 24 hours of booking as displayed. Recheck before paying.",
       "usd_separate_security_deposit": 500,
       "stage": "checkout preview",
-      "url": "https://www.airbnb.com/rooms/655730077588511829?check_in=2026-12-26&check_out=2027-01-01&adults=9&infants=1"
+      "url": "https://www.airbnb.com/rooms/655730077588511829?check_in=2026-12-26&check_out=2027-01-01&adults=9&infants=1",
+      "nights": 6
     },
     {
       "id": "bw6",
@@ -99,7 +104,38 @@
       "refund": "Full refund within 24 hours of booking as displayed. Recheck before paying.",
       "usd_separate_security_deposit": 500,
       "stage": "checkout preview",
-      "url": "https://www.airbnb.com/rooms/655730077588511829?check_in=2026-12-27&check_out=2027-01-02&adults=9&infants=1"
+      "url": "https://www.airbnb.com/rooms/655730077588511829?check_in=2026-12-27&check_out=2027-01-02&adults=9&infants=1",
+      "nights": 6
+    },
+    {
+      "id": "surfside-house",
+      "channel": "Vrbo",
+      "checkin": "2026-12-27",
+      "checkout": "2027-01-02",
+      "usd_total": 7295.96,
+      "usd_tax": 780.46,
+      "usd_before_tax": 6515.5,
+      "usd_separate_security_deposit": 3000,
+      "usd_damage_waiver_alternative": 89,
+      "stage": "Checkout preview for 9 adults plus infant. No payment made.",
+      "refund": "Full refund before Dec 13 shown. Then partial through the next cutoff, Dec 20. Recheck exact time.",
+      "url": "https://www.vrbo.com/4535771?chkin=2026-12-27&chkout=2027-01-02&adults=9&children=1_1",
+      "nights": 6
+    },
+    {
+      "id": "bungalow",
+      "channel": "Vrbo",
+      "checkin": "2026-12-26",
+      "checkout": "2027-01-02",
+      "nights": 7,
+      "usd_total": 17410.87,
+      "usd_tax": 1870.27,
+      "usd_before_tax": 15540.6,
+      "usd_rent": 16800.6,
+      "usd_discount": 1260,
+      "stage": "Checkout preview for 10 guests, 9 adults and 1 infant. Two adjoining units in one booking.",
+      "refund": "Nonrefundable.",
+      "url": "https://www.vrbo.com/20279484ha?chkin=2026-12-26&chkout=2027-01-02&adults=9&children=1_1"
     }
   ],
   "photos_villa_del_sol": {
@@ -187,5 +223,9 @@
         }
       ]
     }
+  ],
+  "nights_supported": [
+    6,
+    7
   ]
 }

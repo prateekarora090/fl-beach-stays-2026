@@ -1,0 +1,264 @@
+{
+  "checked": "2026-12-12",
+  "timezone": "America/New_York",
+  "currency": "USD",
+  "party": {
+    "adults": 9,
+    "infants": 1,
+    "age": 1
+  },
+  "source": "Vrbo US live search, property calendar, gallery and price review before any selections or submission",
+  "area": "Dania Beach, Hollywood Beach and Hallandale Beach",
+  "minimumBedrooms": null,
+  "method": "Checked all priced map markers without bedroom restrictions for the full party. Cross-checked Surf Side on its own calendar, cleared initial dates and inspected disabled arrivals. Also compared earlier searches for five adults and one infant, and for four adults separately.",
+  "windows": [
+    {
+      "start": "2026-12-26",
+      "end": "2027-01-02",
+      "priced": 11,
+      "surfSide": false,
+      "url": "https://www.vrbo.com/search?startDate=2026-12-26&endDate=2027-01-02&adults=9&children=1_1&sort=RECOMMENDED&latLong=26.01647%2C-80.03776&mapBounds=25.94715%2C-80.1264&mapBounds=26.09566%2C-79.94912"
+    },
+    {
+      "start": "2026-12-27",
+      "end": "2027-01-02",
+      "priced": 11,
+      "surfSide": true,
+      "url": "https://www.vrbo.com/search?startDate=2026-12-27&endDate=2027-01-02&adults=9&children=1_1&sort=RECOMMENDED&latLong=26.01647%2C-80.03776&mapBounds=25.94715%2C-80.1264&mapBounds=26.09566%2C-79.94912"
+    }
+  ],
+  "limits": "Two unrestricted map windows only. The map lost its boundary in subsequent earlier-date searches, so those results were discarded. See the first ledger for all five 4+ bedroom searches. No other compact whole-home return on the beach surfaced in this bounded second pass.",
+  "candidates": [
+    {
+      "name": "Surf Side Beach House + Steps to sand & free parking!",
+      "id": "4535771",
+      "url": "https://www.vrbo.com/4535771",
+      "datedUrl": "https://www.vrbo.com/4535771?chkin=2026-12-27&chkout=2027-01-02&startDate=2026-12-27&endDate=2027-01-02&adults=9&children=1_1",
+      "start": "2026-12-27",
+      "end": "2027-01-02",
+      "calendar": "Dec 25 and 26 were disabled for new arrivals after clearing the calendar. Dec 27 was enabled. Only one of the five requested windows qualified.",
+      "checkIn": "16:00",
+      "checkOut": "10:00",
+      "rating": 10,
+      "reviews": 15,
+      "quote": {
+        "nights": 6,
+        "guests": 10,
+        "source": "Vrbo price review, 6 nights and 10 guests. No booking made.",
+        "base": 7152,
+        "discount": 636.5,
+        "beforeTax": 6515.5,
+        "tax": 780.46,
+        "total": 7295.96,
+        "requiredChoice": "Choose refundable damage deposit or damage protection at checkout. No choice was made.",
+        "refundableDamageDeposit": 3000,
+        "combinedWithDeposit": 10295.96,
+        "damageProtection": 89,
+        "combinedWithProtection": 7384.96
+      },
+      "terms": "Free cancellation advertised before Dec 13, 2026. The policy shows a 50% penalty from Dec 13 at 11:59 pm to Dec 20 at 11:59 pm local time, then no refund. Check exact cutoff immediately as these labels differ. Primary renter 25+, children ages 0–17 allowed. No events, pets or smoking.",
+      "layout": "1,440 sq ft, 3 bedrooms, 3 baths. King, king, two queens and a living-room queen sofa bed. Listed capacity 10. With four couples, two couples share one bedroom and the ninth adult needs the common area. Confirm a crib and placement.",
+      "sizeSqFt": 1440,
+      "sizeSources": [
+        "https://www.travelocity.com/Fort-Lauderdale-Hotels-Sea-Suite.h114943434.Hotel-Information",
+        "https://hollywoodbeachvillas.com/property/surf-side-beach-house-steps-to-sand-free-parking/HA-3214535771"
+      ],
+      "location": "Central Hollywood Beach near Charnow Park and Hollywood Beach Theatre. The theatre was shown as 0.1 mi from the property in the nearby landmark search. Approximate area only.",
+      "beach": "Vrbo lists 1 minute and 0.2 km to the beach and North Broadwalk. Guests corroborate a short walk. Do not assume a direct sand entrance, water view or a crossing-free route.",
+      "food": "Vrbo walking estimates are 1 min to Broadwalk Restaurant & Grille, 2 min to Nick’s Bar & Grill, 4 min to Margaritaville Coffee Shop and 8 min to Why Not? Seafood Pasta and Burgers.",
+      "amenities": "Full kitchen, laundry, dining, desk in one bedroom, patio with grill and on-site parking. Reviews mention towels, toys and beach chairs.",
+      "photos": [
+        "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/e0efc720.jpg",
+        "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/48fb5e69.jpg",
+        "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/846092ad.jpg",
+        "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/ed24e6b2.jpg",
+        "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/7e0d9a01.jpg",
+        "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/01b2003f.jpg",
+        "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/c3ea6a8d.jpg",
+        "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/96fb5f0e_edited_e88c.jpg",
+        "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/c0d29bbc.jpg",
+        "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/18d60083.jpg",
+        "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/3f1dbbee.jpg",
+        "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/7912f7a2.jpg",
+        "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/bb077a3a.jpg",
+        "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/ff288835.jpg",
+        "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/296be8a9.jpg",
+        "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/b282ed2d.jpg",
+        "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/a52586a1.jpg",
+        "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/bd03e2ac.jpg",
+        "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/f50a4f0c.jpg",
+        "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/d4f9bb00.jpg",
+        "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/dd7b62ca.jpg",
+        "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/5b8845a2.jpg",
+        "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/b6ea2be8.jpg",
+        "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/619251fc.jpg",
+        "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/fccd4a33.jpg",
+        "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/d5525745.jpg",
+        "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/13fc1d07.jpg",
+        "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/9f0e3589.jpg",
+        "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/5a8252f1.jpg",
+        "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/595e9ed9.jpg",
+        "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/f40cf87a.jpg",
+        "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/cc485a96.jpg",
+        "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/2d2ae331.jpg",
+        "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/0b87c2dd.jpg",
+        "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/320c9e9e.jpg",
+        "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/c31a8c7d.jpg"
+      ],
+      "gallery": [
+        {
+          "url": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/e0efc720.jpg",
+          "caption": "Beach view"
+        },
+        {
+          "url": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/48fb5e69.jpg",
+          "caption": "Kitchen and dining"
+        },
+        {
+          "url": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/846092ad.jpg",
+          "caption": "House and patio"
+        },
+        {
+          "url": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/ed24e6b2.jpg",
+          "caption": "Living room with blue sofa"
+        },
+        {
+          "url": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/7e0d9a01.jpg",
+          "caption": "Living room angle"
+        },
+        {
+          "url": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/01b2003f.jpg",
+          "caption": "Bedroom with desk and TV"
+        },
+        {
+          "url": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/c3ea6a8d.jpg",
+          "caption": "Kitchen"
+        },
+        {
+          "url": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/96fb5f0e_edited_e88c.jpg",
+          "caption": "Storage"
+        },
+        {
+          "url": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/c0d29bbc.jpg",
+          "caption": "Kitchen glassware"
+        },
+        {
+          "url": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/18d60083.jpg",
+          "caption": "Bathroom with shower"
+        },
+        {
+          "url": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/3f1dbbee.jpg",
+          "caption": "Dishes and storage"
+        },
+        {
+          "url": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/7912f7a2.jpg",
+          "caption": "Area aerial"
+        },
+        {
+          "url": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/bb077a3a.jpg",
+          "caption": "Living room with sectional"
+        },
+        {
+          "url": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/ff288835.jpg",
+          "caption": "Outdoor dining"
+        },
+        {
+          "url": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/296be8a9.jpg",
+          "caption": "Bed detail"
+        },
+        {
+          "url": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/b282ed2d.jpg",
+          "caption": "Kitchen and appliances"
+        },
+        {
+          "url": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/a52586a1.jpg",
+          "caption": "Sofa seating"
+        },
+        {
+          "url": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/bd03e2ac.jpg",
+          "caption": "Kitchen island"
+        },
+        {
+          "url": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/f50a4f0c.jpg",
+          "caption": "Double vanity"
+        },
+        {
+          "url": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/d4f9bb00.jpg",
+          "caption": "Beach aerial"
+        },
+        {
+          "url": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/dd7b62ca.jpg",
+          "caption": "Bedroom with seating"
+        },
+        {
+          "url": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/5b8845a2.jpg",
+          "caption": "Patio"
+        },
+        {
+          "url": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/b6ea2be8.jpg",
+          "caption": "Bed detail"
+        },
+        {
+          "url": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/619251fc.jpg",
+          "caption": "Kitchen and dining"
+        },
+        {
+          "url": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/fccd4a33.jpg",
+          "caption": "Small appliances"
+        },
+        {
+          "url": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/d5525745.jpg",
+          "caption": "Bathroom"
+        },
+        {
+          "url": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/13fc1d07.jpg",
+          "caption": "Bedroom with two beds"
+        },
+        {
+          "url": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/9f0e3589.jpg",
+          "caption": "Bedroom with two beds and TV"
+        },
+        {
+          "url": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/5a8252f1.jpg",
+          "caption": "Bedroom with TV"
+        },
+        {
+          "url": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/595e9ed9.jpg",
+          "caption": "Bedroom"
+        },
+        {
+          "url": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/f40cf87a.jpg",
+          "caption": "Beach with lifeguard tower"
+        },
+        {
+          "url": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/cc485a96.jpg",
+          "caption": "Lifeguard tower"
+        },
+        {
+          "url": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/2d2ae331.jpg",
+          "caption": "Area aerial"
+        },
+        {
+          "url": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/0b87c2dd.jpg",
+          "caption": "Patio with grill"
+        },
+        {
+          "url": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/320c9e9e.jpg",
+          "caption": "Laundry"
+        },
+        {
+          "url": "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/c31a8c7d.jpg",
+          "caption": "Dining area"
+        }
+      ],
+      "decision": "Use as one low-cost home only if sharing a bedroom and converting the lounge for sleep work for the family."
+    }
+  ],
+  "benchmark": {
+    "name": "320 Polk Street",
+    "url": "https://www.vrbo.com/3003845",
+    "size": "Approx. 2,800–3,000 sq ft. An advertised rental size of 3,000 differs from the 2,814 sq ft residential listing. The 7,177 sq ft figure is the lot.",
+    "rentalSource": "https://www.google.com.jm/travel/hotels/entity/CiQI2saZpqXl_9tXENKYgJT638PR-gEaDS9nLzExbnRobGRqeG4QAg?rp=OAHCAhwiGg0AABFDEhMI3PjnoZv5lQMV-AHUAR0iABvf&ts=CAEaIgoCGgASHBIUCgcI6g8QChgXEgcI6g8QChgdGAYyAhAAOAEqCQoFOgNVU0QaAA",
+    "realEstateSource": "https://www.realtor.com/rentals/details/320-Polk-St_Hollywood_FL_33019_M61218-17224"
+  }
+}

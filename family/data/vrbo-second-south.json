@@ -1,0 +1,857 @@
+{
+  "checked": "2026-12-12",
+  "timezone": "America/New_York",
+  "currency": "USD",
+  "scope": "Second pass in Miami Beach and Sunny Isles. Verified apartment sizes, large and connecting suites, alternative guest counts and specific homes absent from initial results. No new single-home or connecting stay confirmed available.",
+  "firstPass": "vrbo-south.json",
+  "submissions": 0,
+  "sizes": [
+    {
+      "id": "roami-250-collins",
+      "totalSqFt": 2008,
+      "level": "Estimate from matching property room types, not confirmed unit assignments.",
+      "units": [
+        {
+          "id": "20181042ha",
+          "sqFt": 1110,
+          "room": "3-bedroom, 1 king + 2 queens"
+        },
+        {
+          "id": "20181037ha",
+          "sqFt": 898,
+          "room": "Standard two-bedroom with 2 queens. Terrace category instead has one king and one queen."
+        }
+      ],
+      "evidence": "Roami lists multiple units in this building and disclaims identical layouts. Vrbo 3BR details list an office but omit dimensions. Expedia gives square footage by matching bedroom category. Do not treat aggregate square footage as contiguous or guaranteed.",
+      "source": "https://www.expedia.com/Miami-Hotels-Roami-At-250-Collins.h55307250.Hotel-Information"
+    },
+    {
+      "id": "alexander-1415-1515",
+      "totalSqFt": 1920,
+      "level": "Property records by unit. Not confirmed by Vrbo.",
+      "units": [
+        {
+          "id": "4022328",
+          "unit": "1415",
+          "sqFt": 960,
+          "source": "https://www.thecondoroom.com/miami/mid-beach/the-alexander/unit-1415/"
+        },
+        {
+          "id": "4002099",
+          "unit": "1515",
+          "sqFt": 960,
+          "source": "https://www.realtor.com/realestateandhomes-detail/5225-Collins-Ave-Apt-1515_Miami-Beach_FL_33140_M67173-02314"
+        }
+      ],
+      "evidence": "Two separate condos at 5225 Collins Ave. The total is not contiguous shared space."
+    }
+  ],
+  "wholeGroupChecks": [
+    {
+      "id": "4571413",
+      "source": "https://www.vrbo.com/en-ca/cottage-rental/p4571413vb",
+      "name": "Ocean Reserve, Sunny Isles Beach",
+      "bedrooms": 4,
+      "sleeps": 10,
+      "start": "2026-12-26",
+      "end": "2027-01-01",
+      "adults": 9,
+      "infants": 1,
+      "age": 1,
+      "price": null,
+      "availability": "Vrbo said sold out for these dates. First suggested alternate was Dec 31–Jan 6, outside flexibility.",
+      "beach": "4-minute walk and 0.4 km per area panel, not oceanfront despite title.",
+      "food": "Area panel lists Miami Juice at 12 minutes walking, Burger King at 19 minutes and multiple drives."
+    },
+    {
+      "id": "3128528",
+      "source": "https://www.vrbo.com/3128528",
+      "name": "Ocean View South Beach Huge Two Story Penthouse",
+      "bedrooms": 3,
+      "sleeps": 10,
+      "start": "2026-12-26",
+      "end": "2027-01-01",
+      "adults": 9,
+      "infants": 1,
+      "age": 1,
+      "price": null,
+      "availability": "Check-in not allowed December 26. Vrbo offered February instead.",
+      "beach": "5-minute walk per listing.",
+      "rating": 8.6,
+      "reviews": 32
+    }
+  ],
+  "mapChecks": [
+    {
+      "start": "2026-12-26",
+      "end": "2027-01-01",
+      "adults": 9,
+      "infants": 1,
+      "minimumBedrooms": 3,
+      "priced": 26,
+      "source": "https://www.vrbo.com/search?startDate=2026-12-26&endDate=2027-01-01&adults=9&children=1_1&sort=RECOMMENDED&bedroom_count_gt=3&latLong=25.8312%2C-80.06499&mapBounds=25.71087%2C-80.15426&mapBounds=25.95142%2C-79.97573",
+      "result": "One extra listing relative to 4+ bedrooms. Vrbo 4624549 was $7,897 before tax for three separate hotel rooms. No confirmed connection or private common room."
+    },
+    {
+      "start": "2026-12-26",
+      "end": "2027-01-01",
+      "adults": 9,
+      "infants": 0,
+      "minimumBedrooms": 3,
+      "priced": 27,
+      "result": "Same map. Added North Bay Village listing at $4,786 per night, over cap and not Atlantic beachfront."
+    },
+    {
+      "start": "2026-12-25",
+      "end": "2026-12-31",
+      "adults": 9,
+      "infants": 0,
+      "minimumBedrooms": 3,
+      "priced": 27,
+      "result": "Same map. No new budget-fit home. North Bay Village rate $4,706 per night."
+    },
+    {
+      "start": "2026-12-25",
+      "end": "2027-01-01",
+      "adults": 9,
+      "infants": 0,
+      "priced": 168,
+      "screened": 50,
+      "result": "Vrbo reset map and bedrooms to Miami-Dade County. Only first page screened. No suitable new leads."
+    },
+    {
+      "start": "2026-12-26",
+      "end": "2027-01-02",
+      "adults": 9,
+      "infants": 0,
+      "priced": 185,
+      "screened": 50,
+      "result": "Miami-Dade County first page. Vrbo 4790006, Versace Mansion Neighbor first floor, $8,351 for nine only. One bedroom, sleeps nine, other floors excluded."
+    }
+  ],
+  "managerReview": {
+    "name": "HORA Vacation Rentals, Alexander Resort, Miami Beach",
+    "source": "https://www.horarentals.com/sitemap",
+    "method": "Read published calendar rows for every Alexander rental listed in HORA’s sitemap. Each available array corresponds to the eight dates below in order. A false means the calendar showed Not Available. Unit 1103 used a cached property page that included an eight-night calendar slice in the public text. Ignore the default dates in that link.",
+    "dates": [
+      "2026-12-25",
+      "2026-12-26",
+      "2026-12-27",
+      "2026-12-28",
+      "2026-12-29",
+      "2026-12-30",
+      "2026-12-31",
+      "2027-01-01"
+    ],
+    "total": 36,
+    "capacityAtLeast10": 13,
+    "eligibleAllTripWindows": 0,
+    "finding": "All 13 large enough units show Dec 29 unavailable. That night is common to all five trip windows. None of the other 23 units has six uninterrupted nights. These are indexed manager calendars, not live availability. This covers HORA inventory only.",
+    "connected": [
+      {
+        "unit": "1419/21",
+        "sqFt": 2400,
+        "bedrooms": 5,
+        "guests": 17,
+        "vrbo": "https://www.vrbo.com/en-gb/p4392467vb",
+        "source": "https://www.horarentals.com/property/713511489960413951/alexander-141921"
+      },
+      {
+        "unit": "81921",
+        "sqFt": 2400,
+        "bedrooms": 6,
+        "guests": 17,
+        "access": "Interconnecting double doors",
+        "vrbo": "https://www.vrbo.com/en-ca/cottage-rental/p4112742vb",
+        "source": "https://www.horarentals.com/property/713511522122337965/alexander-81921"
+      }
+    ],
+    "calendars": [
+      {
+        "unit": "1001",
+        "bedrooms": 3,
+        "beds": 5,
+        "baths": 2,
+        "guests": 6,
+        "available": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "crawlAge": "4 days ago",
+        "source": "https://www.horarentals.com/property/713511456930268620/alexander-1001"
+      },
+      {
+        "unit": "1003",
+        "bedrooms": 4,
+        "beds": 8,
+        "baths": 3,
+        "guests": 11,
+        "available": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "crawlAge": "2 days ago",
+        "source": "https://www.horarentals.com/property/713511459849504281/alexander-1003"
+      },
+      {
+        "unit": "1005",
+        "bedrooms": 3,
+        "beds": 5,
+        "baths": 2,
+        "guests": 7,
+        "available": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true
+        ],
+        "crawlAge": "4 days ago",
+        "source": "https://www.horarentals.com/property/713511524123021070/alexander-1005"
+      },
+      {
+        "unit": "1010",
+        "bedrooms": 2,
+        "beds": 5,
+        "baths": 2,
+        "guests": 7,
+        "available": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        "crawlAge": "yesterday",
+        "source": "https://www.horarentals.com/property/713511462349309553/alexander-1010"
+      },
+      {
+        "unit": "1101",
+        "bedrooms": 2,
+        "beds": 3,
+        "baths": 2,
+        "guests": 6,
+        "available": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        "crawlAge": "4 days ago",
+        "source": "https://www.horarentals.com/property/713511463951533750/alexander-1101"
+      },
+      {
+        "unit": "1102",
+        "bedrooms": 2,
+        "beds": 3,
+        "baths": 2,
+        "guests": 5,
+        "available": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        "crawlAge": "last week",
+        "source": "https://www.horarentals.com/property/713511465566340868/alexander-1102"
+      },
+      {
+        "unit": "1103",
+        "bedrooms": 4,
+        "beds": 9,
+        "baths": 3,
+        "guests": 11,
+        "available": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "crawlAge": "last week",
+        "source": "https://www.horarentals.com/property/713511467223091032/alexander-1103?checkin=2026-12-06&checkout=2026-12-09&search_id=df51b2b7-1b31-5190-9602-b6b96c8f2d89"
+      },
+      {
+        "unit": "1104",
+        "bedrooms": 3,
+        "beds": 4,
+        "baths": 2,
+        "guests": 8,
+        "available": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "crawlAge": "4 days ago",
+        "source": "https://www.horarentals.com/property/713511491399060311/alexander-1104"
+      },
+      {
+        "unit": "1115",
+        "bedrooms": 3,
+        "beds": 5,
+        "baths": 2,
+        "guests": 7,
+        "available": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "crawlAge": "4 days ago",
+        "source": "https://www.horarentals.com/property/713511513444322723/alexander-1115"
+      },
+      {
+        "unit": "1119",
+        "bedrooms": 2,
+        "beds": 4,
+        "baths": 2,
+        "guests": 8,
+        "available": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true
+        ],
+        "crawlAge": "4 days ago",
+        "source": "https://www.horarentals.com/property/713511471828436921/alexander-1119"
+      },
+      {
+        "unit": "1121",
+        "bedrooms": 3,
+        "beds": 5,
+        "baths": 2,
+        "guests": 9,
+        "available": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true
+        ],
+        "crawlAge": "yesterday",
+        "source": "https://www.horarentals.com/property/713511475217434632/alexander-1121"
+      },
+      {
+        "unit": "1401",
+        "bedrooms": 3,
+        "beds": 6,
+        "baths": 2,
+        "guests": 7,
+        "available": [
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false
+        ],
+        "crawlAge": "4 days ago",
+        "source": "https://www.horarentals.com/property/713511476840630374/alexander-1401"
+      },
+      {
+        "unit": "1419",
+        "bedrooms": 3,
+        "beds": 6,
+        "baths": 2.5,
+        "guests": 10,
+        "available": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true
+        ],
+        "crawlAge": "4 days ago",
+        "source": "https://www.horarentals.com/property/713511478199584952/alexander-1419"
+      },
+      {
+        "unit": "1419/21",
+        "bedrooms": 5,
+        "beds": 12,
+        "baths": 4.5,
+        "guests": 17,
+        "available": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "crawlAge": "today",
+        "source": "https://www.horarentals.com/property/713511489960413951/alexander-141921"
+      },
+      {
+        "unit": "1420",
+        "bedrooms": 4,
+        "beds": 9,
+        "baths": 2,
+        "guests": 11,
+        "available": [
+          false,
+          false,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "crawlAge": "2 weeks ago",
+        "source": "https://www.horarentals.com/property/713511479684368656/alexander-1420"
+      },
+      {
+        "unit": "1421",
+        "bedrooms": 3,
+        "beds": 8,
+        "baths": 2,
+        "guests": 10,
+        "available": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "crawlAge": "2 days ago",
+        "source": "https://www.horarentals.com/property/713511481735383401/alexander-1421"
+      },
+      {
+        "unit": "1618",
+        "bedrooms": 2,
+        "beds": 5,
+        "baths": 2,
+        "guests": 8,
+        "available": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "crawlAge": "4 days ago",
+        "source": "https://www.horarentals.com/property/713511483366967754/alexander-1618"
+      },
+      {
+        "unit": "1620",
+        "bedrooms": 3,
+        "beds": 7,
+        "baths": 2,
+        "guests": 9,
+        "available": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "crawlAge": "4 days ago",
+        "source": "https://www.horarentals.com/property/713511484629453333/alexander-1620"
+      },
+      {
+        "unit": "1701",
+        "bedrooms": 2,
+        "beds": 3,
+        "baths": 2,
+        "guests": 5,
+        "available": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "crawlAge": "4 days ago",
+        "source": "https://www.horarentals.com/property/713511486177151593/alexander-1701"
+      },
+      {
+        "unit": "510",
+        "bedrooms": 2,
+        "beds": 3,
+        "baths": 2,
+        "guests": 6,
+        "available": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        "crawlAge": "2 days ago",
+        "source": "https://www.horarentals.com/property/713511434050339515/alexander-510"
+      },
+      {
+        "unit": "518",
+        "bedrooms": 4,
+        "beds": 7,
+        "baths": 3,
+        "guests": 11,
+        "available": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true
+        ],
+        "crawlAge": "2 weeks ago",
+        "source": "https://www.horarentals.com/property/713511438190117651/alexander-518"
+      },
+      {
+        "unit": "519",
+        "bedrooms": 4,
+        "beds": 7,
+        "baths": 2,
+        "guests": 11,
+        "available": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true
+        ],
+        "crawlAge": "4 days ago",
+        "source": "https://www.horarentals.com/property/713511443491717982/alexander-519"
+      },
+      {
+        "unit": "521",
+        "bedrooms": 4,
+        "beds": 8,
+        "baths": 2,
+        "guests": 11,
+        "available": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "crawlAge": "2 days ago",
+        "source": "https://www.horarentals.com/property/713511445458846657/alexander-521"
+      },
+      {
+        "unit": "603",
+        "bedrooms": 2,
+        "beds": 5,
+        "baths": 2,
+        "guests": 8,
+        "available": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        "crawlAge": "today",
+        "source": "https://www.horarentals.com/property/734072305193323840/alexander-603"
+      },
+      {
+        "unit": "604",
+        "bedrooms": 3,
+        "beds": 6,
+        "baths": 2,
+        "guests": 9,
+        "available": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true
+        ],
+        "crawlAge": "4 days ago",
+        "source": "https://www.horarentals.com/property/713511448139006994/alexander-604"
+      },
+      {
+        "unit": "611",
+        "bedrooms": 3,
+        "beds": 5,
+        "baths": 2,
+        "guests": 7,
+        "available": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "crawlAge": "4 days ago",
+        "source": "https://www.horarentals.com/property/713511492846095290/alexander-611"
+      },
+      {
+        "unit": "702",
+        "bedrooms": 4,
+        "beds": 7,
+        "baths": 2,
+        "guests": 9,
+        "available": [
+          false,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "crawlAge": "2 weeks ago",
+        "source": "https://www.horarentals.com/property/713511450055804000/alexander-702"
+      },
+      {
+        "unit": "718",
+        "bedrooms": 3,
+        "beds": 6,
+        "baths": 3,
+        "guests": 9,
+        "available": [
+          false,
+          false,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        "crawlAge": "4 days ago",
+        "source": "https://www.horarentals.com/property/713511451829994675/alexander-718"
+      },
+      {
+        "unit": "802",
+        "bedrooms": 3,
+        "beds": 6,
+        "baths": 2,
+        "guests": 9,
+        "available": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "crawlAge": "today",
+        "source": "https://www.horarentals.com/property/713511453495133444/alexander-802"
+      },
+      {
+        "unit": "807",
+        "bedrooms": 5,
+        "beds": 10,
+        "baths": 4,
+        "guests": 13,
+        "available": [
+          false,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "crawlAge": "2 days ago",
+        "source": "https://www.horarentals.com/property/713511455051220311/alexander-807"
+      },
+      {
+        "unit": "817",
+        "bedrooms": 3,
+        "beds": 6,
+        "baths": 2,
+        "guests": 7,
+        "available": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "crawlAge": "4 days ago",
+        "source": "https://www.horarentals.com/property/713511526123704167/alexander-817"
+      },
+      {
+        "unit": "819",
+        "bedrooms": 2,
+        "beds": 5,
+        "baths": 2,
+        "guests": 7,
+        "available": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "crawlAge": "4 days ago",
+        "source": "https://www.horarentals.com/property/713511510277623072/alexander-819"
+      },
+      {
+        "unit": "81921",
+        "bedrooms": 6,
+        "beds": 15,
+        "baths": 5,
+        "guests": 17,
+        "available": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "crawlAge": "last week",
+        "source": "https://www.horarentals.com/property/713511522122337965/alexander-81921"
+      },
+      {
+        "unit": "821",
+        "bedrooms": 4,
+        "beds": 10,
+        "baths": 3,
+        "guests": 10,
+        "available": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true
+        ],
+        "crawlAge": "yesterday",
+        "source": "https://www.horarentals.com/property/713511520503336539/alexander-821"
+      },
+      {
+        "unit": "901",
+        "bedrooms": 3,
+        "beds": 7,
+        "baths": 2,
+        "guests": 8,
+        "available": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        "crawlAge": "4 days ago",
+        "source": "https://www.horarentals.com/property/713511511779183975/alexander-901"
+      },
+      {
+        "unit": "903",
+        "bedrooms": 4,
+        "beds": 7,
+        "baths": 3,
+        "guests": 11,
+        "available": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "crawlAge": "4 days ago",
+        "source": "https://www.horarentals.com/property/713511515583417844/alexander-903"
+      }
+    ]
+  },
+  "limits": "Reduced-party searches serve discovery only. No infant permission assumed. Four-bedroom search across all five windows is in the first ledger. Reduced-occupancy second pass did not repeat all dates or all northern map bounds. One-off listings were checked for the preferred dates only. Inventory can change, particularly where calendars were indexed up to two weeks earlier."
+}

@@ -22,6 +22,7 @@
       </nav>
       <div class="topbar-right">
         <a class="btn" href="./family/">Photo guide ↗</a>
+        <a class="btn" href="./family/#rankings">Rankings ↗</a>
         <div class="seg-toggle" title="How separate hotel rooms are priced">
           <button id="hotelMode5" class="active" onclick="setHotelMode('five')">Hotels: 5 rms</button>
           <button id="hotelMode3" onclick="setHotelMode('three')">3 rms</button>
@@ -47,17 +48,32 @@
   </div>
 
   <main class="container">
-    <!-- Persistent Coverage / Anti-Silent-Failure Warning Banner -->
-    <div id="coverageRedBanner" class="coverage-red-banner" role="alert">
-      <div class="coverage-red-badge">🚨 UNVERIFIED PLATFORMS (2 OF 9 STILL BOT-BLOCKED)</div>
-      <div class="coverage-red-body">
-        <strong>7 of 9 local platforms verified live Dec 12–13</strong> (Marriott.com, Vrbo, Expedia, Hotels.com, Hilton.com, Whimstay, e-domizil/HomeToGo, By The Sea Realty &amp; Fontainebleau/Solé Synxis — plus Ocean Miami Direct &amp; Vacasa).
-        <strong>Still blocked &amp; unverified (anti-bot gates never bypassed):</strong>
-        <span class="coverage-red-chip">TripAdvisor / FlipKey (DataDome HTTP 403)</span>
-        <span class="coverage-red-chip">Priceline (PerimeterX HTTP 403)</span>
-        · <a href="https://github.com/prateekarora090/fl-beach-stays-2026/issues/1" target="_blank" rel="noopener">Full Coverage Ledger (Issue #1) ↗</a>
+    <section class="family-entry" aria-label="Photo guide and rankings">
+      <div class="entry-photos">
+        <img src="./family/photos/surf/00_t.webp" alt="Hollywood Beach near Surf Side">
+        <img src="./family/photos/bungalow/00_t.webp" alt="Shared patio at Beachside Bungalow">
       </div>
-    </div>
+      <div>
+        <a class="entry-title" href="./family/#rankings">Rank all 10 stays&nbsp;→</a>
+        <p>Price, space, staying together, food on foot and the walk to the sand.</p>
+      </div>
+      <a class="entry-compare" href="./family/#compare/surfside-house,bungalow,bw6">Compare two Vrbo finds with Broadwalk →</a>
+    </section>
+
+    <!-- Keep unverified sources visible. Expand for the research log. -->
+    <details id="coverageRedBanner" class="family-coverage">
+      <summary>Search coverage · TripAdvisor / FlipKey and Priceline remain unverified</summary>
+      <div class="coverage-red-banner">
+        <div class="coverage-red-badge">🚨 UNVERIFIED PLATFORMS (2 OF 9 STILL BOT-BLOCKED)</div>
+        <div class="coverage-red-body">
+          <strong>7 of 9 local platforms verified live Dec 12–13</strong> (Marriott.com, Vrbo, Expedia, Hotels.com, Hilton.com, Whimstay, e-domizil/HomeToGo, By The Sea Realty &amp; Fontainebleau/Solé Synxis — plus Ocean Miami Direct &amp; Vacasa).
+          <strong>Still blocked &amp; unverified (anti-bot gates never bypassed):</strong>
+          <span class="coverage-red-chip">TripAdvisor / FlipKey (DataDome HTTP 403)</span>
+          <span class="coverage-red-chip">Priceline (PerimeterX HTTP 403)</span>
+          · <a href="https://github.com/prateekarora090/fl-beach-stays-2026/issues/1" target="_blank" rel="noopener">Full Coverage Ledger (Issue #1) ↗</a>
+        </div>
+      </div>
+    </details>
 
     <!-- TAB 1: FAMILY SHORTLIST (Editorial Start-Here Guide) -->
     <div id="view-shortlist" class="view-panel"></div>

@@ -1,0 +1,62 @@
+{
+  "checked": "2026-12-12",
+  "timezone": "America/New_York",
+  "party": {
+    "adults": 9,
+    "infants": 1,
+    "age": 1
+  },
+  "currency": "USD",
+  "region": "Siesta Key destination 6881, including mainland spillover",
+  "source": "Vrbo public map. No bedroom minimum. Priced names screened from the visible map, listing and checkout checked for the duplex.",
+  "windows": [
+    {
+      "start": "2026-12-26",
+      "end": "2027-01-01",
+      "priced": 13,
+      "url": "https://www.vrbo.com/search?regionId=6881&destination=Siesta+Key%2C+Florida%2C+United+States+of+America&startDate=2026-12-26&endDate=2027-01-01&adults=9&children=1_1&sort=RECOMMENDED"
+    },
+    {
+      "start": "2026-12-26",
+      "end": "2027-01-02",
+      "priced": 15,
+      "url": "https://www.vrbo.com/search?regionId=6881&destination=Siesta+Key%2C+Florida%2C+United+States+of+America&startDate=2026-12-26&endDate=2027-01-02&adults=9&children=1_1&sort=RECOMMENDED"
+    }
+  ],
+  "limits": "Two Saturday-arrival windows. A missing pin is not proof of a sellout. These observations are separate from the 858 in the Atlantic search.",
+  "candidates": [
+    {
+      "name": "Beachside Bungalow",
+      "id": "20279484ha",
+      "source": "https://www.vrbo.com/20279484ha?chkin=2026-12-26&chkout=2027-01-02&adults=9&children=1_1",
+      "manager": "https://www.thecottagesonthekey.com/vacation-rentals/rental/beachside-bungalow-1136/",
+      "checkout": {
+        "id": "bungalow",
+        "channel": "Vrbo",
+        "checkin": "2026-12-26",
+        "checkout": "2027-01-02",
+        "nights": 7,
+        "usd_total": 17410.87,
+        "usd_tax": 1870.27,
+        "usd_before_tax": 15540.6,
+        "usd_rent": 16800.6,
+        "usd_discount": 1260,
+        "stage": "Checkout preview for 10 guests, 9 adults and 1 infant. Two adjoining units in one booking.",
+        "refund": "Nonrefundable.",
+        "url": "https://www.vrbo.com/20279484ha?chkin=2026-12-26&chkout=2027-01-02&adults=9&children=1_1"
+      },
+      "layout": "The listing explicitly offers two adjoining bungalows that open to each other. Book both under this one listing. Two kings, two queens, two sleeper sofas and two baths. Verify sofa dimensions and unlocked connection.",
+      "walk": "Crescent Beach 3 min and Siesta Key Beach 14 min. Toasted Mango and Miguel’s 1 min, Anna’s Deli 2 min, Captain Curt’s 3 min, Daiquiri Deck South 5 min per Vrbo. Network uses an approximate pin and can yield longer routes."
+    },
+    {
+      "id": "3334892",
+      "source": "https://www.vrbo.com/3334892?chkin=2026-12-26&chkout=2027-01-01&adults=9&children=1_1",
+      "result": "5BR beachfront property explicitly unavailable for Dec 26 to Jan 1."
+    },
+    {
+      "id": "5231174",
+      "name": "Summer House",
+      "result": "Main-window search card showed $22,752 for six nights before unverified taxes and 12 min walk vs 2–5 min elsewhere. Keep the tax-inclusive Airbnb price and show conflicting times."
+    }
+  ]
+}
