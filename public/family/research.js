@@ -60,7 +60,7 @@ export function research({site,coverage,stays,axes,weights,page,escape:e,join,li
   const evidence=groups.flatMap(([key,g])=>(g.candidates||[]).map(c=>({...c,key})))
   const archive=groups.flatMap(([key,g])=>Object.entries(g.titles||{}).map(([name,sequence])=>({key,name,sequence})))
   const reference=stays.filter(s=>s.status)
-  const drafts=stays.filter(s=>pending(s)&&s.units===1)
+  const drafts=stays.filter(s=>pending(s)&&(s.units===1||s.joined))
   const alternatives=shortlist(stays).filter(s=>s.restriction&&s.compareWith)
   const shots=(folder,n)=>join(Array.from({length:n},(_,i)=>`<button class="photo" data-screen="${folder}" data-index="${i}"><img src="photos/${folder}/0${i}_t.webp" alt="${folder} · listing image ${i+1}"></button>`))
   page.innerHTML=`${photoReview(stays)}
@@ -77,9 +77,10 @@ export function research({site,coverage,stays,axes,weights,page,escape:e,join,li
    ${drafts.length?`<section class="short-checks"><h2>Full galleries · ${drafts.length} homes</h2><p>Select any photo to enlarge it here. Each gallery includes beach photos, walking routes and cancellation terms. These totals include the displayed fees and taxes for ten. No reservations or requests were submitted. Confirm occupancy, charges and safety with the host before paying.</p>
    ${join(drafts.map(researchLink))}</section>`:''}
    <section class="paper meal-review" id="coast-results">Loading search results…</section>
-   <section class="paper wcheck" id="statewide"><h2>Where we looked on Vrbo</h2>
+   <section class="paper wcheck" id="statewide"><h2>Where we looked on Vrbo &amp; Airbnb</h2>
    <div id="statewide-table">Loading the statewide search log…</div>
-   <div class="links">${link('data/vrbo-statewide.json','Full search log')}${link('data/quotes.json','Checkout evidence')}</div>
+   <p><b>Dec 13 zero-cap corridor sweep (Vrbo + Airbnb):</b> We followed up by slicing every Florida coastal corridor into tight map boxes across three windows (Dec 26–Jan 1, Dec 26–Jan 2 Sat–Sat, Dec 27–Jan 2) with zero 270/300 result caps and untagged village checks across Pinellas, Sarasota/AMI, SWFL, Southeast &amp; Northeast Atlantic, and 30A/Emerald Coast. That sweep uncovered 10 new Research homes above (including <a href="#stay/great-expectations">Great Expectations · $11,396 for 7 nights</a> next to Gritz Carlton and <a href="#stay/dunes-101">Dunes 101 · $4,539</a> at half the price of Dunes 205) plus major Airbnb-vs-Vrbo arbitrage: <a href="#stay/rendon-house">Daytona ($7,369 Airbnb vs $11,982 Vrbo)</a>, <a href="#stay/dune-allen-4kings">Dune Allen ($6,654 Airbnb vs $9,121+ Vrbo)</a>, <a href="#stay/grand-pelican">Grand Pelican ($12,461 Airbnb vs $15,481+ Vrbo)</a> and <a href="#stay/quiet-tide">Quiet Tide ($11,965 Airbnb vs $11,802+ pre-tax Vrbo)</a>.</p>
+   <div class="links">${link('data/vrbo-statewide.json','Initial Vrbo log')}${link('data/statewide-vrbo-airbnb-sweep.json','Zero-cap Vrbo + Airbnb sweep')}${link('data/delivery-statewide-additions.json','Live Uber Eats delivery checks')}${link('data/quotes.json','Checkout evidence')}</div>
    <details><summary>Other leads worth checking</summary>
     <p>Vrbo · Dec 13, 2026 ET · Search cards only, tax unverified. ${link('https://www.vrbo.com/9513467ha?chkin=2026-12-26&chkout=2027-01-02&adults=9&children=1_1','Beach Place 111')} showed $1,986 for Dec 26–Jan 2. Checkout failed twice. Madeira Beach has 12 mapped stops by John’s Pass across Gulf Boulevard, but cars and pavement sit below this balcony. Three bedrooms contain five queens. ${link('https://rentals-johnspasscondos.escapia.com/Unit/Details/167700','Confirm linens for ten')} and the full price.</p>
     <p>${link('https://www.vrbo.com/1416856','Cliffview · Blue Mountain Beach')} showed $4,602 for Dec 26–Jan 2 before tax confirmation. The screened dining porch and direct boardwalk are appealing. The nearest restaurant named by the host is 0.6 mile away, beyond the ten-minute sample. ${link('https://www.vrbo.com/791252','Port St. Joe · screened porch')} showed $4,575 for Dec 26–Jan 1 with five double or larger rooms and a bunk room. Coffee and restaurant walks need verification.</p>

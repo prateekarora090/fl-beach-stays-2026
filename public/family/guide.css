@@ -40,7 +40,13 @@ p{line-height:1.55;text-wrap:pretty}
 .photo:hover img{transform:scale(1.04)}
 .photo span,.ribbon{position:absolute;padding:6px 11px;border-radius:7px;font-size:12px;font-weight:650}
 .ribbon{top:15px;left:15px;pointer-events:none;background:#fffef6f5;box-shadow:0 1px 10px #11333314}
-.photo span{right:10px;bottom:10px;background:#10262dd9;color:white}
+.photo span{right:8px;top:8px;background:#10262de0;color:white;pointer-events:none}
+.photo .ph-cap{position:absolute;left:7px;bottom:7px;max-width:calc(100% - 14px);padding:3px 8px;border-radius:6px;background:#0f242cd4;color:#fff;font-style:normal;font-size:11.5px;font-weight:600;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;pointer-events:none;text-align:left}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 4px}
+.chip{display:inline-flex;align-items:center;gap:4px;font-size:12px;font-weight:650;line-height:1.2;padding:4px 9px;border-radius:999px;white-space:nowrap}
+.chip.good{background:#dff3eb;color:#0b5d47;border:1px solid #b5dfd0}
+.chip.warn{background:#fef3d6;color:#8a4a0c;border:1px solid #f2d493}
+.chip.bad{background:#fde4e4;color:#9b1c1c;border:1px solid #f4b6b6}
 .lead{grid-row:span 2}
 .inner{padding:22px 23px 0}
 .split{align-items:start;gap:10px}
@@ -136,7 +142,7 @@ dialog[open]{display:flex;flex-direction:column;gap:12px;align-items:center}
 @media(max-width:1020px){
  .wrap{width:94%}.cards{gap:16px}.inner,.actions,.ratings,.prices{padding:16px}.inner{padding-bottom:0}.metrics{grid-template-columns:1fr 1fr 1fr;font-size:13px;gap:8px}
  .intro aside{font-size:14px}.intro p{font-size:15px}.inner .price strong{font-size:21px}.details{gap:3%;grid-template-columns:1.3fr 1fr}
- .photo span{font-size:11px;padding:5px 7px;right:6px;bottom:6px}.columns{gap:13px}.columns .ratings{padding:10px}
+ .photo span{font-size:11px;padding:4px 7px;right:6px;top:6px;bottom:auto}.photo .ph-cap{font-size:10.5px;padding:2px 6px;left:5px;bottom:5px;max-width:calc(100% - 10px)}.columns{gap:13px}.columns .ratings{padding:10px}
 }
 @media(max-width:780px){
  .wrap{width:92%}.bar{height:60px}.brand{font-size:20px;gap:5px}.brand svg{width:31px}nav{gap:16px}nav a{font-size:13px}
