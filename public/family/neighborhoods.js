@@ -36,7 +36,8 @@ const sources={
   stewbys:'https://stewbys.com/contacts/',
   sandbar:'https://www.visitpanamacitybeach.com/listings/sandbar-seafood-%26-deli/397/',
   clearwater:'https://www.visitstpeteclearwater.com/communities/clearwater-beach',
-  treasure:'https://www.visitstpeteclearwater.com/communities/treasure-island'
+  treasure:'https://www.visitstpeteclearwater.com/communities/treasure-island',
+  seaside:'https://www.visitsouthwalton.com/neighborhoods/seaside/'
 }
 const spot=(label,source,note,lively=false,drive)=>({label,url:sources[source],note,lively,drive})
 export const neighborhoods={
@@ -89,7 +90,13 @@ export const neighborhoods={
   'kokomo-30a':spot('One music spot','winter','Allow 8 min to Local Catch for dinner and live music. Check the 30A crossing. Café Tango has closed and Goatfeathers lists a temporary closure.'),
   'le-fortune':spot('Beach cafés','pascalli','From the same row as The Brookie, cross Scenic Gulf Drive for coffee in 3 min or Pascalli in 6. Allow 10 min to Pompano Joe’s or Whale’s Tail.'),
   'el-dorado-clearwater':spot('North Clearwater Beach','clearwater','Cross the street for sand in 1–2 min. No food stops mapped within 10 min. Plan a ride south for Mandalay Avenue dining and sunset at Pier 60.'),
-  'modern-oceana':spot('Treasure Island beachfront','treasure','Watch the beach from the shared deck. Subway is the only mapped stop within 10 min. Plan a separate outing north for the Beach Trail.')
+  'modern-oceana':spot('Treasure Island beachfront','treasure','Watch the beach from the shared deck. Subway is the only mapped stop within 10 min. Plan a separate outing north for the Beach Trail.'),
+  'hollywood-broadwalk-pool':spot('Broadwalk & heated pool','broadwalk','Half a block (~1 min) to Hollywood Beach Broadwalk and 2–5 min to 8 cafés and bars including Taco Beach Shack and Taverna Opa. 20 local Indian Uber Eats spots.',true,'~35 min'),
+  'toast-to-the-coast':spot('Rosemary border · Gulf front','rosemary','Direct wooden boardwalk onto white sand and private oceanfront pool. About 8–9 min to Shades and Donut Hole, and ~10–12 min on foot into Rosemary Beach Town Square.',true),
+  'winston-at-rosemary':spot('Rosemary Town Square','rosemary','Bordering Rosemary Beach with 10 mapped restaurants inside 10 min (Shades 4 min, Restaurant Paradis 7 min, Amavida Coffee & La Crema 8 min). Allow 2–5 min on foot south to sand.',true),
+  'white-haven-rosemary':spot('Rosemary Town Square','rosemary','Bordering Rosemary Beach inside Pinecrest with 10 mapped stops (Shades 3 min, Paradis 7 min, La Crema & Amavida 9 min). Aerial confirms an inland ~5 min walk to sand.',true),
+  'feeling-good-seaside':spot('Seaside Town Center','seaside','Right on Seaside Ave with 23 Town Center cafés, food trucks and shops within 5 min (Black Bear Bread Co. 2 min, Great Southern Café 2 min). Flat ~3 min walk to Seaside’s private beach.',true),
+  'selah-seaside':spot('Seaside Town Center','seaside','Steps off the amphitheater on E Ruskin St with 23 Town Center stops inside 5 min (Black Bear Bread Co. & Pickle’s 2–3 min) and a flat ~2 min walk down to Ruskin beach pavilion.',true)
 }
 
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;')

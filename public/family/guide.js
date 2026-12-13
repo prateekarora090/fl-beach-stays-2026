@@ -1,15 +1,15 @@
-import {locationLine,neighborhoodNote} from './neighborhoods.js?v=coast5'
+import {locationLine,neighborhoodNote} from './neighborhoods.js?v=lively6'
 import {dining,delivery} from './food-check.js?v=porch3'
-import {pricing,source,checked,warning,overage,approaches} from './evidence.js?v=vrbo4'
+import {pricing,source,checked,warning,overage,approaches} from './evidence.js?v=lively6'
 import {shortlist,filters,highlights,listed,pending,topPick,placement,together} from './shortlist.js?v=gulf4'
-import {showMap} from './explore.js?v=deliv1'
+import {showMap} from './explore.js?v=lively6'
 import {welcome,ballot,invitation} from './welcome.js?v=deliv1'
 import {mapRow,openLocator,metricHints,registerFoodHints} from './locator.js?v=deliv1'
-import {overview,showRankings,dimensions} from './rankings.js?v=deliv1'
+import {overview,showRankings,dimensions} from './rankings.js?v=lively6'
 import {deliveryChipHtml,deliveryChipInfo,deliveryPlain,deliveryShort,deliveryTier,foodHoverHtml,deliverySectionHtml,deliveryCompareHtml} from './delivery.js?v=deliv1'
-import {poolChipHtml,poolInfo} from './pools.js?v=deliv1'
-import {stays, axes, weights} from './stays.js?v=coast5'
-import {research} from './research.js?v=deliv1'
+import {poolChipHtml,poolInfo} from './pools.js?v=lively6'
+import {stays, axes, weights} from './stays.js?v=lively6'
+import {research} from './research.js?v=lively6'
 
 const page = document.querySelector('#page')
 const dialog = document.querySelector('#gallery')
@@ -29,7 +29,7 @@ const isPair=s=>placement(s)?.view==='pairs'
 const homeHref=s=>isPair(s)?'#stays/pairs/'+s.id:'#stay/'+s.id
 const categories = {'Beach and location':'Beach & area','Living and kitchen':'Living','Pool and outdoor':'Outdoors','Dining and amenities':'Meals'}
 async function start(){
-  ;[site,quotes,walks,photos,coverage,screened,uberDelivery]=await Promise.all(['../data/site_data.json','data/quotes.json?v=vrbo4','data/walks.json?v=coast5','data/photos.json?v=vrbo4','data/coverage.json','data/screened-photos.json','data/delivery.json?v=deliv1'].map(file))
+  ;[site,quotes,walks,photos,coverage,screened,uberDelivery]=await Promise.all(['../data/site_data.json','data/quotes.json?v=lively6','data/walks.json?v=lively6','data/photos.json?v=lively6','data/coverage.json','data/screened-photos.json','data/delivery.json?v=lively6'].map(file))
   for(const s of stays){
     s.pics = s.folder ? photos[s.folder].map(p=>{
       const path = 'photos/'+s.folder+'/'+String(p.id).padStart(2,'0')
