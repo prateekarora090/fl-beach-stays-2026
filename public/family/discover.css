@@ -188,3 +188,18 @@
  .stay-filters{flex-wrap:wrap;overflow:visible;margin-inline:0;padding-inline:0}
  .stay-filters button{padding:6px 10px}
 }
+
+/* Preserve the shore and any marker in the research thumbnails and lead photo. */
+.research-stay.draft>a{background:#d5e8e2;border-radius:10px}
+.research-stay.draft img,.large .lead:is([data-show="stargazer"],[data-show="double-jack"]) img{object-fit:contain}
+#statewide summary{cursor:pointer}
+#statewide .audit th:first-child{white-space:normal;min-width:155px;max-width:250px;overflow-wrap:anywhere}
+#statewide .ledger{max-height:500px;overflow:auto}
+#statewide .ledger th small{display:block}
+#statewide input{max-width:100%}
+#page-costs,#statewide{scroll-margin-top:90px}
+@media(max-width:500px){
+ .research-only+.heading .price{max-width:none;flex-wrap:wrap;gap:2px 12px;text-align:left}
+ .research-only+.heading .price small{white-space:nowrap}
+ #statewide .line{flex-wrap:wrap;gap:5px}
+}

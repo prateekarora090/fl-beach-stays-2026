@@ -1,11 +1,11 @@
-import {pricing,source,checked,warning,overage,approaches} from './evidence.js?v=tide2'
+import {pricing,source,checked,warning,overage,approaches} from './evidence.js?v=tide3'
 import {shortlist,filters,highlights,listed,pending,topPick,placement,together} from './shortlist.js?v=tide1'
-import {showMap} from './explore.js?v=tide2'
-import {welcome,ballot,invitation} from './welcome.js?v=tide2'
-import {mapRow,openLocator,metricHints} from './locator.js?v=tide1'
-import {overview,showRankings} from './rankings.js?v=tide2'
-import {stays, axes, weights} from './stays.js?v=tide2'
-import {research} from './research.js?v=tide1'
+import {showMap} from './explore.js?v=tide3'
+import {welcome,ballot,invitation} from './welcome.js?v=tide3'
+import {mapRow,openLocator,metricHints} from './locator.js?v=tide3'
+import {overview,showRankings,dimensions} from './rankings.js?v=tide3'
+import {stays, axes, weights} from './stays.js?v=tide3'
+import {research} from './research.js?v=tide3'
 
 const page = document.querySelector('#page')
 const dialog = document.querySelector('#gallery')
@@ -25,7 +25,7 @@ const isPair=s=>placement(s)?.view==='pairs'
 const homeHref=s=>isPair(s)?'#stays/pairs/'+s.id:'#stay/'+s.id
 const categories = {'Beach and location':'Beach & area','Living and kitchen':'Living','Pool and outdoor':'Outdoors','Dining and amenities':'Meals'}
 async function start(){
-  ;[site,quotes,walks,photos,coverage,screened]=await Promise.all(['../data/site_data.json','data/quotes.json?v=tide1','data/walks.json?v=tide1','data/photos.json?v=tide1','data/coverage.json','data/screened-photos.json'].map(file))
+  ;[site,quotes,walks,photos,coverage,screened]=await Promise.all(['../data/site_data.json','data/quotes.json?v=tide3','data/walks.json?v=tide3','data/photos.json?v=tide3','data/coverage.json','data/screened-photos.json'].map(file))
   for(const s of stays){
     s.pics = s.folder ? photos[s.folder].map(p=>{
       const path = 'photos/'+s.folder+'/'+String(p.id).padStart(2,'0')
@@ -77,6 +77,17 @@ function card(s){
 }
 function researchLink(s){
   const base=get(s.compareWith)
+  if(pending(s)){
+    const d=dimensions[s.id],img=pic(s,s.hero[0])
+    const size=d.space?(d.estimated?'~':'')+d.space.toLocaleString('en-US')+' ft²':'Interior size unknown'
+    return `<article class="research-stay draft">
+      <a href="#stay/${s.id}"><img loading="lazy" src="${img.src}" alt="${escape(img.cap)}"></a>
+      <div><span class="kicker">${s.town} · ${approaches[s.id].label} · ${s.date}</span>
+      <div class="split"><h3><a href="#stay/${s.id}">${s.name}</a></h3><b>${dollars(s.price,true)}</b></div>
+      <small>${source(s)} · ${s.nights} nights · ${s.taxIncluded?'includes tax':'tax unverified'} · ${s.units===1?'One home':'Multiple units'} · ${s.rooms} · ${size} · ${d.foodUnknown?'Food walk unconfirmed':s.local.food.length+' food stops within 10 min'}</small>
+      <p>${s.note}</p><p><b>Tradeoff</b> · ${s.catch}</p>
+      <div class="links"><a href="#stay/${s.id}">See ${s.pics.length} photos, beds and walks →</a>${link(s.evidence.url,'Check '+s.evidence.channel)}</div></div></article>`
+  }
   return `<article class="research-stay">
     <a href="#stay/${s.id}"><img src="${pic(s,s.hero[0]).src}" alt="${escape(pic(s,s.hero[0]).cap)}"></a>
     <div><span class="kicker">${s.town} · ${s.sand} · ${s.restriction||s.status||'Candidate'}</span>
@@ -129,9 +140,10 @@ function ratings(s){
   return `<section class="ratings"><div class="line"><h3>Family fit</h3>${score(s)}</div>${join(axes.map((axis,i)=>`<div class="meter"><label>${axis}</label><span><i style="width:${s.scores[i]*10}%"></i></span><b>${s.scores[i]}</b></div>`))}<p class="fine">Editorial scores out of 10. ${s.review}. <a href="#research">See weights</a></p></section>`
 }
 function costs(s){
-  return `<section class="prices"><h3>Dates &amp; group totals</h3>${join(s.quotes.map(q=>`<div class="quote"><div class="split"><b>Dec ${+q.checkin.slice(-2)} – ${q.checkout.endsWith('31')?'Dec 31':'Jan '+Number(q.checkout.slice(-2))}</b><b>${dollars(q.usd_total,true)}</b></div>
+  return `<section class="prices"${pending(s)?' id="page-costs"':''}><h3>Dates &amp; group totals</h3>${join(s.quotes.map(q=>`<div class="quote"><div class="split"><b>Dec ${+q.checkin.slice(-2)} – ${q.checkout.endsWith('31')?'Dec 31':'Jan '+Number(q.checkout.slice(-2))}</b><b>${dollars(q.usd_total,true)}</b></div>
     <small>${link(q.url,q.channel)} · ${checked(q)} ET · ${q.nights} nights · ${q.usd_tax!=null?dollars(q.usd_tax,true)+' tax included':'Tax unverified'}</small>
     ${overage(q.usd_total)||q.checkout==='2026-12-31'?`<small class="warn">${[overage(q.usd_total),q.checkout==='2026-12-31'?'No New Year’s Eve':''].filter(Boolean).join(' · ')}</small>`:''}
+    ${pending(s)&&q.stage?`<small>${escape(q.stage)} ${escape(q.deposit||'')}</small>`:''}
     ${q.refund?`<small>${escape(q.refund)}</small>`:''}
     ${q.channel==='SkyRun'?`<small>${dollars(q.usd_rent)} rent + ${dollars(q.usd_reservation_fees+q.usd_processing_fee+q.usd_linen_fee,true)} fees. Refund terms unresolved.</small>`:''}</div>`))}
     ${s.vrbo?`<div class="quote"><div class="split"><b>Vrbo · ${checked(s.vrbo)} · two bookings</b><b>${dollars(s.vrbo.sum)}</b></div>
@@ -141,17 +153,19 @@ function costs(s){
     ${!s.pair&&!s.quotes.length?`<p>${s.kind} · ${source(s)} · ${dollars(s.price,true)} · ${s.date}</p>`:''}
     ${s.extraQuote?`<div class="quote"><b>${link(s.extraQuote.url,s.extraQuote.channel)} · ${dollars(s.extraQuote.usd_total)} shown</b><small>${checked(s.extraQuote)} · ${s.extraQuote.note}</small><small class="warn">${overage(s.extraQuote.usd_total)}</small></div>`:''}
     <p>${s.risk}</p>
+    ${s.travel?`<p>${s.travel}</p>`:''}
     ${s.quotes.some(q=>q.channel==='Airbnb')?'<small>Airbnb showed full payment now and a 24-hour full-refund window. Recheck the deadline.</small>':''}
     <div class="links">${join(s.links.map(([name,url])=>link(url,name)))}</div></section>`
 }
 function area(s){
   const list=s.local.food
+  if(dimensions[s.id]?.foodUnknown)return `<section class="area"><div class="kicker">On foot · unknown</div><h2>Where can we walk?</h2><p>${s.walk}</p><button class="map-jump" data-locate="${s.id}">Map · approximate Vrbo pin ↗</button></section>`
   const preferred=list.findIndex(p=>p.name.toLowerCase().includes(s.coffee.split(' ')[0].toLowerCase().replace('’',"'")))
   const ids=[...new Set([preferred,...list.map((_,i)=>i)])].filter(n=>n>=0)
   return `<section class="area"><div class="kicker">On foot</div><h2>Where can we walk?</h2><p>${s.walk}</p>
     <div class="walkbox"><div id="map"></div>
       <div><div class="split"><b>${list.length} places mapped</b><small>~10 min or less</small></div><div class="venues">${join(ids.map(i=>`<button data-walk="${i}"><span>${escape(list[i].name)}</span><small>${list[i].m?list[i].m+' m · ~'+Math.ceil(list[i].m/80)+' min':'On site'}</small></button>`))}</div></div>
-    </div><p class="fine">Approximate walking routes at 80 m/min. Dotted lines connect map pins to the street network. Entrances, crossings and holiday hours can differ. Counts are a sample. © ${link('https://www.openstreetmap.org/copyright','OpenStreetMap contributors')} · ODbL. Hollywood also uses café pins from the original planner. The Alexander shows on-site venues from the hotel only.</p></section>`
+    </div><p class="fine">Approximate walking routes at 80 m/min. Dotted lines connect map pins to the street network. Entrances, crossings and holiday hours can differ. Counts are a sample. © ${link('https://www.openstreetmap.org/copyright','OpenStreetMap contributors')} · ODbL. ${s.region?'Origins are approximate Vrbo pins. Miramar Beach and Daytona Beach Shores also use business addresses from the linked websites.':'Hollywood also uses café pins from the original planner. The Alexander shows on-site venues from the hotel only.'}</p></section>`
 }
 function route(i){
   const {food,roads,coast,origin}=current.local, item=food[i]
@@ -178,9 +192,9 @@ function detail(s){
   const home=listed(s)&&get(s.compareWith)
   const split=isPair(s)||s.id==='w'
   const back=split?'#stays/pairs':listed(s)?'#stays':'#research'
-  page.innerHTML=`<div class="line"><a href="${back}">← ${split?'Two units':listed(s)?'Stays':'Research'}</a>${listed(s,'map')?`<a href="#map/${s.id}">On the map ↗</a>`:`<button class="map-jump" data-locate="${s.id}">Map ↗</button>`}${home?`<a class="text" href="#compare/${home.id},${s.id}">Compare with ${home.name} →</a>`:`<button class="text" data-pair="${s.id}">Compare stays →</button>`}</div>
+  page.innerHTML=`<div class="line"><a href="${back}">← ${split?'Two units':listed(s)?'Stays':'Research'}</a>${listed(s,'map')?`<a href="#map/${s.id}">On the map ↗</a>`:`<button class="map-jump" data-locate="${s.id}">Map ↗</button>`}${home?`<a class="text" href="#compare/${home.id},${s.id}">Compare with ${home.name} →</a>`:pending(s)?'<a href="#page-costs" data-anchor="page-costs">Quote ↓</a>':`<button class="text" data-pair="${s.id}">Compare stays →</button>`}</div>
     ${split?'<p class="short-stay">Separate units · The family would be split across different doors.</p>':''}
-    ${pending(s)?'<p class="short-stay">Research only · Awaiting approval for Stays.</p>':''}
+    ${pending(s)?'<p class="short-stay research-only">Research only · Awaiting approval for Stays.</p>':''}
     <div class="split heading"><div>${title(s)}${facts(s)}</div>${price(s)}</div>
     ${!listed(s,'vote')?'':`<div class="stay-vote"><a href="#vote/${s.id}">Vote for this stay →</a></div>`}
     ${s.banner||home?`<p class="short-stay">${s.banner||s.catch}</p>`:''}
@@ -193,9 +207,13 @@ function detail(s){
     <section class="allpics"><div class="line"><h2>All ${s.pics.length} photos</h2><small>${s.photoCredit||(s.folder==='villa'?'SkyRun':(s.vrbo||s.quotes.some(q=>q.channel==='Vrbo'))?'Vrbo':s.folder?'Airbnb':'Original planner')} · Listing photos</small></div>
     <div class="filters">${join(['All',...new Set(s.pics.map(p=>p.cat))].map(c=>`<button data-category="${escape(c)}" aria-pressed="${c==='All'}">${escape(c)}</button>`))}</div>
     <div id="album"></div></section>`
+  if(pending(s))page.querySelector('[data-anchor="page-costs"]').onclick=ev=>{
+    ev.preventDefault()
+    document.getElementById('page-costs').scrollIntoView()
+  }
   const firstWalk=page.querySelector('[data-walk]')
   if(firstWalk)route(+firstWalk.dataset.walk)
-  else page.querySelector('#map').innerHTML='<p class="fine">Food walks have not yet been mapped.</p>'
+  else if(!dimensions[s.id]?.foodUnknown)page.querySelector('#map').innerHTML='<p class="fine">Food walks have not yet been mapped.</p>'
   album('All')
 }
 function album(cat){
@@ -321,8 +339,8 @@ function render(){
     }else if(!comparing.every(x=>canCompare(get(x))))comparing=shortlist(stays,'picks').map(s=>s.id).slice(0,3)
     if(splitComparison())history.replaceState(null,'',compareHref())
   }
-  const view=section==='compare'&&splitComparison()?'stays':!section?'home':['home','map','vote','compare','research','rankings'].includes(section)?section:'stays'
-  document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+view?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'))
+  const view=section==='stay'&&get(id)&&pending(get(id))?'detail':section==='compare'&&splitComparison()?'stays':!section?'home':['home','map','vote','compare','research','rankings'].includes(section)?section:'stays'
+  document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+(view==='detail'?'research':view)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'))
   if(view==='home')welcome(page,stays)
   else if(view==='map')showMap(page,stays,id)
   else if(view==='vote')ballot(page,stays,id)

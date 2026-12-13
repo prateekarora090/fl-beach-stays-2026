@@ -214,3 +214,49 @@ for(const [width,height] of [[275,255],[357,329],[397,272],[745,423]]){
   }
 }
 console.log('Verified two approved picks, seven main stays, four isolated pairs and map targets across four map sizes.')
+
+// Keep the Dec 13 audit reproducible. Search cards are observations, not checkout totals.
+const statewide=data('vrbo-statewide'), seen=new Set()
+const expectedWindows=[['12-25','12-31'],['12-25','01-01'],['12-26','01-01'],['12-26','01-02'],['12-27','01-02']]
+const searchKeys=new Set()
+let positions=0,appearances=0
+for(const s of [...statewide.searches,...statewide.maps]){
+  const url=new URL(s.url),params=url.searchParams
+  assert.equal(url.hostname,'www.vrbo.com')
+  assert.equal(params.get('adults'),'9')
+  assert.equal(params.get('children'),'1_1')
+  assert.deepEqual(['startDate','endDate'].map(k=>params.get(k).slice(5)),expectedWindows[s.window])
+  const key=(s.group||'rocks')+s.window
+  assert(!searchKeys.has(key),key)
+  searchKeys.add(key)
+  if(s.pins){
+    assert(s.pins.every(([name,n])=>name&&n>0))
+    continue
+  }
+  assert(['sand','pen','ocean'].includes(s.group))
+  assert.equal(params.get('bedroom_count_gt'),s.group==='sand'?'4':'0')
+  assert.equal(s.group==='ocean'?params.get('location_group'):params.get('beach_access_group'),s.group==='ocean'?'oceanfront':'on_the_beach')
+  let last=0
+  for(const page of s.pages){
+    const [,first,end]=page.range.match(/^(\d+) - (\d+) of /)
+    assert.equal(+first,last+1)
+    assert(page.cards.length>=end-first+1)
+    last=+end
+    appearances+=page.cards.length
+    for(const [id,price] of page.cards){
+      assert(/^(pdp\/lo\/)?\d+(ha)?$/.test(id)&&statewide.listings[id].title&&price>0)
+      seen.add(id)
+    }
+  }
+  positions+=last
+}
+assert.deepEqual([searchKeys.size,statewide.searches.flatMap(s=>s.pages).length,positions,appearances,seen.size,statewide.maps.flatMap(s=>s.pins).length],[20,52,2159,2180,493,174])
+for(const id of ['whale-rested','stargazer','little-house','rendon-house','flagler-patio','ocean-vistas-502','double-jack']){
+  const s=populated.find(x=>x.id===id)
+  assert.equal(s.hero[0],approaches[id].photo)
+  assert.equal(s.compare[0],s.hero[0])
+  const q=s.quotes.find(x=>x.channel==='Vrbo'&&x.checked_local_date==='2026-12-13')
+  assert(seen.has(new URL(q.url).pathname.slice(1)))
+  if(pending(s))assert.equal((overview(populated,id,true).match(/data-hint=/g)||[]).length,5,id)
+}
+console.log('Verified 52 statewide results pages, 493 listing paths, 174 map pins and seven original checkout records.')
