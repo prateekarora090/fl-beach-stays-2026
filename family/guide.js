@@ -1,16 +1,16 @@
 import {locationLine,neighborhoodNote} from './neighborhoods.js?v=lively6'
 import {dining,delivery} from './food-check.js?v=porch3'
 import {pricing,source,checked,warning,overage,approaches} from './evidence.js?v=lively6'
-import {shortlist,filters,highlights,listed,pending,topPick,placement,together} from './shortlist.js?v=picks2'
-import {showMap} from './explore.js?v=picks2'
-import {welcome,ballot,invitation} from './welcome.js?v=vote2'
+import {shortlist,filters,highlights,listed,pending,topPick,placement,together} from './shortlist.js?v=picks3'
+import {showMap} from './explore.js?v=picks3'
+import {welcome,ballot,invitation} from './welcome.js?v=picks3'
 import {MAX_VOTES,getActiveVoter,toggleVote,stayVoteStripHtml,voterStatusBarHtml,syncVotesFromHash,openVoterDialog,shareVoteUrl,formatMemberVoteMessage,onVotesChange,showVoteToast} from './votes.js?v=vote2'
 import {mapRow,openLocator,metricHints,registerFoodHints} from './locator.js?v=deliv1'
-import {overview,showRankings,dimensions} from './rankings.js?v=picks2'
+import {overview,showRankings,dimensions} from './rankings.js?v=picks3'
 import {deliveryChipHtml,deliveryChipInfo,deliveryPlain,deliveryShort,deliveryTier,foodHoverHtml,deliverySectionHtml,deliveryCompareHtml} from './delivery.js?v=deliv1'
 import {poolChipHtml,poolInfo} from './pools.js?v=lively6'
 import {stays, axes, weights} from './stays.js?v=seaside1'
-import {research} from './research.js?v=picks2'
+import {research} from './research.js?v=picks3'
 
 const page = document.querySelector('#page')
 const dialog = document.querySelector('#gallery')
