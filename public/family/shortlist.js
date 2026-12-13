@@ -1,4 +1,4 @@
-import {placements,splitExceptions} from './approvals.js?v=picks2'
+import {placements,splitExceptions} from './approvals.js?v=picks3'
 
 export const placement=s=>placements.find(p=>p.id===s?.id)
 export const together=s=>s.units===1||!!(s.units===2&&s.joined&&placement(s)?.connected)
@@ -42,5 +42,8 @@ export const highlights={
   bungalow:['Two sides, one booking','A connecting door, two lounges and a shared yard near Crescent Beach.','7 nights · nonrefundable'],
   'happy-ours':['A porch on the Gulf','A private path over the dunes leads to the water. Two bedrooms have bunks.','5 nights · leaves Dec 31'],
   'feeling-good-seaside':['Walkable Seaside village','All eight en-suite bedrooms sit inside the main house on Seaside Avenue, three minutes from private beach access and within five minutes of 23 cafés, restaurants and Airstream food trucks.','Nonrefundable · pool pass $280/day · 1 Indian delivery (Holi)'],
-  'selah-seaside':['Pool and Gulf tower in Seaside','Two minutes from Seaside’s beach pavilion and steps from 23 Town Center stops, with a private covered ground-floor pool and a Gulf-view rooftop tower porch.','3 main BR + carriage house · 2 cars max · 1 Indian delivery']
+  'selah-seaside':['Pool and Gulf tower in Seaside','Two minutes from Seaside’s beach pavilion and steps from 23 Town Center stops, with a private covered ground-floor pool and a Gulf-view rooftop tower porch.','3 main BR + carriage house · 2 cars max · 1 Indian delivery'],
+  'toast-to-the-coast':['Direct sand & oceanfront pool','5,239 ft² direct Gulf-front estate bordering Rosemary Beach with a private boardwalk onto sand, covered beach-view porch swing, private oceanfront pool and five King en-suites plus bunk room.','0 Vrbo reviews · confirm elevator access · nonrefundable'],
+  'winston-at-rosemary':['Pool compound by Rosemary Square','Walled private compound with six King suites (four in main house + two in carriage house), private pool, putting green and ten walkable Rosemary Beach cafés and restaurants.','2–5 min to sand · 2 BR in carriage house · nonrefundable'],
+  'hollywood-broadwalk-pool':['Broadwalk villa with heated pool','Half a block from the Hollywood Beach Broadwalk and 35 min from Miami, with six real bedrooms, private heated pool, hot tub, game room, 21 walkable stops and 20 Indian delivery options.','$1,520 over $25k · $500 refundable deposit · nonrefundable']
 }
