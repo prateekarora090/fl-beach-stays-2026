@@ -1,4 +1,4 @@
-const url='data/food-sweep.json?v=coast1'
+const url='data/food-sweep.json?v=walks2'
 export async function showSweep(host,dates,e,link,dollars){
   if(!host)return
   try{
@@ -14,6 +14,9 @@ export async function showSweep(host,dates,e,link,dollars){
       <p>${rows.length-air.length} Vrbo listings across 52 saved results pages. All property pages were checked for map pins. A fresh search with shopping, beachfront and oceanfront selected reported 112 results and returned ${new Set(log.liveVrbo.pages.flat()).size} distinct links across three pages, all in the original search.</p>
       <p>${pages.length} Airbnb pages produced ${main.length} distinct beachfront-filter results, including ${main.filter(r=>r.prices[2]).length} for Dec 26 – Jan 1, plus ${air.length-main.length} suggestions outside the filter. Regional searches recovered homes missing from the statewide pages. Some results are inland, out of state or a walk from the beach.</p>
       <p>These are listing IDs. The same home can appear on both platforms. Each price comes from a search card, before any additional tax or fees. Vrbo shows the lowest observation. Airbnb shows the last saved card per window. Only checkout previews above include verified taxes. Open a price to recheck it for ten people. A dash means no matching card was saved. A price alone does not establish availability or suitability.</p>
+      <details><summary>Which beach areas had as many food stops as Anna Maria?</summary>
+      <p>All 260 previously unregistered Florida Vrbo pins with a main-date card up to $25,000 and at least four advertised bedrooms got a street check. Of those, 33 had five or more food stops and 11 reached Villa Del Sol’s nine. That last group includes hotel room bundles, bayfront homes and two Daytona Ocean Walk listings with assigned units. A Perfect View combines a low deck with 18 mapped stops, but one bedroom is detached.</p>
+      <p>Try “Most mapped stops” to inspect the names, distances and tradeoffs. The list includes snacks and coffee. A high count alone cannot tell you whether an Indian dinner will reach the house.</p></details>
       <div class="sweep-inputs">
         <label>Search<input type="search" placeholder="Town, listing, ID or restaurant" aria-label="Search the Florida sweep"></label>
         <label>Platform<select data-source><option value="">Both sites</option><option>Vrbo</option><option>Airbnb</option></select></label>

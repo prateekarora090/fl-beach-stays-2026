@@ -1,4 +1,5 @@
-import {mealResearch} from './food-check.js?v=coast1'
+import {mealResearch} from './food-check.js?v=porch1'
+import {photoReview,wireReview} from './photo-review.js?v=porch1'
 import {showSweep} from './food-sweep.js?v=coast1'
 import {statewide} from './statewide.js?v=tide3'
 import {pending,shortlist,listed} from './shortlist.js?v=gulf4'
@@ -62,7 +63,8 @@ export function research({site,coverage,stays,axes,weights,page,escape:e,join,li
   const drafts=stays.filter(s=>pending(s)&&(s.units===1||s.joined))
   const alternatives=shortlist(stays).filter(s=>s.restriction&&s.compareWith)
   const shots=(folder,n)=>join(Array.from({length:n},(_,i)=>`<button class="photo" data-screen="${folder}" data-index="${i}"><img src="photos/${folder}/0${i}_t.webp" alt="${folder} · listing image ${i+1}"></button>`))
-  page.innerHTML=`<section class="intro"><div><span class="kicker">Research · Dec 12–13, 2026 ET</span><h1>What did we actually check?</h1>
+  page.innerHTML=`${photoReview(stays)}
+   <section class="intro"><div><span class="kicker">Research · Dec 12–13, 2026 ET</span><h2>Search notes and full galleries</h2>
    <p>Direct quotes plus searches on Vrbo and Airbnb for nine adults and a one-year-old. See the dates, prices and titles behind the shortlist.</p></div><a href="../">Full original explorer ↗</a></section>
    <div class="links subnav"><a href="#new-meals" data-anchor="new-meals">Meals &amp; delivery</a><a href="#coast-results" data-anchor="coast-results">Both sites · search log</a><a href="#full-party" data-anchor="full-party">All bedroom counts</a><a href="#zones" data-anchor="zones">4+ bedrooms</a><a href="#leads" data-anchor="leads">Vrbo listings</a><a href="#watch" data-anchor="watch">Near misses</a><a href="#rank" data-anchor="rank">Ratings</a><a href="#index" data-anchor="index">Original index</a></div>
    <section class="paper wcheck"><div class="kicker">Statewide brief · Dec 13</div>
@@ -72,9 +74,9 @@ export function research({site,coverage,stays,axes,weights,page,escape:e,join,li
     <p><a href="#stay/villa-del-sol">Villa Del Sol</a> sets the benchmark at <b>$13,606.08</b> (SkyRun · Dec 13 · Dec 26–Jan 1). Four king rooms and nine mapped stops, with the Sandbar parking lot between the house and the beach. <a href="#stay/gritz-carlton">Gritz Carlton</a> has five mapped stops, direct beach stairs and a covered table above the dune for <b>$13,567</b> (Vrbo · Dec 13 · Dec 26–Jan 1). Choose a $1,500 refundable deposit or $59 coverage. It is nonrefundable and the Panhandle tends to be cooler. <a href="#compare/villa-del-sol,gritz-carlton">Compare the two homes →</a></p>
     <div class="links"><a href="#statewide" data-anchor="statewide">See 52 Vrbo results pages ↓</a>${link('https://github.com/prateekarora090/fl-beach-stays-2026/issues/3','Research follow-up · issue #3')}</div></section>
    ${mealResearch(stays,link,dollars)}
-   <section class="paper meal-review" id="coast-results">Loading search results…</section>
-   ${drafts.length?`<section class="short-checks"><h2>Awaiting review · ${drafts.length} homes</h2><p>Open a home for beach photos, walking routes and cancellation terms. These totals include the displayed fees and taxes for ten. No reservations or requests were submitted. Confirm occupancy, charges and safety with the host before paying.</p>
+   ${drafts.length?`<section class="short-checks"><h2>Full galleries · ${drafts.length} homes</h2><p>Select any photo to enlarge it here. Each gallery includes beach photos, walking routes and cancellation terms. These totals include the displayed fees and taxes for ten. No reservations or requests were submitted. Confirm occupancy, charges and safety with the host before paying.</p>
    ${join(drafts.map(researchLink))}</section>`:''}
+   <section class="paper meal-review" id="coast-results">Loading search results…</section>
    <section class="paper wcheck" id="statewide"><h2>Where we looked on Vrbo &amp; Airbnb</h2>
    <div id="statewide-table">Loading the statewide search log…</div>
    <p><b>Dec 13 zero-cap corridor sweep (Vrbo + Airbnb):</b> We followed up by slicing every Florida coastal corridor into tight map boxes across three windows (Dec 26–Jan 1, Dec 26–Jan 2 Sat–Sat, Dec 27–Jan 2) with zero 270/300 result caps and untagged village checks across Pinellas, Sarasota/AMI, SWFL, Southeast &amp; Northeast Atlantic, and 30A/Emerald Coast. That sweep uncovered 10 new Research homes above (including <a href="#stay/great-expectations">Great Expectations · $11,396 for 7 nights</a> next to Gritz Carlton and <a href="#stay/dunes-101">Dunes 101 · $4,539</a> at half the price of Dunes 205) plus major Airbnb-vs-Vrbo arbitrage: <a href="#stay/rendon-house">Daytona ($7,369 Airbnb vs $11,982 Vrbo)</a>, <a href="#stay/dune-allen-4kings">Dune Allen ($6,654 Airbnb vs $9,121+ Vrbo)</a>, <a href="#stay/grand-pelican">Grand Pelican ($12,461 Airbnb vs $15,481+ Vrbo)</a> and <a href="#stay/quiet-tide">Quiet Tide ($11,965 Airbnb vs $11,802+ pre-tax Vrbo)</a>.</p>
@@ -121,6 +123,7 @@ export function research({site,coverage,stays,axes,weights,page,escape:e,join,li
    <section id="index"><div class="line"><h2>Original planner index</h2><input type="search" id="legacy" aria-label="Filter original planner" placeholder="Filter ${site.options.length} records"></div>
    <p>The December 7 import carried over 49 listings, 403 photo records, 1,200 food pins and 35 beach polygons. The December 12 review found 63 listings on GitHub. Availability labels and estimates in the original planner are historical.</p>
    <div class="links">${link('https://fl-beach-stays-2026.pplx.app/','Perplexity original')}${link('../','Main planner')}${link('data/quotes.json','Quote records')}${link('data/walks.json','Walk estimates')}</div><div id="legacyList"></div></section>`
+  wireReview(page)
   showSweep(page.querySelector('#coast-results'),dates,e,link,dollars)
   statewide(page.querySelector('#statewide-table'),dates,e,link,dollars,stays)
   loadAudit(page.querySelector('#full-party'),dates,e,link,dollars)

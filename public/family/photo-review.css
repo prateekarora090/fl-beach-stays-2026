@@ -1,0 +1,67 @@
+.porch-review{margin:26px 0 46px;--g:clamp(14px,1.5vw,21px)}
+.porch-head h1{font-size:clamp(34px,3.5vw,49px);margin:5px 0 8px}
+.porch-head p{max-width:104ch;line-height:1.45}
+.porch-head strong,.porch-copy strong{color:var(--teal)}
+.porch-controls{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:18px 0}
+.porch-controls b{font-size:14px;margin-right:8px}
+.porch-controls button{font-size:14px;padding:8px 16px;background:white;font-weight:600;border:1px solid #cdd9d6;border-radius:24px}
+.porch-controls button:hover{border-color:var(--teal)}
+.porch-controls button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:white}
+.porch-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px var(--g);align-items:stretch}
+.porch-card{display:flex;flex-direction:column;border:1px solid var(--line);background:white;border-radius:18px;min-width:0;overflow:hidden;box-shadow:0 3px 8px #183f3605}
+.porch-title,.porch-copy{padding:15px var(--g)}
+.porch-title{display:grid;gap:4px}
+.porch-title .kicker{letter-spacing:1.2px;font-size:10.5px}
+.porch-title>div:not(.kicker),.porch-walk{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:2px 7px}
+.porch-title :is(h2,h3){font-size:clamp(24px,2.1vw,30px);margin:0}
+.porch-title strong{font-size:clamp(16px,1.35vw,20px);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.porch-card small{display:block;font-size:13px;color:var(--sub)}
+.porch-photos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:3px;margin:auto 0 0}
+.porch-photos button{position:relative;display:block;overflow:hidden;background:#e0ede8;aspect-ratio:1.3;width:100%;min-width:0;min-height:0;cursor:zoom-in}
+.porch-photos button:focus-visible{outline-offset:-3px;z-index:1}
+.porch-grid:not(.porch-reordered) [data-scene="0"],.porch-photos .porch-focus{order:-1;grid-column:1/-1;aspect-ratio:1.6}
+.porch-photos img{width:100%;height:100%;display:block;object-fit:cover;position:absolute;inset:0}
+.porch-photos span{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,#09181ccb);color:white;text-shadow:0 1px 4px #000;font-weight:650;font-size:11px;line-height:1.12;padding:18px 1px 6px}
+.porch-grid:not(.porch-reordered) [data-scene="0"] span,.porch-photos .porch-focus span{text-align:left;font-size:14px;padding:30px var(--g) 12px}
+.porch-copy{font-size:15px;line-height:1.46;display:flex;flex-direction:column;flex:1;gap:11px}
+.porch-copy p{margin:0}
+.porch-facts{font-weight:650;font-size:14px}
+.porch-walk{border-top:1px solid var(--line);padding-top:12px;font-size:14px;margin-bottom:-6px}
+.porch-walk b{background:var(--soft);color:var(--teal);padding:3px 9px;border-radius:20px;white-space:nowrap}
+.porch-food{font-size:14px;margin-bottom:2px}
+.porch-food p+p{margin-top:9px}
+.porch-warn{font-size:14px;margin-top:auto;background:#fff4e8;color:#733b1e;padding:11px 13px;border-radius:10px}
+.porch-warn b{display:block;margin-bottom:3px}
+.porch-disclosure{font-size:14px;max-width:107ch;color:var(--sub);margin:15px 0 34px}
+.porch-review>h2{margin-bottom:16px}
+.porch-refs{grid-template-columns:repeat(2,minmax(0,1fr))}
+.porch-refs [data-show="gritz-carlton"]:is([data-scene="0"],[data-scene="4"]) img{object-fit:contain;background:#1d343b}
+.research-stay.draft .prior-shots{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:0}
+.prior-shots .photo.mini{height:auto;aspect-ratio:1.32;border-radius:8px}
+.research-stay.draft .prior-shots img{object-fit:cover;border-radius:0}
+@media(max-width:1130px){
+ .porch-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:735px){
+ .porch-grid{grid-template-columns:minmax(0,1fr);gap:18px}
+ .porch-review{margin-top:18px}
+ .porch-head .kicker{letter-spacing:1px;font-size:10px}
+ .porch-head h1{font-size:32px}
+ .porch-head p{font-size:14px}
+ .porch-controls{margin:13px 0;gap:4px}
+ .porch-controls b{display:none}
+ .porch-controls button{font-size:clamp(11px,3vw,14px);padding:8px 2px;flex:auto}
+ .porch-title{padding-block:12px}
+ .porch-title .kicker{letter-spacing:.9px}
+ .porch-photos span{font-size:clamp(10px,2.8vw,13px)}
+ .porch-title small{font-size:12px}
+}
+@media(max-width:370px){
+ .porch-controls{display:grid;grid-template-columns:repeat(3,1fr)}
+ .porch-controls b{display:block;font-size:12px;margin:0}
+}
+@media print{
+ .porch-controls{display:none}
+ .porch-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .porch-card{break-inside:avoid}
+}
