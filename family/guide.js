@@ -3,7 +3,8 @@ import {dining,delivery} from './food-check.js?v=porch3'
 import {pricing,source,checked,warning,overage,approaches} from './evidence.js?v=lively6'
 import {shortlist,filters,highlights,listed,pending,topPick,placement,together} from './shortlist.js?v=picks2'
 import {showMap} from './explore.js?v=picks2'
-import {welcome,ballot,invitation} from './welcome.js?v=picks2'
+import {welcome,ballot,invitation} from './welcome.js?v=vote2'
+import {MAX_VOTES,getActiveVoter,toggleVote,stayVoteStripHtml,voterStatusBarHtml,syncVotesFromHash,openVoterDialog,shareVoteUrl,formatMemberVoteMessage,onVotesChange,showVoteToast} from './votes.js?v=vote2'
 import {mapRow,openLocator,metricHints,registerFoodHints} from './locator.js?v=deliv1'
 import {overview,showRankings,dimensions} from './rankings.js?v=picks2'
 import {deliveryChipHtml,deliveryChipInfo,deliveryPlain,deliveryShort,deliveryTier,foodHoverHtml,deliverySectionHtml,deliveryCompareHtml} from './delivery.js?v=deliv1'
@@ -21,7 +22,7 @@ const join = list => list.join('')
 const fit = s => Math.round(s.scores.reduce((n,v,i)=>n + v * weights[i],0) / 10)
 const file = async u => {const r=await fetch(u); if(!r.ok)throw new Error(u); return r.json()}
 let site,quotes,walks,photos,coverage,screened,uberDelivery
-let segment='all', current, activeSet, activePic, touch, fromButton
+let segment='all', current, activeSet, activePic, touch, fromButton, rendering=false
 let comparing = shortlist(stays,'picks').map(s=>s.id).slice(0,3)
 if(comparing.length<2)comparing=shortlist(stays).slice(0,2).map(s=>s.id)
 const canCompare=s=>listed(s,'compare')
@@ -44,7 +45,8 @@ async function start(){
     const stored=JSON.parse(localStorage.getItem('beach-comparison-v1'))
     if(Array.isArray(stored)&&stored.length>=2&&stored.length<=3&&stored.every(id=>canCompare(get(id))))comparing=stored
   }catch{}
-  window.addEventListener('hashchange',render)
+  onVotesChange(()=>{if(site&&!rendering)render(true)})
+  window.addEventListener('hashchange',()=>render())
   render()
 }
 const pic=(s,i)=>s.pics.find(p=>p.id===i)
@@ -149,6 +151,7 @@ function card(s){
   return `<article class="card" id="card-${s.id}" tabindex="-1">${mosaic(s)}
     <div class="inner"><div class="split"><div>${title(s)}</div>${price(s)}</div>${facts(s)}
     ${chips(s)}${orientation(s)}${metrics(s)}${neighborhoodNote(s)}${overview(stays,s.id)}<p>${s.note}</p><p class="caution">${s.catch}</p></div>
+    ${listed(s,'vote')?stayVoteStripHtml(s.id):''}
     <div class="actions">${score(s)}<button class="text" data-pair="${s.id}">Compare</button><a class="primary" href="${homeHref(s)}">Explore stay <span>→</span></a></div></article>`
 }
 function researchLink(s){
@@ -183,7 +186,8 @@ function quickPick(s){
   const pool=poolInfo(s)
   const badges=[
     ind?`<em class="peek-chip ${ind.cls}">${escape(ind.label)}</em>`:'',
-    pool?`<em class="peek-chip ${pool.cls}">${escape(pool.label)}</em>`:''
+    pool?`<em class="peek-chip ${pool.cls}">${escape(pool.label)}</em>`:'',
+    listed(s,'vote')?stayVoteStripHtml(s.id,{compact:true}):''
   ].filter(Boolean).join('')
   return `<button class="peek" data-scroll="card-${s.id}" type="button">
     <img src="${pic(s,s.hero[0]).thumb}" alt="">
@@ -211,6 +215,7 @@ function home(){
     <p class="${split?'caution':''}">${summary[segment]}</p></div>
     ${split?'<a class="primary" href="#stays">Stay together →</a>':`<a href="#map" class="primary">Map all ${total} stays ↗</a>`}</section>
     <div class="filters stay-filters" aria-label="Filter stays">${join(Object.entries(filters).map(([key,[label]])=>`<button data-filter="${key}" aria-pressed="${segment===key}">${label} <b>${shortlist(stays,key).length}</b></button>`))}</div>
+    ${split?'':voterStatusBarHtml()}
     ${main||picks?`<div class="pick-grid">${join(list.map(quickPick))}</div>
     <div class="picks-more"><a href="#stays/pairs">${pairs.length} separate-unit alternatives →</a><a href="#rankings/bw6/original">Original ${site.options.length} options ↗</a></div>
     <div class="line"><h2>Inside the ${list.length} ${picks?'top picks':'stays'}</h2><a href="#rankings/${list[0]?.id||''}/${picks?'picks':'all'}">Rank these stays →</a></div>`:''}
@@ -282,7 +287,7 @@ function detail(s){
     ${split?'<p class="short-stay">Separate units · The family would be split across different doors.</p>':''}
     ${pending(s)?'<p class="short-stay research-only">Research only · Awaiting approval for Stays.</p>':''}
     <div class="split heading"><div>${title(s)}${facts(s)}</div>${price(s)}</div>
-    ${!listed(s,'vote')?'':`<div class="stay-vote"><a href="#vote/${s.id}">Vote for this stay →</a></div>`}
+    ${!listed(s,'vote')?'':`<div class="detail-vote-wrap">${stayVoteStripHtml(s.id)}<a class="detail-vote-all" href="#vote/${s.id}">See all family votes &amp; Myra’s corner →</a></div>`}
     ${s.banner||home?`<p class="short-stay">${s.banner||s.catch}</p>`:''}
     ${mosaic(s,true)}${chips(s)}${orientation(s)}${overview(stays,s.id,true)}
     <div class="details"><div><h2>${home?s.sand:s.status||s.sand}</h2><p class="standfirst">${s.note}</p>
@@ -327,6 +332,7 @@ function compare(){
     <div class="comparison" style="--n:${group.length}"><div class="columns selectors">${join(group.map((s,i)=>`<select aria-label="Stay ${i+1}" data-choose="${i}">${join(optionsForComparison().map(v=>`<option value="${v.id}" ${v.id===s.id?'selected':''}>${v.name}${v.status||v.restriction?' · '+(v.status||v.restriction):''}</option>`))}</select>`))}</div>
     <div class="columns comparephotos">${join(group.map(s=>photosButton(s,s.hero[0])))}</div>
     ${row('The essentials',s=>`${price(s)}<p>${s.date} · ${s.town}</p><b>${s.rooms} · ${s.joined?'adjoining units':s.units===1?'one home':'two units'}</b>${chips(s)}<p>${s.catch}</p>`)}
+    ${splitComparison()?'':row('Family votes',s=>listed(s,'vote')?stayVoteStripHtml(s.id):'<small>Not on family ballot</small>')}
     ${row('On foot & by car · Miami times are estimates before holiday traffic',neighborhoodNote)}
     ${row('Five measures · Price ranks use the same number of nights · T = tied',s=>overview(stays,s.id)||'<p>Reference only · '+s.status+'</p>')}
     ${join(rows.map(([name,key],i)=>row(name,s=>`${photosButton(s,s.compare[i])}<p>${s[key]}</p>`)))}
@@ -382,7 +388,35 @@ document.addEventListener('click',e=>{
   if(!b)return
   const d=b.dataset
   if(d.locate)openLocator(mapRow(get(d.locate)))
-  else if(d.show||d.screen) openGallery(b)
+  else if('openVoter' in d)openVoterDialog({preferredMemberId:d.openVoter||''})
+  else if(d.toggleVote){
+    const stay=get(d.toggleVote)
+    const doToggle=()=>{
+      const res=toggleVote(d.toggleVote)
+      if(res.ok){
+        const who=res.member.isKid?'Myra':res.member.short
+        showVoteToast(res.voted
+          ?`${res.member.emoji} Added ${who}’s vote for ${stay?.name||'stay'} (${res.picks.length}/${MAX_VOTES})`
+          :`Removed ${who}’s vote for ${stay?.name||'stay'} (${res.picks.length}/${MAX_VOTES})`)
+      }else if(res.reason==='max'){
+        const who=res.member.isKid?'Myra has':`${res.member.short} has`
+        showVoteToast(`${who} used all ${MAX_VOTES} votes — tap a picked stay to remove one first.`,true)
+      }
+    }
+    if(!getActiveVoter()){
+      openVoterDialog({reasonText:stay?`Sign in to vote for ${stay.name}.`:'Sign in to vote.',onSignedIn:doToggle})
+    }else doToggle()
+  }else if('shareVotes' in d){
+    const active=getActiveVoter()
+    const homes=shortlist(stays,'all','vote')
+    const text=active?formatMemberVoteMessage(active.id,homes):`See everyone’s Florida beach house votes & add yours:\n${shareVoteUrl('#vote')}`
+    if(navigator.clipboard?.writeText){
+      navigator.clipboard.writeText(text).then(
+        ()=>showVoteToast('Copied vote link & summary! Paste it in the family chat to sync everyone’s votes.'),
+        ()=>{location.hash='#vote';showVoteToast('Open the Vote tab to copy your shareable link.')}
+      )
+    }else location.hash='#vote'
+  }else if(d.show||d.screen) openGallery(b)
   else if(d.shift)activePic(+d.shift)
   else if(d.jump!=null)activePic(0,+d.jump)
   else if('close' in d)dialog.close()
@@ -405,39 +439,48 @@ page.addEventListener('change',e=>{
   comparing[i]=e.target.value
   save();history.replaceState(null,'',compareHref());compare()
 })
-function render(){
-  if(dialog.open)dialog.close()
-  invitation(location.hash)
-  let [section,id,scope,group]=location.hash.slice(1).split('?')[0].split('/')
-  // Old mixed comparisons and individual bookmarks stay readable inside Two units.
-  if(section==='stays'&&id==='pairs'&&scope){
-    if(scope==='compare'){section='compare';id=group}
-    else {section='stay';id=scope}
+function render(preserveScroll=false){
+  rendering=true
+  try{
+    if(dialog.open)dialog.close()
+    const synced=syncVotesFromHash(location.hash)
+    if(synced.changed){
+      showVoteToast(`Merged family votes (${synced.updatedVoters.length} ${synced.updatedVoters.length===1?'person':'people'} updated) ✨`)
+    }
+    invitation(location.hash)
+    let [section,id,scope,group]=location.hash.slice(1).split('?')[0].split('/')
+    // Old mixed comparisons and individual bookmarks stay readable inside Two units.
+    if(section==='stays'&&id==='pairs'&&scope){
+      if(scope==='compare'){section='compare';id=group}
+      else {section='stay';id=scope}
+    }
+    if(['stay','map','rankings','vote'].includes(section)&&isPair(get(id))&&scope!=='original'&&!listed(get(id),section==='stay'?'stays':section)){
+      section='stay'
+      history.replaceState(null,'',homeHref(get(id)))
+    }
+    if(section==='stay'&&get(id)?.units>1&&pending(get(id)))section='research'
+    if(section==='stays')segment=Object.hasOwn(filters,id)?id:'all'
+    if(section==='compare'){
+      if(id){
+        const ids=[...new Set(id.split(',').filter(x=>get(x)&&!pending(get(x))))]
+        if(ids.length===2||ids.length===3){comparing=ids;save()}
+      }else if(!comparing.every(x=>canCompare(get(x))))comparing=shortlist(stays,'picks').map(s=>s.id).slice(0,3)
+      if(splitComparison())history.replaceState(null,'',compareHref())
+    }
+    const view=section==='stay'&&get(id)&&pending(get(id))?'detail':section==='compare'&&splitComparison()?'stays':!section?'home':['home','map','vote','compare','research','rankings'].includes(section)?section:'stays'
+    document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+(view==='detail'?'research':view)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'))
+    if(view==='home')welcome(page,stays)
+    else if(view==='map')showMap(page,stays,id)
+    else if(view==='vote')ballot(page,stays,id)
+    else if(view==='rankings')showRankings(page,stays,site,id,scope)
+    else if(section==='compare')compare()
+    else if(view==='research')research({site,coverage,screened,uberDelivery,stays,axes,weights,page,escape,join,link,fit,tile,dollars,researchLink})
+    else if(section==='stay'&&get(id))detail(get(id))
+    else home()
+    if(preserveScroll!==true)window.scrollTo(0,0)
+  }finally{
+    rendering=false
   }
-  if(['stay','map','rankings','vote'].includes(section)&&isPair(get(id))&&scope!=='original'&&!listed(get(id),section==='stay'?'stays':section)){
-    section='stay'
-    history.replaceState(null,'',homeHref(get(id)))
-  }
-  if(section==='stay'&&get(id)?.units>1&&pending(get(id)))section='research'
-  if(section==='stays')segment=Object.hasOwn(filters,id)?id:'all'
-  if(section==='compare'){
-    if(id){
-      const ids=[...new Set(id.split(',').filter(x=>get(x)&&!pending(get(x))))]
-      if(ids.length===2||ids.length===3){comparing=ids;save()}
-    }else if(!comparing.every(x=>canCompare(get(x))))comparing=shortlist(stays,'picks').map(s=>s.id).slice(0,3)
-    if(splitComparison())history.replaceState(null,'',compareHref())
-  }
-  const view=section==='stay'&&get(id)&&pending(get(id))?'detail':section==='compare'&&splitComparison()?'stays':!section?'home':['home','map','vote','compare','research','rankings'].includes(section)?section:'stays'
-  document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+(view==='detail'?'research':view)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'))
-  if(view==='home')welcome(page,stays)
-  else if(view==='map')showMap(page,stays,id)
-  else if(view==='vote')ballot(page,stays,id)
-  else if(view==='rankings')showRankings(page,stays,site,id,scope)
-  else if(section==='compare')compare()
-  else if(view==='research')research({site,coverage,screened,uberDelivery,stays,axes,weights,page,escape,join,link,fit,tile,dollars,researchLink})
-  else if(section==='stay'&&get(id))detail(get(id))
-  else home()
-  window.scrollTo(0,0)
 }
 metricHints()
 // Returning to an older tab should offer the latest guide without discarding a ballot.
