@@ -1,5 +1,5 @@
 import {shortlist,topPick,pending} from './shortlist.js?v=tide1'
-import {label,source} from './evidence.js?v=tide1'
+import {label,source} from './evidence.js?v=tide2'
 import {locator,mapRow} from './locator.js?v=tide1'
 import {trace} from './trace.js'
 // Direct measurements for the reader. Keep these independent of editorial scores.

@@ -20,14 +20,16 @@ export const stays = [
   },
   {
     id:'villa-del-sol', folder:'villa', name:'Villa Del Sol', town:'Anna Maria', tag:'Gulf getaway', drive:'~4½ h', rooms:'5 bedrooms · 4½ baths', units:1,
+    warning:'Behind Sandbar parking lot (not direct on sand)',
+    banner:'Heads up — not directly on the sand: Sits two houses back directly behind The Sandbar Restaurant’s busy parking lot (the front balcony overlooks the parking lot, not the dunes), though it’s a flat ~1-minute walk to the beach. Also ~4½ hours from Miami; confirm SkyRun’s written refund terms and 10-guest occupancy.',
     price:13606.08, kind:'SkyRun quote', date:'Dec 26 – Jan 1', review:'Manager listing · review count unverified',
-    sand:'1 min to sand',walk:'Two houses back from the Gulf. The manager’s aerial shows the main road behind the house. Verify the stroller route past the parking area.',
+    sand:'1 min to sand',walk:'Two houses back from the Gulf, directly behind The Sandbar Restaurant’s parking lot (front balcony overlooks the lot). The manager’s aerial shows the main road behind the house. Verify the stroller route past the parking area.',
     meal:'The Sandbar Restaurant',coffee:"Ginny’s & Jane E’s",table:'Balcony off the open living room. The dining table looks small for nine, with four more places at the island.',
     beds:'Four king rooms. The ninth adult gets the fifth room with a queen lower bunk. Three private baths, one shared full bath. Check the bunk weight limit.',
     baby:'Elevator for the stroller. Check the swim spa cover, stair gates and travel crib location.',
     work:'Five private rooms and a reading nook, though nobody gets a spare office. Confirm Wi-Fi speed.',
     note:'My pick if the beach is the trip. Four king rooms, breakfast down the street and a short path to the Gulf save $12,597 against Hollywood.',
-    catch:'Roughly 4½ hours each way to Miami. SkyRun wants full payment now and the refund terms need written confirmation.',
+    catch:'Not directly on the sand — sits two houses back directly behind The Sandbar Restaurant’s parking lot (balcony overlooks the lot, not the dunes). Roughly 4½ hours each way to Miami; SkyRun wants full payment now and refund terms need written confirmation.',
     risk:'The manager priced nine adults and one child without asking age. Airbnb’s checkout with an infant cost $2,497.77 more and showed a 24-hour refund window.',
     scores:[9,9,8.5,10,7.5,6,7], hero:[2,1,6], compare:[71,1,57,21,66],
     links:[['Manager FAQ','https://skyrun.com/anna-maria-island/'],['Alternate floor plan details','https://homes-and-villas.marriott.com/en/properties/40742354-anna-maria-villa-del-sol'],['Breakfast','https://www.ginnysandjanees.com/contact-us'],['Sandbar','https://www.sandbardining.com/'],['Drive to Miami','https://www.rome2rio.com/s/Anna-Maria-Island/Miami']]
@@ -185,7 +187,8 @@ stays.splice(3,0,{
 // The shorter quote is an approved candidate. Keep it out of six-night pricing.
 stays.push({
   id:'happy-ours',folder:'happy-ours',name:'Happy Ours',town:'Anna Maria',tag:'Gulf front',drive:'~4½ h',rooms:'5 bedrooms · 3 baths',units:1,
-  restriction:'5 nights only',compareWith:'villa-del-sol',photoCredit:'Once Upon a Beach',
+  restriction:'5 nights only',warning:'2 bunk rooms (4th couple on bunks)',compareWith:'villa-del-sol',photoCredit:'Once Upon a Beach',
+  banner:'Big caveats — No New Year’s Eve & two bunk rooms: Checkout is Dec 31 (5 nights only, before New Year’s Eve), and two of the five bedrooms are bunk rooms (so the 4th couple sleeps in a bunk room; spiral stairs inside). Villa Del Sol gives us four king rooms, an elevator, and New Year’s Eve for $4,162 less.',
   price:17768.12,kind:'Direct quote · 5 nights',date:'Dec 26 – 31',review:'Manager listing · review count unverified',
   sand:'Direct beach',walk:'A private path leads over the dunes to the Gulf. There are steps along the way. Vrbo estimates three minutes to Harry’s Grill and five to Mademoiselle Paris bakery. The mapped walks below start at the manager’s approximate pin.',
   coffee:'Mademoiselle Paris',meal:'Harry’s Grill',
@@ -194,7 +197,7 @@ stays.push({
   baby:'A spiral stair connects the two living rooms. Stairs are required, including on the beach path. Ask about child gates, railing gaps and crib placement.',
   work:'Two lounges give us space for calls and naps on separate floors. There’s a desk in the upstairs hall. Check Wi-Fi speed.',
   note:'The covered porch looks straight out onto the Gulf. Downstairs, a second lounge opens toward the beach path. The manager confirms the whole house is ours despite “Unit A” in the address.',
-  catch:'Checkout is Dec 31, before New Year’s Eve. Two bedrooms are bunk rooms. Villa Del Sol gives us four kings, an elevator and an extra night for $4,162 less.',
+  catch:'No New Year’s Eve (5 nights only, checkout Dec 31) and two of the five bedrooms are bunk rooms (4th couple on bunks; spiral stairs inside). Villa Del Sol gives us four kings, an elevator and an extra night for $4,162 less.',
   risk:'The direct price was due in full. The manager advertises room for 12 and lists license VR22-000002. Confirm the current permitted occupancy for nine adults and the baby in writing.',
   scores:[10,8,8.5,6,7,5,7.5],hero:[41,0,2],compare:[41,24,11,20,39],
   links:[['Manager and photos','https://www.onceuponabeachami.com/rentals/happy-ours'],['Cancellation terms','https://www.onceuponabeachami.com/cancellation-policy-trip-insurance'],['City rental information','https://www.cityofannamaria.com/240/Vacation-Rental-Ordinances-Previous-Reso']]

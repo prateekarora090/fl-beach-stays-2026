@@ -1,7 +1,7 @@
 // Beach access evidence is separate from a numerical walk estimate.
 export const approaches = {
   bw6:{photo:0,label:'Behind the beachfront row',note:'About 118 m via North Surf Road. Cross the residential lane and the Broadwalk.'},
-  'villa-del-sol':{photo:2,label:'House & beach access',note:'The manager marks both the house and the entrance to the sand. Two houses back.'},
+  'villa-del-sol':{photo:2,label:'Behind Sandbar parking lot',note:'Two houses back, directly behind The Sandbar Restaurant’s busy parking lot (front balcony overlooks the lot, not the dunes). Flat ~1-minute walk to the sand.'},
   'surfside-house':{photo:34,second:17,label:'Marked aerial',note:'The white pin marks Surf Side behind the shops along the Broadwalk. The one-minute walk is a Vrbo estimate.'},
   bungalow:{photo:10,label:'Beach approach',note:'This shows the approach to Crescent Beach. The exact route from the duplex needs confirmation.'},
   'southern-exposure':{photo:13,label:'Neighborhood only',note:'The house is unmarked. The host says two houses back. Vrbo estimates 0.2 km to Siesta Key Beach. Verify the public entrance.'},
@@ -21,7 +21,7 @@ export const checked=q=>{
 }
 export const overage=n=>n>budget?usd(Math.max(1,n-budget))+' over $25k':''
 export const source=s=>[s.evidence?.channel||s.kind,checked(s.evidence)].join(' · ')
-export const warning=s=>[overage(s.price),s.restriction,s.evidence?.checkout==='2026-12-31'?'No New Year’s Eve':''].filter(Boolean).join(' · ')
+export const warning=s=>[overage(s.price),s.restriction,s.evidence?.checkout==='2026-12-31'?'No New Year’s Eve':'',s.warning].filter(Boolean).join(' · ')
 export const label=s=>[source(s),warning(s)].filter(Boolean).join(' · ')
 export function pricing(s,market){
   const quotes=market.quotes.filter(q=>q.id===s.id)

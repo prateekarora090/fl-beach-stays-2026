@@ -1,0 +1,75 @@
+name: Verify Family Guide & Publish Pages
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, labeled, unlabeled]
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Run full release, schema, render & SHA-256 lock checks
+        run: node tools/check-release.mjs
+
+      - name: Require 'owner-approved' PR label for Stays / approval edits
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          LABELS: ${{ join(github.event.pull_request.labels.*.name, ',') }}
+        run: |
+          CHANGED=$(git diff --name-only "$BASE_SHA" "$HEAD_SHA" -- \
+            public/family/approvals.js tools/approved-stays.json)
+          if [ -n "$CHANGED" ] && [[ ",$LABELS," != *",owner-approved,"* ]]; then
+            echo "::error::This PR edits approved Stays ($CHANGED). Add the 'owner-approved' label after reviewing the proposed changes."
+            exit 1
+          fi
+          if [ -n "$CHANGED" ]; then
+            echo "Owner-approved label present for: $CHANGED"
+          else
+            echo "Stage-1 Research / non-Stays PR — no approval label required."
+          fi
+
+  publish-pages:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: verify
+    runs-on: ubuntu-latest
+    concurrency:
+      group: gh-pages-deploy
+      cancel-in-progress: false
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Fast-forward gh-pages to match HEAD:public
+        run: |
+          PUBLIC_TREE=$(git rev-parse HEAD:public)
+          git fetch origin gh-pages
+          PAGES_TREE=$(git rev-parse origin/gh-pages^{tree})
+          if [ "$PUBLIC_TREE" = "$PAGES_TREE" ]; then
+            echo "gh-pages already matches HEAD:public ($PUBLIC_TREE)."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          NEW_COMMIT=$(git commit-tree "$PUBLIC_TREE" -p origin/gh-pages \
+            -m "Auto-publish public/ from ${GITHUB_SHA::7}")
+          git push origin "$NEW_COMMIT:refs/heads/gh-pages"
+          echo "Published $PUBLIC_TREE to gh-pages ($NEW_COMMIT)."

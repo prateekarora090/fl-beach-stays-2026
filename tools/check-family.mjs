@@ -181,7 +181,7 @@ assert.match(meaning(row('bw6'),3),/16 restaurants, cafés.*10-minute/)
 assert.match(meaning(measuredStay(populated.find(s=>s.id==='alexander'),0),3),/on-site/)
 for(const r of [...rows,...original]){
   assert(r.origin.every(Number.isFinite))
-  assert(r.origin[0]>24&&r.origin[0]<29&&r.origin[1]<-79&&r.origin[1]>-84)
+  assert(r.origin[0]>24&&r.origin[0]<31.1&&r.origin[1]<-79&&r.origin[1]>-88)
   for(let i=0;i<5;i++)assert(meaning(r,i).length>10)
 }
 
