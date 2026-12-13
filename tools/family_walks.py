@@ -43,6 +43,11 @@ miramar={('node',8616138218):[('Bad Ass Coffee of Hawaii','cafe')],
          ('way',929424821):[('Pascalli Kitchen','restaurant')],
          ('way',929218304):[('Whale’s Tail','restaurant')]}
 supplement={'whale-rested':miramar,'stargazer':miramar,'little-house':miramar,'the-brookie':miramar,'le-fortune':miramar,
+            # Same four confirmed addresses as Gritz, plus the named Shunk Gulley node.
+            'great-expectations':{('way',940407432):[('Pizza by the Sea','restaurant')],
+                                  ('way',940407412):[('Amor Cafe at 30A','cafe')],
+                                  ('way',940407411):[('The Perfect Pig','restaurant')],
+                                  ('way',940780649):[('Papa Surf Burger Bar','restaurant')]},
             'rendon-house':{('way',911139046):[('The Shores Marketplace','cafe'),('Azure Oceanfront Dining','restaurant')]},
             'ocean-vistas-502':{('node',8641434097):[('Venn Bar','restaurant')],
                                 ('node',8641403317):[('Daytona Diner','restaurant')]}}
@@ -77,6 +82,10 @@ def create(key,source):
             places.append((business,category,point))
         name=tags.get('name')
         kind=tags.get('amenity') or tags.get('shop')
+        # Older Gulf Place names conflict with current businesses or lack confirmation.
+        if key=='great-expectations' and name in {'Amore Pizza',"Miss Lucille's Gossip Parlor",
+                'Smiling Fish Cafe',"Enzo's Italian","Bloom's Cafe",'The Vue'}:
+            continue
         if name and kind in ['restaurant','fast_food','cafe','bakery','coffee']:
             if obj['type']=='node': p=nodes[obj['id']]
             elif points: p=tuple(round(sum(r)/len(r)) for r in zip(*points))
@@ -120,6 +129,10 @@ def create(key,source):
         k=re.sub('[^a-z]','',f['name'].lower()).rstrip('s')
         unique.setdefault(k,f)
     food=list(unique.values())
+    if key=='kokomo-30a':
+        # Dec 13, 2026. Café Tango closed and the west Goatfeathers is temporarily
+        # closed. Recheck both before restoring a route, see FAMILY_GUIDE.md.
+        food=[f for f in food if not f['name'].lower().startswith(('goatfeather','cafe tango','café tango'))]
     if key=='alexander':
         # Hotel website lists both businesses on site. No invented street routes.
         food=[dict(name=name,kind=kind,m=0,point=[0,0],path=[[0,0]]) for name,kind in [('Hotel coffee shop','cafe'),('Silan','restaurant')]]
