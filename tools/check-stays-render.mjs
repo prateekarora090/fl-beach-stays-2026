@@ -2,8 +2,9 @@
 // No browser packages, remote requests, personal votes or user storage required.
 import {readFileSync} from 'node:fs'
 import assert from 'node:assert/strict'
-const page={innerHTML:'',addEventListener(){}}
-globalThis.document={querySelector:()=>page,querySelectorAll:()=>[],addEventListener(){},body:{append(){}},createElement:()=>({})}
+const page={innerHTML:'',addEventListener(){},querySelector:sel=>sel==='#map'?{innerHTML:''}:null}
+const stub=()=>({innerHTML:'',addEventListener(){},querySelector(){return null},querySelectorAll(){return []}})
+globalThis.document={querySelector:sel=>sel==='#page'?page:stub(),querySelectorAll:()=>[],addEventListener(){},body:{append(){}},createElement:()=>({})}
 globalThis.location={hash:'#stays'}
 globalThis.history={replaceState(_,__,hash){location.hash=hash}}
 let render
@@ -64,4 +65,35 @@ assert.equal(occurrences(open('#stays/pairs'),'nearby-note'),4)
 assert.equal(occurrences(open('#compare/bw6,gritz-carlton,villa-del-sol'),'nearby-note'),3)
 assert.match(page.innerHTML,/35 min to Miami/)
 assert.match(page.innerHTML,/30A crossing/)
-console.log('Verified sources and Miami routes for '+stays.length+' layouts, plus Stays, Two units and Compare notes.')
+
+// Verify Indian delivery and Pool emoji chips appear on every Stays, Two units, Detail and Compare view.
+const cardsOf=html=>html.split('<article class="card"').slice(1)
+for(const [route,expected] of [['#stays',13],['#stays/pairs',4]]){
+  const html=open(route)
+  const cards=cardsOf(html)
+  assert.equal(cards.length,expected,route)
+  for(const c of cards){
+    assert(c.includes('🍛')&&c.includes('Indian delivery'),route+' card missing Indian delivery chip')
+    assert(c.includes('🏊'),route+' card missing Pool chip')
+  }
+}
+const staysHtml=open('#stays')
+assert.equal((staysHtml.match(/class="peek-chips"/g)||[]).length,13,'Every quick-pick card should show Indian & Pool chips')
+assert.match(staysHtml,/data-food-hint="bw6"/)
+assert.match(staysHtml,/36 Indian delivery/)
+assert.match(staysHtml,/2 Indian delivery/)
+assert.match(staysHtml,/1 Indian delivery/)
+assert.match(staysHtml,/4 Indian delivery/)
+assert.match(staysHtml,/🏊 Private pool/)
+assert.match(staysHtml,/🏊 Private swim spa/)
+assert.match(staysHtml,/🏊 No pool/)
+assert.match(open('#stay/bw6'),/Sajna Indian Cuisine/)
+assert.match(open('#stay/villa-del-sol'),/Flavors of India/)
+assert.match(open('#stay/gritz-carlton'),/Holi Indian Kitchen Miramar Beach/)
+assert.match(open('#stay/five-oclock'),/Holi Indian Kitchen Miramar Beach/)
+assert.match(open('#compare/bw6,villa-del-sol,gritz-carlton'),/Walk &amp; order in/)
+assert.match(page.innerHTML,/36 Indian deliver/)
+assert.match(page.innerHTML,/2 Indian deliver/)
+assert.match(page.innerHTML,/1 Indian deliver/)
+assert.match(page.innerHTML,/🏊 Private swim spa/)
+console.log('Verified sources, Miami routes, Indian delivery labels and Pool labels across '+stays.length+' layouts, Stays, Two units, Detail and Compare.')

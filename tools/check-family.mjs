@@ -2,12 +2,14 @@ import './verify-stays.mjs'
 import {pricing,label,approaches,overage} from '../public/family/evidence.js'
 // Run with node tools/check-family.mjs from the project root (Node 22+).
 import {stays,axes,weights} from '../public/family/stays.js'
+import {delivery as doorDash} from '../public/family/food-check.js'
+import {pools} from '../public/family/pools.js'
 import assert from 'node:assert/strict'
 import {readFileSync,existsSync,readdirSync} from 'node:fs'
 const root = 'public/family/'
 const data = name => JSON.parse(readFileSync(root+'data/'+name+'.json'))
 const site = JSON.parse(readFileSync('public/data/site_data.json'))
-const market=data('quotes'), walks=data('walks'), photos=data('photos'), coverage=data('coverage')
+const market=data('quotes'), walks=data('walks'), delivery=data('delivery'), photos=data('photos'), coverage=data('coverage')
 const cents = n=>Math.round(100*n)
 assert.equal(axes.length,7)
 assert.equal(weights.reduce((a,b)=>a+b),100)
@@ -42,6 +44,14 @@ for(const s of stays){
   assert.equal(s.scores.length,axes.length)
   assert(s.scores.every(n=>Number.isFinite(n)&&n>=0&&n<=10))
   assert((walks[id].food.length||dimensions[id]?.foodUnknown)&&walks[id].food.every(f=>f.m<=800&&f.path.length>0))
+  const deliv=delivery.stays?.[id]
+  if(deliv){
+    assert(deliv.checked_local_date&&deliv.test_address&&Number.isInteger(deliv.indian_total)&&deliv.indian_open+deliv.indian_later===deliv.indian_total&&Array.isArray(deliv.indian)&&Array.isArray(deliv.veg)&&deliv.veg.length>0,id+' invalid delivery record')
+  }else{
+    assert(doorDash[id]?.indian?.length>0,id+' missing delivery record in delivery.json and food-check.js')
+  }
+  const pool=pools[id]
+  assert(pool&&['private','shared','spa','none','unknown'].includes(pool.kind)&&['good','warn','bad'].includes(pool.cls)&&pool.label.startsWith('🏊 ')&&pool.short&&pool.note,id+' missing pool metadata')
   const q=market.quotes.filter(o=>o.id===id)
   const pair=market.vrbo_pairs.find(x=>x.id===id)
   if(q.length)assert(q.some(o=>o.usd_total===s.price),id+' no matching primary quote')
@@ -85,7 +95,7 @@ console.log(stays.length+' layouts, '+pics+' gallery images, '+assets.size/2+' n
 
 // Validate the five displayed measures separately from the adjustable fit scores.
 import {priceRows,measuredStay,liveRows,baselineRows,place,pack,measures,overview,dimensions} from '../public/family/rankings.js'
-const populated=stays.map(s=>({...s,pics:[],...pricing(s,market),local:walks[s.id]}))
+const populated=stays.map(s=>({...s,pics:[],...pricing(s,market),local:walks[s.id],delivery:delivery.stays?.[s.id]||null}))
 const rows=liveRows(populated)
 const row=id=>rows.find(r=>r.id===id)
 for(const s of populated.filter(s=>s.compareWith)){
@@ -182,6 +192,10 @@ console.log('Verified 20 core map searches and 5 northern extension searches. Co
 
 import {meaning} from '../public/family/rankings.js'
 assert.match(meaning(row('bw6'),3),/16 restaurants, cafés.*10-minute/)
+assert.match(meaning(row('bw6'),3),/Uber Eats.*36 Indian deliver/)
+assert.match(meaning(row('villa-del-sol'),3),/Uber Eats.*2 Indian deliver/)
+assert.match(meaning(row('gritz-carlton'),3),/Uber Eats.*1 Indian deliver/)
+assert.match(overview(populated,'bw6',true),/data-food-hint="bw6"/)
 assert.match(meaning(measuredStay(populated.find(s=>s.id==='alexander'),0),3),/on-site/)
 for(const r of [...rows,...original]){
   assert(r.origin.every(Number.isFinite))

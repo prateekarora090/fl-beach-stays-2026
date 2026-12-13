@@ -1,6 +1,8 @@
 import {neighborhoods,locationLine,neighborhoodNote} from './neighborhoods.js?v=walk1'
 import {delivery,menus,foodScore} from './food-check.js?v=porch3'
-import {dimensions} from './rankings.js?v=coast2'
+import {deliveryChipHtml} from './delivery.js?v=deliv1'
+import {poolChipHtml,poolInfo} from './pools.js?v=deliv1'
+import {dimensions} from './rankings.js?v=deliv1'
 import {pending} from './shortlist.js?v=gulf4'
 
 // Same scene order across homes. Each number refers to the credited photo ID.
@@ -126,7 +128,7 @@ export function comparisons(stays,uber={}){
     }
     const u=uber[s.id],dd=delivery[s.id],d=dimensions[s.id]
     const count=s.local.food.length
-    const indian=u?.indian_open??dd?.indian.length??null
+    const indian=u?.indian_total??u?.indian_open??dd?.indian.length??null
     const walk=d.foodUnknown&&!count?'Walk unclear':count+' on foot'
     const access=r.access||s.sand
     const isRef=referenceIds.has(s.id)
@@ -156,12 +158,15 @@ function strip({s,r}){
 function meals({u,dd,s,nearby}){
   if(u){
     const open=u.indian.filter(x=>x.status==='open')
-    const named=open.slice(0,3).map(x=>esc(x.name)+' ('+esc(x.eta)+')')
+    const later=u.indian.filter(x=>x.status!=='open')
+    const named=(open.length?open:later).slice(0,3).map(x=>esc(x.name)+(x.eta?' ('+esc(x.eta)+')':''))
+    const extraOpen=Math.max(0,(open.length?u.indian_open:u.indian_later)-named.length)
     const options=(u.veg||[]).slice(0,2).map(v=>esc(v.name))
+    const vegLabel=u.veg_results!=null?`${u.veg_results} results`:esc(u.veg_breadth_note||u.breadth)
     return `<div class="porch-food">
-      <p><strong>Uber Eats</strong> ${named.join(' · ')||'No Indian options open at the check'}${open.length>3?' and '+(open.length-3)+' more':''}.${u.indian_later?' Another '+u.indian_later+' available to schedule.':''}</p>
-      <p><strong>Vegetarian filter</strong> ${u.veg_results} results${options.length?', including '+options.join(' and '):''}. Confirm dishes.</p>
-      <small>${esc(u.address_note)}</small>
+      <p><strong>Uber Eats</strong> ${named.join(' · ')||'No Indian options confirmed'}${extraOpen?' and '+extraOpen+' more':''}.${open.length&&u.indian_later?' Another '+u.indian_later+' available to schedule.':!open.length&&u.indian_later?' All '+u.indian_later+' open for dinner / schedule ahead.':''}</p>
+      <p><strong>Vegetarian filter</strong> ${vegLabel}${options.length?', including '+options.join(' and '):''}. Confirm dishes.</p>
+      <small>${esc(u.address_note||u.test_address)}</small>
     </div>`
   }
   if(dd){
@@ -190,18 +195,19 @@ const flags={
 }
 function tile({s,r,dates,walk,indian,tests,isRef}){
   const flag=flags[s.id]
+  const pool=poolInfo(s)
   return `<div class="porch-tile" data-home="${s.id}" data-date="${dates}" data-tests="${tests.join(' ')}">
     <button type="button" class="porch-jump" data-notes="${s.id}" aria-label="Read the comparison for ${esc(s.name)}">
       <b>${esc(r.short||s.name)}</b>
       <span>${price(s.price,false)} · ${dates}</span>
-      <small>${walk} · ${indian==null?'Indian ?':indian+' Indian'}</small>
+      <small>${walk} · ${indian==null?'Indian ?':indian+' Indian'}${pool?' · '+esc(pool.short):''}</small>
       <small class="nearby-line">${locationLine(s)}</small>
       ${flag?`<em>${flag}</em>`:isRef?'<em class="porch-ref">Existing pick</em>':''}
     </button>
   </div>`
 }
 function card(item,offline){
-  const {s,r,d,walk,access,dates,indian,tests,isRef}=item
+  const {s,r,d,dd,u,walk,access,dates,indian,tests,isRef}=item
   const area=d.space?(d.estimated?'~':'')+d.space.toLocaleString('en-US')+' ft²':'Area unknown'
   const places=(r.stops||[0,1,2]).map(i=>s.local.food[i]).filter(Boolean)
   const more=s.local.food.length-places.length
@@ -209,6 +215,9 @@ function card(item,offline){
   const label=r.separate?'Detached fourth room':s.joined?'Two villas':s.units===1?'One rental':'Separate units'
   const stamp=isRef?'Existing pick':newIds.has(s.id)?'New search':'Research'
   const paired=s.units>1
+  const walkCls=d.foodUnknown&&!s.local.food.length?'warn':s.local.food.length>=5?'good':s.local.food.length>=1?'warn':'bad'
+  const indChip=deliveryChipHtml(s,u,dd,!offline)||`<span class="chip warn">🍛 Indian unverified</span>`
+  const poolChip=poolChipHtml(s)
   return `<article class="porch-card" tabindex="-1" id="review-${s.id}" data-date="${dates}" data-tests="${tests.join(' ')}">
     <div class="porch-title"><div class="kicker">${stamp} · ${esc(r.tag)}</div>
       <div><h2>${esc(s.name)}</h2><strong>${price(s.price)}</strong></div>
@@ -216,10 +225,11 @@ function card(item,offline){
     ${strip(item)}
     <div class="porch-copy">
       <div class="chips" aria-label="Key tradeoffs">
-        <span class="chip ${r.access?'warn':'good'}">${esc(access)}</span>
-        <span class="chip ${s.local.food.length>=5?'good':'warn'}">${walk}</span>
-        <span class="chip ${indian>=2?'good':'warn'}">${indian==null?'Indian unverified':indian+' Indian'}</span>
-        ${flags[s.id]&&flags[s.id]!==access?`<span class="chip bad">${esc(flags[s.id])}</span>`:''}
+        <span class="chip ${r.access?'warn':'good'}">🏖️ ${esc(access)}</span>
+        <span class="chip ${walkCls}">🚶 ${walk}</span>
+        ${indChip}
+        ${poolChip}
+        ${flags[s.id]&&flags[s.id]!==access?`<span class="chip bad">⚠️ ${esc(flags[s.id])}</span>`:''}
       </div>
       <p class="porch-facts">${label} · ${area}<br>${esc(s.rooms)}</p>
       ${costs.map(q=>`<p><strong>Save ${price(q.usd_total-s.price)} on ${esc(s.evidence.channel)}.</strong> ${esc(q.channel)} quoted ${price(q.usd_total)} for the same house and dates.</p>`).join('')}
@@ -257,7 +267,7 @@ export function photoReview(stays,uber={},offline=false){
         <button type="button" data-to-notes>Details ↓</button>
       </div>
     </div>
-    <div class="porch-key"><b data-result-count role="status">${items.length} homes</b> · <span data-key>10-min walks · Indian delivery · ? = unknown</span></div>
+    <div class="porch-key"><b data-result-count role="status">${items.length} homes</b> · <span data-key>10-min walks · Indian delivery · Pool</span></div>
     <div class="porch-none" hidden>No homes matched both filters. <button type="button" data-reset-porch>Show all homes</button></div>
     <div class="porch-overview" aria-label="Photos, group prices, food, neighborhood and Miami drive">
       ${items.map(tile).join('')}
@@ -265,7 +275,7 @@ export function photoReview(stays,uber={},offline=false){
     <div class="porch-summary" tabindex="-1">
       <h2>What you gain and give up</h2>
       <p>For a livelier breakfast view, A Perfect View faces the pier and has 18 food stops, with one room across the carport. Great Expectations has seven stops near Gulf Place, but needs seven nights. The Quiet Tide has a table for twelve and seven Indian delivery options, with no cafés mapped in a ten-minute walk.</p>
-      <p class="porch-disclosure">Group totals include tax for the dates shown. Checked Dec 13, 2026. Food stops include cafés and snacks within 800 m. Lively walks lead to a village, live music or a dining strip within about 10 minutes. Miami drives are estimates from the area in light traffic. Allow extra time over the holidays. DoorDash counts sampled Indian menus with vegetarian dishes. Uber Eats counts Indian results open at the check. Vegetarian filter results can include mixed menus. The platforms cover different locations and times. Holiday delivery, availability, safe crossings and neighborhood conditions need confirmation.</p>
+      <p class="porch-disclosure">Group totals include tax for the dates shown. Checked Dec 13, 2026. Food stops include cafés and snacks within 800 m. Lively walks lead to a village, live music or a dining strip within about 10 minutes. Miami drives are estimates from the area in light traffic. Allow extra time over the holidays. DoorDash counts sampled Indian menus with vegetarian dishes. Uber Eats counts delivering Indian restaurants (open now plus schedule-ahead/dinner spots, excluding pickup-only). Vegetarian filter results can include mixed menus. The platforms cover different locations and times. Holiday delivery, availability, safe crossings and neighborhood conditions need confirmation.</p>
     </div>
     <div class="porch-grid">${items.map(item=>card(item,offline)).join('')}</div>
     <p class="porch-disclosure">These are comparison notes. Only Gritz Carlton and Villa Del Sol from this group are already on Stays. The detached bedroom and the two-villa layout are research notes only.</p>

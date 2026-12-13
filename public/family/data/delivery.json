@@ -1,0 +1,3649 @@
+{
+  "checked_local_date": "2026-12-13",
+  "timezone": "America/New_York",
+  "platform": "Uber Eats",
+  "method": "Live guest-mode Uber Eats delivery searches (Delivery mode, vertical=RESTAURANTS) using approximate neighborhood landmarks or verified listing addresses. Counts include genuine Indian restaurants open at check time plus opens-later/schedule-ahead stores verified to accept delivery, and strictly exclude Pickup-only listings, Currently unavailable stores, non-Indian matches, and misgeolocated out-of-state listings. ETAs, availability and holiday hours can vary.",
+  "stays": {
+    "bw6": {
+      "checked_local_date": "2026-12-13",
+      "platform": "Uber Eats",
+      "test_address": "320 Polk St, Hollywood, FL 33019",
+      "breadth": "Metro-scale",
+      "indian_total": 36,
+      "indian_open": 32,
+      "indian_later": 4,
+      "veg_results": null,
+      "veg_breadth_note": "Abundant metro corridor",
+      "indian": [
+        {
+          "name": "Sajna Indian Cuisine",
+          "area": "Hollywood",
+          "rating": "4.7★ (4k+)",
+          "eta": "31 min",
+          "status": "open"
+        },
+        {
+          "name": "Namaste Indian Hallandale",
+          "area": "Hallandale",
+          "rating": "4.2★",
+          "eta": "37 min",
+          "status": "open"
+        },
+        {
+          "name": "Golden Chariot Indian Restaurant",
+          "area": "Aventura",
+          "rating": "4.7★ (2k+)",
+          "eta": "50 min",
+          "status": "open"
+        },
+        {
+          "name": "The Indian Harbor",
+          "area": "Fort Lauderdale",
+          "rating": "4.7★ (3k+)",
+          "eta": "52 min",
+          "status": "open"
+        },
+        {
+          "name": "Royal India Restaurant",
+          "area": "Fort Lauderdale",
+          "rating": "4.6★ (3k+)",
+          "eta": "54 min",
+          "status": "open"
+        },
+        {
+          "name": "Bombay DARBAR",
+          "area": "Fort Lauderdale",
+          "rating": "4.7★ (7k+)",
+          "eta": "54 min",
+          "status": "open"
+        },
+        {
+          "name": "Namaste Indian Cuisine",
+          "area": "North Miami",
+          "rating": "4.7★ (2k+)",
+          "eta": "61 min",
+          "status": "open"
+        },
+        {
+          "name": "Woodlands Express Indian Cuisine",
+          "area": "Sunrise",
+          "note": "South Indian veg",
+          "rating": "4.4★ (1k+)",
+          "eta": "71 min",
+          "status": "open",
+          "pureVeg": true
+        },
+        {
+          "name": "Parampara Vegetarian",
+          "area": "Davie",
+          "note": "100% veg Indian",
+          "eta": "81 min",
+          "status": "open",
+          "pureVeg": true
+        },
+        {
+          "name": "Rasoi Indian Kitchen",
+          "area": "Hollywood/Broward",
+          "rating": "4.5★ (800+)",
+          "eta": "Opens 4 PM",
+          "status": "later"
+        }
+      ],
+      "veg": [
+        {
+          "name": "Patagonia Nahuen",
+          "cuisine": "Empanadas / Cafe",
+          "rating": "4.7★ (2k+)",
+          "eta": "26 min"
+        },
+        {
+          "name": "Piola",
+          "cuisine": "Italian / Pizza",
+          "rating": "4.6★ (7k+)",
+          "eta": "27 min"
+        },
+        {
+          "name": "Panera",
+          "cuisine": "Bakery / Salads",
+          "rating": "4.7★ (6k+)",
+          "eta": "29 min"
+        },
+        {
+          "name": "Chipotle Mexican Grill",
+          "cuisine": "Mexican Bowls",
+          "rating": "4.4★ (7k+)",
+          "eta": "23 min"
+        },
+        {
+          "name": "Vegan Delights Miramar",
+          "cuisine": "100% Vegan",
+          "rating": "4.9★ (330+)",
+          "eta": "63 min",
+          "pureVeg": true
+        },
+        {
+          "name": "Plantation Pita & Grill",
+          "cuisine": "Mediterranean",
+          "rating": "4.6★ (600+)",
+          "eta": "63 min"
+        },
+        {
+          "name": "Myapapaya kitchen + juicery",
+          "cuisine": "Healthy Bowls",
+          "rating": "4.8★ (4k+)",
+          "eta": "65 min"
+        },
+        {
+          "name": "The Plantisserie",
+          "cuisine": "100% Vegan Deli",
+          "rating": "4.8★ (2k+)",
+          "eta": "74 min",
+          "pureVeg": true
+        }
+      ],
+      "summary": "36 Indian restaurants deliver on Uber Eats (32 open now, led by Sajna in 31 min; includes pure-veg Woodlands Express & Parampara) plus wide South Florida vegetarian, vegan and Mediterranean coverage.",
+      "caveat": "Fastest local Indian is Sajna (~31 min) and Namaste Hallandale (~37 min); wider Broward/Davie pure-veg spots run 65–81 min."
+    },
+    "surfside-house": {
+      "checked_local_date": "2026-12-13",
+      "platform": "Uber Eats",
+      "test_address": "320 Polk St, Hollywood, FL 33019",
+      "address_note": "Shared Hollywood Broadwalk check (~0.8 km south of Surf Side’s approximate pin on the same barrier-island strip).",
+      "breadth": "Metro-scale",
+      "indian_total": 36,
+      "indian_open": 32,
+      "indian_later": 4,
+      "veg_results": null,
+      "veg_breadth_note": "Abundant metro corridor",
+      "indian": [
+        {
+          "name": "Sajna Indian Cuisine",
+          "area": "Hollywood",
+          "rating": "4.7★ (4k+)",
+          "eta": "31 min",
+          "status": "open"
+        },
+        {
+          "name": "Namaste Indian Hallandale",
+          "area": "Hallandale",
+          "rating": "4.2★",
+          "eta": "37 min",
+          "status": "open"
+        },
+        {
+          "name": "Golden Chariot Indian Restaurant",
+          "area": "Aventura",
+          "rating": "4.7★ (2k+)",
+          "eta": "50 min",
+          "status": "open"
+        },
+        {
+          "name": "The Indian Harbor",
+          "area": "Fort Lauderdale",
+          "rating": "4.7★ (3k+)",
+          "eta": "52 min",
+          "status": "open"
+        },
+        {
+          "name": "Royal India Restaurant",
+          "area": "Fort Lauderdale",
+          "rating": "4.6★ (3k+)",
+          "eta": "54 min",
+          "status": "open"
+        },
+        {
+          "name": "Bombay DARBAR",
+          "area": "Fort Lauderdale",
+          "rating": "4.7★ (7k+)",
+          "eta": "54 min",
+          "status": "open"
+        },
+        {
+          "name": "Namaste Indian Cuisine",
+          "area": "North Miami",
+          "rating": "4.7★ (2k+)",
+          "eta": "61 min",
+          "status": "open"
+        },
+        {
+          "name": "Woodlands Express Indian Cuisine",
+          "area": "Sunrise",
+          "note": "South Indian veg",
+          "rating": "4.4★ (1k+)",
+          "eta": "71 min",
+          "status": "open",
+          "pureVeg": true
+        },
+        {
+          "name": "Parampara Vegetarian",
+          "area": "Davie",
+          "note": "100% veg Indian",
+          "eta": "81 min",
+          "status": "open",
+          "pureVeg": true
+        },
+        {
+          "name": "Rasoi Indian Kitchen",
+          "area": "Hollywood/Broward",
+          "rating": "4.5★ (800+)",
+          "eta": "Opens 4 PM",
+          "status": "later"
+        }
+      ],
+      "veg": [
+        {
+          "name": "Patagonia Nahuen",
+          "cuisine": "Empanadas / Cafe",
+          "rating": "4.7★ (2k+)",
+          "eta": "26 min"
+        },
+        {
+          "name": "Piola",
+          "cuisine": "Italian / Pizza",
+          "rating": "4.6★ (7k+)",
+          "eta": "27 min"
+        },
+        {
+          "name": "Panera",
+          "cuisine": "Bakery / Salads",
+          "rating": "4.7★ (6k+)",
+          "eta": "29 min"
+        },
+        {
+          "name": "Chipotle Mexican Grill",
+          "cuisine": "Mexican Bowls",
+          "rating": "4.4★ (7k+)",
+          "eta": "23 min"
+        },
+        {
+          "name": "Vegan Delights Miramar",
+          "cuisine": "100% Vegan",
+          "rating": "4.9★ (330+)",
+          "eta": "63 min",
+          "pureVeg": true
+        },
+        {
+          "name": "Plantation Pita & Grill",
+          "cuisine": "Mediterranean",
+          "rating": "4.6★ (600+)",
+          "eta": "63 min"
+        },
+        {
+          "name": "Myapapaya kitchen + juicery",
+          "cuisine": "Healthy Bowls",
+          "rating": "4.8★ (4k+)",
+          "eta": "65 min"
+        },
+        {
+          "name": "The Plantisserie",
+          "cuisine": "100% Vegan Deli",
+          "rating": "4.8★ (2k+)",
+          "eta": "74 min",
+          "pureVeg": true
+        }
+      ],
+      "summary": "36 Indian restaurants deliver on Uber Eats (same Hollywood Broadwalk corridor as Broadwalk House, led by Sajna in ~31 min plus pure-veg Woodlands Express & Parampara) alongside wide South Florida veg/vegan delivery.",
+      "caveat": "Tested at nearby 320 Polk St (~0.8 km south on the Broadwalk); exact house ETAs may differ by a few minutes."
+    },
+    "villa-del-sol": {
+      "checked_local_date": "2026-12-13",
+      "platform": "Uber Eats",
+      "test_address": "100 Spring Ave, Anna Maria, FL 34216",
+      "address_note": "The Sandbar landmark directly in front of Villa Del Sol (shared north-AMI check with Happy Ours ~160 m away).",
+      "breadth": "Sparse–Moderate",
+      "indian_total": 2,
+      "indian_open": 1,
+      "indian_later": 1,
+      "veg_results": null,
+      "veg_breadth_note": "Sparse; 0 dedicated veg/vegan restaurants deliver",
+      "indian": [
+        {
+          "name": "Flavors of India",
+          "area": "Bradenton",
+          "rating": "4.6★ (1.5k+)",
+          "eta": "61–72 min",
+          "status": "open"
+        },
+        {
+          "name": "Protoma Kitchen Foodtruck",
+          "area": "Bradenton",
+          "note": "Chaats & dosa",
+          "eta": "Opens 6 PM",
+          "status": "later"
+        }
+      ],
+      "veg": [
+        {
+          "name": "Mademoiselle Paris",
+          "cuisine": "French Bakery / Cafe (AMI)",
+          "rating": "4.7★ (100+)",
+          "eta": "25 min"
+        },
+        {
+          "name": "Mitaka Japanese ramen house",
+          "cuisine": "Japanese / Ramen",
+          "rating": "4.8★ (1k+)",
+          "eta": "31 min"
+        },
+        {
+          "name": "Avocado's Cocina Mexicana",
+          "cuisine": "Mexican",
+          "rating": "4.6★",
+          "eta": "33 min"
+        },
+        {
+          "name": "Zekos Mediterranean Grill",
+          "cuisine": "Mediterranean",
+          "rating": "4.7★ (800+)",
+          "eta": "46 min"
+        },
+        {
+          "name": "Thai Palace",
+          "cuisine": "Thai",
+          "rating": "4.7★",
+          "eta": "48 min"
+        },
+        {
+          "name": "First Watch",
+          "cuisine": "Brunch / Healthy Cafe",
+          "rating": "4.6★ (1k+)",
+          "eta": "41 min"
+        },
+        {
+          "name": "Shanghai Restaurant",
+          "cuisine": "Chinese",
+          "rating": "4.7★ (1k+)",
+          "eta": "38 min"
+        },
+        {
+          "name": "Danny's Pizzeria",
+          "cuisine": "Pizza",
+          "rating": "4.8★ (270+)",
+          "eta": "40 min"
+        }
+      ],
+      "summary": "Limited delivery on Anna Maria Island: only 2 Indian spots deliver on Uber Eats (Flavors of India ~61–72 min from Bradenton + an evening food truck) and 0 dedicated vegetarian/vegan restaurants deliver.",
+      "caveat": "5 nearby mainland Indian restaurants (Indian Bistro, Turmeric, Malai, Gateway To India, Lajawab) and chains like CAVA, sweetgreen, Playa Bowls & Naked Farmer are pickup-only across the bridge."
+    },
+    "happy-ours": {
+      "checked_local_date": "2026-12-13",
+      "platform": "Uber Eats",
+      "test_address": "100 Spring Ave, Anna Maria, FL 34216",
+      "address_note": "Shared north-AMI check (~160 m north of Happy Ours’ approximate pin on Magnolia Ave).",
+      "breadth": "Sparse–Moderate",
+      "indian_total": 2,
+      "indian_open": 1,
+      "indian_later": 1,
+      "veg_results": null,
+      "veg_breadth_note": "Sparse; 0 dedicated veg/vegan restaurants deliver",
+      "indian": [
+        {
+          "name": "Flavors of India",
+          "area": "Bradenton",
+          "rating": "4.6★ (1.5k+)",
+          "eta": "61–72 min",
+          "status": "open"
+        },
+        {
+          "name": "Protoma Kitchen Foodtruck",
+          "area": "Bradenton",
+          "note": "Chaats & dosa",
+          "eta": "Opens 6 PM",
+          "status": "later"
+        }
+      ],
+      "veg": [
+        {
+          "name": "Mademoiselle Paris",
+          "cuisine": "French Bakery / Cafe (AMI)",
+          "rating": "4.7★ (100+)",
+          "eta": "25 min"
+        },
+        {
+          "name": "Mitaka Japanese ramen house",
+          "cuisine": "Japanese / Ramen",
+          "rating": "4.8★ (1k+)",
+          "eta": "31 min"
+        },
+        {
+          "name": "Avocado's Cocina Mexicana",
+          "cuisine": "Mexican",
+          "rating": "4.6★",
+          "eta": "33 min"
+        },
+        {
+          "name": "Zekos Mediterranean Grill",
+          "cuisine": "Mediterranean",
+          "rating": "4.7★ (800+)",
+          "eta": "46 min"
+        },
+        {
+          "name": "Thai Palace",
+          "cuisine": "Thai",
+          "rating": "4.7★",
+          "eta": "48 min"
+        },
+        {
+          "name": "First Watch",
+          "cuisine": "Brunch / Healthy Cafe",
+          "rating": "4.6★ (1k+)",
+          "eta": "41 min"
+        },
+        {
+          "name": "Shanghai Restaurant",
+          "cuisine": "Chinese",
+          "rating": "4.7★ (1k+)",
+          "eta": "38 min"
+        },
+        {
+          "name": "Danny's Pizzeria",
+          "cuisine": "Pizza",
+          "rating": "4.8★ (270+)",
+          "eta": "40 min"
+        }
+      ],
+      "summary": "Limited delivery on Anna Maria Island: only 2 Indian spots deliver on Uber Eats (Flavors of India ~61–72 min from Bradenton + an evening food truck) and 0 dedicated vegetarian/vegan restaurants deliver.",
+      "caveat": "5 nearby mainland Indian restaurants (Indian Bistro, Turmeric, Malai, Gateway To India, Lajawab) and chains like CAVA, sweetgreen, Playa Bowls & Naked Farmer are pickup-only across the bridge."
+    },
+    "southern-exposure": {
+      "checked_local_date": "2026-12-13",
+      "platform": "Uber Eats",
+      "test_address": "5148 Ocean Blvd, Sarasota, FL 34242",
+      "address_note": "Siesta Key Village landmark (~100 m from Southern Exposure & Summer House approximate pins).",
+      "breadth": "Strong",
+      "indian_total": 9,
+      "indian_open": 6,
+      "indian_later": 3,
+      "veg_results": 173,
+      "indian": [
+        {
+          "name": "Turmeric Indian Bar and Grill",
+          "area": "Sarasota",
+          "rating": "4.8★ (1.5k+)",
+          "eta": "28 min",
+          "status": "open"
+        },
+        {
+          "name": "Spice Indian Cuisine",
+          "area": "Sarasota",
+          "rating": "4.8★ (250+)",
+          "eta": "32 min",
+          "status": "open"
+        },
+        {
+          "name": "Tikka Indian Cuisine",
+          "area": "Sarasota",
+          "rating": "4.9★ (230+)",
+          "eta": "46 min",
+          "status": "open"
+        },
+        {
+          "name": "Maharaja Fine Indian Cuisine",
+          "area": "Sarasota",
+          "rating": "4.7★ (2k+)",
+          "eta": "53 min",
+          "status": "open"
+        },
+        {
+          "name": "Flavors of India",
+          "area": "Bradenton",
+          "rating": "4.6★ (1.5k+)",
+          "eta": "70 min",
+          "status": "open"
+        },
+        {
+          "name": "Tandoor Fine Indian Cuisine",
+          "area": "Sarasota/Bradenton",
+          "rating": "4.8★ (3k+)",
+          "eta": "72 min",
+          "status": "open"
+        },
+        {
+          "name": "Spice Of India",
+          "area": "Sarasota",
+          "eta": "Opens Tue 11 AM",
+          "status": "later"
+        },
+        {
+          "name": "Curry On Wheels",
+          "area": "Sarasota",
+          "eta": "Opens Tue 11:30 AM",
+          "status": "later"
+        }
+      ],
+      "veg": [
+        {
+          "name": "Playa Bowls",
+          "cuisine": "Acai / Fruit Bowls",
+          "rating": "4.8★ (400+)",
+          "eta": "20 min"
+        },
+        {
+          "name": "3 Natives",
+          "cuisine": "Healthy Wraps / Bowls",
+          "rating": "4.7★ (270+)",
+          "eta": "21 min"
+        },
+        {
+          "name": "Florence and The Spice Boys",
+          "cuisine": "Middle Eastern / Med",
+          "rating": "4.8★ (370+)",
+          "eta": "23 min"
+        },
+        {
+          "name": "Lila",
+          "cuisine": "Vegetarian-Forward",
+          "rating": "4.7★",
+          "eta": "29 min",
+          "pureVeg": true
+        },
+        {
+          "name": "SoFresh",
+          "cuisine": "Warm Bowls / Tofu",
+          "rating": "4.7★ (3k+)",
+          "eta": "30 min"
+        },
+        {
+          "name": "Green Zebra Cafe",
+          "cuisine": "Organic Vegetarian Cafe",
+          "rating": "4.6★ (150+)",
+          "eta": "32 min",
+          "pureVeg": true
+        },
+        {
+          "name": "Naked Farmer",
+          "cuisine": "Farm-to-Table Veggies",
+          "rating": "4.7★ (2k+)",
+          "eta": "45 min"
+        },
+        {
+          "name": "Pura Vida Miami",
+          "cuisine": "Healthy All-Day Cafe",
+          "rating": "4.8★ (1.5k+)",
+          "eta": "50 min"
+        }
+      ],
+      "summary": "Strong Gulf delivery via Sarasota: 9 Indian restaurants deliver on Uber Eats (Turmeric in 28 min, Spice Indian Cuisine in 32 min, Tikka in 46 min) plus 173 vegetarian search hits including Lila and Green Zebra Cafe.",
+      "caveat": "Much stronger delivery than Anna Maria because Siesta Drive bridge puts downtown Sarasota 20–35 min away; peak holiday bridge traffic can extend ETAs."
+    },
+    "summer-house": {
+      "checked_local_date": "2026-12-13",
+      "platform": "Uber Eats",
+      "test_address": "5148 Ocean Blvd, Sarasota, FL 34242",
+      "address_note": "Shared Siesta Key Village check (~100 m from Summer House’s approximate pin).",
+      "breadth": "Strong",
+      "indian_total": 9,
+      "indian_open": 6,
+      "indian_later": 3,
+      "veg_results": 173,
+      "indian": [
+        {
+          "name": "Turmeric Indian Bar and Grill",
+          "area": "Sarasota",
+          "rating": "4.8★ (1.5k+)",
+          "eta": "28 min",
+          "status": "open"
+        },
+        {
+          "name": "Spice Indian Cuisine",
+          "area": "Sarasota",
+          "rating": "4.8★ (250+)",
+          "eta": "32 min",
+          "status": "open"
+        },
+        {
+          "name": "Tikka Indian Cuisine",
+          "area": "Sarasota",
+          "rating": "4.9★ (230+)",
+          "eta": "46 min",
+          "status": "open"
+        },
+        {
+          "name": "Maharaja Fine Indian Cuisine",
+          "area": "Sarasota",
+          "rating": "4.7★ (2k+)",
+          "eta": "53 min",
+          "status": "open"
+        },
+        {
+          "name": "Flavors of India",
+          "area": "Bradenton",
+          "rating": "4.6★ (1.5k+)",
+          "eta": "70 min",
+          "status": "open"
+        },
+        {
+          "name": "Tandoor Fine Indian Cuisine",
+          "area": "Sarasota/Bradenton",
+          "rating": "4.8★ (3k+)",
+          "eta": "72 min",
+          "status": "open"
+        },
+        {
+          "name": "Spice Of India",
+          "area": "Sarasota",
+          "eta": "Opens Tue 11 AM",
+          "status": "later"
+        },
+        {
+          "name": "Curry On Wheels",
+          "area": "Sarasota",
+          "eta": "Opens Tue 11:30 AM",
+          "status": "later"
+        }
+      ],
+      "veg": [
+        {
+          "name": "Playa Bowls",
+          "cuisine": "Acai / Fruit Bowls",
+          "rating": "4.8★ (400+)",
+          "eta": "20 min"
+        },
+        {
+          "name": "3 Natives",
+          "cuisine": "Healthy Wraps / Bowls",
+          "rating": "4.7★ (270+)",
+          "eta": "21 min"
+        },
+        {
+          "name": "Florence and The Spice Boys",
+          "cuisine": "Middle Eastern / Med",
+          "rating": "4.8★ (370+)",
+          "eta": "23 min"
+        },
+        {
+          "name": "Lila",
+          "cuisine": "Vegetarian-Forward",
+          "rating": "4.7★",
+          "eta": "29 min",
+          "pureVeg": true
+        },
+        {
+          "name": "SoFresh",
+          "cuisine": "Warm Bowls / Tofu",
+          "rating": "4.7★ (3k+)",
+          "eta": "30 min"
+        },
+        {
+          "name": "Green Zebra Cafe",
+          "cuisine": "Organic Vegetarian Cafe",
+          "rating": "4.6★ (150+)",
+          "eta": "32 min",
+          "pureVeg": true
+        },
+        {
+          "name": "Naked Farmer",
+          "cuisine": "Farm-to-Table Veggies",
+          "rating": "4.7★ (2k+)",
+          "eta": "45 min"
+        },
+        {
+          "name": "Pura Vida Miami",
+          "cuisine": "Healthy All-Day Cafe",
+          "rating": "4.8★ (1.5k+)",
+          "eta": "50 min"
+        }
+      ],
+      "summary": "Strong Gulf delivery via Sarasota: 9 Indian restaurants deliver on Uber Eats (Turmeric in 28 min, Spice Indian Cuisine in 32 min, Tikka in 46 min) plus 173 vegetarian search hits including Lila and Green Zebra Cafe.",
+      "caveat": "Much stronger delivery than Anna Maria because Siesta Drive bridge puts downtown Sarasota 20–35 min away; peak holiday bridge traffic can extend ETAs."
+    },
+    "bungalow": {
+      "checked_local_date": "2026-12-13",
+      "platform": "Uber Eats",
+      "test_address": "1136 Seaside Dr, Sarasota, FL 34242",
+      "breadth": "Strong",
+      "indian_total": 9,
+      "indian_open": 6,
+      "indian_later": 3,
+      "veg_results": 162,
+      "indian": [
+        {
+          "name": "Spice Indian Cuisine",
+          "area": "Sarasota (Clark Rd)",
+          "rating": "4.8★ (250+)",
+          "eta": "20 min",
+          "status": "open"
+        },
+        {
+          "name": "Turmeric Indian Bar and Grill",
+          "area": "Sarasota",
+          "rating": "4.8★ (1.5k+)",
+          "eta": "33 min",
+          "status": "open"
+        },
+        {
+          "name": "Tikka Indian Cuisine",
+          "area": "Sarasota",
+          "rating": "4.9★ (230+)",
+          "eta": "49 min",
+          "status": "open"
+        },
+        {
+          "name": "Maharaja Fine Indian Cuisine",
+          "area": "Sarasota",
+          "rating": "4.7★ (2k+)",
+          "eta": "55 min",
+          "status": "open"
+        },
+        {
+          "name": "Tandoor Fine Indian Cuisine",
+          "area": "Sarasota/Bradenton",
+          "rating": "4.8★ (3k+)",
+          "eta": "59 min",
+          "status": "open"
+        },
+        {
+          "name": "Flavors of India",
+          "area": "Bradenton",
+          "rating": "4.6★ (1.5k+)",
+          "eta": "73 min",
+          "status": "open"
+        },
+        {
+          "name": "Spice Of India",
+          "area": "Sarasota",
+          "eta": "Opens Tue 11 AM",
+          "status": "later"
+        },
+        {
+          "name": "Curry On Wheels",
+          "area": "Sarasota",
+          "eta": "Opens Tue 11:30 AM",
+          "status": "later"
+        }
+      ],
+      "veg": [
+        {
+          "name": "Panera",
+          "cuisine": "Bakery / Salads",
+          "rating": "4.5★ (1.5k+)",
+          "eta": "13 min"
+        },
+        {
+          "name": "Plaza Mexico",
+          "cuisine": "Mexican",
+          "rating": "4.7★ (1k+)",
+          "eta": "14 min"
+        },
+        {
+          "name": "Florence and The Spice Boys",
+          "cuisine": "Middle Eastern / Med",
+          "rating": "4.8★ (370+)",
+          "eta": "17 min"
+        },
+        {
+          "name": "3 Natives",
+          "cuisine": "Healthy Wraps / Bowls",
+          "rating": "4.7★ (270+)",
+          "eta": "17 min"
+        },
+        {
+          "name": "Playa Bowls",
+          "cuisine": "Acai / Fruit Bowls",
+          "rating": "4.8★ (400+)",
+          "eta": "22 min"
+        },
+        {
+          "name": "SoFresh",
+          "cuisine": "Warm Bowls / Tofu",
+          "rating": "4.7★ (3k+)",
+          "eta": "36 min"
+        },
+        {
+          "name": "Lila",
+          "cuisine": "Vegetarian-Forward",
+          "rating": "4.7★",
+          "eta": "38 min",
+          "pureVeg": true
+        },
+        {
+          "name": "Green Zebra Cafe",
+          "cuisine": "Organic Vegetarian Cafe",
+          "rating": "4.6★ (150+)",
+          "eta": "39 min",
+          "pureVeg": true
+        }
+      ],
+      "summary": "Fast Gulf delivery across Stickney Point Bridge: 9 Indian restaurants deliver on Uber Eats (Spice Indian Cuisine in just 20 min, Turmeric in 33 min) plus 162 vegetarian results including Florence & The Spice Boys (17 min) and Lila.",
+      "caveat": "Stickney Point Bridge makes South Sarasota/Clark Rd spots noticeably faster than Siesta Key Village; holiday drawbridge traffic can still add wait time."
+    },
+    "lyfe4111": {
+      "checked_local_date": "2026-12-13",
+      "platform": "Uber Eats",
+      "test_address": "4111 S Ocean Dr, Hollywood, FL 33019",
+      "breadth": "Metro-scale",
+      "indian_total": 34,
+      "indian_open": 26,
+      "indian_later": 8,
+      "veg_results": 620,
+      "indian": [
+        {
+          "name": "Namaste Indian Hallandale",
+          "area": "Hallandale",
+          "rating": "4.2★",
+          "eta": "23 min",
+          "status": "open"
+        },
+        {
+          "name": "Sajna Indian Cuisine",
+          "area": "Hollywood",
+          "rating": "4.7★ (4k+)",
+          "eta": "41 min",
+          "status": "open"
+        },
+        {
+          "name": "Golden Chariot Indian Restaurant",
+          "area": "Aventura",
+          "rating": "4.7★ (2k+)",
+          "eta": "45 min",
+          "status": "open"
+        },
+        {
+          "name": "Namaste Indian Cuisine",
+          "area": "North Miami",
+          "rating": "4.7★ (2k+)",
+          "eta": "57 min",
+          "status": "open"
+        },
+        {
+          "name": "Royal India Restaurant",
+          "area": "Fort Lauderdale",
+          "rating": "4.6★ (3k+)",
+          "eta": "60 min",
+          "status": "open"
+        },
+        {
+          "name": "Taj Mahal Indian Cuisine",
+          "area": "North Miami",
+          "rating": "4.6★ (3k+)",
+          "eta": "62 min",
+          "status": "open"
+        },
+        {
+          "name": "Bombay DARBAR",
+          "area": "Fort Lauderdale",
+          "rating": "4.7★ (7k+)",
+          "eta": "63 min",
+          "status": "open"
+        },
+        {
+          "name": "Parampara Vegetarian",
+          "area": "Davie",
+          "note": "100% veg Indian",
+          "eta": "83 min",
+          "status": "open",
+          "pureVeg": true
+        },
+        {
+          "name": "Ghee Indian Kitchen",
+          "area": "Wynwood",
+          "note": "Michelin Bib Gourmand",
+          "rating": "4.5★ (420+)",
+          "eta": "Opens 5:30 PM",
+          "status": "later"
+        }
+      ],
+      "veg": [
+        {
+          "name": "CARROT Hollywood",
+          "cuisine": "Healthy Bowls / Wraps",
+          "rating": "4.8★ (3k+)",
+          "eta": "24 min"
+        },
+        {
+          "name": "Pura Vida Miami",
+          "cuisine": "Healthy All-Day Cafe",
+          "rating": "4.7★ (10k+)",
+          "eta": "33 min"
+        },
+        {
+          "name": "Eddie Hill's Sushi & Thai",
+          "cuisine": "Thai / Sushi",
+          "rating": "4.6★ (3k+)",
+          "eta": "34 min"
+        },
+        {
+          "name": "Sproutz",
+          "cuisine": "Salads / Bowls",
+          "rating": "4.7★ (5k+)",
+          "eta": "36 min"
+        },
+        {
+          "name": "sweetgreen",
+          "cuisine": "Salads / Grain Bowls",
+          "rating": "4.6★ (1k+)",
+          "eta": "38 min"
+        },
+        {
+          "name": "Yalla Motek / Motek",
+          "cuisine": "Israeli / Mediterranean",
+          "rating": "4.6★ (4k+)",
+          "eta": "44–55 min"
+        },
+        {
+          "name": "Rice Mediterranean Kitchen",
+          "cuisine": "Mediterranean Bowls",
+          "rating": "4.7★ (10k+)",
+          "eta": "53 min"
+        },
+        {
+          "name": "Vegan Delights Miramar",
+          "cuisine": "100% Vegan",
+          "rating": "4.9★ (330+)",
+          "eta": "57 min",
+          "pureVeg": true
+        }
+      ],
+      "summary": "Walkable dining is thin, but Uber Eats delivery is metro-scale: 34 Indian restaurants (Namaste Hallandale 23 min, Sajna 41 min, Golden Chariot 45 min, Ghee Wynwood at dinner) and 620 vegetarian results.",
+      "caveat": "High-rise tower lobby drop-off; confirm building delivery policy for couriers."
+    },
+    "roami250": {
+      "checked_local_date": "2026-12-13",
+      "platform": "Uber Eats",
+      "test_address": "250 Collins Ave, Miami Beach, FL 33139",
+      "breadth": "Elite urban",
+      "indian_total": 38,
+      "indian_open": 18,
+      "indian_later": 20,
+      "veg_results": 586,
+      "indian": [
+        {
+          "name": "Akash Miami Beach",
+          "area": "South Beach",
+          "rating": "4.7★ (2k+)",
+          "eta": "19 min",
+          "status": "open"
+        },
+        {
+          "name": "BENGAL INDIAN CUISINE",
+          "area": "Miami",
+          "rating": "4.6★ (2k+)",
+          "eta": "47 min",
+          "status": "open"
+        },
+        {
+          "name": "Bombay Corner",
+          "area": "Miami",
+          "rating": "4.7★ (5k+)",
+          "eta": "58 min",
+          "status": "open"
+        },
+        {
+          "name": "Bombay DARBAR",
+          "area": "Coconut Grove",
+          "rating": "4.8★ (15k+)",
+          "eta": "61 min",
+          "status": "open"
+        },
+        {
+          "name": "Rishtedar",
+          "area": "Wynwood",
+          "note": "Upscale Indian",
+          "rating": "4.5★ (1k+)",
+          "eta": "62 min",
+          "status": "open"
+        },
+        {
+          "name": "Ghee Indian Kitchen",
+          "area": "Dadeland",
+          "note": "Michelin Bib Gourmand",
+          "rating": "4.8★ (2k+)",
+          "eta": "68 min",
+          "status": "open"
+        },
+        {
+          "name": "Urban Desi Kitchen",
+          "area": "Downtown Miami",
+          "rating": "4.5★",
+          "eta": "Opens 2 PM",
+          "status": "later"
+        },
+        {
+          "name": "Vegan Indian Kitchen",
+          "area": "Miami",
+          "note": "100% veg/vegan",
+          "rating": "4.0★ (140+)",
+          "eta": "Schedule ahead",
+          "status": "later",
+          "pureVeg": true
+        }
+      ],
+      "veg": [
+        {
+          "name": "Under the Mango Tree",
+          "cuisine": "Organic Vegan / Veg Cafe",
+          "rating": "4.9★ (2k+)",
+          "eta": "10 min",
+          "pureVeg": true
+        },
+        {
+          "name": "Pura Vida Miami",
+          "cuisine": "Healthy All-Day Cafe",
+          "rating": "4.7★ (8k+)",
+          "eta": "11 min"
+        },
+        {
+          "name": "Kalamata Mediterranean",
+          "cuisine": "Mediterranean",
+          "rating": "4.8★ (1k+)",
+          "eta": "13 min"
+        },
+        {
+          "name": "Dreamer Miami",
+          "cuisine": "Organic / Veg Cafe",
+          "eta": "16 min",
+          "pureVeg": true
+        },
+        {
+          "name": "Rice Mediterranean Kitchen",
+          "cuisine": "Mediterranean Bowls",
+          "rating": "4.7★ (7k+)",
+          "eta": "19 min"
+        },
+        {
+          "name": "Avo Miami",
+          "cuisine": "Healthy Bowls / Cafe",
+          "rating": "4.6★ (5k+)",
+          "eta": "27 min"
+        },
+        {
+          "name": "Motek 27 Miami Beach",
+          "cuisine": "Israeli / Mediterranean",
+          "rating": "4.6★ (2k+)",
+          "eta": "41 min"
+        },
+        {
+          "name": "The Plantisserie",
+          "cuisine": "100% Vegan Deli",
+          "rating": "4.8★ (2k+)",
+          "eta": "61 min",
+          "pureVeg": true
+        }
+      ],
+      "summary": "Fastest hyper-local food + delivery on the shortlist: 38 Indian restaurants on Uber Eats (Akash Miami Beach in 19 min, plus Bombay DARBAR Coconut Grove & Ghee) and 586 vegetarian hits (Under the Mango Tree 10 min, Pura Vida 11 min).",
+      "caveat": "Opens-later count includes several Wynwood/Downtown Miami virtual kitchens; brick-and-mortar mainland spots across the causeway take 47–68 min."
+    },
+    "sole_pair": {
+      "checked_local_date": "2026-12-13",
+      "platform": "Uber Eats",
+      "test_address": "17315 Collins Ave, Sunny Isles Beach, FL 33160",
+      "breadth": "Metro-scale",
+      "indian_total": 46,
+      "indian_open": 16,
+      "indian_later": 30,
+      "veg_results": 630,
+      "indian": [
+        {
+          "name": "Namaste Indian Cuisine",
+          "area": "North Miami",
+          "rating": "4.7★ (2k+)",
+          "eta": "39 min",
+          "status": "open"
+        },
+        {
+          "name": "Golden Chariot Indian Restaurant",
+          "area": "Aventura",
+          "rating": "4.7★ (2k+)",
+          "eta": "40 min",
+          "status": "open"
+        },
+        {
+          "name": "Namaste Indian Hallandale",
+          "area": "Hallandale",
+          "rating": "4.2★",
+          "eta": "41 min",
+          "status": "open"
+        },
+        {
+          "name": "Taj Mahal Indian Cuisine",
+          "area": "North Miami",
+          "rating": "4.6★ (3k+)",
+          "eta": "44 min",
+          "status": "open"
+        },
+        {
+          "name": "Zaika Indian Cuisine",
+          "area": "North Miami",
+          "rating": "4.7★ (4k+)",
+          "eta": "48 min",
+          "status": "open"
+        },
+        {
+          "name": "Sajna Indian Cuisine",
+          "area": "Hollywood",
+          "rating": "4.7★ (4k+)",
+          "eta": "57 min",
+          "status": "open"
+        },
+        {
+          "name": "Rishtedar",
+          "area": "Wynwood",
+          "rating": "4.5★ (1k+)",
+          "eta": "72 min",
+          "status": "open"
+        },
+        {
+          "name": "Ghee Indian Kitchen",
+          "area": "Wynwood",
+          "note": "Michelin Bib Gourmand",
+          "rating": "4.5★ (420+)",
+          "eta": "Opens 5:30 PM",
+          "status": "later"
+        },
+        {
+          "name": "Suprabhat Vegetarian",
+          "area": "Miami",
+          "note": "100% veg South/North Indian",
+          "eta": "Opens 11:30 AM",
+          "status": "later",
+          "pureVeg": true
+        }
+      ],
+      "veg": [
+        {
+          "name": "Joe & The Juice",
+          "cuisine": "Juices / Sandwiches",
+          "rating": "4.7★ (6k+)",
+          "eta": "11 min"
+        },
+        {
+          "name": "La Sandwicherie Sunny Isles",
+          "cuisine": "French Sandwiches / Salads",
+          "rating": "4.7★ (1k+)",
+          "eta": "12 min"
+        },
+        {
+          "name": "Sproutz",
+          "cuisine": "Healthy Bowls / Wraps",
+          "rating": "4.7★ (5k+)",
+          "eta": "15 min"
+        },
+        {
+          "name": "Treesome Natural Food",
+          "cuisine": "Organic / Veg Cafe",
+          "rating": "4.7★ (3k+)",
+          "eta": "17 min",
+          "pureVeg": true
+        },
+        {
+          "name": "sweetgreen",
+          "cuisine": "Salads / Grain Bowls",
+          "rating": "4.6★ (1k+)",
+          "eta": "35 min"
+        },
+        {
+          "name": "Rice Mediterranean Kitchen",
+          "cuisine": "Mediterranean Bowls",
+          "rating": "4.7★ (10k+)",
+          "eta": "37 min"
+        },
+        {
+          "name": "Pura Vida Miami",
+          "cuisine": "Healthy All-Day Cafe",
+          "rating": "4.7★ (10k+)",
+          "eta": "38 min"
+        },
+        {
+          "name": "Vegan Tierra",
+          "cuisine": "100% Vegan",
+          "rating": "4.7★ (390+)",
+          "eta": "42 min",
+          "pureVeg": true
+        }
+      ],
+      "summary": "Highest vegetarian delivery count among approved stays (630 results, incl. Sproutz 15 min & Treesome Natural Food 17 min) plus 46 Indian listings on Uber Eats (Namaste 39 min, Golden Chariot 40 min, Zaika 48 min).",
+      "caveat": "About 14 of the 30 opens-later Indian listings are shared Miami/Wynwood cloud kitchens; 16 established brick-and-mortar Indian spots were open immediately."
+    },
+    "alexander": {
+      "checked_local_date": "2026-12-13",
+      "platform": "Uber Eats",
+      "test_address": "5225 Collins Ave, Miami Beach, FL 33140",
+      "breadth": "Elite urban",
+      "indian_total": 48,
+      "indian_open": 17,
+      "indian_later": 31,
+      "veg_results": 600,
+      "indian": [
+        {
+          "name": "Akash Miami Beach",
+          "area": "South Beach",
+          "rating": "4.7★ (2k+)",
+          "eta": "46 min",
+          "status": "open"
+        },
+        {
+          "name": "Taj Mahal Indian Cuisine",
+          "area": "North Miami",
+          "rating": "4.6★ (3k+)",
+          "eta": "54 min",
+          "status": "open"
+        },
+        {
+          "name": "Rishtedar",
+          "area": "Wynwood",
+          "note": "Upscale Indian",
+          "rating": "4.5★ (1k+)",
+          "eta": "54 min",
+          "status": "open"
+        },
+        {
+          "name": "Zaika Indian Cuisine",
+          "area": "North Miami",
+          "rating": "4.7★ (4k+)",
+          "eta": "55 min",
+          "status": "open"
+        },
+        {
+          "name": "BENGAL INDIAN CUISINE",
+          "area": "Miami",
+          "rating": "4.6★ (2k+)",
+          "eta": "55 min",
+          "status": "open"
+        },
+        {
+          "name": "Bombay DARBAR",
+          "area": "Coconut Grove",
+          "rating": "4.8★ (15k+)",
+          "eta": "59 min",
+          "status": "open"
+        },
+        {
+          "name": "Ghee Indian Kitchen",
+          "area": "Dadeland",
+          "note": "Michelin Bib Gourmand",
+          "rating": "4.8★ (2k+)",
+          "eta": "64 min",
+          "status": "open"
+        },
+        {
+          "name": "Suprabhat Vegetarian",
+          "area": "Miami",
+          "note": "100% veg South/North Indian",
+          "eta": "Opens 11:30 AM",
+          "status": "later",
+          "pureVeg": true
+        }
+      ],
+      "veg": [
+        {
+          "name": "La Shawarma Mediterranean Grill",
+          "cuisine": "Mediterranean / Falafel",
+          "rating": "4.3★ (3k+)",
+          "eta": "17 min"
+        },
+        {
+          "name": "Motek 27 Miami Beach",
+          "cuisine": "Israeli / Mediterranean",
+          "rating": "4.6★ (2k+)",
+          "eta": "31 min"
+        },
+        {
+          "name": "Pura Vida Miami",
+          "cuisine": "Healthy All-Day Cafe",
+          "rating": "4.7★ (7k+)",
+          "eta": "33 min"
+        },
+        {
+          "name": "Avo Miami",
+          "cuisine": "Healthy Bowls / Cafe",
+          "rating": "4.6★ (5k+)",
+          "eta": "35 min"
+        },
+        {
+          "name": "Rice Mediterranean Kitchen",
+          "cuisine": "Mediterranean Bowls",
+          "rating": "4.7★ (7k+)",
+          "eta": "41 min"
+        },
+        {
+          "name": "Under the Mango Tree",
+          "cuisine": "Organic Vegan / Veg Cafe",
+          "rating": "4.9★ (2k+)",
+          "eta": "47 min",
+          "pureVeg": true
+        },
+        {
+          "name": "Jajaja Mexicana",
+          "cuisine": "100% Plant-Based Mexican",
+          "rating": "4.7★ (470+)",
+          "eta": "53 min",
+          "pureVeg": true
+        },
+        {
+          "name": "Love Life Cafe",
+          "cuisine": "100% Vegan (Wynwood)",
+          "rating": "4.7★ (7k+)",
+          "eta": "54 min",
+          "pureVeg": true
+        }
+      ],
+      "summary": "Only 2 on-site stops on foot, but Uber Eats opens up all of Miami Beach + Wynwood + Coral Gables: 48 Indian listings (Akash 46 min, Rishtedar 54 min, Bombay DARBAR 59 min, Ghee 64 min) and 600 vegetarian results.",
+      "caveat": "Mid-Beach bridge distance makes most Indian deliveries 45–65 min; opens-later count includes Wynwood/Miami cloud kitchens."
+    },
+    "whale-rested": {
+      "checked_local_date": "2026-12-13",
+      "platform": "Uber Eats",
+      "test_address": "1708 Scenic Gulf Dr, Miramar Beach, FL 32550",
+      "address_note": "Shared Frangista/Scenic Gulf Dr check covering Whale Rested, Stargazer and Little House (within 350 m).",
+      "breadth": "Moderate–Strong",
+      "indian_total": 4,
+      "indian_open": 4,
+      "indian_later": 0,
+      "veg_results": 47,
+      "indian": [
+        {
+          "name": "Holi Indian Kitchen Miramar Beach",
+          "area": "Miramar Beach",
+          "rating": "4.5★ (800+)",
+          "eta": "26 min",
+          "status": "open"
+        },
+        {
+          "name": "Taste of India",
+          "area": "Destin",
+          "rating": "4.4★ (250+)",
+          "eta": "39 min",
+          "status": "open"
+        },
+        {
+          "name": "Indian Grill",
+          "area": "Destin/Miramar",
+          "rating": "5.0★",
+          "eta": "54 min",
+          "status": "open"
+        },
+        {
+          "name": "Holi Indian Cuisine",
+          "area": "Fort Walton Beach",
+          "rating": "4.7★ (1.5k+)",
+          "eta": "60 min",
+          "status": "open"
+        }
+      ],
+      "veg": [
+        {
+          "name": "Panera",
+          "cuisine": "Bakery / Salads",
+          "rating": "4.7★ (1k+)",
+          "eta": "17 min"
+        },
+        {
+          "name": "P.F. Chang's",
+          "cuisine": "Pan-Asian",
+          "rating": "4.5★ (1.5k+)",
+          "eta": "20 min"
+        },
+        {
+          "name": "Everkrisp",
+          "cuisine": "Salads / Grain Bowls",
+          "rating": "4.7★",
+          "eta": "27 min"
+        },
+        {
+          "name": "Thai Elephant",
+          "cuisine": "Thai",
+          "rating": "4.7★ (320+)",
+          "eta": "29 min"
+        },
+        {
+          "name": "Merlin's Pizza Delivery",
+          "cuisine": "Pizza",
+          "rating": "4.7★ (350+)",
+          "eta": "30 min"
+        },
+        {
+          "name": "Domo Izakaya",
+          "cuisine": "Japanese / Ramen",
+          "rating": "4.9★ (130+)",
+          "eta": "34 min"
+        },
+        {
+          "name": "Cowgirl Kitchen Market",
+          "cuisine": "Fresh Cafe / Salads",
+          "rating": "4.8★ (100+)",
+          "eta": "46 min"
+        },
+        {
+          "name": "Red Onion Organic Restaurant",
+          "cuisine": "Organic Mediterranean",
+          "rating": "4.7★ (100+)",
+          "eta": "Opens 11 AM"
+        }
+      ],
+      "summary": "4 Indian restaurants deliver open-now on Uber Eats (Holi Indian Kitchen right down Hwy 98 in 26 min, Taste of India Destin in 39 min) plus 47 veg-friendly results like Everkrisp, Thai Elephant and Domo Izakaya.",
+      "caveat": "No dedicated 100% vegan restaurant delivers here (Playa Bowls & Mother Earth's Cafe are pickup-only)."
+    },
+    "stargazer": {
+      "checked_local_date": "2026-12-13",
+      "platform": "Uber Eats",
+      "test_address": "1708 Scenic Gulf Dr, Miramar Beach, FL 32550",
+      "address_note": "Shared Frangista/Scenic Gulf Dr check covering Whale Rested, Stargazer and Little House (within 350 m).",
+      "breadth": "Moderate–Strong",
+      "indian_total": 4,
+      "indian_open": 4,
+      "indian_later": 0,
+      "veg_results": 47,
+      "indian": [
+        {
+          "name": "Holi Indian Kitchen Miramar Beach",
+          "area": "Miramar Beach",
+          "rating": "4.5★ (800+)",
+          "eta": "26 min",
+          "status": "open"
+        },
+        {
+          "name": "Taste of India",
+          "area": "Destin",
+          "rating": "4.4★ (250+)",
+          "eta": "39 min",
+          "status": "open"
+        },
+        {
+          "name": "Indian Grill",
+          "area": "Destin/Miramar",
+          "rating": "5.0★",
+          "eta": "54 min",
+          "status": "open"
+        },
+        {
+          "name": "Holi Indian Cuisine",
+          "area": "Fort Walton Beach",
+          "rating": "4.7★ (1.5k+)",
+          "eta": "60 min",
+          "status": "open"
+        }
+      ],
+      "veg": [
+        {
+          "name": "Panera",
+          "cuisine": "Bakery / Salads",
+          "rating": "4.7★ (1k+)",
+          "eta": "17 min"
+        },
+        {
+          "name": "P.F. Chang's",
+          "cuisine": "Pan-Asian",
+          "rating": "4.5★ (1.5k+)",
+          "eta": "20 min"
+        },
+        {
+          "name": "Everkrisp",
+          "cuisine": "Salads / Grain Bowls",
+          "rating": "4.7★",
+          "eta": "27 min"
+        },
+        {
+          "name": "Thai Elephant",
+          "cuisine": "Thai",
+          "rating": "4.7★ (320+)",
+          "eta": "29 min"
+        },
+        {
+          "name": "Merlin's Pizza Delivery",
+          "cuisine": "Pizza",
+          "rating": "4.7★ (350+)",
+          "eta": "30 min"
+        },
+        {
+          "name": "Domo Izakaya",
+          "cuisine": "Japanese / Ramen",
+          "rating": "4.9★ (130+)",
+          "eta": "34 min"
+        },
+        {
+          "name": "Cowgirl Kitchen Market",
+          "cuisine": "Fresh Cafe / Salads",
+          "rating": "4.8★ (100+)",
+          "eta": "46 min"
+        },
+        {
+          "name": "Red Onion Organic Restaurant",
+          "cuisine": "Organic Mediterranean",
+          "rating": "4.7★ (100+)",
+          "eta": "Opens 11 AM"
+        }
+      ],
+      "summary": "4 Indian restaurants deliver open-now on Uber Eats (Holi Indian Kitchen right down Hwy 98 in 26 min, Taste of India Destin in 39 min) plus 47 veg-friendly results like Everkrisp, Thai Elephant and Domo Izakaya.",
+      "caveat": "No dedicated 100% vegan restaurant delivers here (Playa Bowls & Mother Earth's Cafe are pickup-only)."
+    },
+    "little-house": {
+      "checked_local_date": "2026-12-13",
+      "platform": "Uber Eats",
+      "test_address": "1708 Scenic Gulf Dr, Miramar Beach, FL 32550",
+      "address_note": "Shared Frangista/Scenic Gulf Dr check covering Whale Rested, Stargazer and Little House (within 350 m).",
+      "breadth": "Moderate–Strong",
+      "indian_total": 4,
+      "indian_open": 4,
+      "indian_later": 0,
+      "veg_results": 47,
+      "indian": [
+        {
+          "name": "Holi Indian Kitchen Miramar Beach",
+          "area": "Miramar Beach",
+          "rating": "4.5★ (800+)",
+          "eta": "26 min",
+          "status": "open"
+        },
+        {
+          "name": "Taste of India",
+          "area": "Destin",
+          "rating": "4.4★ (250+)",
+          "eta": "39 min",
+          "status": "open"
+        },
+        {
+          "name": "Indian Grill",
+          "area": "Destin/Miramar",
+          "rating": "5.0★",
+          "eta": "54 min",
+          "status": "open"
+        },
+        {
+          "name": "Holi Indian Cuisine",
+          "area": "Fort Walton Beach",
+          "rating": "4.7★ (1.5k+)",
+          "eta": "60 min",
+          "status": "open"
+        }
+      ],
+      "veg": [
+        {
+          "name": "Panera",
+          "cuisine": "Bakery / Salads",
+          "rating": "4.7★ (1k+)",
+          "eta": "17 min"
+        },
+        {
+          "name": "P.F. Chang's",
+          "cuisine": "Pan-Asian",
+          "rating": "4.5★ (1.5k+)",
+          "eta": "20 min"
+        },
+        {
+          "name": "Everkrisp",
+          "cuisine": "Salads / Grain Bowls",
+          "rating": "4.7★",
+          "eta": "27 min"
+        },
+        {
+          "name": "Thai Elephant",
+          "cuisine": "Thai",
+          "rating": "4.7★ (320+)",
+          "eta": "29 min"
+        },
+        {
+          "name": "Merlin's Pizza Delivery",
+          "cuisine": "Pizza",
+          "rating": "4.7★ (350+)",
+          "eta": "30 min"
+        },
+        {
+          "name": "Domo Izakaya",
+          "cuisine": "Japanese / Ramen",
+          "rating": "4.9★ (130+)",
+          "eta": "34 min"
+        },
+        {
+          "name": "Cowgirl Kitchen Market",
+          "cuisine": "Fresh Cafe / Salads",
+          "rating": "4.8★ (100+)",
+          "eta": "46 min"
+        },
+        {
+          "name": "Red Onion Organic Restaurant",
+          "cuisine": "Organic Mediterranean",
+          "rating": "4.7★ (100+)",
+          "eta": "Opens 11 AM"
+        }
+      ],
+      "summary": "4 Indian restaurants deliver open-now on Uber Eats (Holi Indian Kitchen right down Hwy 98 in 26 min, Taste of India Destin in 39 min) plus 47 veg-friendly results like Everkrisp, Thai Elephant and Domo Izakaya.",
+      "caveat": "No dedicated 100% vegan restaurant delivers here (Playa Bowls & Mother Earth's Cafe are pickup-only)."
+    },
+    "rendon-house": {
+      "checked_local_date": "2026-12-13",
+      "platform": "Uber Eats",
+      "test_address": "2705 S Atlantic Ave, Daytona Beach Shores, FL 32118",
+      "address_note": "Frank Rendon Park landmark right beside the approximate Vrbo pin.",
+      "breadth": "Strong",
+      "indian_total": 12,
+      "indian_open": 4,
+      "indian_later": 8,
+      "veg_results": 109,
+      "indian": [
+        {
+          "name": "Royal Rasoi Express",
+          "area": "Port Orange",
+          "rating": "4.5★ (280+)",
+          "eta": "24 min",
+          "status": "open"
+        },
+        {
+          "name": "Ammrit Indian Cuisine",
+          "area": "South Daytona",
+          "rating": "4.6★ (460+)",
+          "eta": "27 min",
+          "status": "open"
+        },
+        {
+          "name": "Imli Indian Kitchen & Bar",
+          "area": "Daytona Beach",
+          "rating": "4.9★ (120+)",
+          "eta": "29 min",
+          "status": "open"
+        },
+        {
+          "name": "5th Element Indian Cuisine",
+          "area": "Daytona Beach",
+          "rating": "4.6★ (1.5k+)",
+          "eta": "30 min",
+          "status": "open"
+        },
+        {
+          "name": "Swaad Indian kitchen",
+          "area": "Daytona",
+          "rating": "4.6★",
+          "eta": "Schedule ahead",
+          "status": "later"
+        },
+        {
+          "name": "South Indian Kitchen",
+          "area": "Daytona",
+          "note": "South Indian",
+          "eta": "Opens Tue 11:30 AM",
+          "status": "later"
+        }
+      ],
+      "veg": [
+        {
+          "name": "Fratelli's Pizzeria",
+          "cuisine": "Italian / Pizza",
+          "rating": "4.6★ (800+)",
+          "eta": "13 min"
+        },
+        {
+          "name": "Shawarma Mediterranean Cuisine",
+          "cuisine": "Mediterranean / Falafel",
+          "rating": "4.5★ (160+)",
+          "eta": "15 min"
+        },
+        {
+          "name": "Grain and Berry",
+          "cuisine": "Superfood / Acai Bowls",
+          "rating": "4.9★",
+          "eta": "29 min"
+        },
+        {
+          "name": "Oliv Epicurean Grill",
+          "cuisine": "Mediterranean Grill",
+          "rating": "4.7★ (460+)",
+          "eta": "31 min"
+        },
+        {
+          "name": "Istanbul",
+          "cuisine": "Turkish / Greek",
+          "rating": "4.5★ (800+)",
+          "eta": "32 min"
+        },
+        {
+          "name": "CAVA",
+          "cuisine": "Mediterranean Bowls",
+          "rating": "4.4★ (480+)",
+          "eta": "49 min"
+        },
+        {
+          "name": "Kale Cafe Vegan Kitchen",
+          "cuisine": "100% Vegan",
+          "rating": "4.5★",
+          "eta": "Opens Tue 11 AM",
+          "pureVeg": true
+        },
+        {
+          "name": "Dancing Avocado Kitchen",
+          "cuisine": "Vegetarian / Organic Cafe",
+          "rating": "4.7★ (130+)",
+          "eta": "Schedule ahead",
+          "pureVeg": true
+        }
+      ],
+      "summary": "Fast coastal-metro delivery: 12 Indian listings on Uber Eats (4 open now in 24–30 min: Royal Rasoi Express, Ammrit, Imli, 5th Element) and 109 vegetarian hits including Shawarma Med (15 min), CAVA, Kale Cafe Vegan and Dancing Avocado.",
+      "caveat": "Several of the 8 opens-later Indian brands operate from a shared South Daytona kitchen; 4 established brick-and-mortar Indian spots deliver in under 30 min."
+    },
+    "ocean-vistas-502": {
+      "checked_local_date": "2026-12-13",
+      "platform": "Uber Eats",
+      "test_address": "1925 S Atlantic Ave, Daytona Beach Shores, FL 32118",
+      "breadth": "Strong",
+      "indian_total": 12,
+      "indian_open": 4,
+      "indian_later": 8,
+      "veg_results": 109,
+      "indian": [
+        {
+          "name": "5th Element Indian Cuisine",
+          "area": "Daytona Beach",
+          "rating": "4.6★ (1.5k+)",
+          "eta": "24 min",
+          "status": "open"
+        },
+        {
+          "name": "Imli Indian Kitchen & Bar",
+          "area": "Daytona Beach",
+          "rating": "4.9★ (120+)",
+          "eta": "24 min",
+          "status": "open"
+        },
+        {
+          "name": "Ammrit Indian Cuisine",
+          "area": "South Daytona",
+          "rating": "4.6★ (460+)",
+          "eta": "25 min",
+          "status": "open"
+        },
+        {
+          "name": "Royal Rasoi Express",
+          "area": "Port Orange",
+          "rating": "4.5★ (280+)",
+          "eta": "27 min",
+          "status": "open"
+        },
+        {
+          "name": "Swaad Indian kitchen",
+          "area": "Daytona",
+          "rating": "4.6★",
+          "eta": "Schedule ahead",
+          "status": "later"
+        },
+        {
+          "name": "South Indian Kitchen",
+          "area": "Daytona",
+          "note": "South Indian",
+          "eta": "Opens Tue 11:30 AM",
+          "status": "later"
+        }
+      ],
+      "veg": [
+        {
+          "name": "Rossellinis Daytona",
+          "cuisine": "Italian / Pizza",
+          "rating": "4.6★",
+          "eta": "11 min"
+        },
+        {
+          "name": "Shawarma Mediterranean Cuisine",
+          "cuisine": "Mediterranean / Falafel",
+          "rating": "4.5★ (160+)",
+          "eta": "16 min"
+        },
+        {
+          "name": "Grain and Berry",
+          "cuisine": "Superfood / Acai Bowls",
+          "rating": "4.9★",
+          "eta": "24 min"
+        },
+        {
+          "name": "Oliv Epicurean Grill",
+          "cuisine": "Mediterranean Grill",
+          "rating": "4.7★ (460+)",
+          "eta": "27 min"
+        },
+        {
+          "name": "Playa Bowls",
+          "cuisine": "Acai / Smoothie Bowls",
+          "rating": "4.6★",
+          "eta": "32 min"
+        },
+        {
+          "name": "CAVA",
+          "cuisine": "Mediterranean Bowls",
+          "rating": "4.4★ (480+)",
+          "eta": "37 min"
+        },
+        {
+          "name": "Kale Cafe Vegan Kitchen",
+          "cuisine": "100% Vegan",
+          "rating": "4.5★",
+          "eta": "Opens Tue 11 AM",
+          "pureVeg": true
+        },
+        {
+          "name": "Dancing Avocado Kitchen",
+          "cuisine": "Vegetarian / Organic Cafe",
+          "rating": "4.7★ (130+)",
+          "eta": "Schedule ahead",
+          "pureVeg": true
+        }
+      ],
+      "summary": "Fastest Daytona delivery: 12 Indian listings on Uber Eats (all 4 open-now brick-and-mortar spots arrive in 24–27 min: 5th Element, Imli, Ammrit, Royal Rasoi) plus 109 vegetarian results including CAVA (37 min) and local veg/vegan cafes.",
+      "caveat": "Several of the 8 opens-later Indian brands operate from a shared South Daytona kitchen; confirm condo building delivery drop-off rules."
+    },
+    "flagler-patio": {
+      "checked_local_date": "2026-12-13",
+      "platform": "Uber Eats",
+      "test_address": "401 S Atlantic Ave, New Smyrna Beach, FL 32169",
+      "address_note": "Flagler Ave / S Atlantic Ave 400-block landmark near the approximate Vrbo pin.",
+      "breadth": "Moderate–Strong",
+      "indian_total": 10,
+      "indian_open": 2,
+      "indian_later": 8,
+      "veg_results": 85,
+      "indian": [
+        {
+          "name": "Royal Rasoi Express",
+          "area": "Port Orange",
+          "rating": "4.5★ (280+)",
+          "eta": "37 min",
+          "status": "open"
+        },
+        {
+          "name": "Ammrit Indian Cuisine",
+          "area": "Port Orange",
+          "rating": "4.6★ (460+)",
+          "eta": "47 min",
+          "status": "open"
+        },
+        {
+          "name": "Swaad Indian kitchen",
+          "area": "South Daytona",
+          "rating": "4.6★",
+          "eta": "Schedule ahead",
+          "status": "later"
+        },
+        {
+          "name": "South Indian Kitchen",
+          "area": "Daytona",
+          "note": "South Indian",
+          "eta": "Opens Tue 11:30 AM",
+          "status": "later"
+        },
+        {
+          "name": "AROMA KITCHEN",
+          "area": "South Daytona",
+          "rating": "4.0★",
+          "eta": "44 min (scheduled)",
+          "status": "later"
+        }
+      ],
+      "veg": [
+        {
+          "name": "Playa Bowls",
+          "cuisine": "Acai / Smoothie Bowls (NSB)",
+          "rating": "4.9★",
+          "eta": "14 min"
+        },
+        {
+          "name": "Mi Mexico",
+          "cuisine": "Mexican (NSB)",
+          "rating": "4.6★ (430+)",
+          "eta": "17 min"
+        },
+        {
+          "name": "Panera Bread",
+          "cuisine": "Bakery / Salads (NSB)",
+          "rating": "4.6★ (900+)",
+          "eta": "27 min"
+        },
+        {
+          "name": "Shawarma Mediterranean Cuisine",
+          "cuisine": "Mediterranean / Falafel",
+          "rating": "4.5★ (160+)",
+          "eta": "43 min"
+        },
+        {
+          "name": "CAVA",
+          "cuisine": "Mediterranean Bowls",
+          "rating": "4.4★ (480+)",
+          "eta": "53 min"
+        },
+        {
+          "name": "Yummy Rice Thai and Asian",
+          "cuisine": "Thai",
+          "rating": "4.8★ (900+)",
+          "eta": "Opens 4 PM"
+        },
+        {
+          "name": "Dancing Avocado Kitchen",
+          "cuisine": "Vegetarian / Organic Cafe",
+          "rating": "4.7★ (130+)",
+          "eta": "Schedule ahead",
+          "pureVeg": true
+        },
+        {
+          "name": "Kale Cafe Vegan Kitchen",
+          "cuisine": "100% Vegan",
+          "rating": "4.5★",
+          "eta": "Opens Tue 11 AM",
+          "pureVeg": true
+        }
+      ],
+      "summary": "Moderate–strong beach-town delivery: 10 Indian listings on Uber Eats (2 open now from Port Orange: Royal Rasoi 37 min, Ammrit 47 min; 8 South Daytona opens-later) plus 85 veg results led by local Playa Bowls (14 min) and Mi Mexico (17 min).",
+      "caveat": "5th Element drops to pickup-only (14.6 mi) and Imli doesn’t reach NSB; Indian orders come 37–47 min north from Port Orange/South Daytona."
+    },
+    "double-jack": {
+      "checked_local_date": "2026-12-13",
+      "platform": "Uber Eats",
+      "test_address": "10343 E County Hwy 30A, Inlet Beach, FL 32461",
+      "address_note": "Seacrest / East 30A landmark near the approximate Vrbo pin.",
+      "breadth": "Sparse–Moderate",
+      "indian_total": 3,
+      "indian_open": 2,
+      "indian_later": 1,
+      "veg_results": 38,
+      "indian": [
+        {
+          "name": "Holi Indian Grill",
+          "area": "Panama City Beach",
+          "rating": "4.5★ (1k+)",
+          "eta": "54 min",
+          "status": "open"
+        },
+        {
+          "name": "Taste of India",
+          "area": "Panama City Beach",
+          "rating": "4.8★",
+          "eta": "58 min",
+          "status": "open"
+        },
+        {
+          "name": "Apna Restaurant",
+          "area": "Panama City",
+          "eta": "Schedule ahead",
+          "status": "later"
+        }
+      ],
+      "veg": [
+        {
+          "name": "Charlie's Café at Rosemary",
+          "cuisine": "Cafe / Bakery (30A)",
+          "rating": "4.4★",
+          "eta": "15 min"
+        },
+        {
+          "name": "Playa Bowls",
+          "cuisine": "Acai / Smoothie Bowls (30A)",
+          "rating": "4.8★",
+          "eta": "16 min"
+        },
+        {
+          "name": "Pho pier 77",
+          "cuisine": "Vietnamese / Pho",
+          "rating": "4.8★ (120+)",
+          "eta": "19 min"
+        },
+        {
+          "name": "Oishi Thai Restaurant & Sushi",
+          "cuisine": "Thai / Sushi",
+          "rating": "4.7★",
+          "eta": "25 min"
+        },
+        {
+          "name": "Panera Bread",
+          "cuisine": "Bakery / Salads",
+          "rating": "4.1★",
+          "eta": "31 min"
+        },
+        {
+          "name": "CAVA",
+          "cuisine": "Mediterranean Bowls",
+          "rating": "4.5★ (900+)",
+          "eta": "39 min"
+        },
+        {
+          "name": "Taziki's Mediterranean Café",
+          "cuisine": "Mediterranean",
+          "rating": "4.7★ (1k+)",
+          "eta": "47 min"
+        },
+        {
+          "name": "Cowgirl Kitchen Market",
+          "cuisine": "Fresh Cafe / Salads",
+          "rating": "4.8★ (100+)",
+          "eta": "48 min"
+        }
+      ],
+      "summary": "Sparse local delivery on East 30A: 3 Indian restaurants deliver on Uber Eats (54–58 min haul from Panama City Beach: Holi Indian Grill, Taste of India) and 38 vegetarian hits (local Playa Bowls 16 min, Oishi Thai 25 min, CAVA 39 min).",
+      "caveat": "Few East-30A restaurants deliver; most dinner/Indian orders travel 45–60 min from Panama City Beach, while Miramar/Sandestin spots are pickup-only."
+    },
+    "w": {
+      "checked_local_date": "2026-12-13",
+      "platform": "Uber Eats",
+      "test_address": "401 N Fort Lauderdale Beach Blvd, Fort Lauderdale, FL 33304",
+      "breadth": "Elite urban",
+      "indian_total": 56,
+      "indian_open": 37,
+      "indian_later": 19,
+      "veg_results": 611,
+      "indian": [
+        {
+          "name": "Bombay DARBAR",
+          "area": "Las Olas, FTL",
+          "rating": "4.7★ (7k+)",
+          "eta": "17 min",
+          "status": "open"
+        },
+        {
+          "name": "Bombay Cafe",
+          "area": "Fort Lauderdale",
+          "rating": "4.8★",
+          "eta": "30 min",
+          "status": "open"
+        },
+        {
+          "name": "The Indian Harbor",
+          "area": "Fort Lauderdale",
+          "rating": "4.7★ (3k+)",
+          "eta": "32 min",
+          "status": "open"
+        },
+        {
+          "name": "Moksha Indian Brasserie",
+          "area": "Fort Lauderdale",
+          "rating": "4.7★ (1.5k+)",
+          "eta": "35 min",
+          "status": "open"
+        },
+        {
+          "name": "Arun's Indian Kitchen",
+          "area": "Sunrise",
+          "rating": "4.8★ (8k+)",
+          "eta": "66 min",
+          "status": "open"
+        },
+        {
+          "name": "Woodlands Express Indian Cuisine",
+          "area": "Sunrise",
+          "note": "South Indian veg",
+          "rating": "4.4★ (1k+)",
+          "eta": "69 min",
+          "status": "open",
+          "pureVeg": true
+        },
+        {
+          "name": "Parampara Vegetarian",
+          "area": "Davie",
+          "note": "100% veg Indian",
+          "eta": "76 min",
+          "status": "open",
+          "pureVeg": true
+        },
+        {
+          "name": "Plant-Based Indian",
+          "area": "Broward",
+          "note": "100% vegan Indian",
+          "eta": "Schedule ahead",
+          "status": "later",
+          "pureVeg": true
+        }
+      ],
+      "veg": [
+        {
+          "name": "Motek Fort Lauderdale",
+          "cuisine": "Israeli / Mediterranean",
+          "rating": "4.7★ (250+)",
+          "eta": "13 min"
+        },
+        {
+          "name": "SoBe Vegan",
+          "cuisine": "100% Vegan",
+          "rating": "4.7★ (3k+)",
+          "eta": "14 min",
+          "pureVeg": true
+        },
+        {
+          "name": "Coyo Taco",
+          "cuisine": "Mexican",
+          "rating": "4.7★ (3k+)",
+          "eta": "21 min"
+        },
+        {
+          "name": "Pura Vida Miami",
+          "cuisine": "Healthy All-Day Cafe",
+          "rating": "4.7★ (3k+)",
+          "eta": "25 min"
+        },
+        {
+          "name": "sweetgreen",
+          "cuisine": "Salads / Grain Bowls",
+          "rating": "4.6★ (2k+)",
+          "eta": "25 min"
+        },
+        {
+          "name": "Rice Mediterranean Kitchen",
+          "cuisine": "Mediterranean Bowls",
+          "rating": "4.8★ (5k+)",
+          "eta": "27 min"
+        },
+        {
+          "name": "Naked Farmer",
+          "cuisine": "Farm-to-Table Veggies",
+          "rating": "4.8★ (3k+)",
+          "eta": "30 min"
+        },
+        {
+          "name": "Plant Based Mafia",
+          "cuisine": "100% Vegan Italian",
+          "rating": "4.6★ (230+)",
+          "eta": "31 min",
+          "pureVeg": true
+        }
+      ],
+      "summary": "Archived reference — elite delivery hub: 56 Indian restaurants on Uber Eats (Bombay DARBAR in 17 min, plus Bombay Cafe, Indian Harbor, Moksha under 35 min) and 611 veg results (Motek 13 min, SoBe Vegan 14 min).",
+      "caveat": "Archived stay (blocked Dec 27–29); retained as a delivery benchmark for Fort Lauderdale Beach."
+    },
+    "vrbo1939329": {
+      "checked_local_date": "2026-12-13",
+      "platform": "Uber Eats",
+      "test_address": "3200 Galt Ocean Dr, Fort Lauderdale, FL 33308",
+      "address_note": "South Galt Ocean Mile entrance pin (adjacent block to the approximate Vrbo pin).",
+      "breadth": "Elite urban",
+      "indian_total": 60,
+      "indian_open": 40,
+      "indian_later": 20,
+      "veg_results": 604,
+      "indian": [
+        {
+          "name": "Moksha Indian Brasserie",
+          "area": "Fort Lauderdale",
+          "rating": "4.7★ (1.5k+)",
+          "eta": "16 min",
+          "status": "open"
+        },
+        {
+          "name": "Bombay Cafe",
+          "area": "Fort Lauderdale",
+          "rating": "4.8★",
+          "eta": "17 min",
+          "status": "open"
+        },
+        {
+          "name": "Bombay DARBAR",
+          "area": "Las Olas, FTL",
+          "rating": "4.7★ (7k+)",
+          "eta": "34 min",
+          "status": "open"
+        },
+        {
+          "name": "Deccan Spice",
+          "area": "Pompano Beach",
+          "rating": "4.4★ (4k+)",
+          "eta": "44 min",
+          "status": "open"
+        },
+        {
+          "name": "The Indian Harbor",
+          "area": "Fort Lauderdale",
+          "rating": "4.7★ (3k+)",
+          "eta": "47 min",
+          "status": "open"
+        },
+        {
+          "name": "Taj Darbar Indian Cuisine",
+          "area": "Pompano Beach",
+          "rating": "4.8★ (190+)",
+          "eta": "48 min",
+          "status": "open"
+        },
+        {
+          "name": "Woodlands Express Indian Cuisine",
+          "area": "Sunrise",
+          "note": "South Indian veg",
+          "rating": "4.4★ (1k+)",
+          "eta": "62 min",
+          "status": "open",
+          "pureVeg": true
+        },
+        {
+          "name": "Vegan Indian Kitchen",
+          "area": "Broward",
+          "note": "100% vegan Indian",
+          "rating": "4.8★ (380+)",
+          "eta": "66 min",
+          "status": "open",
+          "pureVeg": true
+        }
+      ],
+      "veg": [
+        {
+          "name": "Pura Vida Miami",
+          "cuisine": "Healthy All-Day Cafe",
+          "rating": "4.7★ (3k+)",
+          "eta": "18 min"
+        },
+        {
+          "name": "sweetgreen",
+          "cuisine": "Salads / Grain Bowls",
+          "rating": "4.6★ (2k+)",
+          "eta": "19 min"
+        },
+        {
+          "name": "The Whole Enchilada",
+          "cuisine": "Mexican",
+          "rating": "4.5★ (2k+)",
+          "eta": "19 min"
+        },
+        {
+          "name": "Playa Bowls",
+          "cuisine": "Acai / Smoothie Bowls",
+          "rating": "4.7★ (2k+)",
+          "eta": "20 min"
+        },
+        {
+          "name": "Myapapaya kitchen + juicery",
+          "cuisine": "Organic Cafe / Bowls",
+          "rating": "4.8★ (4k+)",
+          "eta": "23 min"
+        },
+        {
+          "name": "Just Salad",
+          "cuisine": "Salads / Warm Bowls",
+          "rating": "4.7★ (10k+)",
+          "eta": "26 min"
+        },
+        {
+          "name": "Plant Based Mafia",
+          "cuisine": "100% Vegan Italian",
+          "rating": "4.6★ (230+)",
+          "eta": "31 min",
+          "pureVeg": true
+        },
+        {
+          "name": "Maoz Vegetarian",
+          "cuisine": "100% Veg Falafel (Boca)",
+          "rating": "4.8★ (900+)",
+          "eta": "76 min",
+          "pureVeg": true
+        }
+      ],
+      "summary": "Archived reference — elite delivery hub: 60 Indian restaurants on Uber Eats (Moksha in 16 min, Bombay Cafe in 17 min, plus Vegan Indian Kitchen & Woodlands Express) and 604 veg results.",
+      "caveat": "Archived stay (unverified layout); retained as a delivery benchmark for North Fort Lauderdale / Galt Mile."
+    },
+    "great-expectations": {
+      "checked_local_date": "2026-12-13",
+      "platform": "Uber Eats",
+      "test_address": "95 Laura Hamilton Blvd, Santa Rosa Beach, FL 32459",
+      "address_note": "Gulf Place Town Center landmark ~100 yards from Great Expectations.",
+      "breadth": "Sparse",
+      "indian_total": 1,
+      "indian_open": 1,
+      "indian_later": 0,
+      "veg_results": 33,
+      "indian": [
+        {
+          "name": "Holi Indian Kitchen Miramar Beach",
+          "area": "Miramar Beach, FL",
+          "rating": "4.5★",
+          "eta": "48 min",
+          "status": "open"
+        }
+      ],
+      "veg": [
+        {
+          "name": "Cowgirl Kitchen Market (Santa Rosa Beach)",
+          "cuisine": "American / Cafe / Salads",
+          "rating": "4.8★",
+          "eta": "16 min"
+        },
+        {
+          "name": "Thai Elephant",
+          "cuisine": "Thai / Asian",
+          "rating": "4.7★",
+          "eta": "17 min"
+        },
+        {
+          "name": "Everkrisp",
+          "cuisine": "Salads / Grain Bowls",
+          "rating": "4.7★",
+          "eta": "23 min"
+        },
+        {
+          "name": "P.F. Chang's (Sandestin)",
+          "cuisine": "Asian / Chinese",
+          "rating": "4.5★",
+          "eta": "25 min"
+        },
+        {
+          "name": "Playa Bowls (WaterColor)",
+          "cuisine": "Acai / Smoothies / Bowls",
+          "rating": "4.9★",
+          "eta": "33 min"
+        },
+        {
+          "name": "Panera (Emerald Coast Pkwy)",
+          "cuisine": "Bakery-Cafe / Salads",
+          "rating": "4.7★",
+          "eta": "37 min"
+        },
+        {
+          "name": "CAVA (Panama City Beach)",
+          "cuisine": "Mediterranean Bowls",
+          "rating": "4.5★",
+          "eta": "60 min"
+        }
+      ],
+      "summary": "Sparse Indian delivery: 1 open Indian restaurant (Holi Indian Kitchen Miramar Beach, ~48 min) plus 33 vegetarian results led by Cowgirl Kitchen (16 min), Thai Elephant (17 min) and Everkrisp (23 min).",
+      "caveat": "Taste of India (Destin) is Pickup-only (16.5 mi away) and chains along US-98 carry 37–60 min ETAs."
+    },
+    "dune-allen-4kings": {
+      "checked_local_date": "2026-12-13",
+      "platform": "Uber Eats",
+      "test_address": "95 Laura Hamilton Blvd, Santa Rosa Beach, FL 32459",
+      "address_note": "Shared Gulf Place / Dune Allen check (~1 km east of the approximate pin).",
+      "breadth": "Sparse",
+      "indian_total": 1,
+      "indian_open": 1,
+      "indian_later": 0,
+      "veg_results": 33,
+      "indian": [
+        {
+          "name": "Holi Indian Kitchen Miramar Beach",
+          "area": "Miramar Beach, FL",
+          "rating": "4.5★",
+          "eta": "48 min",
+          "status": "open"
+        }
+      ],
+      "veg": [
+        {
+          "name": "Cowgirl Kitchen Market (Santa Rosa Beach)",
+          "cuisine": "American / Cafe / Salads",
+          "rating": "4.8★",
+          "eta": "16 min"
+        },
+        {
+          "name": "Thai Elephant",
+          "cuisine": "Thai / Asian",
+          "rating": "4.7★",
+          "eta": "17 min"
+        },
+        {
+          "name": "Everkrisp",
+          "cuisine": "Salads / Grain Bowls",
+          "rating": "4.7★",
+          "eta": "23 min"
+        },
+        {
+          "name": "P.F. Chang's (Sandestin)",
+          "cuisine": "Asian / Chinese",
+          "rating": "4.5★",
+          "eta": "25 min"
+        },
+        {
+          "name": "Playa Bowls (WaterColor)",
+          "cuisine": "Acai / Smoothies / Bowls",
+          "rating": "4.9★",
+          "eta": "33 min"
+        },
+        {
+          "name": "Panera (Emerald Coast Pkwy)",
+          "cuisine": "Bakery-Cafe / Salads",
+          "rating": "4.7★",
+          "eta": "37 min"
+        }
+      ],
+      "summary": "Sparse Indian delivery: 1 open Indian restaurant (Holi Indian Kitchen Miramar Beach, ~48 min) plus 33 vegetarian results led by nearby 30A/Sandestin cafes, salads and Thai spots.",
+      "caveat": "Taste of India (Destin) drops to Pickup-only and US-98 traffic pushes longer-haul ETAs to 37–60 min."
+    },
+    "winston-224": {
+      "checked_local_date": "2026-12-13",
+      "platform": "Uber Eats",
+      "test_address": "224 Winston Ln, Inlet Beach, FL 32461",
+      "address_note": "Exact listing address at Inlet Beach / Rosemary Beach border.",
+      "breadth": "Sparse–Moderate",
+      "indian_total": 4,
+      "indian_open": 2,
+      "indian_later": 2,
+      "veg_results": 38,
+      "indian": [
+        {
+          "name": "Taste of India",
+          "area": "Panama City Beach, FL",
+          "rating": "4.8★",
+          "eta": "62 min",
+          "status": "open"
+        },
+        {
+          "name": "Holi Indian Grill Panama City",
+          "area": "Panama City, FL",
+          "rating": "4.5★",
+          "eta": "64 min",
+          "status": "open"
+        },
+        {
+          "name": "Guru's Pizza 786",
+          "area": "Panama City Beach, FL",
+          "rating": "4.5★",
+          "eta": "Opens 3:00 PM (Schedule ahead)",
+          "status": "later"
+        },
+        {
+          "name": "Apna Restaurant",
+          "area": "Panama City, FL",
+          "eta": "Schedule ahead",
+          "status": "later"
+        }
+      ],
+      "veg": [
+        {
+          "name": "Playa Bowls (Rosemary / Main St)",
+          "cuisine": "Acai / Smoothies / Bowls",
+          "rating": "4.8★",
+          "eta": "16 min"
+        },
+        {
+          "name": "Charlie's Café at Rosemary",
+          "cuisine": "Cafe / Breakfast / Sandwiches",
+          "rating": "4.4★",
+          "eta": "17 min"
+        },
+        {
+          "name": "Pho pier 77",
+          "cuisine": "Vietnamese / Noodle Soups",
+          "rating": "4.8★",
+          "eta": "22 min"
+        },
+        {
+          "name": "Oishi Thai Restaurant & Sushi Bar",
+          "cuisine": "Thai / Sushi",
+          "rating": "4.7★",
+          "eta": "24 min"
+        },
+        {
+          "name": "Panera Bread (PCB Pkwy)",
+          "cuisine": "Bakery-Cafe / Salads",
+          "rating": "4.1★",
+          "eta": "34 min"
+        },
+        {
+          "name": "CAVA (Panama City Beach)",
+          "cuisine": "Mediterranean Bowls",
+          "rating": "4.5★",
+          "eta": "36 min"
+        },
+        {
+          "name": "Taziki's Mediterranean Café",
+          "cuisine": "Mediterranean",
+          "rating": "4.7★",
+          "eta": "56 min"
+        }
+      ],
+      "summary": "4 Indian listings deliver from Panama City / PCB (2 open in 62–64 min plus 2 schedule-ahead), while 38 veg results deliver in 16–36 min from Rosemary Beach and Pier Park.",
+      "caveat": "All Indian deliveries haul 62–64+ min from Panama City / PCB, while west-30A spots like Everkrisp flip to Pickup-only."
+    },
+    "the-brookie": {
+      "checked_local_date": "2026-12-13",
+      "platform": "Uber Eats",
+      "test_address": "1708 Scenic Gulf Dr, Miramar Beach, FL 32550",
+      "address_note": "Shared Frangista / Scenic Gulf Dr check (~180 m from approximate Vrbo pin).",
+      "breadth": "Moderate–Strong",
+      "indian_total": 4,
+      "indian_open": 4,
+      "indian_later": 0,
+      "veg_results": 47,
+      "indian": [
+        {
+          "name": "Holi Indian Kitchen Miramar Beach",
+          "area": "Miramar Beach",
+          "rating": "4.5★ (800+)",
+          "eta": "26 min",
+          "status": "open"
+        },
+        {
+          "name": "Taste of India",
+          "area": "Destin",
+          "rating": "4.4★ (250+)",
+          "eta": "39 min",
+          "status": "open"
+        },
+        {
+          "name": "Indian Grill",
+          "area": "Destin/Miramar",
+          "rating": "5.0★",
+          "eta": "54 min",
+          "status": "open"
+        },
+        {
+          "name": "Holi Indian Cuisine",
+          "area": "Fort Walton Beach",
+          "rating": "4.7★ (1.5k+)",
+          "eta": "60 min",
+          "status": "open"
+        }
+      ],
+      "veg": [
+        {
+          "name": "Panera",
+          "cuisine": "Bakery / Salads",
+          "rating": "4.7★ (1k+)",
+          "eta": "17 min"
+        },
+        {
+          "name": "P.F. Chang's",
+          "cuisine": "Pan-Asian",
+          "rating": "4.5★ (1.5k+)",
+          "eta": "20 min"
+        },
+        {
+          "name": "Everkrisp",
+          "cuisine": "Salads / Grain Bowls",
+          "rating": "4.7★ (250+)",
+          "eta": "27 min"
+        },
+        {
+          "name": "Thai Elephant",
+          "cuisine": "Thai",
+          "rating": "4.7★",
+          "eta": "31 min"
+        }
+      ],
+      "summary": "4 open Indian restaurants deliver in 26–60 min (led by Holi Indian Kitchen Miramar Beach at 26 min) plus 47 vegetarian results.",
+      "caveat": "Holiday traffic along US-98 / Scenic Gulf Dr can lengthen Destin and Fort Walton Beach ETAs."
+    },
+    "dunes-101": {
+      "checked_local_date": "2026-12-13",
+      "platform": "Uber Eats",
+      "test_address": "2948 Scenic Hwy 98, Destin, FL 32541",
+      "address_note": "Exact Dunes of Crystal Beach building address.",
+      "breadth": "Moderate",
+      "indian_total": 4,
+      "indian_open": 4,
+      "indian_later": 0,
+      "veg_results": 48,
+      "indian": [
+        {
+          "name": "Taste of India (Destin)",
+          "area": "Destin, FL",
+          "rating": "4.4★",
+          "eta": "29 min",
+          "status": "open"
+        },
+        {
+          "name": "Holi Indian Kitchen Miramar Beach",
+          "area": "Miramar Beach, FL",
+          "rating": "4.5★",
+          "eta": "43 min",
+          "status": "open"
+        },
+        {
+          "name": "Indian Grill",
+          "area": "Destin / Fort Walton Beach, FL",
+          "rating": "5.0★",
+          "eta": "50 min",
+          "status": "open"
+        },
+        {
+          "name": "Holi Indian Cuisine Fort Walton Beach",
+          "area": "Fort Walton Beach, FL",
+          "rating": "4.7★",
+          "eta": "57 min",
+          "status": "open"
+        }
+      ],
+      "veg": [
+        {
+          "name": "Panera (Emerald Coast Pkwy)",
+          "cuisine": "Bakery-Cafe / Salads",
+          "rating": "4.7★",
+          "eta": "10 min"
+        },
+        {
+          "name": "Everkrisp",
+          "cuisine": "Salads / Grain Bowls",
+          "rating": "4.7★",
+          "eta": "25 min"
+        },
+        {
+          "name": "Thai Elephant",
+          "cuisine": "Thai / Asian",
+          "rating": "4.7★",
+          "eta": "41 min"
+        },
+        {
+          "name": "Mother Earth's Cafe",
+          "cuisine": "Organic / Health Cafe",
+          "rating": "5.0★",
+          "eta": "46 min"
+        },
+        {
+          "name": "Ali Baba Grill Cafe",
+          "cuisine": "Mediterranean / Middle Eastern",
+          "rating": "4.3★",
+          "eta": "48 min"
+        },
+        {
+          "name": "istanbulfoodlovers",
+          "cuisine": "Turkish / Mediterranean",
+          "rating": "4.5★",
+          "eta": "56 min"
+        }
+      ],
+      "summary": "Strongest Panhandle delivery address in this sweep: 4 open Indian restaurants (Taste of India Destin 29 min, Holi Miramar 43 min) and 48 veg results.",
+      "caveat": "US-98 traffic pushes Miramar/FWB ETAs to 43–57 min, and Playa Bowls / Aegean Express are Pickup-only."
+    },
+    "sea-turtle-cottage": {
+      "checked_local_date": "2026-12-13",
+      "platform": "Uber Eats",
+      "test_address": "68 Sea Turtle Dr, Santa Rosa Beach, FL 32459",
+      "address_note": "Exact gated-street Seagrove Beach address.",
+      "breadth": "Sparse–Moderate",
+      "indian_total": 4,
+      "indian_open": 2,
+      "indian_later": 2,
+      "veg_results": 36,
+      "indian": [
+        {
+          "name": "Taste of India",
+          "area": "Panama City Beach, FL",
+          "rating": "4.8★",
+          "eta": "62 min",
+          "status": "open"
+        },
+        {
+          "name": "Holi Indian Grill Panama City",
+          "area": "Panama City, FL",
+          "rating": "4.5★",
+          "eta": "67 min",
+          "status": "open"
+        },
+        {
+          "name": "Guru's Pizza 786",
+          "area": "Panama City Beach, FL",
+          "rating": "4.5★",
+          "eta": "Opens 3:00 PM (Schedule ahead)",
+          "status": "later"
+        },
+        {
+          "name": "Apna Restaurant",
+          "area": "Panama City, FL",
+          "eta": "Schedule ahead",
+          "status": "later"
+        }
+      ],
+      "veg": [
+        {
+          "name": "Playa Bowls (WaterColor)",
+          "cuisine": "Acai / Smoothies / Bowls",
+          "rating": "4.9★",
+          "eta": "18 min"
+        },
+        {
+          "name": "Cowgirl Kitchen Market (Santa Rosa Beach)",
+          "cuisine": "American / Cafe / Salads",
+          "rating": "4.8★",
+          "eta": "37 min"
+        },
+        {
+          "name": "Charlie's Café at Rosemary",
+          "cuisine": "Cafe / Breakfast",
+          "rating": "4.4★",
+          "eta": "37 min"
+        },
+        {
+          "name": "Thai Elephant",
+          "cuisine": "Thai / Asian",
+          "rating": "4.7★",
+          "eta": "41 min"
+        },
+        {
+          "name": "Everkrisp",
+          "cuisine": "Salads / Grain Bowls",
+          "rating": "4.7★",
+          "eta": "43 min"
+        },
+        {
+          "name": "CAVA (Panama City Beach)",
+          "cuisine": "Mediterranean Bowls",
+          "rating": "4.5★",
+          "eta": "55 min"
+        }
+      ],
+      "summary": "2 open Panama City / PCB Indian restaurants deliver in 62–67 min (plus 2 schedule-ahead options) and 36 veg results led by WaterColor Playa Bowls (18 min).",
+      "caveat": "Closer Holi Indian Kitchen Miramar Beach (15.7 mi) is Pickup-only here, leaving only 62–67+ min PCB Indian runs."
+    },
+    "grand-pelican": {
+      "checked_local_date": "2026-12-13",
+      "platform": "Uber Eats",
+      "test_address": "1700 1st St N, Jacksonville Beach, FL 32250",
+      "address_note": "Jacksonville Beach coastal landmark near the approximate Airbnb/Vrbo pin.",
+      "breadth": "Strong",
+      "indian_total": 6,
+      "indian_open": 6,
+      "indian_later": 0,
+      "veg_results": 236,
+      "indian": [
+        {
+          "name": "Karma - Indian Bistro & Restaurant (1708 3rd St N)",
+          "area": "Jacksonville Beach, FL",
+          "rating": "4.5★",
+          "eta": "14 min",
+          "status": "open"
+        },
+        {
+          "name": "JaxSpice (Jax Beach)",
+          "area": "Jacksonville Beach, FL",
+          "rating": "4.8★",
+          "eta": "20 min",
+          "status": "open"
+        },
+        {
+          "name": "5th Element Taste of India",
+          "area": "Baymeadows / Jacksonville, FL",
+          "rating": "4.6★",
+          "eta": "42 min",
+          "status": "open"
+        },
+        {
+          "name": "5th Element Indian Restaurant (Town Center)",
+          "area": "Town Center / Jacksonville, FL",
+          "rating": "4.5★",
+          "eta": "43 min",
+          "status": "open"
+        },
+        {
+          "name": "Apna Restaurant Indian Cuisine",
+          "area": "Jacksonville, FL",
+          "rating": "4.3★",
+          "eta": "44 min",
+          "status": "open"
+        },
+        {
+          "name": "Honest Restaurant",
+          "area": "Baymeadows / Jacksonville, FL",
+          "rating": "4.6★",
+          "eta": "46 min",
+          "status": "open",
+          "pureVeg": true
+        }
+      ],
+      "veg": [
+        {
+          "name": "PITA Mediterranean Street Food (Neptune Beach)",
+          "cuisine": "Mediterranean",
+          "rating": "4.8★",
+          "eta": "10 min"
+        },
+        {
+          "name": "Arepa Please (Atlantic Blvd)",
+          "cuisine": "Latin / Arepas",
+          "rating": "4.8★",
+          "eta": "15 min"
+        },
+        {
+          "name": "Taziki's Mediterranean Café",
+          "cuisine": "Mediterranean",
+          "rating": "4.6★",
+          "eta": "22 min"
+        },
+        {
+          "name": "Clean Eatz",
+          "cuisine": "Healthy / Bowls",
+          "rating": "4.5★",
+          "eta": "37 min"
+        },
+        {
+          "name": "Playa Bowls (Jacksonville)",
+          "cuisine": "Acai / Smoothies",
+          "rating": "4.8★",
+          "eta": "39 min"
+        },
+        {
+          "name": "True Food Kitchen (Jacksonville)",
+          "cuisine": "New American / Vegan-Friendly",
+          "rating": "4.6★",
+          "eta": "45 min"
+        },
+        {
+          "name": "Honest Restaurant",
+          "cuisine": "100% Pure-Veg Indian",
+          "rating": "4.6★",
+          "eta": "46 min",
+          "pureVeg": true
+        }
+      ],
+      "summary": "Exceptional delivery depth: 6 open Indian restaurants including two right in Jax Beach (Karma 14 min, JaxSpice 20 min) plus 100% pure-veg Honest Restaurant (46 min) and 236 veg results.",
+      "caveat": "Inland Town Center and Baymeadows spots (5th Element, Honest, True Food Kitchen, sweetgreen) run 42–48 min across the Intracoastal bridge."
+    },
+    "quiet-tide": {
+      "checked_local_date": "2026-12-13",
+      "platform": "Uber Eats",
+      "test_address": "1000 Ponte Vedra Blvd, Ponte Vedra Beach, FL 32082",
+      "address_note": "Ponte Vedra Blvd landmark near the approximate oceanfront pin.",
+      "breadth": "Strong",
+      "indian_total": 7,
+      "indian_open": 7,
+      "indian_later": 0,
+      "veg_results": 203,
+      "indian": [
+        {
+          "name": "JaxSpice (Jax Beach)",
+          "area": "Jacksonville Beach, FL",
+          "rating": "4.8★",
+          "eta": "45 min",
+          "status": "open"
+        },
+        {
+          "name": "Karma - Indian Bistro & Restaurant",
+          "area": "Jacksonville Beach, FL",
+          "rating": "4.5★",
+          "eta": "48 min",
+          "status": "open"
+        },
+        {
+          "name": "5th Element Indian Restaurant (Town Center)",
+          "area": "Town Center / Jacksonville, FL",
+          "rating": "4.5★",
+          "eta": "48 min",
+          "status": "open"
+        },
+        {
+          "name": "Maa Kitchen",
+          "area": "St. Johns, FL",
+          "rating": "4.6★",
+          "eta": "50 min",
+          "status": "open"
+        },
+        {
+          "name": "SPICE GRILL INDIAN CUISINE",
+          "area": "Jacksonville, FL",
+          "rating": "4.6★",
+          "eta": "51 min",
+          "status": "open"
+        },
+        {
+          "name": "Desi Chowrastha Indian Eatery",
+          "area": "Jacksonville, FL",
+          "rating": "4.2★",
+          "eta": "51 min",
+          "status": "open"
+        },
+        {
+          "name": "Taste of India",
+          "area": "Jacksonville, FL",
+          "rating": "4.5★",
+          "eta": "51 min",
+          "status": "open"
+        }
+      ],
+      "veg": [
+        {
+          "name": "Panera (876 A1A North)",
+          "cuisine": "Bakery-Cafe / Salads",
+          "rating": "4.7★",
+          "eta": "15 min"
+        },
+        {
+          "name": "SoFresh (Nocatee)",
+          "cuisine": "Salads / Warm Bowls",
+          "rating": "4.8★",
+          "eta": "24 min"
+        },
+        {
+          "name": "Playa Bowls (St. Johns)",
+          "cuisine": "Acai / Smoothies",
+          "rating": "4.9★",
+          "eta": "29 min"
+        },
+        {
+          "name": "PITA Mediterranean Street Food (Neptune Beach)",
+          "cuisine": "Mediterranean",
+          "rating": "4.8★",
+          "eta": "33 min"
+        },
+        {
+          "name": "Taziki's Mediterranean Café",
+          "cuisine": "Mediterranean",
+          "rating": "4.6★",
+          "eta": "34 min"
+        },
+        {
+          "name": "The Great Greek Mediterranean Grill",
+          "cuisine": "Mediterranean / Greek",
+          "rating": "4.5★",
+          "eta": "39 min"
+        },
+        {
+          "name": "sweetgreen (St Johns Town Center)",
+          "cuisine": "Salads / Grain Bowls",
+          "rating": "5.0★",
+          "eta": "56 min"
+        }
+      ],
+      "summary": "Strong regional coverage: 7 open Indian restaurants deliver (45–51 min) alongside 203 vegetarian results from Ponte Vedra, Nocatee and Jax Beach.",
+      "caveat": "Residential Ponte Vedra Blvd puts all Indian orders at 45–51 min ETAs, and pure-veg Honest Restaurant flips to Pickup-only (12 mi)."
+    },
+    "astral-weeks": {
+      "checked_local_date": "2026-12-13",
+      "platform": "Uber Eats",
+      "test_address": "302 Ocean Ave, Melbourne Beach, FL 32951",
+      "address_note": "Melbourne Beach Super Market landmark (0.4 mi N on A1A from approximate pin, as Uber Eats did not resolve 2200 S Hwy A1A).",
+      "breadth": "Moderate",
+      "indian_total": 3,
+      "indian_open": 2,
+      "indian_later": 1,
+      "veg_results": 110,
+      "indian": [
+        {
+          "name": "Tandoor Fine Indian Cuisine (Melbourne)",
+          "area": "Melbourne, FL",
+          "rating": "4.7★",
+          "eta": "53 min",
+          "status": "open"
+        },
+        {
+          "name": "Persis Indian Grill (Melbourne)",
+          "area": "Melbourne, FL",
+          "rating": "4.6★",
+          "eta": "65 min",
+          "status": "open"
+        },
+        {
+          "name": "Taste Of India (Melbourne, FL)",
+          "area": "Melbourne, FL",
+          "rating": "4.8★",
+          "eta": "Opens 4:30 PM (Schedule ahead)",
+          "status": "later"
+        }
+      ],
+      "veg": [
+        {
+          "name": "Lily's Mediterranean Fresh Grill",
+          "cuisine": "Mediterranean",
+          "rating": "4.6★",
+          "eta": "16 min"
+        },
+        {
+          "name": "Pho Viet 3 (Indialantic)",
+          "cuisine": "Vietnamese",
+          "rating": "4.7★",
+          "eta": "17 min"
+        },
+        {
+          "name": "Panera (Eau Gallie Blvd)",
+          "cuisine": "Bakery-Cafe / Salads",
+          "rating": "4.7★",
+          "eta": "23 min"
+        },
+        {
+          "name": "The Health Bar - West Melbourne",
+          "cuisine": "Healthy / Smoothies / Bowls",
+          "eta": "26 min"
+        },
+        {
+          "name": "Jao Thai Kitchen",
+          "cuisine": "Thai",
+          "eta": "30 min"
+        },
+        {
+          "name": "3Natives (Satellite Beach)",
+          "cuisine": "Acai / Smoothies / Wraps",
+          "eta": "32 min"
+        }
+      ],
+      "summary": "3 Melbourne Indian restaurants deliver across the causeway (2 open in 53–65 min + Taste Of India at 4:30 PM) plus 110 veg results led by nearby Indialantic spots (16–30 min).",
+      "caveat": "Causeway crossings push mainland Indian ETAs to 53–65 min (Taj is currently unavailable) and Viera chains like CAVA/SoFresh drop to Pickup-only."
+    },
+    "turquoise-turtle": {
+      "checked_local_date": "2026-12-13",
+      "platform": "Uber Eats",
+      "test_address": "401 S Atlantic Ave, New Smyrna Beach, FL 32169",
+      "address_note": "Shared Flagler Ave / S Atlantic Ave landmark (~750 m N of approximate pin).",
+      "breadth": "Moderate–Strong",
+      "indian_total": 10,
+      "indian_open": 2,
+      "indian_later": 8,
+      "veg_results": 85,
+      "indian": [
+        {
+          "name": "Royal Rasoi Express",
+          "area": "Port Orange",
+          "rating": "4.5★ (280+)",
+          "eta": "37 min",
+          "status": "open"
+        },
+        {
+          "name": "Ammrit Indian Cuisine",
+          "area": "Port Orange",
+          "rating": "4.6★ (460+)",
+          "eta": "47 min",
+          "status": "open"
+        },
+        {
+          "name": "Swaad Indian kitchen",
+          "area": "South Daytona",
+          "rating": "4.6★",
+          "eta": "Schedule ahead",
+          "status": "later"
+        },
+        {
+          "name": "South Indian Kitchen",
+          "area": "Daytona",
+          "eta": "Opens Tue 11:30 AM",
+          "status": "later"
+        }
+      ],
+      "veg": [
+        {
+          "name": "Playa Bowls (NSB)",
+          "cuisine": "Acai / Smoothie Bowls",
+          "rating": "4.9★",
+          "eta": "14 min"
+        },
+        {
+          "name": "Mi Mexico (NSB)",
+          "cuisine": "Mexican",
+          "rating": "4.6★ (430+)",
+          "eta": "17 min"
+        },
+        {
+          "name": "Panera Bread (NSB)",
+          "cuisine": "Bakery / Salads",
+          "rating": "4.6★ (900+)",
+          "eta": "27 min"
+        },
+        {
+          "name": "Shawarma Mediterranean Cuisine",
+          "cuisine": "Mediterranean / Falafel",
+          "rating": "4.5★ (160+)",
+          "eta": "43 min"
+        },
+        {
+          "name": "Dancing Avocado Kitchen",
+          "cuisine": "Vegetarian / Organic Cafe",
+          "rating": "4.7★ (130+)",
+          "eta": "Schedule ahead",
+          "pureVeg": true
+        },
+        {
+          "name": "Kale Cafe Vegan Kitchen",
+          "cuisine": "100% Vegan",
+          "rating": "4.5★",
+          "eta": "Opens Tue 11 AM",
+          "pureVeg": true
+        }
+      ],
+      "summary": "10 Indian listings on Uber Eats (2 open from Port Orange in 37–47 min + 8 South Daytona opens-later) plus 85 veg results led by local Playa Bowls (14 min) and pure-veg options.",
+      "caveat": "Indian orders travel 37–47 min south from Port Orange / South Daytona; 5th Element is Pickup-only."
+    },
+    "gritz-carlton": {
+      "checked_local_date": "2026-12-13",
+      "platform": "Uber Eats",
+      "test_address": "95 Laura Hamilton Blvd, Santa Rosa Beach, FL 32459",
+      "address_note": "Shared Gulf Place Town Center check (~118 m from Gritz Carlton, same block as Great Expectations).",
+      "breadth": "Sparse",
+      "indian_total": 1,
+      "indian_open": 1,
+      "indian_later": 0,
+      "veg_results": 33,
+      "indian": [
+        {
+          "name": "Holi Indian Kitchen Miramar Beach",
+          "area": "Miramar Beach, FL",
+          "rating": "4.5★",
+          "eta": "48 min",
+          "status": "open"
+        }
+      ],
+      "veg": [
+        {
+          "name": "Cowgirl Kitchen Market (Santa Rosa Beach)",
+          "cuisine": "American / Cafe / Salads",
+          "rating": "4.8★",
+          "eta": "16 min"
+        },
+        {
+          "name": "Thai Elephant",
+          "cuisine": "Thai / Asian",
+          "rating": "4.7★",
+          "eta": "17 min"
+        },
+        {
+          "name": "Everkrisp",
+          "cuisine": "Salads / Grain Bowls",
+          "rating": "4.7★",
+          "eta": "23 min"
+        },
+        {
+          "name": "P.F. Chang's (Sandestin)",
+          "cuisine": "Asian / Chinese",
+          "rating": "4.5★",
+          "eta": "25 min"
+        },
+        {
+          "name": "Playa Bowls (WaterColor)",
+          "cuisine": "Acai / Smoothies / Bowls",
+          "rating": "4.9★",
+          "eta": "33 min"
+        },
+        {
+          "name": "Panera (Emerald Coast Pkwy)",
+          "cuisine": "Bakery-Cafe / Salads",
+          "rating": "4.7★",
+          "eta": "37 min"
+        },
+        {
+          "name": "CAVA (Panama City Beach)",
+          "cuisine": "Mediterranean Bowls",
+          "rating": "4.5★",
+          "eta": "60 min"
+        }
+      ],
+      "summary": "Sparse Indian delivery at Gulf Place: 1 Indian restaurant delivers on Uber Eats (Holi Indian Kitchen Miramar Beach, ~48 min) plus 33 vegetarian results led by Cowgirl Kitchen (16 min), Thai Elephant (17 min) and Everkrisp (23 min).",
+      "caveat": "Taste of India (Destin) is Pickup-only (16.5 mi away) and chains along US-98 carry 37–60 min ETAs."
+    },
+    "dunes-205": {
+      "checked_local_date": "2026-12-13",
+      "platform": "Uber Eats",
+      "test_address": "2948 Scenic Hwy 98, Destin, FL 32541",
+      "address_note": "Exact same Dunes of Crystal Beach building address (2948 Scenic Hwy 98) as Dunes 101.",
+      "breadth": "Moderate",
+      "indian_total": 4,
+      "indian_open": 4,
+      "indian_later": 0,
+      "veg_results": 48,
+      "indian": [
+        {
+          "name": "Taste of India (Destin)",
+          "area": "Destin, FL",
+          "rating": "4.4★",
+          "eta": "29 min",
+          "status": "open"
+        },
+        {
+          "name": "Holi Indian Kitchen Miramar Beach",
+          "area": "Miramar Beach, FL",
+          "rating": "4.5★",
+          "eta": "43 min",
+          "status": "open"
+        },
+        {
+          "name": "Indian Grill",
+          "area": "Destin / Fort Walton Beach, FL",
+          "rating": "5.0★",
+          "eta": "50 min",
+          "status": "open"
+        },
+        {
+          "name": "Holi Indian Cuisine Fort Walton Beach",
+          "area": "Fort Walton Beach, FL",
+          "rating": "4.7★",
+          "eta": "57 min",
+          "status": "open"
+        }
+      ],
+      "veg": [
+        {
+          "name": "Panera (Emerald Coast Pkwy)",
+          "cuisine": "Bakery-Cafe / Salads",
+          "rating": "4.7★",
+          "eta": "10 min"
+        },
+        {
+          "name": "Everkrisp",
+          "cuisine": "Salads / Grain Bowls",
+          "rating": "4.7★",
+          "eta": "25 min"
+        },
+        {
+          "name": "Thai Elephant",
+          "cuisine": "Thai / Asian",
+          "rating": "4.7★",
+          "eta": "41 min"
+        },
+        {
+          "name": "Mother Earth's Cafe",
+          "cuisine": "Organic / Health Cafe",
+          "rating": "5.0★",
+          "eta": "46 min"
+        },
+        {
+          "name": "Ali Baba Grill Cafe",
+          "cuisine": "Mediterranean / Middle Eastern",
+          "rating": "4.3★",
+          "eta": "48 min"
+        },
+        {
+          "name": "istanbulfoodlovers",
+          "cuisine": "Turkish / Mediterranean",
+          "rating": "4.5★",
+          "eta": "56 min"
+        }
+      ],
+      "summary": "4 Indian restaurants deliver on Uber Eats (Taste of India Destin 29 min, Holi Miramar 43 min, Indian Grill 50 min, Holi FWB 57 min) plus 48 vegetarian results.",
+      "caveat": "US-98 traffic pushes Miramar/FWB ETAs to 43–57 min, and Playa Bowls / Aegean Express are Pickup-only."
+    },
+    "esmeralda": {
+      "checked_local_date": "2026-12-13",
+      "platform": "Uber Eats",
+      "test_address": "2948 Scenic Hwy 98, Destin, FL 32541",
+      "address_note": "Shared Crystal Beach / Scenic Hwy 98 check (~13 m from Henderson Beach Villas approximate pin).",
+      "breadth": "Moderate",
+      "indian_total": 4,
+      "indian_open": 4,
+      "indian_later": 0,
+      "veg_results": 48,
+      "indian": [
+        {
+          "name": "Taste of India (Destin)",
+          "area": "Destin, FL",
+          "rating": "4.4★",
+          "eta": "29 min",
+          "status": "open"
+        },
+        {
+          "name": "Holi Indian Kitchen Miramar Beach",
+          "area": "Miramar Beach, FL",
+          "rating": "4.5★",
+          "eta": "43 min",
+          "status": "open"
+        },
+        {
+          "name": "Indian Grill",
+          "area": "Destin / Fort Walton Beach, FL",
+          "rating": "5.0★",
+          "eta": "50 min",
+          "status": "open"
+        },
+        {
+          "name": "Holi Indian Cuisine Fort Walton Beach",
+          "area": "Fort Walton Beach, FL",
+          "rating": "4.7★",
+          "eta": "57 min",
+          "status": "open"
+        }
+      ],
+      "veg": [
+        {
+          "name": "Panera (Emerald Coast Pkwy)",
+          "cuisine": "Bakery-Cafe / Salads",
+          "rating": "4.7★",
+          "eta": "10 min"
+        },
+        {
+          "name": "Everkrisp",
+          "cuisine": "Salads / Grain Bowls",
+          "rating": "4.7★",
+          "eta": "25 min"
+        },
+        {
+          "name": "Thai Elephant",
+          "cuisine": "Thai / Asian",
+          "rating": "4.7★",
+          "eta": "41 min"
+        },
+        {
+          "name": "Mother Earth's Cafe",
+          "cuisine": "Organic / Health Cafe",
+          "rating": "5.0★",
+          "eta": "46 min"
+        },
+        {
+          "name": "Ali Baba Grill Cafe",
+          "cuisine": "Mediterranean / Middle Eastern",
+          "rating": "4.3★",
+          "eta": "48 min"
+        },
+        {
+          "name": "istanbulfoodlovers",
+          "cuisine": "Turkish / Mediterranean",
+          "rating": "4.5★",
+          "eta": "56 min"
+        }
+      ],
+      "summary": "4 Indian restaurants deliver on Uber Eats (Taste of India Destin 29 min, Holi Miramar 43 min, Indian Grill 50 min, Holi FWB 57 min) plus 48 vegetarian results.",
+      "caveat": "US-98 traffic pushes Miramar/FWB ETAs to 43–57 min, and Playa Bowls / Aegean Express are Pickup-only."
+    },
+    "sea-winds-9": {
+      "checked_local_date": "2026-12-13",
+      "platform": "Uber Eats",
+      "test_address": "1708 Scenic Gulf Dr, Miramar Beach, FL 32550",
+      "address_note": "Shared Frangista / Scenic Gulf Dr check (~224 m west of Sea Winds 9 approximate pin).",
+      "breadth": "Moderate–Strong",
+      "indian_total": 4,
+      "indian_open": 4,
+      "indian_later": 0,
+      "veg_results": 47,
+      "indian": [
+        {
+          "name": "Holi Indian Kitchen Miramar Beach",
+          "area": "Miramar Beach",
+          "rating": "4.5★ (800+)",
+          "eta": "26 min",
+          "status": "open"
+        },
+        {
+          "name": "Taste of India",
+          "area": "Destin",
+          "rating": "4.4★ (250+)",
+          "eta": "39 min",
+          "status": "open"
+        },
+        {
+          "name": "Indian Grill",
+          "area": "Destin/Miramar",
+          "rating": "5.0★",
+          "eta": "54 min",
+          "status": "open"
+        },
+        {
+          "name": "Holi Indian Cuisine",
+          "area": "Fort Walton Beach",
+          "rating": "4.7★ (1.5k+)",
+          "eta": "60 min",
+          "status": "open"
+        }
+      ],
+      "veg": [
+        {
+          "name": "Panera",
+          "cuisine": "Bakery / Salads",
+          "rating": "4.7★ (1k+)",
+          "eta": "17 min"
+        },
+        {
+          "name": "P.F. Chang's",
+          "cuisine": "Pan-Asian",
+          "rating": "4.5★ (1.5k+)",
+          "eta": "20 min"
+        },
+        {
+          "name": "Everkrisp",
+          "cuisine": "Salads / Grain Bowls",
+          "rating": "4.7★ (250+)",
+          "eta": "27 min"
+        },
+        {
+          "name": "Thai Elephant",
+          "cuisine": "Thai",
+          "rating": "4.7★",
+          "eta": "31 min"
+        }
+      ],
+      "summary": "4 open Indian restaurants deliver in 26–60 min (led by Holi Indian Kitchen Miramar Beach at 26 min) plus 47 vegetarian results.",
+      "caveat": "Holiday traffic along US-98 / Scenic Gulf Dr can lengthen Destin and Fort Walton Beach ETAs."
+    },
+    "sunchase-1": {
+      "checked_local_date": "2026-12-13",
+      "platform": "Uber Eats",
+      "test_address": "1708 Scenic Gulf Dr, Miramar Beach, FL 32550",
+      "address_note": "Shared Frangista / Scenic Gulf Dr check (~277 m west of Sunchase 1 approximate pin).",
+      "breadth": "Moderate–Strong",
+      "indian_total": 4,
+      "indian_open": 4,
+      "indian_later": 0,
+      "veg_results": 47,
+      "indian": [
+        {
+          "name": "Holi Indian Kitchen Miramar Beach",
+          "area": "Miramar Beach",
+          "rating": "4.5★ (800+)",
+          "eta": "26 min",
+          "status": "open"
+        },
+        {
+          "name": "Taste of India",
+          "area": "Destin",
+          "rating": "4.4★ (250+)",
+          "eta": "39 min",
+          "status": "open"
+        },
+        {
+          "name": "Indian Grill",
+          "area": "Destin/Miramar",
+          "rating": "5.0★",
+          "eta": "54 min",
+          "status": "open"
+        },
+        {
+          "name": "Holi Indian Cuisine",
+          "area": "Fort Walton Beach",
+          "rating": "4.7★ (1.5k+)",
+          "eta": "60 min",
+          "status": "open"
+        }
+      ],
+      "veg": [
+        {
+          "name": "Panera",
+          "cuisine": "Bakery / Salads",
+          "rating": "4.7★ (1k+)",
+          "eta": "17 min"
+        },
+        {
+          "name": "P.F. Chang's",
+          "cuisine": "Pan-Asian",
+          "rating": "4.5★ (1.5k+)",
+          "eta": "20 min"
+        },
+        {
+          "name": "Everkrisp",
+          "cuisine": "Salads / Grain Bowls",
+          "rating": "4.7★ (250+)",
+          "eta": "27 min"
+        },
+        {
+          "name": "Thai Elephant",
+          "cuisine": "Thai",
+          "rating": "4.7★",
+          "eta": "31 min"
+        }
+      ],
+      "summary": "4 open Indian restaurants deliver in 26–60 min (led by Holi Indian Kitchen Miramar Beach at 26 min) plus 47 vegetarian results.",
+      "caveat": "Holiday traffic along US-98 / Scenic Gulf Dr can lengthen Destin and Fort Walton Beach ETAs."
+    },
+    "beachside-paradise": {
+      "checked_local_date": "2026-12-13",
+      "platform": "Uber Eats",
+      "test_address": "138 Beach Dr W, Miramar Beach, FL 32550",
+      "address_note": "Live Dec 13 Uber Eats check at Gulf Pines / Tang-O-Mar (checked mid-afternoon between lunch and 4:30 PM dinner opening).",
+      "breadth": "Moderate–Strong",
+      "indian_total": 4,
+      "indian_open": 0,
+      "indian_later": 4,
+      "veg_results": 50,
+      "indian": [
+        {
+          "name": "Holi Indian Kitchen Miramar Beach",
+          "area": "Miramar Beach",
+          "rating": "4.5★ (800+)",
+          "eta": "Opens 4:30 PM",
+          "status": "later"
+        },
+        {
+          "name": "Taste of India (Destin)",
+          "area": "Destin",
+          "rating": "4.4★ (250+)",
+          "eta": "Opens 5:00 PM",
+          "status": "later"
+        },
+        {
+          "name": "Indian Grill",
+          "area": "Destin/Miramar",
+          "rating": "5.0★",
+          "eta": "Opens 5:00 PM",
+          "status": "later"
+        },
+        {
+          "name": "Holi Indian Cuisine Fort Walton Beach",
+          "area": "Fort Walton Beach",
+          "rating": "4.7★ (1.5k+)",
+          "eta": "Opens 4:30 PM",
+          "status": "later"
+        }
+      ],
+      "veg": [
+        {
+          "name": "Everkrisp",
+          "cuisine": "Salads / Grain Bowls",
+          "rating": "4.7★",
+          "eta": "15 min"
+        },
+        {
+          "name": "Panera",
+          "cuisine": "Bakery / Salads",
+          "rating": "4.7★",
+          "eta": "21 min"
+        },
+        {
+          "name": "Papa Johns Pizza",
+          "cuisine": "Pizza",
+          "rating": "4.6★",
+          "eta": "24 min"
+        },
+        {
+          "name": "Domo Izakaya",
+          "cuisine": "Japanese / Ramen",
+          "eta": "43 min"
+        },
+        {
+          "name": "Playa Bowls (WaterColor)",
+          "cuisine": "Acai / Smoothie Bowls",
+          "rating": "4.9★",
+          "eta": "44 min"
+        }
+      ],
+      "summary": "4 Indian restaurants deliver on Uber Eats (Holi Miramar Beach, Taste of India Destin, Indian Grill, Holi FWB — schedule ahead / open for dinner from 4:30–5:00 PM) plus 50 vegetarian results led by Everkrisp (15 min) and Panera (21 min).",
+      "caveat": "Checked mid-afternoon between lunch and dinner service (all 4 Indian kitchens open 4:30–5:00 PM with schedule-ahead delivery). Confirm holiday hours."
+    },
+    "five-oclock": {
+      "checked_local_date": "2026-12-13",
+      "platform": "Uber Eats",
+      "test_address": "138 Beach Dr W, Miramar Beach, FL 32550",
+      "address_note": "Shared Gulf Pines / Tang-O-Mar live Dec 13 Uber Eats check (~620 m east of It’s 5 O’Clock Somewhere along Scenic Gulf Dr).",
+      "breadth": "Moderate–Strong",
+      "indian_total": 4,
+      "indian_open": 0,
+      "indian_later": 4,
+      "veg_results": 50,
+      "indian": [
+        {
+          "name": "Holi Indian Kitchen Miramar Beach",
+          "area": "Miramar Beach",
+          "rating": "4.5★ (800+)",
+          "eta": "Opens 4:30 PM",
+          "status": "later"
+        },
+        {
+          "name": "Taste of India (Destin)",
+          "area": "Destin",
+          "rating": "4.4★ (250+)",
+          "eta": "Opens 5:00 PM",
+          "status": "later"
+        },
+        {
+          "name": "Indian Grill",
+          "area": "Destin/Miramar",
+          "rating": "5.0★",
+          "eta": "Opens 5:00 PM",
+          "status": "later"
+        },
+        {
+          "name": "Holi Indian Cuisine Fort Walton Beach",
+          "area": "Fort Walton Beach",
+          "rating": "4.7★ (1.5k+)",
+          "eta": "Opens 4:30 PM",
+          "status": "later"
+        }
+      ],
+      "veg": [
+        {
+          "name": "Everkrisp",
+          "cuisine": "Salads / Grain Bowls",
+          "rating": "4.7★",
+          "eta": "15 min"
+        },
+        {
+          "name": "Panera",
+          "cuisine": "Bakery / Salads",
+          "rating": "4.7★",
+          "eta": "21 min"
+        },
+        {
+          "name": "Papa Johns Pizza",
+          "cuisine": "Pizza",
+          "rating": "4.6★",
+          "eta": "24 min"
+        },
+        {
+          "name": "Domo Izakaya",
+          "cuisine": "Japanese / Ramen",
+          "eta": "43 min"
+        },
+        {
+          "name": "Playa Bowls (WaterColor)",
+          "cuisine": "Acai / Smoothie Bowls",
+          "rating": "4.9★",
+          "eta": "44 min"
+        }
+      ],
+      "summary": "4 Indian restaurants deliver on Uber Eats (Holi Miramar Beach, Taste of India Destin, Indian Grill, Holi FWB — schedule ahead / open for dinner from 4:30–5:00 PM) plus 50 vegetarian results led by Everkrisp (15 min) and Panera (21 min).",
+      "caveat": "Checked mid-afternoon between lunch and dinner service (all 4 Indian kitchens open 4:30–5:00 PM with schedule-ahead delivery). Confirm holiday hours."
+    },
+    "blue-mountain": {
+      "checked_local_date": "2026-12-13",
+      "platform": "Uber Eats",
+      "test_address": "2217 W County Hwy 30A, Santa Rosa Beach, FL 32459",
+      "address_note": "Live Dec 13 Uber Eats check at Blue Mountain Beach landmark (checked mid-afternoon before 4:30 PM dinner service).",
+      "breadth": "Sparse–Moderate",
+      "indian_total": 3,
+      "indian_open": 1,
+      "indian_later": 2,
+      "veg_results": 33,
+      "indian": [
+        {
+          "name": "Holi Indian Kitchen Miramar Beach",
+          "area": "Miramar Beach",
+          "rating": "4.5★ (800+)",
+          "eta": "Opens 4:30 PM",
+          "status": "later"
+        },
+        {
+          "name": "Taste of India (Destin)",
+          "area": "Destin",
+          "rating": "4.4★ (250+)",
+          "eta": "Opens 5:00 PM",
+          "status": "later"
+        },
+        {
+          "name": "Guru's Pizza 786",
+          "area": "Panama City Beach",
+          "note": "Indian-Italian fusion pizza",
+          "rating": "4.5★ (1k+)",
+          "eta": "58 min",
+          "status": "open"
+        }
+      ],
+      "veg": [
+        {
+          "name": "Cowgirl Kitchen Market",
+          "cuisine": "Cafe / Salads",
+          "rating": "4.8★",
+          "eta": "12 min"
+        },
+        {
+          "name": "Playa Bowls (WaterColor)",
+          "cuisine": "Acai / Smoothie Bowls",
+          "rating": "4.9★",
+          "eta": "25 min"
+        },
+        {
+          "name": "Everkrisp",
+          "cuisine": "Salads / Grain Bowls",
+          "rating": "4.7★",
+          "eta": "31 min"
+        },
+        {
+          "name": "Panera",
+          "cuisine": "Bakery / Salads",
+          "rating": "4.7★",
+          "eta": "44 min"
+        },
+        {
+          "name": "Papa Johns Pizza",
+          "cuisine": "Pizza",
+          "rating": "4.6★",
+          "eta": "46 min"
+        }
+      ],
+      "summary": "3 Indian delivery listings on Uber Eats (2 traditional dinner spots opening 4:30–5:00 PM: Holi Miramar Beach & Taste of India Destin, plus Indian-Italian fusion Guru's Pizza 786 in 58 min) and 33 vegetarian results led by Cowgirl Kitchen (12 min) and Playa Bowls (25 min).",
+      "caveat": "Guru's Pizza 786 (58 min from PCB) is an Indian-Italian fusion pizzeria rather than a traditional curry house; traditional Indian delivery comes from Miramar/Destin starting 4:30–5:00 PM."
+    }
+  }
+}

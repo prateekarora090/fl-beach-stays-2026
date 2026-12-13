@@ -24,6 +24,7 @@
 #picked .picked-map{margin-left:auto;background:white}
 #picked .text{margin-left:0}
 #picked small{font-size:14px;line-height:1.3}
+#picked .hover-description{min-height:1.35em}
 .rank-strip{grid-template-columns:repeat(5,minmax(0,1fr))}
 .at-a-glance .rank-strip{display:grid;align-items:stretch;gap:5px;margin:0}
 .rank-strip .measured{cursor:help;min-width:0}
@@ -34,10 +35,36 @@
 .rank-strip .measured em{order:-1;font-variant-numeric:tabular-nums}
 .rank-strip .measured small{font-size:12px}
 .rank-strip .measured small{order:-2}
+.rank-strip .measured .deliv-sub{order:2;font-style:normal;font-size:11px;font-weight:650;padding:1px 5px;border-radius:99px;margin-top:1px;justify-self:center;white-space:nowrap}
+.deliv-sub.high,.deliv-inline.high{background:#dff3eb;color:#0b5d47}
+.deliv-sub.mid,.deliv-inline.mid{background:#fef3d6;color:#8a4a0c}
+.deliv-sub.low,.deliv-inline.low{background:#fde4e4;color:#9b1c1c}
+.deliv-inline{font-style:normal;font-weight:650;padding:1px 6px;border-radius:99px;font-size:12px;white-space:nowrap}
 .columns .rank-strip{grid-template-columns:1fr}
 .columns .rank-strip .measured span{padding:8px 9px}
 .columns .rank-strip .measured em{order:1;margin-left:auto}
+.columns .rank-strip .measured .deliv-sub{order:2;margin:0 0 0 6px}
 .meter-hint{position:fixed;pointer-events:none;z-index:100;background:#102f39;color:white;line-height:1.45;font-size:14px;font-weight:500;border-radius:10px;padding:10px 13px;width:max-content;max-width:min(295px,88vw);box-shadow:0 6px 25px #12252d24}
+.meter-hint.rich{width:min(420px,92vw);max-width:min(420px,92vw);max-height:calc(100dvh - 16px);overflow-y:auto;padding:13px 15px;font-size:13px;line-height:1.4;border:1px solid #26515e;box-shadow:0 14px 36px #071b2266}
+.meter-hint.rich .hint-head{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding-bottom:7px;margin-bottom:8px;border-bottom:1px solid #ffffff22}
+.meter-hint.rich .hint-head b{font-size:14px;font-weight:700;color:#fff}
+.meter-hint.rich .hint-head span{font-size:11px;color:#9cc7d1;white-space:nowrap}
+.meter-hint.rich .hint-sec{margin-bottom:9px}
+.meter-hint.rich .hint-sec:last-of-type{margin-bottom:6px}
+.meter-hint.rich .hint-sec p{margin:3px 0 0;color:#d9ebef;font-weight:450}
+.meter-hint.rich .hint-sec p b{color:#fff}
+.meter-hint.rich .hint-label{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.9px;color:#93d6cd;margin-bottom:4px}
+.meter-hint.rich .hint-pill{font-style:normal;text-transform:none;letter-spacing:0;font-size:11px;font-weight:700;padding:1px 7px;border-radius:99px}
+.meter-hint.rich .hint-pill.high{background:#126d5f;color:#e6fff8}
+.meter-hint.rich .hint-pill.mid{background:#785315;color:#fff3d6}
+.meter-hint.rich .hint-pill.low{background:#8c3214;color:#ffece3}
+.meter-hint.rich .hint-list{list-style:none;margin:0;padding:0;display:grid;gap:3px}
+.meter-hint.rich .hint-list li{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:12.5px}
+.meter-hint.rich .hint-list li b{font-weight:600;color:#fff}
+.meter-hint.rich .hint-list li em{font-style:normal;font-size:11.5px;color:#a8cfd8;text-align:right;white-space:nowrap;flex-shrink:0}
+.meter-hint.rich .hint-more{margin-top:4px;font-size:11.5px;color:#9dd2c9;font-weight:500}
+.meter-hint.rich .hint-warn{margin-top:5px;padding:5px 7px;border-radius:6px;background:#5e2513;color:#ffdfd1;font-size:11.5px;line-height:1.35}
+.meter-hint.rich .hint-foot{padding-top:6px;border-top:1px solid #ffffff1c;font-size:11px;color:#9cc7d1}
 .track-label output strong,.track-label output small{font-size:15px;font-weight:650}
 .track-label output small{color:var(--teal);font-size:14px}
 #standings td{font-size:16px;font-weight:650}
@@ -71,9 +98,13 @@
  .rank-strip .measured em,.rank-strip .measured b{font-size:13px}
  .at-a-glance .rank-strip{gap:3px}
  .rank-strip .measured small{font-size:10px}
+ .rank-strip .measured .deliv-sub{font-size:9.5px;padding:1px 4px}
  .rank-strip .measured em{overflow-wrap:anywhere}
  .map-jump{font-size:12px;padding:4px 8px}
+ .meter-hint.rich .hint-list li{flex-direction:column;gap:1px}
+ .meter-hint.rich .hint-list li em{white-space:normal;text-align:left}
 }
+#standings td[data-food-hint],.track-label[data-food-hint]{cursor:help}
 @media(max-width:580px){
  #rank-location{grid-template-columns:minmax(0,1fr) auto}
  #rank-location .loc-view{grid-row:1;grid-column:1/-1;min-height:145px}
