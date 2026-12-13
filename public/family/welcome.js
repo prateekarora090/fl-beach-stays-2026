@@ -1,4 +1,4 @@
-import {source,warning,label} from './evidence.js?v=gulf4'
+import {source,warning,label} from './evidence.js?v=coast1'
 import {shortlist,highlights,topPick} from './shortlist.js?v=gulf4'
 // Family-only personalization can travel in the fragment of an invitation.
 // No names or ballots are committed, sent to an API, or added to outbound URLs.
