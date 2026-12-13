@@ -64,6 +64,15 @@ const reviewHomes=stays.filter(s=>!s.status).map(s=>({...s,...pricing(s,market),
   pics:!s.folder?site.options.find(o=>o.id===s.id).photos.map((p,id)=>({...p,id,thumb:'../'+p.thumb})):images[s.folder].map(p=>({...p,thumb:'photos/'+s.folder+'/'+String(p.id).padStart(2,'0')+'_t.webp'}))}))
 const items=comparisons(reviewHomes,uber)
 const preview=photoReview(reviewHomes,uber)
+assert.match(preview,/option value="upgrade"/)
+assert.match(preview,/data\/miami-room-check\.json/)
+assert(!photoReview(reviewHomes,uber,true).includes('data/miami-room-check.json'))
+assert.deepEqual(walks['great-expectations'].food.map(f=>f.name),walks['gritz-carlton'].food.map(f=>f.name))
+assert.equal(walks['great-expectations'].food.filter(f=>f.m<=400).length,4)
+assert.deepEqual(walks['kokomo-30a'].food.map(f=>f.name),['Local Catch Bar & Grill'])
+for(const id of ['gritz-carlton','great-expectations','le-fortune']){
+  assert(items.find(item=>item.s.id===id).tests.includes('upgrade'))
+}
 assert(!/undefined|NaN|#stay\/(perfect-view|turquoise-turtle)/.test(preview))
 assert.equal(preview.match(/<img /g).length,items.length*6)
 assert.equal(preview.match(/data-focus-scene=/g).length,scenes.length)
@@ -74,6 +83,7 @@ for(const {s:home,dates,indian,walk,tests,r} of items){
   assert(walk.includes('unclear')||walk===home.local.food.filter(f=>f.m<=400).length+' in 5 min · '+home.local.food.length+' in 10 min')
   assert.equal(tests.includes('close'),home.local.food.filter(f=>f.m<=400).length>=3)
   if(tests.includes('shore'))assert(home.units===1&&home.sand==='Direct beach'&&tests.includes('lively')&&home.evidence.checkout>='2027-01-01'&&home.price<=25000)
+  assert.equal(tests.includes('upgrade'),home.units===1&&home.sand==='Direct beach'&&home.local.food.length>=4&&home.evidence.checkout>='2027-01-01'&&home.price<=15000,home.id)
   assert.notEqual(r.tag,'New research','Select matched photo IDs for '+home.id)
   assert.equal(preview.split('data-home="'+home.id+'"').length,2)
   const article=preview.split('id="review-'+home.id+'"')[1].split('</article>')[0]

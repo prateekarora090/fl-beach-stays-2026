@@ -31,6 +31,14 @@ The top of Research combines the pending homes, the detached-room note and two e
 
 The date selector uses the saved check-in and checkout. The optional **Beach + food** filter looks for a single rental directly on the beach, four mapped food stops within 800 m and at least two sampled Indian delivery results. These cutoffs are a browsing aid and do not control eligibility or placement. Show missing delivery checks as unknown. DoorDash menu samples and open Uber Eats results have different coverage, so keep platform labels and avoid a common numeric score. Check exact holiday service separately.
 
+### Walks and the Dec 13 Miami check
+
+Research’s `#research/upgrade` filter keeps one unit, direct beach access, New Year’s Eve, four or more food stops within 800 m and a total up to $15,000. This includes less expensive alternatives on purpose. Read the child, sleeping and delivery caveats. `#research/miami` opens the area check below the Hollywood photos.
+
+`data/miami-room-check.json` records the Booking.com search for the full group. Each row gives the search center index, the five search totals in date order and the largest unit returned on each date checked. A group price can include multiple rooms. The location filters also returned inland houses. Check dated units, the map and the final price separately. Keep checkout and tracking URLs out of public files. [Cocoa Beach’s Taft property](https://www.seasunproperties.com/property-details.php?slug=oceanfront-cocoa-beach-home) was checked separately. The multi-house listing had a conflicting availability calendar and no rooms returned for the dates tested. It is outside the Miami counts.
+
+The Dec 13 update uses the same five verified Gulf Place venues for Great Expectations and Gritz, each routed from its own listing pin. See the linked restaurant addresses in the home records. Recheck the [winter closures](https://whilein.app/guides/30a-winter-open-seasonal-closed/), [Goatfeathers](https://www.goatfeathersseafood.com/) and [Vue closure notice](https://www.santarosaclub.com/files/Vue%20on%2030a%20Closure%20Notice%20-%20September%202026.pdf) before restoring any older names. `tools/family_walks.py` retains the changes on regeneration. The 400 m and 800 m counts come from the same active walk records.
+
 ## Register a researched house
 
 Start with [the registration checklist and approval rules](HOUSE_REGISTRATION.md). Use a stable ID across every source for the same layout. Any agent may research a property. A new house with no placement remains in Research. Keep unapproved split plans and proposed repricing of existing stays in the research workspace. The owner must explicitly approve all Stays additions and edits, named Top Picks and any separate-unit exceptions.
