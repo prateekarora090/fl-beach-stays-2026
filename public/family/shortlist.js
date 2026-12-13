@@ -34,7 +34,7 @@ export const highlights={
   "dunes-205":["Shared beach access","Watch beachgoers from a low balcony. The four double rooms suit the couples, with a fifth room for adult nine.","Adult nine needs a lower bunk"],
   "sea-winds-9":["Deck over the sand","The small table looks directly down on umbrellas on the beach. Coffee and casual food are about four to five minutes away.","Two couples may need to share"],
   'double-jack':['Covered dining balcony','Private beach and a regular bed for adult nine.','Café walk about 16 min'],
-  bw6:['Room for everyone','Six bedrooms and two lounges, with the Broadwalk just down the lane.','$1,203 over target'],
+  bw6:['Room for everyone','Six bedrooms and two lounges, with the Broadwalk just down the lane.','5 nights · Dec 27 arrival · nonrefundable'],
   'villa-del-sol':['A Gulf Coast escape','Four king rooms and an elevator, two houses back from the Gulf.','4½ hours to Miami'],
   'surfside-house':['By the Broadwalk','Stay near the Broadwalk for less if two couples can share a bedroom.','Dec 27 arrival · sofa bed'],
   'southern-exposure':['Walk to the Village','A bed for every adult and a five-minute walk to restaurants in Siesta Key Village.','Dec 27 arrival · verify room six'],
@@ -45,5 +45,5 @@ export const highlights={
   'selah-seaside':['Pool and Gulf tower in Seaside','Two minutes from Seaside’s beach pavilion and steps from 23 Town Center stops, with a private covered ground-floor pool and a Gulf-view rooftop tower porch.','3 main BR + carriage house · 2 cars max · 1 Indian delivery'],
   'toast-to-the-coast':['Direct sand & oceanfront pool','5,239 ft² direct Gulf-front estate bordering Rosemary Beach with a private boardwalk onto sand, covered beach-view porch swing, private oceanfront pool and five King en-suites plus bunk room.','0 Vrbo reviews · confirm elevator access · nonrefundable'],
   'winston-at-rosemary':['Pool compound by Rosemary Square','Walled private compound with six King suites (four in main house + two in carriage house), private pool, putting green and ten walkable Rosemary Beach cafés and restaurants.','2–5 min to sand · 2 BR in carriage house · nonrefundable'],
-  'hollywood-broadwalk-pool':['Broadwalk villa with heated pool','Half a block from the Hollywood Beach Broadwalk and 35 min from Miami, with six real bedrooms, private heated pool, hot tub, game room, 21 walkable stops and 20 Indian delivery options.','$1,520 over $25k · $500 refundable deposit · nonrefundable']
+  'hollywood-broadwalk-pool':['Broadwalk villa with heated pool','Half a block from the Hollywood Beach Broadwalk and 35 min from Miami, with six real bedrooms, private heated pool, hot tub, game room, 21 walkable stops and 20 Indian delivery options.','5 nights · $500 refundable deposit · nonrefundable']
 }
