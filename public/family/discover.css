@@ -10,10 +10,15 @@
 .peek{background:white;text-align:left;display:grid;grid-template-columns:34% 1fr;align-items:stretch;border:1px solid var(--line);border-radius:13px;overflow:hidden}
 .peek img,.map-list img{width:100%;height:100%;object-fit:cover;min-height:0}
 .peek img{aspect-ratio:1;max-height:150px}
-.peek span{display:grid;align-content:center;padding:13px;gap:3px}
+.peek>span{display:grid;align-content:center;padding:13px;gap:3px}
 .peek small,.peek b{font-size:13px;line-height:1.35}
 .peek strong{font:500 clamp(20px,1.6vw,23px)/1.1 var(--serif);letter-spacing:-.03em}
 .peek i{font-style:normal;font-weight:500;color:var(--teal)}
+.peek .peek-chips{display:flex;flex-wrap:wrap;gap:4px;margin:2px 0;font-style:normal}
+.peek .peek-chip{display:inline-flex;align-items:center;font-style:normal;font-size:11px;font-weight:650;line-height:1.2;padding:2px 7px;border-radius:999px;white-space:nowrap}
+.peek .peek-chip.good{background:#dff3eb;color:#0b5d47;border:1px solid #b5dfd0}
+.peek .peek-chip.warn{background:#fef3d6;color:#8a4a0c;border:1px solid #f2d493}
+.peek .peek-chip.bad{background:#fde4e4;color:#9b1c1c;border:1px solid #f4b6b6}
 .peek .trade{color:var(--ochre)}
 .peek:hover,.map-list button:hover{background:#f0f8f5;border-color:#74a8a2}
 .picks-more{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px 14px;font-size:14px;padding:16px 0;border-bottom:1px solid var(--line)}
@@ -82,7 +87,7 @@
  .stay-head .primary{grid-row:2;grid-column:2;padding:7px 10px;font-size:13px}
  .stay-filters{margin-bottom:11px}
  .stay-filters button{padding:6px 11px;font-size:13px}
- .peek span{padding:9px}
+ .peek>span{padding:9px}
  .peek small,.peek b{font-size:12px}
  .peek strong{font-size:19px}
  .peek{grid-template-columns:31% 1fr}
@@ -106,7 +111,7 @@
  .peek{grid-template-columns:30% 1fr}
  .peek img{max-height:110px}
  .peek strong{font-size:21px}
- .peek span{gap:2px;padding:9px 11px}
+ .peek>span{gap:2px;padding:9px 11px}
  .peek b,.peek small{font-size:13px}
  .stay-head h1{font-size:29px}
 }
@@ -148,7 +153,7 @@
 /* The approval badge and the location evidence serve different purposes. */
 .peek{position:relative;grid-template-columns:34% minmax(0,1fr)}
 .peek img{position:absolute;left:0;top:0;width:34%;height:100%;max-height:none;object-fit:cover}
-.peek span{grid-column:2;min-width:0}
+.peek>span{grid-column:2;min-width:0}
 .peek .trade,.warn,.price small.warn,.quote small.warn{color:#8c4116;font-weight:650}
 .access-note{font-size:14px;line-height:1.53;margin:13px 0 0;color:#425961}
 .access-note b{color:var(--ink);margin-right:4px}
@@ -173,7 +178,7 @@
  .inner .split h2{font-size:clamp(22px,3vw,28px)}
 }
 @media(max-width:650px){
- .peek span{padding:11px 9px}
+ .peek>span{padding:11px 9px}
  .peek small{font-size:12px}
  .heading .price{max-width:40%}
  .inner .price small,.heading .price small{font-size:11.5px;max-width:none}

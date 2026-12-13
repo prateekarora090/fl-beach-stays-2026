@@ -59,8 +59,9 @@ assert(out.includes('data-show="perfect-view"')&&!out.includes('#stay/perfect-vi
 console.log('Verified dated search records, six checkout previews, vegetarian menus and separate walking and delivery scores.')
 
 const site=JSON.parse(readFileSync('public/data/site_data.json'))
-const uber=data('delivery-statewide-additions').stays
-const reviewHomes=stays.filter(s=>!s.status).map(s=>({...s,...pricing(s,market),local:walks[s.id],
+const additions=data('delivery-statewide-additions').stays
+const uber=data('delivery').stays
+const reviewHomes=stays.filter(s=>!s.status).map(s=>({...s,...pricing(s,market),local:walks[s.id],delivery:uber[s.id]||null,
   pics:!s.folder?site.options.find(o=>o.id===s.id).photos.map((p,id)=>({...p,id,thumb:'../'+p.thumb})):images[s.folder].map(p=>({...p,thumb:'photos/'+s.folder+'/'+String(p.id).padStart(2,'0')+'_t.webp'}))}))
 const items=comparisons(reviewHomes,uber)
 const preview=photoReview(reviewHomes,uber)
@@ -73,12 +74,12 @@ assert.deepEqual(walks['kokomo-30a'].food.map(f=>f.name),['Local Catch Bar & Gri
 for(const id of ['gritz-carlton','great-expectations','le-fortune']){
   assert(items.find(item=>item.s.id===id).tests.includes('upgrade'))
 }
-assert(!/undefined|NaN|#stay\/(perfect-view|turquoise-turtle)/.test(preview))
+assert(!/undefined|NaN|null results|Indian unverified|Indian \?|#stay\/(perfect-view|turquoise-turtle)/.test(preview))
 assert.equal(preview.match(/<img /g).length,items.length*6)
 assert.equal(preview.match(/data-focus-scene=/g).length,scenes.length)
 assert.equal(preview.match(/class="porch-tile"/g).length,items.length)
 assert.deepEqual(new Set(items.map(x=>x.s.id)),new Set(reviewHomes.filter(s=>s.units===1||s.joined||s.id==='perfect-view').map(s=>s.id)))
-assert.deepEqual(new Set(items.filter(x=>x.tests.includes('latest')).map(x=>x.s.id)),new Set(Object.keys(uber)))
+assert.deepEqual(new Set(items.filter(x=>x.tests.includes('latest')).map(x=>x.s.id)),new Set(Object.keys(additions)))
 for(const {s:home,dates,indian,walk,tests,r} of items){
   assert(walk.includes('unclear')||walk===home.local.food.filter(f=>f.m<=400).length+' in 5 min · '+home.local.food.length+' in 10 min')
   assert.equal(tests.includes('close'),home.local.food.filter(f=>f.m<=400).length>=3)
@@ -97,18 +98,21 @@ for(const {s:home,dates,indian,walk,tests,r} of items){
       assert.equal(readFileSync('public/family/'+path).toString('ascii',8,12),'WEBP')
   }
   assert(article.includes(dates+' · '+home.nights+' nights')&&article.includes(walk))
+  assert(article.includes('🍛'),home.id+' missing Indian chip in Research')
+  assert(article.includes('🏊'),home.id+' missing Pool chip in Research')
   if(tests.includes('both'))assert(home.units===1&&home.local.food.length>=4&&indian>=2&&home.sand==='Direct beach')
   if(uber[home.id]){
     const u=uber[home.id]
-    assert.equal(indian,u.indian_open)
-    assert(article.includes('Uber Eats')&&article.includes(u.veg_results+' results'))
-    const firstOpen=u.indian.find(x=>x.status==='open')
-    if(firstOpen)assert(article.includes(firstOpen.name.replaceAll('&','&amp;')))
-    else assert(article.includes('No Indian options open at the check'))
+    assert.equal(indian,u.indian_total)
+    const vegExpected=u.veg_results!=null?u.veg_results+' results':(u.veg_breadth_note||u.breadth)
+    assert(article.includes('Uber Eats')&&article.includes(vegExpected),home.id+' veg line')
+    const featured=u.indian.find(x=>x.status==='open')||u.indian[0]
+    if(featured)assert(article.includes(featured.name.replaceAll('&','&amp;').replaceAll("'",'&#39;'))||article.includes(featured.name.replaceAll('&','&amp;')),home.id+' indian restaurant')
+    else assert(article.includes('No Indian options confirmed'),home.id+' zero indian line')
   }else if(delivery[home.id]){
     assert.equal(indian,delivery[home.id].indian.length)
     assert(article.includes('DoorDash'))
-  }else assert.equal(indian,null)
+  }else assert.fail(home.id+' missing both Uber Eats and DoorDash delivery data')
 }
 assert(preview.includes('$7,368.75')&&preview.includes('$4,612.75')&&preview.includes('$11,981.50'))
 const research=readFileSync('public/family/research.js','utf8')

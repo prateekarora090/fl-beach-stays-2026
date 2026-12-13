@@ -1,5 +1,7 @@
 import {source,warning,label} from './evidence.js?v=coast1'
 import {shortlist,highlights,topPick} from './shortlist.js?v=gulf4'
+import {deliveryChipHtml} from './delivery.js?v=deliv1'
+import {poolChipHtml} from './pools.js?v=deliv1'
 // Family-only personalization can travel in the fragment of an invitation.
 // No names or ballots are committed, sent to an API, or added to outbound URLs.
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
@@ -71,7 +73,9 @@ export function welcome(page,stays){
     page.querySelector('#featured').innerHTML=`<a class="featured-image" href="#stay/${id}"><img src="${pic.src}" fetchpriority="high" alt="${esc(pic.cap)}">
       <span class="postmark">${topPick(s)?'★ Top pick · ':''}${tag}</span><span class="feature-town">${esc(s.town)} · ${s.sand}</span></a>
       <div class="feature-title"><h2><a href="#stay/${id}">${s.name} ↗</a></h2><strong>${usd(s.price)}</strong></div>
-      <small class="quote-source">${source(s)} · ${s.date}</small><p>${line}</p><small>${warning(s)||trade}</small>`
+      <small class="quote-source">${source(s)} · ${s.date}</small>
+      <div class="chips" aria-label="Delivery and pool">${deliveryChipHtml(s,s.delivery,null,true)}${poolChipHtml(s)}</div>
+      <p>${line}</p><small>${warning(s)||trade}</small>`
     page.querySelectorAll('[data-feature]').forEach(b=>b.setAttribute('aria-pressed',Number(b.dataset.feature)===index))
   }
   for(const btn of page.querySelectorAll('[data-step]'))btn.onclick=()=>feature(index+Number(btn.dataset.step))

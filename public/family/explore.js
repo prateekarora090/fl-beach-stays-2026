@@ -1,7 +1,8 @@
 import {locationLine} from './neighborhoods.js?v=lively6'
 import {label} from './evidence.js?v=lively6'
-import {locator,mapRow} from './locator.js?v=tide3'
+import {locator,mapRow} from './locator.js?v=deliv1'
 import {shortlist,together} from './shortlist.js?v=gulf4'
+import {poolInfo} from './pools.js?v=lively6'
 
 // Separate overlapping map labels at state scale. Leader lines end on the
 // unmodified stay coordinates. Recompute screen offsets after pan or zoom.
@@ -51,8 +52,9 @@ export function showMap(page,stays,id){
   function change(mode){
     const s=selected
     history.replaceState(null,'',mode==='all'?'#map':'#map/'+s.id+(mode==='region'?'/region':''))
+    const pool=poolInfo(s)
     note.innerHTML=`<div><a href="#stay/${s.id}">${s.name} →</a><b>${price(s)}</b></div>
-      <p>${s.town} · ${s.rooms.split(' · ')[0]} · ${s.sand} · ${s.local.food.length?s.local.food.length+' food stops nearby':'food walk unconfirmed'}</p>
+      <p>${s.town} · ${s.rooms.split(' · ')[0]} · ${s.sand} · ${s.local.food.length?s.local.food.length+' food stops nearby':'food walk unconfirmed'}${s.delivery?` · 🍛 ${s.delivery.indian_total} Indian delivery`:''}${pool?` · ${pool.label}`:''}</p>
       <small class="nearby-line">${locationLine(s)}</small><small>${s.date} · ${label(s)}</small>`
     for(const b of places)b.setAttribute('aria-pressed',b.dataset.place===s.id)
     for(const b of el.querySelectorAll('.atlas-pin'))b.setAttribute('aria-pressed',b.dataset.stay===s.id)
