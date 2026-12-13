@@ -15,8 +15,11 @@ const sources={
   a1a:'https://www.visitflorida.com/travel-ideas/articles/beach-highlights-fort-lauderdale/',
   shunk:'https://www.shunkgulley.com/',
   rosemary:'https://www.visitsouthwalton.com/blog/first-timers-guide-rosemary-beach/',
+  pascalli:'https://www.visitsouthwalton.com/listing/pascalli-kitchen/',
   trail:'https://www.visitsouthwalton.com/listing/scenic-highway-98-trail/',
   camille:'https://www.camillesatcrystalbeach.com/location/camilles-at-crystal-beach/',
+  winter:'https://whilein.app/guides/30a-winter-open-seasonal-closed/',
+  vue:'https://www.santarosaclub.com/files/Vue%20on%2030a%20Closure%20Notice%20-%20September%202026.pdf',
   redfish:'https://www.visitsouthwalton.com/listing/red-fish-taco/',
   seagrove:'https://www.visitsouthwalton.com/blog/first-timers-guide-seagrove/',
   outlets:'https://www.visitsouthwalton.com/listing/silver-sands-premium-outlets/',
@@ -30,7 +33,6 @@ const sources={
   joes:'https://www.visitsouthwalton.com/listing/pompano-joes/',
   shores:'https://www.shoresresort.com/dining',
   daytona:'https://www.daytonabeach.com/things-to-do/districts/boardwalk-district/dining/',
-  dune:'https://www.visitsouthwalton.com/neighborhoods/dune-allen/',
   stewbys:'https://stewbys.com/contacts/',
   sandbar:'https://www.visitpanamacitybeach.com/listings/sandbar-seafood-%26-deli/397/',
   clearwater:'https://www.visitstpeteclearwater.com/communities/clearwater-beach',
@@ -53,11 +55,11 @@ export const neighborhoods={
   vrbo1939329:spot('Galt Mile dining','galt','Pan’e Dolci and several restaurants are about 7–9 min away near Oakland Park Boulevard. Verify the A1A crossing and exact entrance.',false,'~50 min'),
 
   'gritz-carlton':spot('Gulf Place cafés & music','shunk','Watch the beach from the raised dining porch. Walk 6 min for coffee or 7 for live music at Shunk Gulley. Check the 30A crossing.',true),
-  'great-expectations':spot('Gulf Place cafés & music','shunk','About 5 min to Shunk Gulley for live music, with Gulf Place shops nearby. Same pocket as Gritz. Check the crossing on 30A.',true),
+  'great-expectations':spot('Gulf Place cafés & music','shunk','The same five Gulf Place stops as Gritz. Allow 4 min to Amor Cafe and 5 to Shunk Gulley for music. Check the crossing on 30A.',true),
   'winston-224':spot('Rosemary shops','rosemary','The beach steps start at the patio. Allow 9–10 min for Rosemary’s cafés, shops and dinner at La Crema. Check the return after dark.',true),
   'blue-mountain':spot('Music & bakery','redfish','A small cluster by 30A. Walk about 8 min to Red Fish Taco for music and ice cream nearby, or 10 to the bakery. Check crossings.',true),
   'double-jack':spot('Longer café walk','fonville','Private beach steps and a quieter stretch. Allow about 16 min to Fonville Press. The closer Alys Beach map marker is not the café.'),
-  'dune-allen-4kings':spot('Quiet beach','dune','Beach and trail out front. The listing puts Vue about 11 min away and Stinky’s about 17. Plan a ride to Gulf Place for more choice.'),
+  'dune-allen-4kings':spot('Quiet beach','vue','Private sand and a bike trail. Vue has closed. The listing puts Stinky’s about 17 min away. Plan a ride to Gulf Place for more choice.'),
   'sea-turtle-cottage':spot('Gated beach lane','seagrove','Mi Casita is about 8 min away. The listing names more cafés on 30A, but check crossings. The dune hides beachgoers from the porch.'),
   'five-oclock':spot('Food walk unclear','outlets','Private shoreline. No café route confirmed within 10 min. Plan to drive to Silver Sands rather than count on crossing US 98 on foot.'),
   'beachside-paradise':spot('Food walk unclear','outlets','The house faces a quieter stretch of Gulf Pines. No meal walk confirmed within 10 min. Treat Silver Sands shops and dining as a drive.'),
@@ -84,10 +86,10 @@ export const neighborhoods={
   'perfect-view':spot('Pier Park shops','pierpark','Watch the pier from the covered table. Shops and restaurants start about 3 min away across Front Beach Road. Check stroller crossings.',true),
   'azure-201':spot('Busy dining strip','stewbys','About 3 min to Stewby’s and 5 to breakfast at Asiago’s. Several walks cross Santa Rosa Boulevard. The pier is farther east.',true),
   'pugsys-paradise':spot('Roadside dining','sandbar','Sandbar Seafood is about 5 min away. Several stops are fast food on Front Beach Road. The main Pier Park cluster is farther east.'),
-  'kokomo-30a':spot('30A dining walk','redfish','Private gated boardwalk straight to 30A sand. Walk ~5 min to Goatfeather’s or ~8 min to Cafe Tango and Local Catch. Check the 30A crossing.'),
-  'le-fortune':spot('Beach cafés','trail','Same beachfront row as The Brookie (~24 m west). Coffee ~3 min across Scenic Gulf Drive; Pompano Joe’s and Whale’s Tail ~10 min.'),
-  'el-dorado-clearwater':spot('North Clearwater Beach','clearwater','Quiet residential beach stretch 1–2 min across the street from Clearwater Beach sand. Pier 60 and Mandalay Ave restaurants are a ~3 min drive south.'),
-  'modern-oceana':spot('Treasure Island beachfront','treasure','Wide white Gulf sand out front with a shared sunset deck. Subway is ~7 min; Gulf Blvd cafés and St. Pete Beach dining sit just south.')
+  'kokomo-30a':spot('One music spot','winter','Allow 8 min to Local Catch for dinner and live music. Check the 30A crossing. Café Tango has closed and Goatfeathers lists a temporary closure.'),
+  'le-fortune':spot('Beach cafés','pascalli','From the same row as The Brookie, cross Scenic Gulf Drive for coffee in 3 min or Pascalli in 6. Allow 10 min to Pompano Joe’s or Whale’s Tail.'),
+  'el-dorado-clearwater':spot('North Clearwater Beach','clearwater','Cross the street for sand in 1–2 min. No food stops mapped within 10 min. Plan a ride south for Mandalay Avenue dining and sunset at Pier 60.'),
+  'modern-oceana':spot('Treasure Island beachfront','treasure','Watch the beach from the shared deck. Subway is the only mapped stop within 10 min. Plan a separate outing north for the Beach Trail.')
 }
 
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;')
