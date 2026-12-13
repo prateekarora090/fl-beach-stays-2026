@@ -1,4 +1,5 @@
-import {loadAudit} from './audit.js'
+import {pending,shortlist,listed} from './shortlist.js?v=tide1'
+import {loadAudit} from './audit.js?v=tide1'
 // This view surfaces search evidence. A hit in a date column never means a booking.
 let activeMap
 const dates=['Dec 25–31','Dec 25–Jan 1','Dec 26–Jan 1','Dec 26–Jan 2','Dec 27–Jan 2']
@@ -54,13 +55,16 @@ export function research({site,coverage,stays,axes,weights,page,escape:e,join,li
   const priced=groups.reduce((sum,[,g])=>sum+g.windows.reduce((n,w)=>n+w.priced,0),0)
   const evidence=groups.flatMap(([key,g])=>(g.candidates||[]).map(c=>({...c,key})))
   const archive=groups.flatMap(([key,g])=>Object.entries(g.titles||{}).map(([name,sequence])=>({key,name,sequence})))
-  const reference=stays.filter(s=>s.status&&!s.compareWith)
-  const alternatives=stays.filter(s=>s.status&&s.compareWith)
+  const reference=stays.filter(s=>s.status)
+  const drafts=stays.filter(s=>pending(s)&&s.units===1)
+  const alternatives=shortlist(stays).filter(s=>s.restriction&&s.compareWith)
   const shots=(folder,n)=>join(Array.from({length:n},(_,i)=>`<button class="photo" data-screen="${folder}" data-index="${i}"><img src="photos/${folder}/0${i}_t.webp" alt="${folder} · listing image ${i+1}"></button>`))
   page.innerHTML=`<section class="intro"><div><span class="kicker">Research · Dec 12–13, 2026 ET</span><h1>What did we actually check?</h1>
    <p>Direct quotes and Vrbo searches for nine adults and a one-year-old. See the dates, prices and titles behind the shortlist.</p></div><a href="../">Full original explorer ↗</a></section>
    <div class="links subnav"><a href="#full-party" data-anchor="full-party">All bedroom counts</a><a href="#zones" data-anchor="zones">4+ bedrooms</a><a href="#leads" data-anchor="leads">Vrbo listings</a><a href="#watch" data-anchor="watch">Near misses</a><a href="#rank" data-anchor="rank">Ratings</a><a href="#index" data-anchor="index">Original index</a></div>
-   ${alternatives.length?`<section class="short-checks"><h2>Beyond the shortlist</h2>
+   ${drafts.length?`<section><h2>Awaiting review</h2><p>These research records need approval before they can appear on Stays.</p><div class="more">${join(drafts.map(tile))}</div></section>`:''}
+   <div class="links"><a href="#stays/pairs">Two units · Separate bookings and the original W search →</a></div>
+   ${alternatives.length?`<section class="short-checks"><h2>Different dates</h2>
     ${join(alternatives.map(researchLink))}
     ${alternatives.some(s=>s.town==='Anna Maria')?`<p class="fine"><a href="https://www.annamarialifevacationrentals.com/area-guide/getting-here/" target="_blank" rel="noreferrer">Sarasota Bradenton (SRQ)</a> is the nearest airport for Anna Maria. <a href="https://weatherspark.com/m/16814/12/Average-Weather-in-December-in-Anna-Maria-Florida-United-States" target="_blank" rel="noreferrer">Late December averages</a> are about 70°F by day and 57°F at night.</p>`:''}</section>`:''}
    <section id="full-party" aria-label="Full party, all bedroom counts"><p>Loading full-party search records…</p></section>
@@ -79,16 +83,16 @@ export function research({site,coverage,stays,axes,weights,page,escape:e,join,li
     <p>Strictly one roof or at most two real multi-bedroom units (no 3×1BR splits). For Anna Maria, confirm the current permitted guest count with each manager before paying. Villa Del Sol and Happy Ours both priced nine adults and one child. Four AMI direct agencies (<code>annamaria.com</code>, <code>islandreal.com</code>, <code>amilocals.com</code>, <code>beachhouseami.com</code>) plus TripAdvisor/FlipKey and Priceline require local checks.</p>
     <div class="links">${link('https://github.com/prateekarora090/fl-beach-stays-2026/issues/3','Statewide 6-zone brief (Issue #3)')}${link('https://github.com/prateekarora090/fl-beach-stays-2026/issues/1','Platform coverage ledger (Issue #1)')}</div></section>
    <section class="paper wcheck"><h3>Second Vrbo pass · whole properties</h3>
-    <p>Two checkout previews for 9 adults and one infant. <a href="#stay/surfside-house">Surf Side · $7,295.96</a> has three bedrooms. <a href="#stay/bungalow">Beachside Bungalow · $17,410.87</a> reserves both connecting halves for seven nights. <a href="#compare/surfside-house,bungalow,bw6">Compare with Broadwalk →</a></p>
+    <p>Vrbo · Checked Dec 12, 2026 ET. Two checkout previews for 9 adults and one infant. <a href="#stay/surfside-house">Surf Side · $7,295.96</a> has three bedrooms. <a href="#stay/bungalow">Beachside Bungalow · $17,410.87</a> reserves both connecting halves for seven nights. <a href="#compare/surfside-house,bungalow,bw6">Compare with Broadwalk →</a></p>
     <p>We removed bedroom minimums on the northern maps and checked lower occupancies for discovery. Neither a nine-minute drive nor a listing that omitted the infant passed the family screen. All 13 large Alexander layouts in the manager calendar review blocked Dec 29. Those calendar records can lag. In the Gulf, changing to Saturday checkout surfaced the connected duplex.</p>
     <div class="links">${join(['north','central','south','gulf'].map(key=>link('data/vrbo-second-'+key+'.json',key[0].toUpperCase()+key.slice(1)+' notes')))}</div></section>
    <section id="leads"><div class="line"><h2>Vrbo listing checks</h2><input type="search" id="find" placeholder="Search title, ID or area" aria-label="Search Vrbo"></div>
-   <p class="fine">Five columns follow the dates above. Fees are included where shown. Taxes are unresolved unless stated. A dash means no price captured. Rows labeled nightly use pin rates. Repeat URLs merge into the first region listed in the data. The original ledgers retain all sightings. Expand a title for notes and links.</p>
+   <p class="fine">Vrbo · Checked Dec 12, 2026 ET. Five columns follow the dates above. Fees are included where shown. Taxes are unresolved unless stated. A dash means no price captured. Rows labeled nightly use pin rates. Repeat URLs merge into the first region listed in the data. The original ledgers retain all sightings. Expand a title for notes and links.</p>
    <div id="matches"></div><details class="paper"><summary>Map title inventory · ${archive.length} regional title records</summary><p class="fine">One row per title and region. Each column counts priced pins. Near-identical titles or listings can refer to the same home.</p><div id="titles"></div></details></section>
    <section id="watch"><div class="line"><h2>Why these didn’t make the cut</h2></div>
-   <div class="cards"><article class="paper"><div class="researchpics">${shots('delray',3)}</div><h3>Highland Beach oceanfront</h3><p>Dec 26 – Jan 1 · $20,390 shown · six bedrooms. Two hotel dining options about six minutes away. The only review, 4/10 in 2023, describes hot water, air-conditioning and pool issues. Current condition unknown.</p>
+   <div class="cards"><article class="paper"><div class="researchpics">${shots('delray',3)}</div><h3>Highland Beach oceanfront</h3><p>Vrbo · Checked Dec 12 · Dec 26 – Jan 1 · $20,390 shown · six bedrooms. Two hotel dining options about six minutes away. The only review, 4/10 in 2023, describes hot water, air-conditioning and pool issues. Current condition unknown.</p>
    <div class="links">${link('https://www.vrbo.com/2581017','Vrbo 2581017')}${link('https://www.vacationrenter.com/p/376997488','Guest account')}</div></article>
-   <article class="paper"><div class="researchpics">${shots('surf',4)}${shots('coastal',2)}</div><h3>Two addresses near the Broadwalk</h3><p>Dec 27 – Jan 2 · $9,902 shown. Surf Side, $6,516 for 3BR, is about one minute from sand and four from coffee. Coastal Sunset, $3,386 for 2BR, has a 6.8/10 rating and a nonrefundable rate. Pins are ~180 m apart. Verify access, visitor rules and extra fees.</p>
+   <article class="paper"><div class="researchpics">${shots('surf',4)}${shots('coastal',2)}</div><h3>Two addresses near the Broadwalk</h3><p>Vrbo · Checked Dec 12 · Dec 27 – Jan 2 · $9,902 shown. Surf Side, $6,516 for 3BR, is about one minute from sand and four from coffee. Coastal Sunset, $3,386 for 2BR, has a 6.8/10 rating and a nonrefundable rate. Pins are ~180 m apart. Verify access, visitor rules and extra fees.</p>
    <div class="links">${link('https://www.vrbo.com/4535771','Surf Side')}${link('https://www.vrbo.com/pdp/lo/100924322','Coastal Sunset')}</div></article>
    ${join(reference.map(tile))}</div></section>
    <section id="rank"><div class="line"><h2>What matters most?</h2><button class="text" id="reset">Reset weights</button></div>
@@ -131,7 +135,7 @@ export function research({site,coverage,stays,axes,weights,page,escape:e,join,li
     const w=sliders.map(b=>Number(b.value)),total=w.reduce((a,b)=>a+b)
     sliders.forEach((s,i)=>s.previousElementSibling.value=w[i])
     const points=s=>total?Math.round(s.scores.reduce((a,b,i)=>a+b*w[i],0)*10/total):fit(s)
-    const list=stays.filter(s=>!s.status).sort((a,b)=>points(b)-points(a))
+    const list=shortlist(stays,'all','rankings').sort((a,b)=>points(b)-points(a))
     page.querySelector('#ranking').innerHTML=`<div class="scroll"><table class="audit"><thead><tr><th>${total?'Stay':'Using default weights'}</th>${join(axes.map(a=>`<th>${a}</th>`))}<th>Fit / 100</th></tr></thead><tbody>${join(list.map(s=>`<tr><th><a href="#stay/${s.id}">${s.name}</a></th>${join(s.scores.map(v=>`<td>${v}</td>`))}<td><b>${points(s)}</b></td></tr>`))}</tbody></table></div>`
   }
   sliders.forEach(s=>s.oninput=rerank)
@@ -139,7 +143,7 @@ export function research({site,coverage,stays,axes,weights,page,escape:e,join,li
   rerank()
   const legacy=page.querySelector('#legacy')
   legacy.oninput=()=>{page.querySelector('#legacyList').innerHTML=join(site.options.filter(s=>(s.name+' '+s.short+' '+s.id+' '+s.area).toLowerCase().includes(legacy.value.trim().toLowerCase())).map(s=>{
-    const match=stays.find(v=>v.id===s.id)
+    const match=stays.find(v=>v.id===s.id&&listed(v))
     const src=s.links?.find(l=>/^https?:/.test(l.url))
     return `<div>${s.photos[0]?`<img loading="lazy" alt="" src="../${e(s.photos[0].thumb)}">`:'<span></span>'}<span><b>${e(s.short)}</b><small> · ${e(s.area)} · ${s.photos.length} photos</small></span>${match?`<a href="#stay/${s.id}">Guide →</a>`:src?link(src.url,'Source'):''}</div>`
   }))}

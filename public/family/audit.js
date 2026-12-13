@@ -61,7 +61,7 @@ export async function loadAudit(host,dates,escape,link,dollars){
         return `<li><div>${name}${r.count>1?` <b>× ${r.count} pins</b>`:''}${r.note?`<small>${escape(r.note)}</small>`:''}</div><b>${price}</b></li>`
       })
       pinList.innerHTML=`<div class="audit-selection"><div><h3>${escape(area.name)} · ${dates[j]}</h3>
-        <small>${day.priced} priced pins · ${list.length} titles · ${escape(area.priceNote)}</small></div>
+        <small>Vrbo · Checked Dec 12, 2026 ET · ${day.priced} priced pins · ${list.length} titles · ${escape(area.priceNote)}</small></div>
         <div class="links">${day.url?link(day.url,'Reopen search'):''}${link('data/'+area.source,'Source records')}</div></div>
         <ol tabindex="0" aria-label="Captured listing titles">${join(list)}</ol>`
     }

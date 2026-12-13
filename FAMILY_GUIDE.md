@@ -1,6 +1,6 @@
 # Beach week maintainer guide
 
-[Reader](https://prateekarora090.github.io/fl-beach-stays-2026/family/) · [Rankings](https://prateekarora090.github.io/fl-beach-stays-2026/family/#rankings) · [New Vrbo finds](https://prateekarora090.github.io/fl-beach-stays-2026/family/#stays/new) · [Side by side](https://prateekarora090.github.io/fl-beach-stays-2026/family/#compare/bw6,villa-del-sol,alexander) · [Research](https://prateekarora090.github.io/fl-beach-stays-2026/family/#research) · [Statewide brief (Issue #3)](https://github.com/prateekarora090/fl-beach-stays-2026/issues/3)
+[Reader](https://prateekarora090.github.io/fl-beach-stays-2026/family/) · [Rankings](https://prateekarora090.github.io/fl-beach-stays-2026/family/#rankings) · [New Vrbo finds](https://prateekarora090.github.io/fl-beach-stays-2026/family/#stays/new) · [Side by side](https://prateekarora090.github.io/fl-beach-stays-2026/family/#compare/bw6,villa-del-sol) · [Research](https://prateekarora090.github.io/fl-beach-stays-2026/family/#research) · [Statewide brief (Issue #3)](https://github.com/prateekarora090/fl-beach-stays-2026/issues/3)
 
 ## Scope and handoff
 
@@ -27,35 +27,25 @@ python3 -m http.server 8765 --bind 127.0.0.1 --directory public
 
 ## Register a researched house
 
-The family guide uses files in Git. There is no web form or database. Use one stable ID per home and layout, even when the manager and Vrbo both list it. The family guide is separate from the original 63 records. Leave the original snapshot and historical search counts intact.
-
-Use [Happy Ours](https://prateekarora090.github.io/fl-beach-stays-2026/family/#stay/happy-ours) as the example for a priced home outside the shortlist. [Compare it with Villa Del Sol](https://prateekarora090.github.io/fl-beach-stays-2026/family/#compare/villa-del-sol,happy-ours) to see the result.
-
-1. **Register the layout.** Check for duplicate names, IDs and addresses. Add a record to `public/family/stays.js` with a short `status` explaining the exclusion, such as `5 nights only`. Add `compareWith` pointing to the ID of a shortlisted home for a featured research card, a link from that home, and a five-measure comparison without a rank. A reference with only `status` goes in Near misses. Both remain outside Top picks, the ranked map and the ballot.
-2. **Record the tradeoffs.** Include the sleeping plan for all nine adults, space for the baby, stairs, meals, work, beach path, food and review evidence, seven scores and source links. Spell out the checkout date and whether it includes New Year’s Eve. Separate advertised capacity and a successful quote from confirmed permitted occupancy. Include travel and weather context for a new region.
-3. **Save each quote.** In `public/family/data/quotes.json` use the same ID for every channel. Preserve the guest mix, check date, URL, stay dates, actual nights, mandatory fees, tax, cancellation terms and the checkout stage. For a featured research alternative set `research_only` to `true`. The six- and seven-night windows remain unchanged. The first Dec 26 quote, or the first available quote otherwise, sets the displayed total. Keep the stay’s price and dates consistent with it.
-4. **Attach the evidence.** Save full and thumbnail WebP pairs in `public/family/photos/<folder>/` with credited captions and categories in `data/photos.json` under the family directory. Set `folder`, `photoCredit`, `hero` and the five `compare` photo IDs in the stay. Add the area and origin to `tools/family_walks.py`, rebuild the walks using the extracts described below and check the named routes. Set the sourced size, estimate flag and beach minutes in `rankings.js`. Leave unknown size blank.
-5. **Check and publish.** Run `node tools/check-family.mjs`, refresh changed asset versions in the guide and test `#research`, `#stay/<id>`, the gallery, map and `#compare/<shortlist-id>,<id>` on desktop and phone. Confirm exclusion from voting and rankings. Publish the guide using the deployment instructions below, then verify the same links on Pages.
-
-To promote a home, confirm an eligible quote and group layout, archive older prices, remove the research flags and `compareWith`, and update highlights, filters, counts and tests. A price for five nights never fills a six-night slot.
+Start with [the registration checklist and approval rules](HOUSE_REGISTRATION.md). Use a stable ID across every source for the same layout. Any agent may research a property. A new house with no placement remains in Research. Keep unapproved split plans and proposed repricing of existing stays in the research workspace. The owner must explicitly approve all Stays additions and edits, named Top Picks and any separate-unit exceptions.
 
 ## Shortlist and map
 
-Use `shortlist.js` for the stay filters, landing page carousel and map. An item with a status is a reference. Top picks include all five whole homes and the connected duplex. The four separate pairs stay on the same page below and have their own `#stays/pairs` filter. `#stays/all` shows all ten full cards. Keep the main list ordered with whole properties first and maintain the short summaries in `highlights`. The original planner's 63 records remain a separate historical comparison.
+[approvals.js](public/family/approvals.js) sets the stable order. [shortlist.js](public/family/shortlist.js) controls membership and filters. The seven approved main stays include the connected duplex and the shorter Happy Ours quote. Only Broadwalk and Villa Del Sol are Top Picks. Four split plans stay in `#stays/pairs`. Preserve former direct links by routing them to the matching section. Keep the W and Galt records archived. The original 63 records are a separate snapshot.
 
-The [Map tab](https://prateekarora090.github.io/fl-beach-stays-2026/family/#map) plots all ten approximate origins from `walks.json`. `explore.js` separates overlapping labels in screen space. Select a number or photo to see the neighborhood at `#map/<id>`. In Rankings the active map is above the chart at window widths up to 1,000 pixels. Check the phone layout and a 706 × 647 window, including pin selection, hover and the return to all stays. Update the module query in `index.html` and changed imports together on release. Returning tabs can offer a refresh without interrupting an open ballot.
+The [Map tab](https://prateekarora090.github.io/fl-beach-stays-2026/family/#map) plots the seven approved main origins from `walks.json`. `explore.js` separates overlapping labels in screen space. Select a number or photo to see the neighborhood at `#map/<id>`. In Rankings the active map is above the chart at window widths up to 1,000 pixels. Check the phone layout and a 706 × 647 window, including pin selection, hover and the return to all stays. Update the module query in `index.html` and changed imports together on release. Returning tabs can offer a refresh without interrupting an open ballot.
 
 ## Welcome and voting
 
-The family landing page lives at `/family/` and `#home`. `#stays` remains the direct top picks link. The illustrated header, featured stays, search summary and ballot are in `welcome.js`, `welcome.css` and `shore.svg`. The original planner remains available at the repository site root.
+The family landing page lives at `/family/` and `#home`. `#stays` opens Stay together. `#stays/picks` opens the two approved picks. The illustrated header, featured stays, search summary and ballot are in `welcome.js`, `welcome.css` and `shore.svg`. The original planner remains available at the repository site root.
 
 The generic ballot accepts a first name. An optional invitation fragment, such as `#home?crew=Alex,Lee&baby=Tiny`, sets a local roster while that page stays open. The fragment is visible to anyone who receives the link. Reopen it after refreshing or opening a new tab. Never check real names, invitations, private family photos, video links or votes into this public repo. Votes are copied or shared at the visitor’s request, with an optional second line for the smallest traveler. To count replies, paste the vote lines into the local tally in chronological order. Keep the latest choice per name. No shared database or automatic delivery. Test card-to-ballot selection, the landing page carousel and mobile layout after changing the roster code or property IDs.
 
 ## Five measures in the reader
 
-Use `#rankings` or pin a selection such as `#rankings/bungalow/connected`. Choose a group to recalculate ranks. The original planner has its own snapshot. The ten current choices exclude the original W pair, the unconfirmed Galt house and the five-night Happy Ours quote. Chart marks support pointer preview, keyboard focus, click and tap. The table below sorts by each measure. Photo cards, comparisons and detail pages always use the full shortlist as their reference group.
+Use `#rankings` or pin a selection such as `#rankings/bungalow/connected`. Choose a group to recalculate ranks. The original planner has its own snapshot. Five-, six- and seven-night homes appear together on non-price measures. Split plans remain in Two units. Chart marks support pointer preview, keyboard focus, click and tap. The table below sorts by each measure. Photo cards, comparisons and detail pages always use the full shortlist as their reference group.
 
-Maintain the area and beach observations and sources in `rankings.js` alongside each new stay. Price ranks the group total for the displayed dates, including estimates marked with ~. The tax filter keeps checkout quotes. Space sums the layout's interior area. Together ranks one home above a connected duplex, then separate units. Food counts the ten-minute samples in walks.json. Beach uses the longer time when sources disagree. Unknowns receive no rank. Ties share a position and the next position skips the tied entries. These ranks remain independent of the seven adjustable editorial scores.
+Maintain the area and beach observations and sources in `rankings.js` alongside each new stay. Price ranks compare tax-inclusive quotes for the selected duration, initially six nights. Per-night mode compares lengths. A single comparable quote remains unranked. The tax filter keeps dated quotes including tax. Space sums the layout's interior area. Together ranks one home above a connected duplex, then separate units. Food counts the ten-minute samples in walks.json. Beach uses the longer time when sources disagree. Unknowns receive no rank. Ties share a position and the next position skips the tied entries. These ranks remain independent of the seven adjustable editorial scores.
 
 The value and rank are equally prominent in each metric. Keep descriptive text for hover, focus and tap in `meaning()`. The rankings map follows preview and pin, using `walks.json` origins, the original planner coordinates for archived options, and OpenFreeMap with MapLibre. `locator.js` and `locator.css` handle the nearby and coast views, expanded map and explanations. All pin locations are approximate.
 
@@ -93,7 +83,7 @@ The northern title files use five-character counts by window. Search cards are f
 ```sh
 python3 tools/family_coverage.py
 node tools/family-shoreline.mjs
-node tools/check-family.mjs
+node tools/check-release.mjs
 node --check public/family/guide.js
 node --check public/family/rankings.js
 node --check public/family/trace.js
@@ -112,5 +102,7 @@ Street-network distances include short connectors from approximate home and venu
 Default weights are beach 25, together 25, food 20, price 10, condition and reviews 10, infant setup 5 and remote work 5. Ratings are editorial on a ten-point scale. Multiply each rating by its weight, sum, divide by total weight and multiply by ten for family fit. Restaurant variety and road crossings matter more than raw point counts. Penalize missing bed information, over-budget prices and uncertain fees. Unverified or unavailable homes never rank with the active group.
 
 ## Deployment
+
+Run `node tools/check-release.mjs` on the reviewed branch. After merging, fetch both branches again. Compare the starting Pages tree with the previous public tree and reconcile any concurrent updates. Copy only reviewed changes to the Pages checkout. Commit locally and run `node tools/check-release.mjs /path/to/pages-checkout` from the clean merged source checkout. This checks the complete trees for equality. Push without force, wait for the matching Pages build and verify live links. Update versions on the index, imported modules and changed JSON together.
 
 The home page links to the chart and comparison, and uses thumbnails from surf and bungalow. Update its count and links if the shortlist evolves. Keep the full `public/family/` subtree on main and `family/` on the Pages branch. The existing build scripts do not generate it. Do not prune this folder during another agent's deployment. The separate single-file export still covers the original planner only. Fetch the latest Pages tip first, copy the guide and the navigation changes in index.html and styles.css, inspect the staged paths, and push a fast-forward update. Never force push over a simultaneous deployment. Test the live guide, one gallery, comparison and research view. Store no personal messages, session credentials or private checkout links in public artifacts.
