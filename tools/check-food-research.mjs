@@ -2,6 +2,8 @@ import assert from 'node:assert/strict'
 import {readFileSync} from 'node:fs'
 import {stays} from '../public/family/stays.js'
 import {delivery,foodScore,dining,mealResearch} from '../public/family/food-check.js'
+import {comparisons,photoReview,scenes} from '../public/family/photo-review.js'
+import {pending} from '../public/family/shortlist.js'
 import {pricing} from '../public/family/evidence.js'
 const data=name=>JSON.parse(readFileSync('public/family/data/'+name+'.json','utf8'))
 const log=data('food-sweep'),walks=data('walks'),market=data('quotes'),images=data('photos')
@@ -57,27 +59,45 @@ assert(!out.includes('undefined'))
 assert(out.includes('data-show="perfect-view"')&&!out.includes('#stay/perfect-view'))
 console.log('Verified dated search records, six checkout previews, vegetarian menus and separate walking and delivery scores.')
 
-import {photoReview,reviews,scenes} from '../public/family/photo-review.js'
-const benchmarks=stays.filter(s=>['gritz-carlton','villa-del-sol'].includes(s.id))
-const reviewHomes=[...sample,...benchmarks].map(s=>({...s,...pricing(s,market),local:walks[s.id],
+const idsOfInterest=['gritz-carlton','villa-del-sol']
+const uber=data('delivery-statewide-additions').stays
+const reviewHomes=stays.filter(s=>pending(s)||idsOfInterest.includes(s.id)).map(s=>({...s,...pricing(s,market),local:walks[s.id],
   pics:images[s.folder].map(p=>({...p,thumb:'photos/'+s.folder+'/'+String(p.id).padStart(2,'0')+'_t.webp'}))}))
-assert.deepEqual(new Set(reviews.map(r=>r.id)),new Set(sample.map(s=>s.id)))
-const preview=photoReview(reviewHomes)
-assert(!/undefined|NaN|#stay\/perfect-view/.test(preview))
-assert.equal(preview.match(/<img /g).length,40)
+const items=comparisons(reviewHomes,uber)
+const preview=photoReview(reviewHomes,uber)
+assert(!/undefined|NaN|#stay\/(perfect-view|turquoise-turtle)/.test(preview))
+assert.equal(preview.match(/<img /g).length,items.length*6)
 assert.equal(preview.match(/data-focus-scene=/g).length,scenes.length)
-for(const home of reviewHomes){
-  const ids=[...preview.matchAll(new RegExp('data-show="'+home.id+'" data-index="(\\d+)"','g'))].map(m=>Number(m[1]))
-  assert.equal(new Set(ids).size,scenes.length)
+assert.equal(preview.match(/class="porch-tile"/g).length,items.length)
+assert.deepEqual(new Set(items.map(x=>x.s.id)),new Set(reviewHomes.filter(s=>s.units===1||s.joined||s.id==='perfect-view').map(s=>s.id)))
+assert.deepEqual(new Set(items.filter(x=>x.tests.includes('latest')).map(x=>x.s.id)),new Set(Object.keys(uber)))
+for(const {s:home,dates,indian,walk,tests,r} of items){
+  assert.notEqual(r.tag,'New research','Select matched photo IDs for '+home.id)
+  assert.equal(preview.split('data-home="'+home.id+'"').length,2)
+  const article=preview.split('id="review-'+home.id+'"')[1].split('</article>')[0]
+  const ids=[...article.matchAll(/data-index="(\d+)" data-scene=/g)].map(m=>Number(m[1]))
+  assert.deepEqual(ids,r.shots)
+  assert.equal(new Set(ids).size,6)
   for(const id of ids){
     const p=home.pics.find(p=>p.id===id)
-    assert(p?.cap && preview.includes('src="'+p.thumb+'"'))
+    assert(p?.cap&&article.includes('src="'+p.thumb+'"'))
     for(const path of [p.thumb,p.thumb.replace('_t.webp','.webp')])
       assert.equal(readFileSync('public/family/'+path).toString('ascii',8,12),'WEBP')
   }
+  assert(article.includes(dates+' · '+home.nights+' nights')&&article.includes(walk))
+  if(tests.includes('both'))assert(home.units===1&&home.local.food.length>=4&&indian>=2&&home.sand==='Direct beach')
+  if(uber[home.id]){
+    const u=uber[home.id]
+    assert.equal(indian,u.indian_open)
+    assert(article.includes('Uber Eats')&&article.includes(u.veg_results+' results'))
+    assert(article.includes(u.indian.find(x=>x.status==='open').name.replaceAll('&','&amp;')))
+  }else if(delivery[home.id]){
+    assert.equal(indian,delivery[home.id].indian.length)
+    assert(article.includes('DoorDash'))
+  }else assert.equal(indian,null)
 }
+assert(preview.includes('$7,368.75')&&preview.includes('$4,612.75')&&preview.includes('$11,981.50'))
 const research=readFileSync('public/family/research.js','utf8')
-assert(research.includes('page.innerHTML=`${photoReview(stays)}'))
-console.log('Verified 40 inline photos, five scene controls and both existing benchmarks ahead of the search notes.')
-assert.equal(preview.match(/class="porch-tile"/g).length,reviewHomes.length)
-for(const home of reviewHomes)assert(preview.includes('data-home="'+home.id+'"'))
+assert(research.includes('page.innerHTML=`${photoReview(stays,uberDelivery.stays)}'))
+assert(!research.includes('drafts.map(researchLink)'))
+console.log('Verified six matched photos per home, date windows and both food checks across '+items.length+' comparisons.')

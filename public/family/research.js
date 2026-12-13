@@ -1,8 +1,8 @@
-import {mealResearch} from './food-check.js?v=porch1'
-import {photoReview,wireReview} from './photo-review.js?v=porch2'
+import {mealResearch} from './food-check.js?v=porch3'
+import {photoReview,wireReview} from './photo-review.js?v=porch3'
 import {showSweep} from './food-sweep.js?v=coast1'
 import {statewide} from './statewide.js?v=tide3'
-import {pending,shortlist,listed} from './shortlist.js?v=gulf4'
+import {shortlist,listed} from './shortlist.js?v=gulf4'
 import {loadAudit} from './audit.js?v=tide1'
 // This view surfaces search evidence. A hit in a date column never means a booking.
 let activeMap
@@ -54,17 +54,16 @@ function coast(groups,focus){
     window.addEventListener('hashchange',()=>{activeMap?.remove();activeMap=null},{once:true})
   }catch{el.textContent='Map unavailable. The same search areas are listed alongside.'}
 }
-export function research({site,coverage,stays,axes,weights,page,escape:e,join,link,fit,tile,dollars,researchLink}){
+export function research({site,coverage,uberDelivery,stays,axes,weights,page,escape:e,join,link,fit,tile,dollars,researchLink}){
   const groups=Object.entries(coverage).sort(([a],[b])=>areas[b][1]-areas[a][1])
   const priced=groups.reduce((sum,[,g])=>sum+g.windows.reduce((n,w)=>n+w.priced,0),0)
   const evidence=groups.flatMap(([key,g])=>(g.candidates||[]).map(c=>({...c,key})))
   const archive=groups.flatMap(([key,g])=>Object.entries(g.titles||{}).map(([name,sequence])=>({key,name,sequence})))
   const reference=stays.filter(s=>s.status)
-  const drafts=stays.filter(s=>pending(s)&&(s.units===1||s.joined))
   const alternatives=shortlist(stays).filter(s=>s.restriction&&s.compareWith)
   const shots=(folder,n)=>join(Array.from({length:n},(_,i)=>`<button class="photo" data-screen="${folder}" data-index="${i}"><img src="photos/${folder}/0${i}_t.webp" alt="${folder} · listing image ${i+1}"></button>`))
-  page.innerHTML=`${photoReview(stays)}
-   <section class="intro"><div><span class="kicker">Research · Dec 12–13, 2026 ET</span><h2>Search notes and full galleries</h2>
+  page.innerHTML=`${photoReview(stays,uberDelivery.stays)}
+   <section class="intro"><div><span class="kicker">Research · Dec 12–13, 2026 ET</span><h2>Search notes and evidence</h2>
    <p>Direct quotes plus searches on Vrbo and Airbnb for nine adults and a one-year-old. See the dates, prices and titles behind the shortlist.</p></div><a href="../">Full original explorer ↗</a></section>
    <div class="links subnav"><a href="#new-meals" data-anchor="new-meals">Meals &amp; delivery</a><a href="#coast-results" data-anchor="coast-results">Both sites · search log</a><a href="#full-party" data-anchor="full-party">All bedroom counts</a><a href="#zones" data-anchor="zones">4+ bedrooms</a><a href="#leads" data-anchor="leads">Vrbo listings</a><a href="#watch" data-anchor="watch">Near misses</a><a href="#rank" data-anchor="rank">Ratings</a><a href="#index" data-anchor="index">Original index</a></div>
    <section class="paper wcheck"><div class="kicker">Statewide brief · Dec 13</div>
@@ -74,8 +73,6 @@ export function research({site,coverage,stays,axes,weights,page,escape:e,join,li
     <p><a href="#stay/villa-del-sol">Villa Del Sol</a> sets the benchmark at <b>$13,606.08</b> (SkyRun · Dec 13 · Dec 26–Jan 1). Four king rooms and nine mapped stops, with the Sandbar parking lot between the house and the beach. <a href="#stay/gritz-carlton">Gritz Carlton</a> has five mapped stops, direct beach stairs and a covered table above the dune for <b>$13,567</b> (Vrbo · Dec 13 · Dec 26–Jan 1). Choose a $1,500 refundable deposit or $59 coverage. It is nonrefundable and the Panhandle tends to be cooler. <a href="#compare/villa-del-sol,gritz-carlton">Compare the two homes →</a></p>
     <div class="links"><a href="#statewide" data-anchor="statewide">See 52 Vrbo results pages ↓</a>${link('https://github.com/prateekarora090/fl-beach-stays-2026/issues/3','Research follow-up · issue #3')}</div></section>
    ${mealResearch(stays,link,dollars)}
-   ${drafts.length?`<section class="short-checks"><h2>Full galleries · ${drafts.length} homes</h2><p>Select any photo to enlarge it here. Each gallery includes beach photos, walking routes and cancellation terms. These totals include the displayed fees and taxes for ten. No reservations or requests were submitted. Confirm occupancy, charges and safety with the host before paying.</p>
-   ${join(drafts.map(researchLink))}</section>`:''}
    <section class="paper meal-review" id="coast-results">Loading search results…</section>
    <section class="paper wcheck" id="statewide"><h2>Where we looked on Vrbo &amp; Airbnb</h2>
    <div id="statewide-table">Loading the statewide search log…</div>

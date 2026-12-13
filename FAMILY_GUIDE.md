@@ -25,6 +25,12 @@ python3 -m http.server 8765 --bind 127.0.0.1 --directory public
 - `research.js` contains the map, regional evidence, listing index and adjustable scoring table. MapLibre uses the original vendor files and OpenFreeMap. Example area labels sit near the target communities. The highlighted rectangle is the selected Vrbo viewport when explicit bounds were recorded. Destination searches may extend beyond it.
 - Baseline audit on Dec 12 found the 49 original IDs, 403 photos, 1,200 food pins, 35 beach polygons and seven notes sections in the GitHub data. There were 63 options at that point. These counts describe data records. The planner can change independently. Original card names and prices can refer to older dates and different room combinations.
 
+## Research photo comparison
+
+The top of Research combines the pending homes, the detached-room note and two existing benchmarks. Keep one entry per layout. In `photo-review.js`, match six credited photo IDs in order for outside, beach approach, living room, sleeping, dining and a home-specific detail. Label the beach shot precisely if it only shows the shoreline or exterior. The full galleries still use the original photo records.
+
+The date selector uses the saved check-in and checkout. The optional **Beach + food** filter looks for a single rental directly on the beach, four mapped food stops within 800 m and at least two sampled Indian delivery results. These cutoffs are a browsing aid and do not control eligibility or placement. Show missing delivery checks as unknown. DoorDash menu samples and open Uber Eats results have different coverage, so keep platform labels and avoid a common numeric score. Check exact holiday service separately.
+
 ## Register a researched house
 
 Start with [the registration checklist and approval rules](HOUSE_REGISTRATION.md). Use a stable ID across every source for the same layout. Any agent may research a property. A new house with no placement remains in Research. Keep unapproved split plans and proposed repricing of existing stays in the research workspace. The owner must explicitly approve all Stays additions and edits, named Top Picks and any separate-unit exceptions.
