@@ -1,5 +1,5 @@
 import {shortlist,topPick,pending} from './shortlist.js?v=gulf4'
-import {label,source} from './evidence.js?v=gulf4'
+import {label,source} from './evidence.js?v=coast1'
 import {locator,mapRow} from './locator.js?v=tide3'
 import {trace} from './trace.js'
 // Direct measurements for the reader. Keep these independent of editorial scores.
@@ -13,6 +13,12 @@ export const measures = [
   {id:'beach',name:'Beach',help:'Minutes to the sand',dir:1}
 ]
 export const dimensions = {
+  "reel-lucky":{"beach":0,"beachNote":"Private pool deck to boardwalk, with no road to cross. The living room is one floor above that route. Confirm the steps.","space":4622,"estimated":true,"source":"Owner Direct lists 4,622 ft² for Vrbo 3650692. Confirm indoor area with the manager."},
+  "french-kiss":{"beach":0,"beachNote":"Private boardwalk to sand. Allow for exterior steps from the living room and check the last stretch with a stroller.","space":3400,"estimated":true,"source":"Expedia lists 3,400 ft² for property 20255626. Confirm the usable indoor area."},
+  "perfect-view":{"beach":0,"beachNote":"Direct frontage. The dune and sand path may limit stroller access. No street crossing to the sand.","spaceNote":"Interior area for the two buildings is unverified."},
+  "burnt-bottom":{"beach":0,"beachNote":"Walk from the pool deck onto a private raised boardwalk. Check the gate and final drop to the sand before taking a stroller.","space":2800,"estimated":true,"source":"Expedia lists 2,800 ft² for Burnt Bottom. Ask for the interior floor plan."},
+  "azure-201":{"beach":0,"beachNote":"Beachfront building. Take the stairs or check elevator access, cross the common grounds and follow the boardwalk. No road crossing to the sand.","space":2134,"estimated":true,"source":"Expedia lists 2,134 ft² for Azure 201. Confirm the interior area excluding the balcony."},
+  "pugsys-paradise":{"beach":0,"beachNote":"No street crossing. The manager advertises zero steps to the beach. Photos show a raised deck, railings and a sandy dune path. Verify the last stretch and any drop.","space":2250,"estimated":true,"source":"The manager estimates about 2,250 ft²."},
   "gritz-carlton":{"beach":0,"beachNote":"Private stairs lead from the house to the sand. Five places to eat are about 5–8 minutes away. Check the crossing on 30A with a stroller.","space":3300,"source":"Vrbo lists 3,300 ft²."},
   "five-oclock":{"beach":0,"beachNote":"The private raised walkover has steps. Check stroller access and the route across US 98 before relying on outlet shopping.","spaceNote":"Conflicting size estimates. Ask the manager for finished interior area excluding decks.","foodUnknown":true,"foodNote":"No verified cluster of cafés within ten minutes. The nine-minute Silver Sands shopping landmark does not establish a walk to a specific restaurant or a safe route across US 98."},
   "esmeralda":{"beach":0,"beachNote":"A shared wooden staircase crosses the dune. The sidewalk café and restaurant are a five-minute walk to the same address. Check crossings and visitor access.","space":3155,"source":"Five Star Gulf Rentals lists 3,155 ft² for Esmeralda."},
@@ -54,7 +60,7 @@ export function measuredStay(s,i){
   const food=d.foodUnknown?null:s.local.food.length
   return {...mapRow(s),date:s.date,values:[s.price,d.space??null,level(s.units,s.joined),food,d.beach??null],
     kind:label(s),priceSource:source(s),picked:topPick(s),nights:s.nights,total:s.price,uncertain:!s.taxIncluded,notes:d,rooms:s.rooms,color:palette[i%palette.length],
-    img:s.pics.find(p=>p.id===s.hero[0])?.thumb,href:'#stay/'+s.id}
+    img:s.pics.find(p=>p.id===s.hero[0])?.thumb,href:'#stay/'+s.id,foodCheck:s.foodCheck,foodScore:s.scores?.[2]}
 }
 export function liveRows(stays){
   return shortlist(stays,'all','rankings').map(measuredStay)
@@ -111,6 +117,7 @@ export function meaning(r,i){
   if(i===0)return amount+' for the entire group · '+r.date+'. '+(r.uncertain?'Estimate. Taxes or fees may be extra.':'Includes tax. Refundable deposits are separate.')
   if(i===1)return amount+' of interior space'+(r.values[2]===4?'':' across the group’s units')+'.'+(r.notes.estimated?' Estimated.':'')
   if(i===2)return ['Separate hotel rooms. No shared living room confirmed.','Three separate units for the group.','Two separate units. Connecting doors are unconfirmed.','Two adjoining units with an internal connection.','One home with a shared living space for the whole family.'][v]
+  if(i===3&&r.foodCheck)return v+' mapped stops within ten minutes. Food fit '+r.foodScore+'/10 includes '+r.foodCheck.indianMiles.length+' Indian delivery options with vegetarian mains at the pin. Confirm the exact address.'
   if(i===3)return r.id==='alexander'&&r.local?v+' on-site food and coffee options. Off-site coverage is incomplete.':v+' restaurants, cafés and other food stops mapped within a 10-minute walk.'
   return v===0?'Direct beach access from the property.':v===Infinity?'A drive to the beach is required.':amount+' on foot to the sand, approximately.'
 }

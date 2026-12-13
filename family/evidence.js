@@ -1,5 +1,11 @@
 // Beach access evidence is separate from a numerical walk estimate.
 export const approaches = {
+  "reel-lucky":{"photo":4,"second":12,"label":"Dining balcony and boardwalk","note":"See the sand beyond the dune and the small round table off the living floor. The aerial has no marker. The boardwalk begins downstairs by the pool."},
+  "french-kiss":{"photo":18,"second":0,"label":"Pool outside the living room","note":"The unmarked beach-side view shows stacked decks. The pool is on the living level. The outdoor dining table sits downstairs."},
+  "perfect-view":{"photo":28,"second":31,"label":"Covered deck by Pier Park","note":"Look back at the house from the beach, then out from the outdoor table. The Pier Park aerial is unmarked."},
+  "burnt-bottom":{"photo":33,"second":6,"label":"Kitchen to poolside dining","note":"See the middle house from above the beach, then the covered counter by the pool and the doors from the kitchen. The aerial has no marker."},
+  "azure-201":{"photo":43,"second":26,"label":"Second floor above the dune","note":"View of the resort from the boardwalk. The unit is unmarked. The balcony has a small dining set behind the dune."},
+  "pugsys-paradise":{"photo":8,"second":0,"label":"Living room and open beach deck","note":"The unmarked view shows the dune and paths across it. Compare the tall deck table with the wide glass doors and railings. Confirm which path belongs to the rental."},
   "gritz-carlton":{"photo":55,"second":41,"label":"Porches above the Gulf","note":"The beach view shows the house above the dune. See the second photo for the long dining table just outside the upstairs doors."},
   "five-oclock":{"photo":1,"second":15,"label":"Private walkover","note":"The house sits above a raised path to the beach. The second photo shows the third-floor table."},
   "esmeralda":{"photo":4,"second":1,"label":"Patio behind a dune","note":"The aerial shows the beachfront row without a unit marker. Look through the living room doors for the view from this villa."},
