@@ -1,6 +1,6 @@
 import {neighborhoods,locationLine,neighborhoodNote} from './neighborhoods.js?v=walk1'
 import {delivery,menus,foodScore} from './food-check.js?v=porch3'
-import {dimensions} from './rankings.js?v=coast2'
+import {dimensions} from './rankings.js?v=vrbo4'
 import {pending} from './shortlist.js?v=gulf4'
 
 // Same scene order across homes. Each number refers to the credited photo ID.
@@ -90,7 +90,23 @@ const additions=[
   {id:'astral-weeks',shots:[27,19,13,9,6,1],tag:'Hold · 30-day minimum listed',short:'Astral Weeks',extra:'Pond',
     take:'A glass table beside the ocean-facing doors, two terraces and a private boardwalk. The listing states a 30-day minimum despite a seven-night checkout preview.',
     beds:'One king, a pull-out king and two queens. The fifth bed is unspecified.',
-    caveat:'Do not rely on the quote until the host resolves the minimum stay. Unprotected pond and pool, uncertain linens and zero reviews.'}
+    caveat:'Do not rely on the quote until the host resolves the minimum stay. Unprotected pond and pool, uncertain linens and zero reviews.'},
+  {id:'kokomo-30a',shots:[0,18,8,5,10,38],tag:'Sub-$6k standalone 30A Gulf-front',short:'Kokomo · 30A',extra:'Porch',
+    take:'Four covered Gulf porches and a gated private wooden boardwalk right onto sugar-white 30A sand for $5,675 all-in — less than half the price of Gritz Carlton.',
+    beds:'One king and six queens across five real bedrooms (reviewed as perfect for five couples). Everyone gets a real bed.',
+    caveat:'Nonrefundable Request to book, no private pool (heated community pool), no elevator, and only 1 open Indian Uber Eats option.',stops:[0,1,2]},
+  {id:'le-fortune',shots:[21,0,2,6,20,1],tag:'$257 cheaper than The Brookie next door',short:'Le Fortune',extra:'Pool',
+    take:'Covered sunset dining table right above Miramar Beach sand, private elevator, private splash pool, 4 walkable spots and 4 open Indian Uber Eats options — Instant Book.',
+    beds:'Four private king rooms plus a four-queen bedroom. Identical beachfront townhouse row ~24 m west of The Brookie.',
+    caveat:'Nonrefundable Instant Book, shared townhouse wall, 7 reviews (fewer than The Brookie’s 26), and check Scenic Gulf Drive crossing with stroller.',stops:[0,1,2]},
+  {id:'el-dorado-clearwater',shots:[9,3,12,4,2,14],tag:'Warm 72°F Clearwater · 10 Indian UE',short:'El Dorado · Clearwater',extra:'House',access:'Across quiet street',
+    take:'3,300 ft² standalone home with a private heated backyard pool directly across a quiet residential street from Clearwater Beach (1–2 min walk) and 10 local Indian Uber Eats spots incl. pure-veg Kamat.',
+    beds:'One king and three queens for couples, plus a queen futon in bedroom five.',
+    caveat:'Older home (8.6 cleanliness; Mar 2026 review noted clutter/landscaping upkeep), 0 OSM walks within 800 m (Mandalay Ave 3 min drive), and confirm host response on Request to book (partial refund before Dec 19).'},
+  {id:'modern-oceana',shots:[8,0,7,5,23,9],tag:'Warm 72°F Treasure Island · 2 joined units',short:'Modern Oceana',extra:'Pool',
+    take:'Direct Treasure Island beachfront condo combining two side-by-side units via a pass-through door with a wide beachfront sun deck, pool and 5 local Indian Uber Eats spots.',
+    beds:'Two kings and two queens across four bedrooms — verify sleeper sofa comfort for adult nine.',
+    caveat:'Zero Vrbo reviews yet, nonrefundable Request to book, all shower-only bathrooms (no tub for infant), and confirm whether 1,902 or 3,804 ft² applies.'}
 ]
 
 const earlier=[
@@ -111,7 +127,7 @@ const price=(n,precise=true)=>n.toLocaleString('en-US',{style:'currency',currenc
 const notes=[...benchmarks,...additions,...doorDashNotes,...earlier]
 const referenceIds=new Set(benchmarks.map(r=>r.id))
 const newIds=new Set(additions.map(r=>r.id))
-const first=['gritz-carlton','the-brookie','great-expectations','quiet-tide','villa-del-sol','burnt-bottom','perfect-view','dunes-101','rendon-house','azure-201','winston-224']
+const first=['gritz-carlton','great-expectations','kokomo-30a','le-fortune','the-brookie','el-dorado-clearwater','quiet-tide','villa-del-sol','burnt-bottom','perfect-view','dunes-101','rendon-house','azure-201','winston-224','modern-oceana']
 const order=id=>first.includes(id)?first.indexOf(id):first.length
 const dateLabel=q=>[q.checkin,q.checkout].map(d=>new Date(d+'T12:00:00Z').toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'America/New_York'})).join('–')
 
@@ -186,7 +202,8 @@ const refund=s=>{
 const flags={
   'perfect-view':'Detached fourth room','pugsys-paradise':'Check child policy','grand-pelican':'Second row',
   'turquoise-turtle':'Two villas off sand','villa-del-sol':'Across a parking lot','astral-weeks':'30-day minimum listed',
-  'winston-224':'Review concerns','blue-mountain':'Separate entrance','flagler-patio':'Only three bedrooms'
+  'winston-224':'Review concerns','blue-mountain':'Separate entrance','flagler-patio':'Only three bedrooms',
+  'el-dorado-clearwater':'Across street · older home','modern-oceana':'0 reviews · 2 joined units'
 }
 function tile({s,r,dates,walk,indian,tests,isRef}){
   const flag=flags[s.id]

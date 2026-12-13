@@ -809,6 +809,312 @@
       ],
       "summary": "10 Indian listings on Uber Eats (2 open from Port Orange in 37–47 min + 8 South Daytona opens-later) plus 85 veg results led by local Playa Bowls (14 min) and pure-veg options.",
       "caveat": "Indian orders travel 37–47 min south from Port Orange / South Daytona; 5th Element is Pickup-only."
+    },
+    "le-fortune": {
+      "checked_local_date": "2026-12-13",
+      "platform": "Uber Eats",
+      "test_address": "1708 Scenic Gulf Dr, Miramar Beach, FL 32550",
+      "address_note": "Same Frangista / Miramar Beach beachfront row (~24 m from The Brookie).",
+      "breadth": "Moderate–Strong",
+      "indian_total": 4,
+      "indian_open": 4,
+      "indian_later": 0,
+      "veg_results": 47,
+      "indian": [
+        {
+          "name": "Holi Indian Kitchen Miramar Beach",
+          "area": "Miramar Beach",
+          "rating": "4.5★ (800+)",
+          "eta": "26 min",
+          "status": "open"
+        },
+        {
+          "name": "Taste of India",
+          "area": "Destin",
+          "rating": "4.4★ (250+)",
+          "eta": "39 min",
+          "status": "open"
+        },
+        {
+          "name": "Indian Grill",
+          "area": "Destin/Miramar",
+          "rating": "5.0★",
+          "eta": "54 min",
+          "status": "open"
+        },
+        {
+          "name": "Holi Indian Cuisine",
+          "area": "Fort Walton Beach",
+          "rating": "4.7★ (1.5k+)",
+          "eta": "60 min",
+          "status": "open"
+        }
+      ],
+      "veg": [
+        {
+          "name": "Panera",
+          "cuisine": "Bakery / Salads",
+          "rating": "4.7★ (1k+)",
+          "eta": "17 min"
+        },
+        {
+          "name": "P.F. Chang's",
+          "cuisine": "Pan-Asian",
+          "rating": "4.5★ (1.5k+)",
+          "eta": "20 min"
+        },
+        {
+          "name": "Everkrisp",
+          "cuisine": "Salads / Grain Bowls",
+          "rating": "4.7★ (250+)",
+          "eta": "27 min"
+        },
+        {
+          "name": "Thai Elephant",
+          "cuisine": "Thai",
+          "rating": "4.7★",
+          "eta": "31 min"
+        }
+      ],
+      "summary": "4 open Indian restaurants deliver in 26–60 min (led by Holi Indian Kitchen Miramar Beach at 26 min) plus 47 vegetarian results.",
+      "caveat": "Holiday traffic along US-98 / Scenic Gulf Dr can lengthen Destin and Fort Walton Beach ETAs."
+    },
+    "kokomo-30a": {
+      "checked_local_date": "2026-12-13",
+      "platform": "Uber Eats",
+      "test_address": "95 Laura Hamilton Blvd, Santa Rosa Beach, FL 32459",
+      "address_note": "Same Santa Rosa Beach / West 30A corridor (~1.3 km east of Gulf Place check).",
+      "breadth": "Sparse",
+      "indian_total": 1,
+      "indian_open": 1,
+      "indian_later": 0,
+      "veg_results": 33,
+      "indian": [
+        {
+          "name": "Holi Indian Kitchen Miramar Beach",
+          "area": "Miramar Beach, FL",
+          "rating": "4.5★",
+          "eta": "48 min",
+          "status": "open"
+        }
+      ],
+      "veg": [
+        {
+          "name": "Cowgirl Kitchen Market (Santa Rosa Beach)",
+          "cuisine": "American / Cafe / Salads",
+          "rating": "4.8★",
+          "eta": "16 min"
+        },
+        {
+          "name": "Thai Elephant",
+          "cuisine": "Thai / Asian",
+          "rating": "4.7★",
+          "eta": "17 min"
+        },
+        {
+          "name": "Everkrisp",
+          "cuisine": "Salads / Grain Bowls",
+          "rating": "4.7★",
+          "eta": "23 min"
+        },
+        {
+          "name": "P.F. Chang's (Sandestin)",
+          "cuisine": "Asian / Chinese",
+          "rating": "4.5★",
+          "eta": "25 min"
+        },
+        {
+          "name": "Playa Bowls (WaterColor)",
+          "cuisine": "Acai / Smoothies / Bowls",
+          "rating": "4.9★",
+          "eta": "33 min"
+        },
+        {
+          "name": "Panera (Emerald Coast Pkwy)",
+          "cuisine": "Bakery-Cafe / Salads",
+          "rating": "4.7★",
+          "eta": "37 min"
+        },
+        {
+          "name": "CAVA (Panama City Beach)",
+          "cuisine": "Mediterranean Bowls",
+          "rating": "4.5★",
+          "eta": "60 min"
+        }
+      ],
+      "summary": "Sparse Indian delivery: 1 open Indian restaurant (Holi Indian Kitchen Miramar Beach, ~48 min) plus 33 vegetarian results led by Cowgirl Kitchen (16 min), Thai Elephant (17 min) and Everkrisp (23 min).",
+      "caveat": "Taste of India (Destin) is Pickup-only (16.5 mi away) and chains along US-98 carry 37–60 min ETAs."
+    },
+    "el-dorado-clearwater": {
+      "checked_local_date": "2026-12-13",
+      "platform": "Uber Eats",
+      "test_address": "831 Eldorado Ave, Clearwater Beach, FL 33767",
+      "address_note": "Live Uber Eats Delivery search directly at North Clearwater Beach pin (Dec 13 ET); excludes nationwide shipping results.",
+      "breadth": "Strong (incl. pure-veg)",
+      "indian_total": 10,
+      "indian_open": 10,
+      "indian_later": 0,
+      "veg_results": 73,
+      "indian": [
+        {
+          "name": "INDIA KING TANDOORI & WINE",
+          "area": "Clearwater, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Curries Authentic Indian Cuisine Clearwater & Tampa Bay",
+          "area": "Clearwater, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Kamat Vegetarian",
+          "area": "Clearwater / Tampa Bay",
+          "rating": "Pure-veg",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Aroma Indian Cuisine & Bar",
+          "area": "Clearwater, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Indian Bistro (Gulf to Bay Blvd)",
+          "area": "Clearwater, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Paradise Biryani",
+          "area": "Tampa Bay",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Spice Of India",
+          "area": "Clearwater, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Baisakhi Dhaba",
+          "area": "Clearwater / Largo",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Indian Vegetarian",
+          "area": "Clearwater / Tampa Bay",
+          "rating": "Pure-veg",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "The Royal Indian Cuisine",
+          "area": "Clearwater, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        }
+      ],
+      "veg": [
+        {
+          "name": "Kamat Vegetarian",
+          "cuisine": "Pure-Veg Indian",
+          "rating": "Live",
+          "eta": "Delivery"
+        },
+        {
+          "name": "Vegan Vessel",
+          "cuisine": "Vegan / Plant-Based",
+          "rating": "Live",
+          "eta": "Delivery"
+        },
+        {
+          "name": "Paradise Biryani",
+          "cuisine": "Indian / Vegetarian",
+          "rating": "Live",
+          "eta": "Delivery"
+        }
+      ]
+    },
+    "modern-oceana": {
+      "checked_local_date": "2026-12-13",
+      "platform": "Uber Eats",
+      "test_address": "10116 Gulf Blvd, Treasure Island, FL 33706",
+      "address_note": "Live Uber Eats Delivery search directly at Treasure Island beachfront pin (Dec 13 ET); excludes nationwide shipping results.",
+      "breadth": "Strong",
+      "indian_total": 5,
+      "indian_open": 5,
+      "indian_later": 0,
+      "veg_results": 73,
+      "indian": [
+        {
+          "name": "The Twisted Indian",
+          "area": "St. Petersburg, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Indian Bistro (4785 Gulf Blvd.)",
+          "area": "St. Pete Beach, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "INDIA KING TANDOORI & WINE",
+          "area": "Pinellas, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Aroma Indian Cuisine & Bar",
+          "area": "Pinellas, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Tabla Indian Cuisine St. Petersburg",
+          "area": "St. Petersburg, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        }
+      ],
+      "veg": [
+        {
+          "name": "The Twisted Indian",
+          "cuisine": "Indian / Vegetarian",
+          "rating": "Live",
+          "eta": "Delivery"
+        },
+        {
+          "name": "Naked Farmer (Central Ave, St. Pete)",
+          "cuisine": "Farm-to-Table / Vegetarian",
+          "rating": "Live",
+          "eta": "Delivery"
+        },
+        {
+          "name": "Cedars Grill (St. Petersburg)",
+          "cuisine": "Mediterranean / Vegetarian",
+          "rating": "Live",
+          "eta": "Delivery"
+        }
+      ]
     }
   }
 }

@@ -1,5 +1,5 @@
 import {shortlist,topPick,pending} from './shortlist.js?v=gulf4'
-import {label,source} from './evidence.js?v=coast2'
+import {label,source} from './evidence.js?v=vrbo4'
 import {locator,mapRow} from './locator.js?v=tide3'
 import {trace} from './trace.js'
 // Direct measurements for the reader. Keep these independent of editorial scores.
@@ -20,6 +20,10 @@ export const dimensions = {
   "azure-201":{"beach":0,"beachNote":"Beachfront building. Take the stairs or check elevator access, cross the common grounds and follow the boardwalk. No road crossing to the sand.","space":2134,"estimated":true,"source":"Expedia lists 2,134 ft² for Azure 201. Confirm the interior area excluding the balcony."},
   "pugsys-paradise":{"beach":0,"beachNote":"No street crossing. The manager advertises zero steps to the beach. Photos show a raised deck, railings and a sandy dune path. Verify the last stretch and any drop.","space":2250,"estimated":true,"source":"The manager estimates about 2,250 ft²."},
   "great-expectations":{"beach":0,"beachNote":"Private wooden boardwalk leads directly over the dune to sand; two covered Gulf porches and 7 mapped food stops within 500 m.","space":3000,"source":"Vrbo listing and checkout preview both list 3,000 ft²."},
+  "kokomo-30a":{"beach":0,"beachNote":"Direct Gulf-front home in Old Florida Beach (30A) with gated private boardwalk to sand, 4 ocean porches and 3 mapped dining stops within 634 m.","space":2351,"source":"Vrbo checkout preview specifies 2,351 ft²."},
+  "le-fortune":{"beach":0,"beachNote":"Direct Miramar Beach sand access from beachfront row (~24 m from The Brookie), private elevator, splash pool, sunset dining porch and 4 mapped stops.","space":2500,"source":"Vrbo checkout preview specifies 2,500 ft²."},
+  "el-dorado-clearwater":{"beach":1,"beachNote":"Across a quiet residential North Clearwater Beach street (1–2 min walk to sand) with private backyard heated pool.","space":3300,"source":"Vrbo listing and checkout preview specify 3,300 ft².","foodUnknown":true,"foodNote":"No OSM restaurants mapped within 800 m of the North Clearwater Beach residential pin; Mandalay Ave dining and Pier 60 are a ~3 min drive (~15–20 min walk) south."},
+  "modern-oceana":{"beach":0,"beachNote":"Direct Treasure Island beachfront building with wide white sand and beachfront sun deck; two side-by-side units joined by an internal pass-through door.","space":3804,"source":"Vrbo checkout preview lists 3,804 ft² across both connected units (listing text quotes 1,902 ft²)."},
   "dune-allen-4kings":{"beach":0,"beachNote":"Direct access onto 64 ft of private beach with Gulf-front balconies on every bedroom.","space":3000,"source":"Airbnb listing specifies 3,000 ft².","foodUnknown":true,"foodNote":"No named stops mapped within 800 m on OSM. Vrbo twin lists Tom Thumb 6 min walk, Vue on 30a 11 min, Renaissance French 16 min, Stinky’s 17 min."},
   "winston-224":{"beach":0,"beachNote":"Direct private beach access off the 1st-floor fire-pit patio with stairs to sand; 7 mapped Rosemary Beach dining stops within 785 m.","space":3409,"source":"Vrbo checkout preview lists 3,409 ft²."},
   "the-brookie":{"beach":0,"beachNote":"Direct wooden boardwalk to Miramar Beach sand; elevator and 4 food stops within 732 m across Scenic Gulf Drive.","space":2500,"source":"Vrbo checkout preview lists 2,500 ft²."},
