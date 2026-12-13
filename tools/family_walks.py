@@ -11,6 +11,9 @@ areas={i['id']:(i['lat'],i['lng']) for i in site['options']}
 sources={'bungalow':'crescent','surfside-house':'surf','alexander':'seacoast','bw6':'broad','lyfe4111':'lyfe','roami250':'roami','sole_pair':'sole','vrbo1939329':'galt','w':'w',
          'villa-del-sol':'ami','southern-exposure':'siesta','summer-house':'siesta'}
 areas.update({'bungalow':(27.24981,-82.53441),'surfside-house':(26.02075,-80.11594),'villa-del-sol':(27.526238,-82.73642),'southern-exposure':(27.2755,-82.5671),'summer-house':(27.2764,-82.5669)})
+# The manager's approximate map position for the home on Magnolia Avenue.
+sources['happy-ours']='ami'
+areas['happy-ours']=(27.5248818,-82.7359934)
 def create(key,source):
     data=json.loads((directory/f'guide-{source}map.json').read_text())['elements']
     lat,lon=areas[key]

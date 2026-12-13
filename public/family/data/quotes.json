@@ -24,7 +24,8 @@
       "refund": "Unresolved. FAQ mentions a nonrefundable deposit and a 14-day cutoff. Obtain the property-specific terms.",
       "stage": "itemized manager quote, 9 adults and 1 child (no age input)",
       "url": "https://skyrun.com/anna-maria-island/vrp/unit/Villa-Del-Sol--AMIS--67--15/",
-      "nights": 6
+      "nights": 6,
+      "rechecked_local_date": "2026-12-13"
     },
     {
       "id": "villa-del-sol",
@@ -136,6 +137,38 @@
       "stage": "Checkout preview for 10 guests, 9 adults and 1 infant. Two adjoining units in one booking.",
       "refund": "Nonrefundable.",
       "url": "https://www.vrbo.com/20279484ha?chkin=2026-12-26&chkout=2027-01-02&adults=9&children=1_1"
+    },
+    {
+      "id": "happy-ours",
+      "checked_local_date": "2026-12-13",
+      "checkin": "2026-12-26",
+      "checkout": "2026-12-31",
+      "nights": 5,
+      "research_only": true,
+      "channel": "Once Upon a Beach",
+      "usd_total": 17768.12,
+      "usd_before_tax": 15724,
+      "usd_tax": 2044.12,
+      "usd_due_at_booking": 17768.12,
+      "stage": "Direct quote with 9 adults and 1 child selected. Optional travel insurance excluded. No age selector.",
+      "refund": "Inside 14 days, only nights the manager rebooks qualify for a refund, less the processing fee.",
+      "url": "https://www.onceuponabeachami.com/rentals/happy-ours"
+    },
+    {
+      "id": "happy-ours",
+      "checked_local_date": "2026-12-13",
+      "checkin": "2026-12-26",
+      "checkout": "2026-12-31",
+      "nights": 5,
+      "research_only": true,
+      "channel": "Vrbo",
+      "usd_total": 19472.61,
+      "usd_before_tax": 17482.5,
+      "usd_tax": 1990.11,
+      "usd_discount": 1512,
+      "stage": "Checkout preview for 10 guests. Discount already included.",
+      "refund": "Nonrefundable rate.",
+      "url": "https://www.vrbo.com/5157395?chkin=2026-12-26&chkout=2026-12-31&adults=9&children=1_1"
     }
   ],
   "photos_villa_del_sol": {

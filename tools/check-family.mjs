@@ -47,6 +47,14 @@ for(const s of stays){
 }
 assert.equal(readdirSync(root+'photos',{recursive:true}).filter(n=>n.endsWith('.webp')).length,assets.size)
 for(const q of market.quotes){
+  const stay=stays.find(s=>s.id===q.id)
+  assert(stay,'Unregistered quote for '+q.id)
+  assert.equal(q.nights,(Date.parse(q.checkout)-Date.parse(q.checkin))/86400000,q.id)
+  if(!market.nights_supported.includes(q.nights))assert(q.research_only,q.id+' is outside the shortlist windows')
+  if(q.research_only){
+    assert(stay.status,q.id+' must stay out of the shortlist')
+    assert(q.refund&&q.checked_local_date&&q.url.startsWith('https://'),q.id)
+  }
   const base=q.usd_before_tax??(q.usd_rent+q.usd_reservation_fees+q.usd_processing_fee+q.usd_linen_fee)
   assert.equal(cents(base+q.usd_tax),cents(q.usd_total))
 }
@@ -76,9 +84,22 @@ for(let i=1;i<bounds.length;i++)assert(bounds[i-1][1]>=bounds[i][0],'Gap in lati
 console.log(stays.length+' layouts, '+pics+' gallery images, '+assets.size/2+' new originals with thumbnails, '+Object.keys(coverage).length*5+' search links checked.')
 
 // Validate the five displayed measures separately from the adjustable fit scores.
-import {liveRows,baselineRows,place,pack,measures} from '../public/family/rankings.js'
-const rows=liveRows(stays.map(s=>({...s,pics:[],quotes:market.quotes.filter(q=>q.id===s.id),local:walks[s.id]})))
+import {liveRows,baselineRows,place,pack,measures,overview,dimensions} from '../public/family/rankings.js'
+const populated=stays.map(s=>({...s,pics:[],quotes:market.quotes.filter(q=>q.id===s.id),local:walks[s.id]}))
+const rows=liveRows(populated)
 const row=id=>rows.find(r=>r.id===id)
+for(const s of populated.filter(s=>s.compareWith)){
+  assert(s.status&&!row(s.id)&&row(s.compareWith),s.id+' must reference a shortlisted stay')
+  assert(s.photoCredit&&s.quotes.some(q=>q.research_only),s.id)
+  const panel=overview(populated,s.id,true)
+  assert.equal((panel.match(/data-hint=/g)||[]).length,5,s.id)
+  assert(!panel.includes('#rankings/'),s.id)
+}
+const happy=populated.find(s=>s.id==='happy-ours')
+assert.equal(happy.compareWith,'villa-del-sol')
+assert.deepEqual(happy.quotes.map(q=>[q.nights,q.usd_total]),[[5,17768.12],[5,19472.61]])
+assert.equal(photos[happy.folder].length,43)
+assert.deepEqual([dimensions[happy.id].space,happy.units,happy.local.food.length,dimensions[happy.id].beach],[3800,1,8,0])
 assert.deepEqual(measures.map(m=>m.id),['price','space','together','food','beach'])
 assert(!row('w')&&!row('vrbo1939329'))
 assert.deepEqual(row('surfside-house').values,[7295.96,1440,4,20,1])

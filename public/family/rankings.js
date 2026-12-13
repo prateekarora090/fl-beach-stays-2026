@@ -11,6 +11,7 @@ export const measures = [
   {id:'beach',name:'Beach',help:'Minutes to the sand',dir:1}
 ]
 export const dimensions = {
+  'happy-ours':{space:3800,estimated:true,source:'The manager estimates 3,800 ft² in the listing Q&A.',beach:0,beachNote:'Direct path across the dunes with steps.'},
   bungalow:{space:1249,estimated:true,source:'Likely 1,249 sq ft for the combined duplex, matching the manager’s property number and the local duplex record. Verify with the host.',beach:3},
   'surfside-house':{space:1440,source:'Travelocity lists 1,440 sq ft for this house.',beach:1},
   bw6:{space:2814,estimated:true,source:'Property records show 2,814 sq ft. Google Travel advertises 3,000. The original planner used 2,901. Ranked using the lower estimate.',beach:2},
@@ -31,14 +32,15 @@ const level=(n,joined=false)=>joined?3:n==null?null:n===1?4:n===2?2:n===3?1:0
 const together=['Separate rooms','3 units','2 units','2 joined','One home']
 const marker=row=>row.values[2]===4?'home':row.values[2]===3?'joined':row.values[2]===0?'rooms':'units'
 const palette=['#096960','#af5e0b','#1e6ba6','#9052b5','#ac4363','#457239','#4a509a','#965912','#19768d','#a14820','#4a7772','#a85185']
+function measuredStay(s,i){
+  const d=dimensions[s.id]||{}
+  const food=d.foodUnknown?null:s.local.food.length
+  return {...mapRow(s),date:s.date,values:[s.price,d.space??null,level(s.units,s.joined),food,d.beach??null],
+    kind:s.kind,uncertain:!s.quotes?.length,notes:d,rooms:s.rooms,color:palette[i%palette.length],
+    img:s.pics.find(p=>p.id===s.hero[0])?.thumb,href:'#stay/'+s.id}
+}
 export function liveRows(stays){
-  return stays.filter(s=>!s.status).map((s,i)=>{
-    const d=dimensions[s.id]||{}
-    const food=d.foodUnknown?null:s.local.food.length
-    return {...mapRow(s),date:s.date,values:[s.price,d.space??null,level(s.units,s.joined),food,d.beach??null],
-      kind:s.kind,uncertain:!s.quotes?.length,notes:d,rooms:s.rooms,color:palette[i%palette.length],
-      img:s.pics.find(p=>p.id===s.hero[0])?.thumb,href:'#stay/'+s.id}
-  })
+  return stays.filter(s=>!s.status).map(measuredStay)
 }
 export function baselineRows(site){
   return site.options.map(s=>{
@@ -93,7 +95,14 @@ function familyRanks(rows,id){
 }
 export function overview(stays,id,detail=false){
   const rows=liveRows(stays),row=rows.find(r=>r.id===id)
-  if(!row)return ''
+  if(!row){
+    const stay=stays.find(s=>s.id===id)
+    if(!stay?.compareWith)return ''
+    const r=measuredStay(stay,0)
+    return `<section class="at-a-glance"><div><b>Research only · ${text(stay.status)}</b><button type="button" class="map-jump" data-locate="${id}">Map ↗</button></div>
+      <div class="rank-strip">${join(measures.map((m,i)=>`<button class="measured" type="button" data-hint="${text(meaning(r,i))}" aria-label="${text(m.name+' · '+meaning(r,i))}"><span><small>${m.name}</small><em>${value(r,i,true)}${i===1&&r.values[i]!=null?' ft²':''}</em></span></button>`))}</div>
+      ${detail?`<p class="fine">${text(r.notes.source||'')} ${text(r.notes.beachNote||'')} Only shortlisted stays receive a rank.</p>`:''}</section>`
+  }
   return `<section class="at-a-glance"><div><b>How it ranks</b><button type="button" class="map-jump" data-locate="${id}">Map ↗</button><a href="#rankings/${id}">See all ${rows.length} stays →</a></div>${familyRanks(rows,id)}
   ${detail?`<p class="fine">${text(row.notes.source||'Floor area is unconfirmed.')} ${text(row.notes.beachNote||'')} T denotes a tie. Price estimates include only the charges shown. Food counts are samples.</p>`:''}</section>`
 }
