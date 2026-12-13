@@ -1,0 +1,86 @@
+"""Build schematic walk maps and a named food sample from small OSM extracts.
+Usage from root: python3 tools/family_walks.py /private/tmp
+Only road network estimates. No stroller, crossing, open-hours or access guarantee.
+"""
+import json, math, sys, heapq, re
+from collections import defaultdict
+from pathlib import Path
+directory=Path(sys.argv[1])
+site=json.loads(Path('public/data/site_data.json').read_text())
+areas={i['id']:(i['lat'],i['lng']) for i in site['options']}
+sources={'alexander':'seacoast','bw6':'broad','lyfe4111':'lyfe','roami250':'roami','sole_pair':'sole','vrbo1939329':'galt','w':'w',
+         'villa-del-sol':'ami','southern-exposure':'siesta','summer-house':'siesta'}
+areas.update({'villa-del-sol':(27.526238,-82.73642),'southern-exposure':(27.2755,-82.5671),'summer-house':(27.2764,-82.5669)})
+def create(key,source):
+    data=json.loads((directory/f'guide-{source}map.json').read_text())['elements']
+    lat,lon=areas[key]
+    scale=111320*math.cos(math.radians(lat))
+    def xy(a,b): return round((b-lon)*scale),round((lat-a)*111132)
+    nodes={x['id']:xy(x['lat'],x['lon']) for x in data if x['type']=='node'}
+    graph=defaultdict(list)
+    edges,roads,coast,places=[],[],[],[]
+    for obj in data:
+        tags=obj.get('tags',{})
+        ids=obj.get('nodes',[])
+        points=[nodes[n] for n in ids if n in nodes]
+        if len(points)>1:
+            if tags.get('natural')=='coastline': coast.append(points)
+            h=tags.get('highway')
+            if h in ['primary','secondary','tertiary','residential','footway','path','pedestrian','living_street','service','unclassified','track','steps','cycleway'] and tags.get('access') not in ['private','no'] and tags.get('foot')!='no':
+                if h not in ['service','footway','steps','path','cycleway']: roads.append(points)
+                for a,b in zip(ids,ids[1:]):
+                    if a in nodes and b in nodes:
+                        weight=math.dist(nodes[a],nodes[b])
+                        edges.append((a,b))
+                        graph[a].append((b,weight))
+                        graph[b].append((a,weight))
+        name=tags.get('name')
+        kind=tags.get('amenity') or tags.get('shop')
+        if name and kind in ['restaurant','fast_food','cafe','bakery','coffee']:
+            if obj['type']=='node': p=nodes[obj['id']]
+            elif points: p=tuple(round(sum(r)/len(r)) for r in zip(*points))
+            else: continue
+            places.append((name,kind,p))
+    if key=='bw6':
+        places.extend((name,t,xy(y,x)) for x,y,t,name in site['foodPois'] if name in ['Margaritaville Coffee Shop','El Aleph Coffee Haus',"Giorgio's Bakery & Bistro"])
+    # Snap to the closest passable segment; retain the length of both connectors.
+    def snap(p):
+        def projection(a,b):
+            x,y=nodes[a]
+            dx,dy=nodes[b][0]-x,nodes[b][1]-y
+            f=max(0,min(1,((p[0]-x)*dx+(p[1]-y)*dy)/(dx*dx+dy*dy or 1)))
+            q=(round(x+dx*f),round(y+dy*f))
+            return math.dist(q,p),q,a,b
+        return min(projection(a,b) for a,b in edges)
+    start,q,a,b=snap((0,0))
+    paths={}
+    queue=[(start+math.dist(nodes[n],q),n,[q,nodes[n]]) for n in [a,b]]
+    heapq.heapify(queue)
+    while queue:
+        cost,n,path=heapq.heappop(queue)
+        if n in paths: continue
+        paths[n]=(cost,path)
+        for m,d in graph[n]:
+            if m not in paths and cost+d<1450: heapq.heappush(queue,(cost+d,m,path+[nodes[m]]))
+    food=[]
+    for name,kind,p in places:
+        if math.hypot(*p)>850: continue
+        last,r,c,d=snap(p)
+        options=[(paths[n][0]+math.dist(nodes[n],r)+last,paths[n][1]+[r]) for n in [c,d] if n in paths]
+        if {a,b}=={c,d}: options.append((start+math.dist(q,r)+last,[q,r]))
+        if not options or last>90: continue
+        cost,path=min(options)
+        if cost>800: continue
+        food.append(dict(name=name,kind=kind,m=round(cost),point=p,path=path))
+    unique={}
+    for f in sorted(food,key=lambda p:p['m']):
+        k=re.sub('[^a-z]','',f['name'].lower()).rstrip('s')
+        unique.setdefault(k,f)
+    food=list(unique.values())
+    if key=='alexander':
+        # Hotel website lists both businesses on site. No invented street routes.
+        food=[dict(name=name,kind=kind,m=0,point=[0,0],path=[[0,0]]) for name,kind in [('Hotel coffee shop','cafe'),('Silan','restaurant')]]
+    print(key,round(start),len(food),[(f['name'],f['m']) for f in food[:9]])
+    return dict(origin=(lat,lon),roads=roads,coast=coast,food=food)
+result={k:create(k,v) for k,v in sources.items()}
+Path('public/family/data/walks.json').write_text(json.dumps(result,separators=(',',':'),ensure_ascii=False))

@@ -1,0 +1,171 @@
+{
+  "checked": "2026-12-12",
+  "timezone": "America/New_York",
+  "source": "Vrbo US desktop search, sorted by Recommended",
+  "party": {
+    "adults": 9,
+    "infants": 1,
+    "age": 1
+  },
+  "minimumBedrooms": 4,
+  "currency": "USD",
+  "evidence": "Dates below follow chronological order. Each map pin price is a rounded nightly amount. Search-card stay prices include fees. Taxes and final checkout were not verified. An absent pin does not establish unavailability.",
+  "method": "Counted priced map pins in every results page, ignoring fillers explicitly labeled sold out. Deduplicated across dates by map title after removing the nightly price. Different titles may be duplicate homes. Used marker placement and title to screen coastal prospects, then checked selected cards and listing pages.",
+  "area": "Northern extension from Pompano through Hillsboro, Deerfield, Boca, Highland Beach and Delray",
+  "geography": "Deerfield Beach Pier destination (6127757), centered on 26.3164, -80.0756. Core map centered near 26.273, -80.171 at zoom 11.02, approximate displayed extent 26.10–26.45 N and -80.31 to -80.035 W. Inspected northern extension coastal markers from 26.215 N and east of -80.102 W. Delray Beach special listing search covered 26.46 N separately.",
+  "limits": "The ranked hub includes spillover into Fort Lauderdale and inland homes. Individual city searches and a finely tiled coast remain open. Delray #2373711 was tested directly and excluded from ranked-hub counts. Drive to Miami requires separate checking.",
+  "windows": [
+    {
+      "start": "2026-12-25",
+      "end": "2026-12-31",
+      "priced": 37,
+      "pages": [
+        37
+      ],
+      "soldOutPins": 13,
+      "url": "https://www.vrbo.com/search?destination=Deerfield+Beach+Pier%2C+Deerfield+Beach%2C+Florida%2C+United+States+of+America&startDate=2026-12-25&endDate=2026-12-31&adults=9&children=1_1&regionId=6127757&sort=RECOMMENDED&latLong=26.316405%2C-80.075646&bedroom_count_gt=4"
+    },
+    {
+      "start": "2026-12-25",
+      "end": "2027-01-01",
+      "priced": 39,
+      "pages": [
+        39
+      ],
+      "soldOutPins": 11,
+      "url": "https://www.vrbo.com/search?destination=Deerfield+Beach+Pier%2C+Deerfield+Beach%2C+Florida%2C+United+States+of+America&startDate=2026-12-25&endDate=2027-01-01&adults=9&children=1_1&regionId=6127757&sort=RECOMMENDED&latLong=26.316405%2C-80.075646&bedroom_count_gt=4"
+    },
+    {
+      "start": "2026-12-26",
+      "end": "2027-01-01",
+      "priced": 39,
+      "pages": [
+        39
+      ],
+      "soldOutPins": 11,
+      "url": "https://www.vrbo.com/search?destination=Deerfield+Beach+Pier%2C+Deerfield+Beach%2C+Florida%2C+United+States+of+America&startDate=2026-12-26&endDate=2027-01-01&adults=9&children=1_1&regionId=6127757&sort=RECOMMENDED&latLong=26.316405%2C-80.075646&bedroom_count_gt=4"
+    },
+    {
+      "start": "2026-12-26",
+      "end": "2027-01-02",
+      "priced": 43,
+      "pages": [
+        43
+      ],
+      "soldOutPins": 7,
+      "url": "https://www.vrbo.com/search?destination=Deerfield+Beach+Pier%2C+Deerfield+Beach%2C+Florida%2C+United+States+of+America&startDate=2026-12-26&endDate=2027-01-02&adults=9&children=1_1&regionId=6127757&sort=RECOMMENDED&latLong=26.316405%2C-80.075646&bedroom_count_gt=4"
+    },
+    {
+      "start": "2026-12-27",
+      "end": "2027-01-02",
+      "priced": 42,
+      "pages": [
+        42
+      ],
+      "soldOutPins": 8,
+      "url": "https://www.vrbo.com/search?destination=Deerfield+Beach+Pier%2C+Deerfield+Beach%2C+Florida%2C+United+States+of+America&startDate=2026-12-27&endDate=2027-01-02&adults=9&children=1_1&regionId=6127757&sort=RECOMMENDED&latLong=26.316405%2C-80.075646&bedroom_count_gt=4"
+    }
+  ],
+  "totals": {
+    "pages": 5,
+    "pricedPins": 200,
+    "soldOutFillers": 50,
+    "distinctPricedTitles": 54,
+    "titlesAlsoInFortLauderdaleBeach": 48,
+    "uniqueTitlesAcrossBoth": 84
+  },
+  "candidates": [
+    {
+      "name": "Direct Oceanfront newly remodeled estate",
+      "url": "https://www.vrbo.com/2581017",
+      "area": "Highland Beach",
+      "stay": [
+        21379,
+        24852,
+        20390,
+        24852,
+        21379
+      ],
+      "stage": "Each stay priced on a corresponding search card. The December 27 listing offered a request to book. Acceptance and taxes unresolved.",
+      "layout": "6BR, sleeps 12. Three kings and three queens, 5.5 baths. Kitchen, lawn, private heated pool. Listing claims 6,000 square feet.",
+      "beach": "Direct oceanfront per listing and guest review. Vrbo gives a one-minute walk to Atlantic Dunes Park Beach.",
+      "food": "Vrbo lists Latitudes at Delray Sands and Cabanas Bar and Grille six minutes on foot. Next three restaurant examples require drives. No cafe cluster established.",
+      "rating": "4/10 from one verified stay in November 2023, reviewed Dec 22, 2023. Host acceptance field 0% when checked.",
+      "decision": "High-risk hold. Guest reported ant traps within child reach, discolored water, hot water issues, failed air conditioning, a dirty pool and poor host response. Current condition unknown.",
+      "photos": [
+        "https://media.vrbo.com/lodging/74000000/73660000/73655400/73655301/7e02f227.jpg",
+        "https://media.vrbo.com/lodging/74000000/73660000/73655400/73655301/8381151a.jpg",
+        "https://media.vrbo.com/lodging/74000000/73660000/73655400/73655301/2b14222a.jpg",
+        "https://media.vrbo.com/lodging/74000000/73660000/73655400/73655301/ec6d79ab.jpg"
+      ]
+    },
+    {
+      "name": "Charming Delray Beach House",
+      "url": "https://www.vrbo.com/2373711",
+      "searchExample": "https://www.vrbo.com/search?startDate=2026-12-26&endDate=2027-01-01&selected=69389534&regionId=7640&adults=9&children=1_1&destination=Delray+Beach%2C+Florida%2C+United+States+of+America&sort=RECOMMENDED",
+      "stage": "Directly tested listing with nine adults and one child age one. Each of the five date windows returned a check-in restriction on the selected property and a sold-out map marker.",
+      "layout": "5BR, nine beds, sleeps 10. A three-bedroom main house and two-bedroom guest house share a courtyard with a heated saltwater pool and spa. 3.5 baths.",
+      "rating": "10/10 from 25 reviews.",
+      "beach": "Delray Public Beach 3 min, 0.3 km.",
+      "food": "Atlantic Avenue 3 min, Boston’s 4 min, Pura Vida Miami 5 min, Deck 84 9 min on foot via Vrbo neighborhood information.",
+      "decision": "Exclude on dates. An apparently selectable calendar was contradicted by the dated search response."
+    }
+  ],
+  "titleCode": "Each digit counts priced pins with this normalized title in the corresponding date window. Zero means absent, not confirmed unavailable. A two means there were two pins with this title.",
+  "titles": {
+    "Amazing Waterfront Home with Generous Outdoor Space in Seven Isles/Las Olas": "00100",
+    "Fort Lauderdale 8BR Duplex for 24 | 2 Saltwater Pools, Near Las Olas & Beach": "11111",
+    "Casa Las Olas | Pool, Hot Tub & Cold Plunge Pool": "11111",
+    "Freedom House • Urban Oasis • Eclectic Retreat • Fort Lauderdale FL • SLEEPS 25!": "11111",
+    "A beautiful beach paradise": "11111",
+    "Magnificent estate in the prestigious area.2 miles from the beach .": "11111",
+    "Luxury 7BR Waterfront Villa w/ Rooftop, Pool & Dock – Sleeps 14 near Las Olas": "11111",
+    "Waterfront Luxury Retreat on the Intracoastal": "11111",
+    "Waterfront Residence / Heated Pool / grand outdoor / Lime Key": "11111",
+    "\"MIA Casa\"! 4BR 3Bath 2500Sqft home 5 min to Beach": "11111",
+    "Villa Allure - Luxury Beach Villa with Heated Pool & Spa and Rooftop": "11111",
+    "4BR Fort Lauderdale Townhome | Heated Pool": "22222",
+    "Luxury 5 Villa Heated Pool near Beach & Casino": "00111",
+    "Great for Large Gatherings–Sleeps 30–PalmWaveStays": "11111",
+    "★★★★★ Spacious Modern Coastal Retreat w/ Pool Minutes from the Beach- NO SMOKING": "00100",
+    "Salty Fox – 5BD Oasis w/ Spa, Beach & Downtown": "11111",
+    "Hot Tub! Roof Top w/ Firepit and Water Front Views": "00222",
+    "Spacious 7-bedroom house in amazing Fort Lauderdale with AC": "11111",
+    "Heated Salt Water Pool - 1.5 Miles to the Beach": "11111",
+    "Bel Air Beauty: 4BR, Private Pool & Comfort Steps from the Beach - NO SMOKING": "00100",
+    "4-bedroom 3 bathroom room house with AC with Private Pool in great Pompano Beach": "11111",
+    "Pompano beach, Florida house": "11111",
+    "Great for Large Gatherings–Sleeps 19–PalmWaveStays": "00111",
+    "Modern luxe home | Heated pool | Game room": "11111",
+    "Modern 4BR Home w/ Pool, Games near Beach & FLL": "11111",
+    "\"MIA GETAWAY!\" 4BR 2100Sqft in Fort Lauderdale": "11111",
+    "5BR | Theater + Arcade | Heated Pool & Hot Tub": "11111",
+    "\"MIA Retreat\"! 4BR 2300Sqft in Ft Lauderdale": "11111",
+    "4 bedroom, 2 bath, king bed, near FTL marine center & Port Everglades": "00111",
+    "Private gated house close to the beach. 5 bed rooms , 4 bathrooms , POMPANO": "11111",
+    "Home w Guest House Managed by BNR Vacation Rentals": "11100",
+    "4-bedroom Beach Mansion 3 minute Drive to perfect Pompano Beach": "11111",
+    "Deluxe Haven: Modern Elegance & Comfort, Beach": "11111",
+    "Bliss by V • Luxury Retreat • 5 Mi to Beach": "11111",
+    "Walk to beach / Heated Pool / Ample residence / Marlin Key": "11010",
+    "Waterfront Compound / 2 Heated Pools / SaltAire & Lime Keys": "11010",
+    "Waterfront | Heated pool | Dock Access | Your Own Resort | SaltAire Key | RESlDENCES": "11010",
+    "Walk To Beach / Heated Pool / Serenity at its Finest / Mango Key": "11010",
+    "New Luxurious Modern Home with Custom Glass Elevator To The Rooftop Veranda": "01010",
+    "Spacious Luxury Oasis Getaway w/pool 15 mins from beach": "11000",
+    "Spectacular Tropical Glass Masterpiece ~ Heated Pool ~ Game Room ~ Private Dock!": "01010",
+    "Heated Pool, Sunny Escape, 4 bedroom, 9 beds, 4 bathrooms": "10000",
+    "4BD Villa: 4-Hole Mini Putt, Heated Salt Pool, Wooden Playset": "00010",
+    "Caribbean Paradise Compound | Pool, Hot Tub & Bar": "00001",
+    "Fort Lauderdale Beach 8BR Modern Retreat": "00001",
+    "Modern 8Br Beach Home": "00001",
+    "Blackrock Lux ~ High-End Designer Oasis ~ 7min from Airport ~ EV Charger": "00001",
+    "Lauderdale Luxe Retreat- spacious 4 bedroom with pool": "00001",
+    "Renovated house w/ saltwater pool & huge backyard In Coral Springs": "11111",
+    "A Place You'll Surely Enjoy! 4 Relaxing Units, Short Drive to Boca Tierra Park": "11111",
+    "Direct Oceanfront newly remodeled estate": "11111",
+    "Beautiful Two-Story Waterfront Home 4 BR And 3 1/2 Bath with pool and hot tub. .": "01010",
+    "Spacious 5-bedroom house in wonderful Lauderhill with AC": "00001",
+    "Family Paradise | Pool •Tennis CT •Treehouse & Fire Pit": "00001"
+  }
+}

@@ -1,0 +1,129 @@
+// This view surfaces search evidence. A hit in a date column never means a booking.
+let activeMap
+const dates=['Dec 25–31','Dec 25–Jan 1','Dec 26–Jan 1','Dec 26–Jan 2','Dec 27–Jan 2']
+const areas={
+ outer:['Northern barrier',26.272,-80.082],
+ extension:['Deerfield & north',26.3164,-80.0756],
+ north:['Fort Lauderdale',26.135,-80.104],
+ barrier:['Barrier island',26.179,-80.098],
+ central:['Hollywood Beach',26.016,-80.116],
+ sunny:['Sunny Isles',25.941,-80.121],
+ south:['Miami Beach',25.809,-80.125],
+ key:['Key Biscayne',25.69,-80.159]
+}
+function coast(groups,focus){
+  const el=document.getElementById('coast')
+  if(!el)return
+  if(!window.maplibregl){
+    const script=document.createElement('script')
+    script.src='../vendor/maplibre-gl.js'
+    script.onload=()=>{if(window.maplibregl&&el.isConnected)coast(groups,focus)}
+    document.head.append(script)
+    return
+  }
+  try{
+    activeMap?.remove()
+    activeMap=new maplibregl.Map({container:el,style:'https://tiles.openfreemap.org/styles/positron',center:[-80.12,26.0],zoom:8.5,scrollZoom:false})
+    activeMap.fitBounds([[-80.21,25.65],[-80.05,26.40]],{duration:0,padding:45})
+    const boundaries=groups.flatMap(([key,g])=>{
+      const bounds=new URL(g.windows[0].url).searchParams.getAll('mapBounds')
+      if(bounds.length!==2)return []
+      const [[bottom,left],[top,right]]=bounds.map(b=>b.split(',').map(Number))
+      return [{type:'Feature',properties:{key},geometry:{type:'Polygon',coordinates:[[[left,bottom],[right,bottom],[right,top],[left,top],[left,bottom]]]}}]
+    })
+    activeMap.on('load',()=>{
+      if(!el.isConnected)return
+      activeMap.addSource('bounds',{type:'geojson',data:{type:'FeatureCollection',features:boundaries}})
+      activeMap.addLayer({id:'selected',source:'bounds',type:'fill',filter:['==','key',document.querySelector('.chosen')?.dataset.region||'central'],paint:{'fill-color':'#0b8372','fill-opacity':0.17,'fill-outline-color':'#185249'}})
+    })
+    activeMap.addControl(new maplibregl.NavigationControl({showCompass:false}),'top-right')
+    for(const [key] of groups){
+      const [name,lat,lon]=areas[key]
+      const b=document.createElement('button')
+      b.className='pin'
+      b.textContent=name
+      b.onclick=()=>focus(key)
+      new maplibregl.Marker({element:b}).setLngLat([lon,lat]).addTo(activeMap)
+    }
+    window.addEventListener('hashchange',()=>{activeMap?.remove();activeMap=null},{once:true})
+  }catch{el.textContent='Map unavailable. The same search areas are listed alongside.'}
+}
+export function research({site,coverage,stays,axes,weights,page,escape:e,join,link,fit,tile,dollars}){
+  const groups=Object.entries(coverage).sort(([a],[b])=>areas[b][1]-areas[a][1])
+  const priced=groups.reduce((sum,[,g])=>sum+g.windows.reduce((n,w)=>n+w.priced,0),0)
+  const evidence=groups.flatMap(([key,g])=>(g.candidates||[]).map(c=>({...c,key})))
+  const archive=groups.flatMap(([key,g])=>Object.entries(g.titles||{}).map(([name,sequence])=>({key,name,sequence})))
+  const reference=stays.filter(s=>s.status)
+  const shots=(folder,n)=>join(Array.from({length:n},(_,i)=>`<button class="photo" data-screen="${folder}" data-index="${i}"><img src="photos/${folder}/0${i}_t.webp" alt="${folder} · listing image ${i+1}"></button>`))
+  page.innerHTML=`<section class="intro"><div><span class="kicker">Research · Dec 12, 2026 ET</span><h1>What did we actually check?</h1>
+   <p>Vrbo map results for nine adults and a one-year-old, with four or more bedrooms.</p></div><a href="../">Full original explorer ↗</a></section>
+   <div class="links subnav"><a href="#zones" data-anchor="zones">Coverage</a><a href="#leads" data-anchor="leads">Vrbo listings</a><a href="#watch" data-anchor="watch">Near misses</a><a href="#rank" data-anchor="rank">Ratings</a><a href="#index" data-anchor="index">Original index</a></div>
+   <section id="zones" class="zones"><div id="coast" aria-label="Map of regional search centers"></div><div>
+   <h2>${priced.toLocaleString()} priced appearances</h2>
+   <p>${groups.length} overlapping searches × five date windows. Counts repeat homes across dates and areas. Choose an area for its method and map bounds where recorded. Select a count to reopen that search.</p>
+   <div class="scroll"><table class="audit"><thead><tr><th>Search area</th>${join(dates.map(s=>`<th>${s}</th>`))}</tr></thead><tbody>
+   ${join(groups.map(([key,g])=>`<tr data-region="${key}"><th><button data-zone="${key}">${areas[key][0]}</button></th>${join(g.windows.map(w=>`<td>${w.url?link(w.url,String(w.priced)):w.priced}</td>`))}</tr>`))}</tbody></table></div>
+   <div id="explain" class="paper"></div></div></section>
+   <p class="fine">Fort Lauderdale to Miami is about ${link('https://www.travelmath.com/driving-time/from/Fort%2BLauderdale%2C%2BFL/to/Miami%2C%2BFL','36 minutes city to city')}. Beach departures and holiday traffic can take longer than an hour. The four-hour drives refer to the Gulf.</p>
+   <p class="caution"><b>Where the search stops.</b> These are observed map results. A missing result can reflect a map boundary, ranking, occupancy rules or a minimum stay. The two-unit checks are targeted. The Miami-area two-bedroom pass screened another 288 priced pins on the main dates for five adults plus an infant. Only selected partners were repriced for four adults. Northern extensions are exploratory. The Gulf houses were priced separately. No checkout, hold or payment was submitted.</p>
+   <details class="paper wcheck"><summary>W Fort Lauderdale · 10 additional searches · no confirmed pair</summary><p>We searched the block around 401 N Fort Lauderdale Beach Blvd for two-bedroom units, once for five adults and the infant and once for four adults, on all five dates. 56 appearances across nine titles. None was clearly at the W. Owners can omit the building name and pins can be approximate. ${link('data/vrbo-w.json','All W searches')}</p></details>
+   <section id="leads"><div class="line"><h2>Vrbo listing checks</h2><input type="search" id="find" placeholder="Search title, ID or area" aria-label="Search Vrbo"></div>
+   <p class="fine">Five columns follow the dates above. Fees are included where shown. Taxes are unresolved unless stated. A dash means no price captured. Rows labeled nightly use pin rates. Repeat URLs merge into the first region listed in the data. The original ledgers retain all sightings. Expand a title for notes and links.</p>
+   <div id="matches"></div><details class="paper"><summary>Map title inventory · ${archive.length} regional title records</summary><p class="fine">One row per title and region. Each column counts priced pins. Near-identical titles or listings can refer to the same home.</p><div id="titles"></div></details></section>
+   <section id="watch"><div class="line"><h2>Why these didn’t make the cut</h2></div>
+   <div class="cards"><article class="paper"><div class="researchpics">${shots('delray',3)}</div><h3>Highland Beach oceanfront</h3><p>Dec 26 – Jan 1 · $20,390 shown · six bedrooms. Two hotel dining options about six minutes away. The only review, 4/10 in 2023, describes hot water, air-conditioning and pool issues. Current condition unknown.</p>
+   <div class="links">${link('https://www.vrbo.com/2581017','Vrbo 2581017')}${link('https://www.vacationrenter.com/p/376997488','Guest account')}</div></article>
+   <article class="paper"><div class="researchpics">${shots('surf',4)}${shots('coastal',2)}</div><h3>Two addresses near the Broadwalk</h3><p>Dec 27 – Jan 2 · $9,902 shown. Surf Side, $6,516 for 3BR, is about one minute from sand and four from coffee. Coastal Sunset, $3,386 for 2BR, has a 6.8/10 rating and a nonrefundable rate. Pins are ~180 m apart. Verify access, visitor rules and extra fees.</p>
+   <div class="links">${link('https://www.vrbo.com/4535771','Surf Side')}${link('https://www.vrbo.com/pdp/lo/100924322','Coastal Sunset')}</div></article>
+   ${join(reference.map(tile))}</div></section>
+   <section id="rank"><div class="line"><h2>What matters most?</h2><button class="text" id="reset">Reset weights</button></div>
+   <p>Family fit is a weighted average of seven editorial ratings out of 10. The default gives half the weight to beach access and staying together. A high score cannot confirm availability.</p>
+   <div class="weightset">${join(axes.map((a,i)=>`<label>${a} <output>${weights[i]}</output><input type="range" min="0" max="50" step="5" data-weight="${i}" value="${weights[i]}"></label>`))}</div><div id="ranking"></div><p class="fine">Adjustments here only affect this table. Five closed rooms assume four couples and one other adult. The price rating uses the group total and discounts estimates. Quality includes reviews and condition. Baby and work scores reflect setup, with unknown barriers, stairs, desks and Wi-Fi counted as uncertainties.</p></section>
+   <section id="index"><div class="line"><h2>Original planner index</h2><input type="search" id="legacy" aria-label="Filter original planner" placeholder="Filter ${site.options.length} records"></div>
+   <p>The December 7 import carried over 49 listings, 403 photo records, 1,200 food pins and 35 beach polygons. The December 12 review found 63 listings on GitHub. Availability labels and estimates in the original planner are historical.</p>
+   <div class="links">${link('https://fl-beach-stays-2026.pplx.app/','Perplexity original')}${link('../','Main planner')}${link('data/quotes.json','Quote records')}${link('data/walks.json','Walk estimates')}</div><div id="legacyList"></div></section>`
+  page.querySelectorAll('[data-anchor]').forEach(a=>a.onclick=ev=>{ev.preventDefault();document.getElementById(a.dataset.anchor).scrollIntoView()})
+  function focus(key){
+    const g=coverage[key]
+    if(activeMap?.getLayer('selected')) activeMap.setFilter('selected',['==','key',key])
+    page.querySelectorAll('[data-region]').forEach(tr=>tr.classList.toggle('chosen',tr.dataset.region===key))
+    document.getElementById('explain').innerHTML=`<div class="split"><b>${e(g.area||areas[key][0])}</b>${link('data/vrbo-'+(g.ledger||key)+'.json','Ledger')}</div><p>${e(g.geography||'')}</p><p>${e(g.method||'')}</p>`
+  }
+  page.querySelectorAll('[data-zone]').forEach(b=>b.onclick=()=>focus(b.dataset.zone))
+  focus('central')
+  coast(groups,focus)
+  function listingTable(arr,render){
+    return `<div class="scroll"><table class="audit"><thead><tr><th>${arr.length} records</th>${join(dates.map(d=>`<th>${d}</th>`))}</tr></thead><tbody>${join(arr.map(render))}</tbody></table></div>`
+  }
+  const input=page.querySelector('#find')
+  input.oninput=()=>{
+    const q=input.value.toLowerCase().trim()
+    const matches=c=>(c.name+' '+c.url+' '+areas[c.key][0]+' '+(c.area||'')).toLowerCase().includes(q)
+    page.querySelector('#matches').innerHTML=listingTable(evidence.filter(matches),c=>{
+      const amounts=c.stay||c.nightly||[]
+      return `<tr><th><details><summary>${e(c.name)} <small>${areas[c.key][0]} ${c.nightly&&!c.stay?'· nightly':''}</small></summary>
+      ${join(['decision','screen','layout','beach','food','rating','stage'].filter(k=>c[k]).map(k=>`<p>${e(c[k])}</p>`))}${c.url?link(c.url,'Vrbo listing'):''}</details></th>
+      ${join(dates.map((_,i)=>`<td>${Array.isArray(amounts[i])?'from '+dollars(Math.min(...amounts[i])):amounts[i]?dollars(amounts[i]):'–'}</td>`))}</tr>`
+    })
+    page.querySelector('#titles').innerHTML=listingTable(archive.filter(matches),c=>`<tr><th>${e(c.name)} <small>${areas[c.key][0]}</small></th>${join([...c.sequence].map(n=>`<td>${n}</td>`))}</tr>`)
+  }
+  input.oninput()
+  const sliders=[...page.querySelectorAll('[data-weight]')]
+  const rerank=()=>{
+    const w=sliders.map(b=>Number(b.value)),total=w.reduce((a,b)=>a+b)
+    sliders.forEach((s,i)=>s.previousElementSibling.value=w[i])
+    const points=s=>total?Math.round(s.scores.reduce((a,b,i)=>a+b*w[i],0)*10/total):fit(s)
+    const list=stays.filter(s=>!s.status).sort((a,b)=>points(b)-points(a))
+    page.querySelector('#ranking').innerHTML=`<div class="scroll"><table class="audit"><thead><tr><th>${total?'Stay':'Using default weights'}</th>${join(axes.map(a=>`<th>${a}</th>`))}<th>Fit / 100</th></tr></thead><tbody>${join(list.map(s=>`<tr><th><a href="#stay/${s.id}">${s.name}</a></th>${join(s.scores.map(v=>`<td>${v}</td>`))}<td><b>${points(s)}</b></td></tr>`))}</tbody></table></div>`
+  }
+  sliders.forEach(s=>s.oninput=rerank)
+  page.querySelector('#reset').onclick=()=>{sliders.forEach((b,i)=>b.value=weights[i]);rerank()}
+  rerank()
+  const legacy=page.querySelector('#legacy')
+  legacy.oninput=()=>{page.querySelector('#legacyList').innerHTML=join(site.options.filter(s=>(s.name+' '+s.short+' '+s.id+' '+s.area).toLowerCase().includes(legacy.value.trim().toLowerCase())).map(s=>{
+    const match=stays.find(v=>v.id===s.id)
+    const src=s.links?.find(l=>/^https?:/.test(l.url))
+    return `<div>${s.photos[0]?`<img loading="lazy" alt="" src="../${e(s.photos[0].thumb)}">`:'<span></span>'}<span><b>${e(s.short)}</b><small> · ${e(s.area)} · ${s.photos.length} photos</small></span>${match?`<a href="#stay/${s.id}">Guide →</a>`:src?link(src.url,'Source'):''}</div>`
+  }))}
+  legacy.oninput()
+}
