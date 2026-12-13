@@ -1,4 +1,4 @@
-import {dining,delivery} from './food-check.js?v=coast1'
+import {dining,delivery} from './food-check.js?v=porch1'
 import {pricing,source,checked,warning,overage,approaches} from './evidence.js?v=coast1'
 import {shortlist,filters,highlights,listed,pending,topPick,placement,together} from './shortlist.js?v=gulf4'
 import {showMap} from './explore.js?v=coast1'
@@ -6,7 +6,7 @@ import {welcome,ballot,invitation} from './welcome.js?v=coast1'
 import {mapRow,openLocator,metricHints} from './locator.js?v=tide3'
 import {overview,showRankings,dimensions} from './rankings.js?v=coast1'
 import {stays, axes, weights} from './stays.js?v=coast1'
-import {research} from './research.js?v=coast1'
+import {research} from './research.js?v=porch1'
 
 const page = document.querySelector('#page')
 const dialog = document.querySelector('#gallery')
@@ -79,10 +79,10 @@ function card(s){
 function researchLink(s){
   const base=get(s.compareWith)
   if(pending(s)){
-    const d=dimensions[s.id],img=pic(s,s.hero[0])
+    const d=dimensions[s.id]
     const size=d.space?(d.estimated?'~':'')+d.space.toLocaleString('en-US')+' ft²':'Interior size unknown'
     return `<article class="research-stay draft">
-      <a href="#stay/${s.id}"><img loading="lazy" src="${img.src}" alt="${escape(img.cap)}"></a>
+      <div class="prior-shots">${join(s.compare.slice(0,4).map(i=>photosButton(s,i,'mini')))}</div>
       <div><span class="kicker">${s.town} · ${approaches[s.id].label} · ${s.date}</span>
       <div class="split"><h3><a href="#stay/${s.id}">${s.name}</a></h3><b>${dollars(s.price,true)}</b></div>
       <small>${source(s)} · ${s.nights} nights · ${s.taxIncluded?'includes tax':'tax unverified'} · ${s.units===1?'One home':'Multiple units'} · ${s.rooms} · ${size} · ${d.foodUnknown?'Food walk unconfirmed':s.local.food.length+' food stops within 10 min'}</small>
