@@ -203,3 +203,39 @@
  .heading .price small{flex:0 1 auto;overflow-wrap:break-word}
  #statewide .line{flex-wrap:wrap;gap:5px}
 }
+
+/* New research evidence only */
+.meal-review{margin:1.5rem 0;min-width:0;scroll-margin-top:6rem}
+.meal-review .scroll{max-width:100%;overflow:auto}
+.meal-review table.audit{min-width:790px;width:100%;white-space:normal}
+.meal-review .audit :is(td,th){white-space:normal;text-align:left;vertical-align:top;line-height:1.45;padding:.65rem;min-width:7rem}
+.meal-review .audit :is(td,th):first-child{min-width:13rem;max-width:19rem;overflow-wrap:anywhere}
+.meal-review .audit td:nth-child(2){min-width:9rem}
+.meal-review .audit a{font-weight:650}
+.meal-review :is(details,ul){margin:.55rem 0}
+.meal-review summary{color:#096960;cursor:pointer;font-weight:700}
+.meal-review .annex{border-top:1px solid #c9dcd9;padding-top:1rem}
+.meal-review .researchpics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+.meal-review .researchpics button{height:auto;aspect-ratio:1.6}
+.meal-review ul{padding-left:1.25rem}
+.meal-review li{margin-bottom:.6rem}
+.meal-grid,.sweep-inputs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:1rem}
+.sweep-inputs{grid-template-columns:repeat(auto-fit,minmax(min(100%,175px),1fr));align-items:end}
+.sweep-inputs label{min-width:0;font-size:.88rem;font-weight:650}
+.sweep-inputs :is(input,select){display:block;margin-top:.35rem;font:inherit;background:white;border:1px solid #aec9c4;border-radius:.5rem;padding:.6rem;width:100%;color:#143d49}
+.meal-review button:disabled{opacity:.5;cursor:default}
+
+#annex{scroll-margin-top:6rem}
+@media(max-width:760px){
+  #new-meals .audit,#new-meals .audit tbody,#new-meals .audit tr,#new-meals .audit td{display:block;min-width:0;max-width:none;width:100%;padding:0;border:none;box-shadow:none;position:static}
+  #new-meals .audit thead{position:absolute;clip-path:inset(50%);height:1px;width:1px;overflow:hidden}
+  #new-meals .audit tr{padding:12px 0;border-top:1px solid #c9dcd9}
+  #new-meals .audit td{font-size:14px;line-height:1.5;background:transparent}
+  #new-meals .audit td:first-child{font-size:17px;font-weight:700}
+  #new-meals .audit td:nth-child(2){font-size:16px;margin-bottom:6px}
+  #new-meals .audit td:nth-child(2)::after{content:' with tax'}
+  #new-meals .audit td:nth-child(3)::before{content:'On foot · ';font-weight:650}
+  #new-meals .audit td:nth-child(4)::before{content:'Indian delivery at the pin';display:block;font-weight:650;margin-top:6px}
+  #new-meals .audit td:nth-child(5)::before{content:'Food fit · ';font-weight:650}
+  #new-meals .audit td:nth-child(5){margin-top:6px}
+}
