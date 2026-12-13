@@ -207,6 +207,43 @@ import {countVotes} from '../public/family/welcome.js'
 assert.deepEqual(countVotes('🌊 Guest → The Broadwalk House\n🌸 Tiny → Villa Del Sol\n🌊 Guest → Villa Del Sol\nOther text',stays),[{name:'Villa Del Sol',n:2}])
 assert.deepEqual(countVotes('🌊 Alex → A missing home',stays),[])
 
+import {ROSTER,MAX_VOTES,verifyPassword,toggleVote,getVoterPicks,getStayVoters,clearVoterPicks,encodeVoteState,decodeVoteState,mergeVoteStates,importVotesFromText} from '../public/family/votes.js'
+assert.equal(ROSTER.length,10)
+assert.equal(MAX_VOTES,5)
+assert(ROSTER.find(m=>m.id==='myra')?.isKid)
+for(const [id,good,bad] of [
+  ['prateek',['iamprateek','I Am Prateek!','IAMPRATEEK'],'iamshreya'],
+  ['shreya',['iamshreya'],'iamprateek'],
+  ['ut',['iamut','iamutkarsh','I am UT'],'iamvb'],
+  ['vb',['iamvb','iamvaishali'],'iamut'],
+  ['myra',['iammyra','I am Myra'],'iamut'],
+  ['pankaj',['iampankaj'],'iamseema'],
+  ['seema',['iamseema'],'iampankaj'],
+  ['simran',['iamsimran'],'iamshreya'],
+  ['sp-singh',['iamspsingh','iamsp','I am SP Singh'],'iamtanuja'],
+  ['tanuja-singh',['iamtanujasingh','iamtanuja','I am Tanuja'],'iamsp']
+]){
+  for(const pw of good)assert(verifyPassword(id,pw),id+' should accept '+pw)
+  assert(!verifyPassword(id,bad),id+' should reject '+bad)
+}
+const sampleIds=['bw6','villa-del-sol','gritz-carlton','surfside-house','bungalow','happy-ours']
+for(const id of sampleIds.slice(0,5))assert(toggleVote(id,'prateek').ok)
+assert.equal(toggleVote(sampleIds[5],'prateek').reason,'max')
+assert.equal(getVoterPicks('prateek').length,5)
+assert(toggleVote('bw6','myra').ok)
+assert.deepEqual(getStayVoters('bw6').map(m=>m.id),['prateek','myra'])
+const encoded=encodeVoteState()
+const decoded=decodeVoteState(encoded)
+assert.deepEqual(decoded.prateek.picks,sampleIds.slice(0,5))
+assert.deepEqual(decoded.myra.picks,['bw6'])
+assert(mergeVoteStates({shreya:{picks:['villa-del-sol','gritz-carlton'],ts:Math.floor(Date.now()/1000)+50}}).changed)
+assert.deepEqual(getVoterPicks('shreya'),['villa-del-sol','gritz-carlton'])
+const chatRes=importVotesFromText('🏄 UT → The Broadwalk House\n🌴 VB → Gritz Carlton',stays)
+assert.equal(chatRes.imported,2)
+assert.deepEqual(getVoterPicks('ut'),['bw6'])
+assert.deepEqual(getVoterPicks('vb'),['gritz-carlton'])
+for(const m of ROSTER)clearVoterPicks(m.id)
+
 import {shortlist,listed,pending,highlights} from '../public/family/shortlist.js'
 import {spread} from '../public/family/explore.js'
 const picks=shortlist(stays,'picks'), pairs=shortlist(stays,'pairs')

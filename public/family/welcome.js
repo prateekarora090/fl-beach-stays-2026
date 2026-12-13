@@ -2,8 +2,8 @@ import {source,warning,label} from './evidence.js?v=coast1'
 import {shortlist,highlights,topPick} from './shortlist.js?v=gulf4'
 import {deliveryChipHtml} from './delivery.js?v=deliv1'
 import {poolChipHtml} from './pools.js?v=deliv1'
-// Family-only personalization can travel in the fragment of an invitation.
-// No names or ballots are committed, sent to an API, or added to outbound URLs.
+import {ROSTER,MAX_VOTES,getActiveVoter,getAllVotes,getVoterPicks,getStayVoters,clearVoterPicks,tallyByStay,voterPillsHtml,voterStatusBarHtml,myraArtwork,shareVoteUrl,formatMemberVoteMessage,importVotesFromText,showVoteToast} from './votes.js?v=vote2'
+// Family landing page, optional invitation fragment, and per-person family voting.
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 const usd=n=>'$'+Math.round(n).toLocaleString('en-US')
 const img=(s,i=s.hero[0])=>s.pics.find(p=>p.id===i)||s.pics[0]
@@ -54,8 +54,8 @@ export function welcome(page,stays){
       <div class="kicker">A quick tour</div><h2>Where would you like to start?</h2>
       <div class="tour-tabs">${tabs.map(([href,name,line])=>`<a href="#${href}"><div>${icons(href)}<span>↗</span></div><h3>${name}</h3><p>${line}</p></a>`).join('')}</div>
     </section>
-    <section class="tiny-vote">${flower}<div><h2>One vote for each of us.</h2>
-      <p>Which stay gets your vote? Someone can help ${baby} cast a tiny vote, too.</p></div><a href="#vote" class="primary">Pick a favorite →</a>
+    <section class="tiny-vote">${myraArtwork}<div><h2>5 votes each — including Myra! ✨</h2>
+      <p>Sign in with your name (password: <code>iam&lt;name&gt;</code>) to pick up to ${MAX_VOTES} favorite beach houses, and help ${invite.baby?baby:'Myra'} cast her tiny-traveler picks too.</p></div><div class="tiny-vote-btns"><a href="#vote" class="primary">Cast your votes →</a><button type="button" class="myra-btn" data-open-voter="myra">🌸 Help Myra vote</button></div>
     </section>
     <section class="search-story">
       <div><div class="kicker">Behind the shortlist</div><h2>Along the Atlantic</h2>
@@ -70,11 +70,13 @@ export function welcome(page,stays){
     const [id,tag,line,trade]=features[index]
     const s=homes.find(x=>x.id===id)
     const pic=img(s)
+    const voters=getStayVoters(id)
+    const voteChip=voters.length?`<span class="chip vote-chip">❤️ ${voters.length} ${voters.length===1?'vote':'votes'}${voters.some(m=>m.isKid)?' · 🌸':''}</span>`:''
     page.querySelector('#featured').innerHTML=`<a class="featured-image" href="#stay/${id}"><img src="${pic.src}" fetchpriority="high" alt="${esc(pic.cap)}">
       <span class="postmark">${topPick(s)?'★ Top pick · ':''}${tag}</span><span class="feature-town">${esc(s.town)} · ${s.sand}</span></a>
       <div class="feature-title"><h2><a href="#stay/${id}">${s.name} ↗</a></h2><strong>${usd(s.price)}</strong></div>
       <small class="quote-source">${source(s)} · ${s.date}</small>
-      <div class="chips" aria-label="Delivery and pool">${deliveryChipHtml(s,s.delivery,null,true)}${poolChipHtml(s)}</div>
+      <div class="chips" aria-label="Delivery, pool and votes">${deliveryChipHtml(s,s.delivery,null,true)}${poolChipHtml(s)}${voteChip}</div>
       <p>${line}</p><small>${warning(s)||trade}</small>`
     page.querySelectorAll('[data-feature]').forEach(b=>b.setAttribute('aria-pressed',Number(b.dataset.feature)===index))
   }
@@ -123,60 +125,231 @@ export function countVotes(text,homes){
 }
 export function ballot(page,stays,preferred){
   const homes=shortlist(stays,'all','vote')
-  const baby=esc(invite.baby||'the little one')
-  const options=homes.map(s=>`<option value="${s.id}">${s.name}</option>`).join('')
-  const shareable=typeof navigator.share==='function'
+  const active=getActiveVoter()
+  const allVotes=getAllVotes()
+  const activePicks=active?getVoterPicks(active.id):[]
+  const myraPicks=getVoterPicks('myra')
+  const myraHomes=myraPicks.map(id=>homes.find(h=>h.id===id)).filter(Boolean)
+  const board=tallyByStay(homes)
+  const ranked=board.filter(r=>r.count>0)
+  const maxCount=Math.max(1,...ranked.map(r=>r.count))
+  const totalVotesCast=ranked.reduce((n,r)=>n+r.count,0)
+  const votersDone=ROSTER.filter(m=>(allVotes[m.id]?.picks?.length||0)>0).length
+  const shareable=typeof navigator!=='undefined'&&typeof navigator.share==='function'
+  const previewText=active?formatMemberVoteMessage(active.id,homes):''
+  const boardUrl=shareVoteUrl('#vote')
+
   page.innerHTML=`<section class="vote-screen">
-    <div class="vote-intro"><div class="kicker">The family vote</div><h1>Which one feels like us?</h1>
-    <p>Choose your favorite, then share your vote in the family chat. The site doesn’t collect votes.</p></div>
-    <div class="vote-columns">
-      <div class="vote-choices">${homes.map(s=>`<button class="vote-choice" data-choice="${s.id}" type="button" aria-pressed="false"><img src="${img(s).thumb}" alt=""><span><b>${s.name}</b><small>${s.town} · ${s.date}</small><small>${s.units===1?'One home':s.joined?'Two joined':'Two units'} · ${s.quotes.length?'':'~'}${usd(s.price)}</small><small>${label(s)}</small></span><em aria-hidden="true"></em></button>`).join('')}</div>
-      <aside class="vote-panel"><h2>Your ballot</h2><label for="voter">Your first name</label>
-      ${invite.crew.length?`<select id="voter"><option value="">Choose your name</option>${invite.crew.map(n=>`<option>${esc(n)}</option>`).join('')}</select>`:'<input id="voter" maxlength="26" autocomplete="off" placeholder="First name or initials">'}
-      <label for="choice">Your favorite</label><select id="choice"><option value="">Choose a stay</option>${options}</select>
-      <details class="tiny-help"><summary>${flower} Add a pick for ${baby}</summary><p>One grown-up can help with this one. Think short walks and easy naps.</p>
-        <label for="tiny">Tiny traveler’s choice</label><select id="tiny"><option value="">Skip this vote</option>${options}</select></details>
-      <pre class="vote-preview"></pre>
-      <div class="vote-actions"><button id="copy-vote" class="primary">Copy vote</button>${shareable?'<button id="send-vote" class="text">Share…</button>':''}</div>
-      <p id="vote-status" role="status">Your vote stays here until you share it.</p><a href="#stays/picks">Back to the top picks →</a></aside>
+    <div class="vote-intro">
+      <div class="kicker">The family vote · up to ${MAX_VOTES} picks each</div>
+      <h1>Which stays feel like us?</h1>
+      <p>Pick your name and enter your family password (<code>iam&lt;name&gt;</code>) to vote for up to ${MAX_VOTES} favorite beach houses. Every person’s votes show live across Stays, Detail, Compare, and right here.</p>
     </div>
-    <details class="vote-count"><summary>Tally replies from the family chat</summary><p>Paste the copied vote lines here in order. Only the latest choice for each name counts. This tally stays on this device and clears when you leave the page.</p>
-    <textarea rows="4" aria-label="Family vote lines" placeholder="Paste votes here"></textarea><div role="status" id="tally"></div></details>
+
+    ${voterStatusBarHtml()}
+
+    <section class="myra-corner" aria-label="Myra’s Tiny Traveler Corner">
+      <div class="myra-deco" aria-hidden="true">${myraArtwork}</div>
+      <div class="myra-body">
+        <span class="myra-kicker">🌸 Tiny Traveler VIP · Age 1 ✨</span>
+        <h2>Myra’s Beach House Corner</h2>
+        <p>Our littlest traveler gets <strong>${MAX_VOTES} tiny-star votes</strong> too! Someone can help Myra pick her favorite spots for soft sand, easy naps, and splash time.</p>
+        <div class="myra-checks" aria-label="Myra’s checklist">
+          <span>🏖️ Soft sand</span><span>🍼 Easy naps</span><span>🏊 Splash time</span><span>🚶 Stroller walks</span><span>🧁 Snack breaks</span>
+        </div>
+        <div class="myra-picks-row">
+          ${myraHomes.length
+            ? `<span class="myra-picks-label">Myra’s picks (${myraHomes.length}/${MAX_VOTES}):</span>${myraHomes.map(h=>`<a class="myra-star-pill" href="#stay/${h.id}">⭐ ${esc(h.name)}</a>`).join('')}`
+            : `<span class="myra-picks-empty">✨ No tiny stars picked yet — help Myra cast her first beach house vote!</span>`}
+        </div>
+      </div>
+      <div class="myra-cta">
+        ${active?.isKid
+          ? `<span class="myra-live-pill">🌸 Voting for Myra (${myraPicks.length}/${MAX_VOTES})</span><button type="button" class="myra-btn subtle" data-open-voter>Switch to grown-up</button>`
+          : `<button type="button" class="myra-btn" data-open-voter="myra">🌸 Help Myra Vote ✨</button>`}
+      </div>
+    </section>
+
+    <div class="vote-board">
+      <section class="vb-card">
+        <div class="vb-head">
+          <h2>🏆 Votes by property</h2>
+          <small>${totalVotesCast?`${totalVotesCast} total ${totalVotesCast===1?'vote':'votes'} · ${votersDone}/${ROSTER.length} family members`:'Waiting for first vote'}</small>
+        </div>
+        ${ranked.length?`<div class="vb-bars">${ranked.map(r=>`<div class="vb-row">
+          <div class="vb-row-top">
+            <a href="#stay/${r.stay.id}">${esc(r.stay.name)}</a>
+            <b>❤️ ${r.count}</b>
+          </div>
+          <div class="vb-track"><i style="width:${Math.round(100*r.count/maxCount)}%"></i></div>
+          <div class="vb-voters">${voterPillsHtml(r.voters)}</div>
+        </div>`).join('')}</div>`:`<p class="vb-empty-msg">No votes cast yet. Click <b>Identify yourself</b> or tap any stay below to cast the first vote!</p>`}
+      </section>
+
+      <section class="vb-card">
+        <div class="vb-head">
+          <h2>👨‍👩‍👧‍👦 Family roster</h2>
+          <small>${votersDone} of ${ROSTER.length} voted · tap a name to sign in</small>
+        </div>
+        <div class="roster-grid">
+          ${ROSTER.map(m=>{
+            const cnt=(allVotes[m.id]?.picks||[]).length
+            const isCur=active?.id===m.id
+            return `<button type="button" class="roster-chip${m.isKid?' kid':''}${cnt?' voted':''}${isCur?' current':''}" data-open-voter="${m.id}">
+              <span class="rc-emoji" aria-hidden="true">${m.emoji}</span>
+              <span class="rc-meta"><b>${esc(m.name)}</b><small>${esc(m.role)}</small></span>
+              <span class="rc-count">${cnt?`✓ ${cnt}/${MAX_VOTES}`:'0'}</span>
+            </button>`
+          }).join('')}
+        </div>
+      </section>
+    </div>
+
+    <div class="vote-columns">
+      <div class="vote-choices">
+        <div class="vc-section-head">
+          <h2>All ${homes.length} main stays</h2>
+          <small>${active?`Tap ❤️ to toggle ${active.isKid?'Myra’s':'your'} picks (${activePicks.length}/${MAX_VOTES} used)`:'Tap any stay to sign in & vote'}</small>
+        </div>
+        ${homes.map(s=>{
+          const voters=getStayVoters(s.id)
+          const mine=active&&voters.some(m=>m.id===active.id)
+          const atCap=active&&!mine&&activePicks.length>=MAX_VOTES
+          const isPref=preferred===s.id
+          const btnLabel=mine?(active.isKid?'🌸 Myra ✓':'✓ Picked'):active?(active.isKid?'🌸 Pick':'❤️ Pick'):'❤️ Vote'
+          return `<article class="vote-card${mine?' is-picked':''}${isPref?' is-preferred':''}${active?.isKid?' kid-mode':''}">
+            <a class="vc-thumb" href="#stay/${s.id}">
+              <img src="${img(s).thumb}" alt="${esc(s.name)}">
+              ${topPick(s)?'<span class="vc-top">★ Top pick</span>':''}
+            </a>
+            <div class="vc-info">
+              <div class="vc-title">
+                <h3><a href="#stay/${s.id}">${esc(s.name)}</a></h3>
+                <strong>${s.quotes.length?'':'~'}${usd(s.price)}</strong>
+              </div>
+              <small class="vc-sub">${esc(s.town)} · ${esc(s.date)} · ${s.units===1?'One home':s.joined?'Two joined':'Two units'}</small>
+              <small class="vc-warn">${esc(label(s))}</small>
+              <div class="chips vc-chips">${deliveryChipHtml(s,s.delivery,null,true)}${poolChipHtml(s)}</div>
+              <div class="vc-votes">
+                <b class="vc-vcount">${voters.length?`❤️ ${voters.length}`:'🗳️ 0'}</b>
+                <span class="vc-vpills">${voterPillsHtml(voters,'No votes yet')}</span>
+              </div>
+            </div>
+            <button type="button" class="vc-btn${mine?' active':''}${atCap?' at-cap':''}" data-toggle-vote="${s.id}" aria-pressed="${Boolean(mine)}">${btnLabel}</button>
+          </article>`
+        }).join('')}
+      </div>
+
+      <aside class="vote-panel${active?.isKid?' kid-panel':''}">
+        ${active?`
+          <div class="vp-head">
+            <span class="vp-avatar" aria-hidden="true">${active.emoji}</span>
+            <div>
+              <h2>${active.isKid?'Myra’s Ballot ✨':esc(active.name)+'’s Ballot'}</h2>
+              <small>${activePicks.length} of ${MAX_VOTES} votes used · ${MAX_VOTES-activePicks.length} left</small>
+            </div>
+          </div>
+          <div class="vp-meter" aria-hidden="true"><i style="width:${Math.round(100*activePicks.length/MAX_VOTES)}%"></i></div>
+          ${activePicks.length?`<ol class="vp-list">${activePicks.map(id=>{
+            const h=homes.find(x=>x.id===id)
+            return h?`<li><a href="#stay/${h.id}">${esc(h.name)}</a><button type="button" class="vp-rm" data-toggle-vote="${h.id}" aria-label="Remove ${esc(h.name)}">×</button></li>`:''
+          }).join('')}</ol>`:`<p class="vp-empty">Tap ❤️ Pick on up to ${MAX_VOTES} stays on the left to build ${active.isKid?'Myra’s':'your'} ballot.</p>`}
+          <div class="vp-share-box">
+            <strong>Share with the family chat</strong>
+            <p>Your votes save automatically on this phone/browser. Send this link in the family chat so everyone’s votes merge together!</p>
+            <div class="vote-actions">
+              <button type="button" id="copy-vote-link" class="primary">Copy vote link &amp; summary</button>
+              ${shareable?'<button type="button" id="native-share-vote" class="vb-btn">Share…</button>':''}
+            </div>
+            <div class="vp-sub-actions">
+              <button type="button" class="text" data-open-voter>Switch person</button>
+              <button type="button" class="text danger" id="clear-my-votes" ${activePicks.length?'':'disabled'}>Clear ${active.isKid?'Myra’s':'my'} picks</button>
+            </div>
+          </div>
+          <p id="vote-status" role="status">Signed in as ${esc(active.name)}. Votes stay saved on this device.</p>
+        `:`
+          <h2>Your family ballot</h2>
+          <p class="vp-empty">Sign in with your name and password (<code>iam&lt;name&gt;</code>, like <code>iamprateek</code>, <code>iamshreya</code>, <code>iamut</code>, <code>iamvb</code>, or <code>iammyra</code>) to vote for up to ${MAX_VOTES} stays.</p>
+          <div class="vote-actions">
+            <button type="button" class="primary" data-open-voter>Identify yourself →</button>
+            <button type="button" class="myra-btn" data-open-voter="myra">🌸 Help Myra vote</button>
+          </div>
+          ${totalVotesCast?`<div class="vp-share-box">
+            <strong>Share current votes</strong>
+            <p>${votersDone} family ${votersDone===1?'member has':'members have'} voted on this device.</p>
+            <button type="button" id="copy-board-link" class="vb-btn primary-lite">Copy live scoreboard link ↗</button>
+          </div>`:''}
+          <p id="vote-status" role="status">Every person gets up to ${MAX_VOTES} votes.</p>
+        `}
+        <div class="vp-nav-links">
+          <a href="#stays">← Browse all ${homes.length} stays</a>
+          <a href="#stays/picks">3 top picks →</a>
+        </div>
+      </aside>
+    </div>
+
+    <details class="vote-count">
+      <summary>Combine votes from family chat</summary>
+      <p>If someone shared a vote link or copied their picks in WhatsApp / iMessage, paste it below to merge their votes into this scoreboard (newer votes per person win automatically).</p>
+      <textarea id="import-votes-text" rows="4" aria-label="Paste family vote links or chat messages" placeholder="Paste vote links (?votes=...) or lines like:&#10;🌊 Prateek → The Broadwalk House&#10;🌸 Myra → Villa Del Sol"></textarea>
+      <div class="vote-actions" style="margin-top:10px">
+        <button type="button" id="merge-chat-votes" class="primary">Merge pasted votes</button>
+      </div>
+      <div role="status" id="tally"></div>
+    </details>
   </section>`
-  const $=id=>page.querySelector(id)
-  const voter=$('#voter'),pick=$('#choice'),tiny=$('#tiny'),preview=$('.vote-preview'),status=$('#vote-status')
-  const get=id=>homes.find(h=>h.id===id)
-  function update(){
-    const name=clean(voter.value),home=get(pick.value),child=get(tiny.value)
-    for(const b of page.querySelectorAll('[data-choice]'))b.setAttribute('aria-pressed',b.dataset.choice===pick.value)
-    const msg=home?`🌊 ${name||'Your name'} → ${home.name}`+(child?'\n🌸 '+(invite.baby||'Little one')+' → '+child.name:''):''
-    preview.textContent=msg
-    preview.hidden=!msg
-    for(const b of page.querySelectorAll('.vote-actions button'))b.disabled=!name||!home
-    status.textContent=!name?'Add your name to share a vote.':!home?'Choose one of the stays.':'Your vote stays here until you share it.'
+
+  const $=sel=>page.querySelector?.(sel)
+  const status=$('#vote-status')
+
+  const copyBtn=$('#copy-vote-link')
+  if(copyBtn) copyBtn.onclick=async()=>{
+    try{
+      await navigator.clipboard.writeText(previewText)
+      if(status) status.textContent='Copied! Paste in the family chat so everyone’s votes merge.'
+      showVoteToast('Copied vote link & summary! Paste it in the family chat ✨')
+    }catch{
+      if(status) status.textContent='Shareable link: '+boardUrl
+      showVoteToast('Could not auto-copy — copy the link below.',true)
+    }
   }
-  if(get(preferred))pick.value=preferred
-  $('.tiny-help').ontoggle=()=>{
-    if(!$('.tiny-help').open&&tiny.value){tiny.value='';update()}
+
+  const copyBoardBtn=$('#copy-board-link')
+  if(copyBoardBtn) copyBoardBtn.onclick=async()=>{
+    try{
+      await navigator.clipboard.writeText(`See everyone’s beach house votes & add yours:\n${boardUrl}`)
+      showVoteToast('Copied live scoreboard link! Paste it in the family chat ✨')
+    }catch{
+      showVoteToast('Copy failed — try again.',true)
+    }
   }
-  for(const b of page.querySelectorAll('[data-choice]'))b.onclick=()=>{
-    pick.value=b.dataset.choice
-    update()
-    if(innerWidth<=800)$('.vote-panel').scrollIntoView({block:'start'})
+
+  const nativeBtn=$('#native-share-vote')
+  if(nativeBtn) nativeBtn.onclick=async()=>{
+    try{
+      await navigator.share({title:'Florida Beach Week Votes',text:previewText,url:boardUrl})
+      if(status) status.textContent='Shared!'
+    }catch{
+      if(status) status.textContent='Share canceled — you can use Copy instead.'
+    }
   }
-  for(const input of [voter,pick,tiny])input.oninput=update
-  $('#copy-vote').onclick=async()=>{
-    try{await navigator.clipboard.writeText(preview.textContent);status.textContent='Copied! Paste your vote in the family chat.'}
-    catch{status.textContent='Select the vote above and copy it to the family chat.'}
+
+  const clearBtn=$('#clear-my-votes')
+  if(clearBtn&&active) clearBtn.onclick=()=>{
+    clearVoterPicks(active.id)
+    showVoteToast(`Cleared ${active.isKid?'Myra’s':active.short+'’s'} picks.`)
   }
-  if(shareable)$('#send-vote').onclick=async()=>{
-    try{await navigator.share({text:preview.textContent});status.textContent='Share menu closed.'}
-    catch{status.textContent='Your vote is still here. You can copy it instead.'}
+
+  const mergeBtn=$('#merge-chat-votes')
+  const importArea=$('#import-votes-text')
+  const tallyEl=$('#tally')
+  if(mergeBtn&&importArea) mergeBtn.onclick=()=>{
+    const res=importVotesFromText(importArea.value,homes)
+    if(res.imported){
+      showVoteToast(`Merged votes from ${res.imported} family ${res.imported===1?'member':'members'}! ✨`)
+      importArea.value=''
+    }else if(tallyEl){
+      tallyEl.textContent='No matching vote links or stay names found. Make sure the message includes a ?votes= link or "Name → Stay Name" lines.'
+    }
   }
-  const tally=$('.vote-count textarea')
-  tally.oninput=()=>{
-    const scores=countVotes(tally.value,stays)
-    $('#tally').innerHTML=scores.map(h=>`<div><b>${h.name}</b><span>${h.n} ${h.n===1?'vote':'votes'}</span></div>`).join('')||'No matching votes yet.'
-  }
-  update()
 }

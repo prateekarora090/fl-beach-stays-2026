@@ -96,4 +96,19 @@ assert.match(page.innerHTML,/36 Indian deliver/)
 assert.match(page.innerHTML,/2 Indian deliver/)
 assert.match(page.innerHTML,/1 Indian deliver/)
 assert.match(page.innerHTML,/🏊 Private swim spa/)
-console.log('Verified sources, Miami routes, Indian delivery labels and Pool labels across '+stays.length+' layouts, Stays, Two units, Detail and Compare.')
+assert.match(page.innerHTML,/Family votes/)
+
+// Verify per-person voting UI on #vote, #stays, #stay/<id> and exclusion from #stays/pairs.
+const voteHtml=open('#vote')
+assert.match(voteHtml,/Myra’s Beach House Corner/)
+assert.match(voteHtml,/Help Myra Vote/)
+for(const name of ['Prateek','Shreya','UT (Utkarsh)','VB (Vaishali)','Myra','Pankaj','Seema','Simran','SP Singh','Tanuja Singh']){
+  assert(voteHtml.includes(name),'Missing family member on #vote: '+name)
+}
+assert.equal((voteHtml.match(/class="vote-card/g)||[]).length,13,'Vote tab must list all 13 main stays')
+const staysVoteHtml=open('#stays')
+assert.match(staysVoteHtml,/voter-banner/)
+assert.equal((staysVoteHtml.match(/class="stay-vote-strip/g)||[]).length,13,'Every main Stays card should have a vote strip')
+assert(!open('#stays/pairs').includes('stay-vote-strip'),'Two units must not include main voting strips')
+assert.match(open('#stay/bw6'),/stay-vote-strip/)
+console.log('Verified sources, Miami routes, Indian delivery labels, Pool labels and per-person family voting across '+stays.length+' layouts.')
