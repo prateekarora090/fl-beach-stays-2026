@@ -1,3 +1,4 @@
+import {welcome,ballot,invitation} from './welcome.js'
 import {mapRow,openLocator,metricHints} from './locator.js'
 import {overview,showRankings} from './rankings.js?v=locations1'
 import {stays, axes, weights} from './stays.js'
@@ -133,6 +134,7 @@ function detail(s){
   current=s
   page.innerHTML=`<div class="line"><a href="#stays">← All stays</a><button class="text" data-pair="${s.id}">Compare stays →</button></div>
     <div class="split heading"><div>${title(s)}${facts(s)}</div>${price(s)}</div>
+    ${s.status?'':`<div class="stay-vote"><a href="#vote/${s.id}">Vote for this stay →</a></div>`}
     ${mosaic(s,true)}${s.status?'<button class="map-jump" data-locate="'+s.id+'">Map ↗</button>':''}${overview(stays,s.id,true)}
     <div class="details"><div><h2>${s.status||s.sand}</h2><p class="standfirst">${s.note}</p>
       <p class="caution">${s.catch}</p>
@@ -236,15 +238,18 @@ page.addEventListener('change',e=>{
 })
 function render(){
   if(dialog.open)dialog.close()
-  const [section,id,scope]=location.hash.slice(1).split('/')
+  invitation(location.hash)
+  const [section,id,scope]=location.hash.slice(1).split('?')[0].split('/')
   if(section==='stays')segment=Object.hasOwn(filters,id)?id:'picks'
   if(section==='compare'&&id){
     const ids=[...new Set(id.split(',').filter(get))]
     if(ids.length===2||ids.length===3){comparing=ids;save()}
   }
-  const view=['compare','research','rankings'].includes(section)?section:'stays'
+  const view=!section?'home':['home','vote','compare','research','rankings'].includes(section)?section:'stays'
   document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+view?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'))
-  if(view==='rankings')showRankings(page,stays,site,id,scope)
+  if(view==='home')welcome(page,stays)
+  else if(view==='vote')ballot(page,stays,id)
+  else if(view==='rankings')showRankings(page,stays,site,id,scope)
   else if(view==='compare')compare()
   else if(view==='research')research({site,coverage,stays,axes,weights,page,escape,join,link,fit,tile,dollars})
   else if(section==='stay'&&get(id))detail(get(id))
