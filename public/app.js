@@ -8,6 +8,7 @@ const STATE = {
   hotelMode: 'five',
   preset: 'all',
   selectedTraceId: 'lyfe4111',
+  hoverTraceId: null,
   selectedMapId: 'lyfe4111',
   mapRegion: 'all',
   showFoodPois: true,
@@ -213,103 +214,266 @@ function getFiltered() {
   return list;
 }
 
-/* SECTION 1A: 5-ROW DOT PLOT WITH FADED CONTEXT MARKS */
+/* SECTION 1A: PERPLEXITY-GRADE 5-MEASURE STRIP CHART WITH LIVE VALUE PILLS ON EVERY TRACK */
+let _DOT_PLOT_CTX = null;
+
+function fmtTogetherShort(o) {
+  const u = getUnits(o);
+  if (u === 1) return 'One house';
+  if (u === 2) return o.id === 'hyde' ? '2 joined' : '2 units';
+  if (u === 3) return '3 units';
+  if (u && u > 3) return `${u} rooms`;
+  return 'Separate rooms';
+}
+function fmtBeachShort(o) {
+  if (!o.beach) return '—';
+  if (o.beach.cat === 'sand') return 'On the sand';
+  if (o.beach.cat === 'drive') return 'Drive';
+  const m = o.beach.walkEquiv ?? o.beach.mins;
+  return m != null ? `${m} min walk` : (o.beach.catLabel || '—');
+}
+function stripRowX(rowKey, o, left, pw) {
+  const clamp = v => left + Math.max(0, Math.min(1, v)) * pw;
+  if (rowKey === 'sPrice') {
+    const p = getPrice(o);
+    if (p == null) return null;
+    // $40k left -> $5k right (cheaper is further right)
+    return clamp((40000 - p) / (40000 - 5000));
+  }
+  if (rowKey === 'sSpace') {
+    const sq = getSqft(o);
+    if (sq == null) return null;
+    return clamp(sq / 5318);
+  }
+  if (rowKey === 'sTogether') {
+    const u = getUnits(o);
+    if (u == null) return null;
+    const t = u === 1 ? 1.0 : u === 2 ? (o.id === 'hyde' ? 0.75 : 0.50) : u === 3 ? 0.25 : 0.0;
+    return clamp(t);
+  }
+  if (rowKey === 'sFood') {
+    const f = o.food?.n10;
+    if (f == null) return null;
+    return clamp(Math.log1p(f) / Math.log1p(313));
+  }
+  if (rowKey === 'sBeach') {
+    const bcat = o.beach?.cat || 'drive';
+    if (bcat === 'sand') return clamp(1.0);
+    if (bcat === 'drive') return clamp(0.0);
+    const m = Math.max(0, Math.min(20, o.beach?.walkEquiv ?? o.beach?.mins ?? 20));
+    // 20 min left -> 0 min (on sand) right
+    return clamp(1 - (m / 20));
+  }
+  return null;
+}
+
 function renderDotPlot(items) {
   const svg = document.getElementById('dotPlotSvg');
   const shownIds = new Set(items.map(o => o.id));
-  const allPriced = DATA.options.filter(o => getPrice(o) != null);
-  const hiddenCount = allPriced.filter(o => !shownIds.has(o.id)).length;
+  const allOpts = DATA.options;
+  const hiddenCount = allOpts.filter(o => !shownIds.has(o.id)).length;
   const fl = document.getElementById('fadedLegend');
   if (fl) fl.textContent = hiddenCount > 0 ? `Faded marks are hidden by your filters (${hiddenCount}).` : '';
 
-  const W = 1120, left = 138, right = 48, pw = W - left - right;
+  const W = 1160, left = 174, right = 28, pw = W - left - right;
+  const notPriced = allOpts.filter(o => getPrice(o) == null).length;
+  const noSpace = allOpts.filter(o => getSqft(o) == null).length;
+
   const rows = [
-    { key: 'sPrice', label: 'Price', lo: '$38k+', hi: '$5k (cheaper)' },
-    { key: 'sSpace', label: 'Space', lo: 'Small', hi: '5,318 sq ft' },
-    { key: 'sTogether', label: 'Together', lo: 'Hotel rooms', hi: 'One roof' },
-    { key: 'sFood', label: 'Food on foot', lo: '0 places', hi: '313 places' },
-    { key: 'sBeach', label: 'Beach', lo: 'Drive', hi: 'On the sand' }
+    {
+      key: 'sPrice', label: 'Price', sub: 'Six nights with tax', missing: notPriced ? `${notPriced} not priced` : '',
+      ticks: [{ t: 0, lbl: '$40k' }, { t: (40000 - 30000) / 35000, lbl: '$30k' }, { t: (40000 - 20000) / 35000, lbl: '$20k' }, { t: (40000 - 10000) / 35000, lbl: '$10k' }],
+      band: [(40000 - 27000) / 35000, (40000 - 10000) / 35000],
+      fmt: o => fmtMoney(getPrice(o))
+    },
+    {
+      key: 'sSpace', label: 'Space', sub: 'Total square feet', missing: noSpace ? `${noSpace} size unknown` : '',
+      ticks: [0, 1000, 2000, 3000, 4000, 5000].map(v => ({ t: v / 5318, lbl: v.toLocaleString() })),
+      fmt: o => getSqft(o) ? `${getSqft(o).toLocaleString()} sq ft` : null
+    },
+    {
+      key: 'sTogether', label: 'Together', sub: 'One place or several', missing: '',
+      ticks: [{ t: 0, lbl: 'Separate rooms' }, { t: 0.25, lbl: '3 units' }, { t: 0.50, lbl: '2 units' }, { t: 0.75, lbl: '2 joined' }, { t: 1.0, lbl: 'One home' }],
+      fmt: o => fmtTogetherShort(o)
+    },
+    {
+      key: 'sFood', label: 'Food on foot', sub: 'Places within a 10-min walk', missing: '',
+      ticks: [0, 10, 50, 100, 200, 300].map(v => ({ t: Math.log1p(v) / Math.log1p(313), lbl: String(v) })),
+      fmt: o => `${o.food?.n10 ?? 0} places`
+    },
+    {
+      key: 'sBeach', label: 'Beach', sub: 'Minutes on foot to the sand', missing: '',
+      ticks: [{ t: 0, lbl: 'Drive' }, { t: 0.25, lbl: '15 min' }, { t: 0.50, lbl: '10' }, { t: 0.75, lbl: '5' }, { t: 0.85, lbl: '3' }, { t: 1.0, lbl: 'On the sand' }],
+      fmt: o => fmtBeachShort(o)
+    }
   ];
-  const rowY = i => 36 + i * 48;
-  const sx = v => left + (Math.max(0, Math.min(100, v)) / 100) * pw;
+
+  const baseY = i => 70 + i * 94;
+  const markMidY = i => baseY(i) - 22;
 
   let out = '';
   rows.forEach((r, i) => {
-    const y = rowY(i);
-    out += `<text x="${left - 14}" y="${y + 4}" text-anchor="end" font-size="13" font-weight="600" fill="#1A1E1C">${r.label}</text>`;
-    out += `<line x1="${left}" y1="${y}" x2="${W - right}" y2="${y}" stroke="#DDD6C8" stroke-width="2" />`;
-    out += `<text x="${left}" y="${y + 18}" font-size="11" fill="#7A827D">${r.lo}</text>`;
-    out += `<text x="${W - right}" y="${y + 18}" text-anchor="end" font-size="11" fill="#7A827D">${r.hi}</text>`;
-  });
-
-  const traced = allPriced.find(o => o.id === STATE.selectedTraceId);
-  if (traced) {
-    const sc = calcScores(traced);
-    const pts = [];
-    rows.forEach((r, i) => { if (sc[r.key] != null) pts.push(`${sx(sc[r.key])},${rowY(i)}`); });
-    if (pts.length > 1) {
-      out += `<polyline points="${pts.join(' ')}" fill="none" stroke="${tierColor(traced)}" stroke-width="2.2" stroke-dasharray="4 3" opacity="0.88" />`;
+    const by = baseY(i);
+    if (i > 0) {
+      out += `<line x1="0" y1="${by - 76}" x2="${W}" y2="${by - 76}" stroke="#ECE7DD" stroke-width="1" />`;
     }
-  }
-
-  // Draw faded marks first, then active marks on top
-  const ordered = [
-    ...allPriced.filter(o => !shownIds.has(o.id)),
-    ...allPriced.filter(o => shownIds.has(o.id) && o.id !== STATE.selectedTraceId),
-    ...(traced ? [traced] : [])
-  ];
-
-  ordered.forEach((o, idx) => {
-    const sc = calcScores(o);
-    const isSel = o.id === STATE.selectedTraceId;
-    const isShown = shownIds.has(o.id);
-    const col = isShown ? tierColor(o) : '#B8B3A8';
-    const op = isSel ? 1 : isShown ? 0.84 : 0.22;
-    const jitter = ((idx % 5) - 2) * 2.2;
-    rows.forEach((r, i) => {
-      if (sc[r.key] == null) return;
-      const x = sx(sc[r.key]);
-      const y = rowY(i) + (isSel ? 0 : jitter);
-      const rad = isSel ? 7 : isShown ? 4.8 : 3.6;
-      const fill = o.available ? col : '#fff';
-      const stroke = isSel ? '#1A1E1C' : (o.available ? '#fff' : col);
-      out += `<g style="cursor:pointer" onclick="traceDot('${o.id}')" onmouseenter="traceDot('${o.id}')">`;
-      if (o.type === 'house') {
-        out += `<rect x="${x - rad}" y="${y - rad}" width="${rad * 2}" height="${rad * 2}" rx="2" fill="${fill}" stroke="${stroke}" stroke-width="${isSel ? 2 : 1.2}" opacity="${op}" />`;
-      } else if (o.type === 'condo') {
-        out += `<polygon points="${x},${y - rad - 1} ${x + rad + 1},${y} ${x},${y + rad + 1} ${x - rad - 1},${y}" fill="${fill}" stroke="${stroke}" stroke-width="${isSel ? 2 : 1.2}" opacity="${op}" />`;
-      } else {
-        out += `<circle cx="${x}" cy="${y}" r="${rad}" fill="${fill}" stroke="${stroke}" stroke-width="${isSel ? 2 : 1.2}" opacity="${op}" />`;
-      }
-      out += `<title>${esc(o.short)} · ${fmtMoney(getPrice(o))} · ${esc(o.beach?.catLabel)}</title></g>`;
+    if (r.band) {
+      const bx1 = left + r.band[0] * pw, bx2 = left + r.band[1] * pw;
+      out += `<rect x="${bx1}" y="${by - 58}" width="${bx2 - bx1}" height="58" fill="#0F6E6E" opacity="0.065" rx="3" />`;
+      out += `<text x="${(bx1 + bx2) / 2}" y="${by - 45}" text-anchor="middle" font-size="10.5" fill="#5D6B68">range in your doc ($10k–$27k)</text>`;
+    }
+    out += `<text x="6" y="${by - 38}" font-size="13.5" font-weight="700" fill="#1A1E1C">${r.label}</text>`;
+    out += `<text x="6" y="${by - 22}" font-size="11.5" fill="#7A827D">${r.sub}</text>`;
+    if (r.missing) {
+      out += `<text x="6" y="${by - 7}" font-size="11" fill="#9A9E9B">${r.missing}</text>`;
+    }
+    out += `<line x1="${left}" y1="${by}" x2="${W - right}" y2="${by}" stroke="#C9C2B6" stroke-width="1.4" />`;
+    r.ticks.forEach(tk => {
+      const tx = left + tk.t * pw;
+      const anchor = tk.t <= 0.02 ? 'start' : tk.t >= 0.98 ? 'end' : 'middle';
+      out += `<line x1="${tx}" y1="${by - 3}" x2="${tx}" y2="${by + 4}" stroke="#B8B1A4" stroke-width="1.2" />`;
+      out += `<text x="${tx}" y="${by + 16}" text-anchor="${anchor}" font-size="11" fill="#6F7671">${tk.lbl}</text>`;
     });
   });
 
+  // Compute dot positions with clean 3-lane vertical spread per row
+  const posMap = {};
+  const ordered = [
+    ...allOpts.filter(o => !shownIds.has(o.id)),
+    ...allOpts.filter(o => shownIds.has(o.id))
+  ];
+  const laneOffsets = [-11, 0, 11];
+  const buckets = rows.map(() => ({}));
+
+  ordered.forEach(o => {
+    posMap[o.id] = {};
+    const isShown = shownIds.has(o.id);
+    const col = isShown ? tierColor(o) : '#B8B3A8';
+    const op = isShown ? 0.92 : 0.22;
+    const fill = o.available ? col : '#FAF8F4';
+    const stroke = o.available ? '#FFFFFF' : col;
+
+    rows.forEach((r, i) => {
+      const x = stripRowX(r.key, o, left, pw);
+      if (x == null) return;
+      const bKey = Math.round(x / 12);
+      const cnt = (buckets[i][bKey] = (buckets[i][bKey] || 0) + 1) - 1;
+      const y = markMidY(i) + laneOffsets[cnt % 3];
+      posMap[o.id][r.key] = { x, y, val: r.fmt(o) };
+
+      out += `<g style="cursor:pointer" onmouseenter="hoverTraceDot('${o.id}')" onmouseleave="leaveTraceDot()" onclick="pinTraceDot('${o.id}')">`;
+      out += `<circle cx="${x}" cy="${y}" r="10" fill="transparent" />`;
+      if (o.type === 'house') {
+        out += `<rect x="${x - 4.4}" y="${y - 4.4}" width="8.8" height="8.8" rx="1.5" fill="${fill}" stroke="${stroke}" stroke-width="1.1" opacity="${op}" />`;
+      } else if (o.type === 'condo') {
+        out += `<polygon points="${x},${y - 5.4} ${x + 5.4},${y} ${x},${y + 5.4} ${x - 5.4},${y}" fill="${fill}" stroke="${stroke}" stroke-width="1.1" opacity="${op}" />`;
+      } else {
+        out += `<circle cx="${x}" cy="${y}" r="${o.tier === 'priced' ? 3.7 : 4.4}" fill="${fill}" stroke="${stroke}" stroke-width="1.1" opacity="${op}" />`;
+      }
+      out += `</g>`;
+    });
+  });
+
+  out += `<g id="dotTraceOverlay" pointer-events="none"></g>`;
   svg.innerHTML = out;
+  _DOT_PLOT_CTX = { rows, posMap, left, right, W };
+  renderDotTraceOverlay();
+}
+
+function renderDotTraceOverlay() {
+  if (!_DOT_PLOT_CTX) return;
+  const ov = document.getElementById('dotTraceOverlay');
+  if (!ov) return;
+  const activeId = STATE.hoverTraceId || STATE.selectedTraceId;
+  const o = DATA.options.find(x => x.id === activeId);
+  if (!o || !_DOT_PLOT_CTX.posMap[o.id]) {
+    ov.innerHTML = '';
+    updateDotTraceBar();
+    return;
+  }
+
+  const { rows, posMap, left, right, W } = _DOT_PLOT_CTX;
+  const coords = posMap[o.id];
+  const pts = [];
+  rows.forEach(r => {
+    const pt = coords[r.key];
+    if (pt) pts.push({ ...pt, key: r.key });
+  });
+
+  let html = '';
+  if (pts.length > 1) {
+    html += `<polyline points="${pts.map(p => `${p.x},${p.y}`).join(' ')}" fill="none" stroke="#1A1E1C" stroke-width="1.6" stroke-dasharray="4 3" opacity="0.85" />`;
+  }
+
+  const col = tierColor(o);
+  const fill = o.available ? col : '#FAF8F4';
+  pts.forEach(p => {
+    // Enlarged active shape with dark crisp outline
+    if (o.type === 'house') {
+      html += `<rect x="${p.x - 6}" y="${p.y - 6}" width="12" height="12" rx="2" fill="${fill}" stroke="#1A1E1C" stroke-width="2" />`;
+    } else if (o.type === 'condo') {
+      html += `<polygon points="${p.x},${p.y - 7.5} ${p.x + 7.5},${p.y} ${p.x},${p.y + 7.5} ${p.x - 7.5},${p.y}" fill="${fill}" stroke="#1A1E1C" stroke-width="2" />`;
+    } else {
+      html += `<circle cx="${p.x}" cy="${p.y}" r="6" fill="${fill}" stroke="#1A1E1C" stroke-width="2" />`;
+    }
+
+    // High-contrast dark pill label directly above the mark (Perplexity signature UI!)
+    if (p.val) {
+      const txt = String(p.val);
+      const pillW = Math.max(46, txt.length * 7.1 + 14);
+      const pillH = 20;
+      const px = Math.max(left, Math.min(W - right - pillW, p.x - pillW / 2));
+      const py = p.y - 29;
+      html += `<rect x="${px}" y="${py}" width="${pillW}" height="${pillH}" rx="4" fill="#1A1E1C" />`;
+      html += `<text x="${px + pillW / 2}" y="${py + 13.5}" text-anchor="middle" font-size="11.5" font-weight="600" fill="#FFFFFF">${esc(txt)}</text>`;
+    }
+  });
+
+  ov.innerHTML = html;
   updateDotTraceBar();
 }
 
-function traceDot(id) {
-  STATE.selectedTraceId = id;
-  renderDotPlot(getFiltered());
+function hoverTraceDot(id) {
+  STATE.hoverTraceId = id;
+  renderDotTraceOverlay();
 }
+function leaveTraceDot() {
+  STATE.hoverTraceId = null;
+  renderDotTraceOverlay();
+}
+function pinTraceDot(id) {
+  STATE.selectedTraceId = (STATE.selectedTraceId === id) ? id : id;
+  STATE.hoverTraceId = null;
+  renderDotTraceOverlay();
+  updateSliderInspection(id);
+  highlightScatterStay(id);
+}
+function traceDot(id) { pinTraceDot(id); }
+
 function updateDotTraceBar() {
   const bar = document.getElementById('dotTraceBar');
-  const o = DATA.options.find(x => x.id === STATE.selectedTraceId);
+  const activeId = STATE.hoverTraceId || STATE.selectedTraceId;
+  const o = DATA.options.find(x => x.id === activeId);
   if (!o) return;
   const sc = calcScores(o);
   const hero = o.photos?.[0]?.thumb ? `<img src="${imgSrc(o.photos[0].thumb)}" alt="" class="row-thumb" onclick="openLightbox('${o.id}',0)" />` : '';
+  const pinnedTag = !STATE.hoverTraceId && STATE.selectedTraceId === o.id ? `<span class="pill" style="font-size:10.5px;">Pinned</span>` : `<span class="pill" style="font-size:10.5px;background:#EEF7F6;color:var(--teal);">Hovering</span>`;
   bar.innerHTML = `
-    <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+    <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;min-width:0;">
       ${hero}
       <div>
-        <strong>${esc(o.name)}</strong> <span class="pill ${o.tier === 'new_gem' ? 'pill-new' : ''}">${esc(o.liveLabel)}</span>
-        <div style="font-size:12px;color:var(--muted);margin-top:2px;">
-          Price: <strong>${fmtMoney(getPrice(o))}</strong> · Space: <strong>${getSqft(o) ? getSqft(o).toLocaleString() + ' sq ft' : 'n/a'}</strong> · Together: <strong>${getUnits(o) === 1 ? 'One roof' : (getUnits(o) || '—') + ' units'}</strong> · Food (10m): <strong>${o.food?.n10 ?? 0} (${o.food?.cafes10 ?? 0} cafes)</strong> · Beach: <strong>${esc(o.beach?.catLabel)}</strong> · Fit: <strong>${sc.fit}/100</strong>
+        <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
+          <span class="shape shape-${o.type}" style="background:${tierColor(o)}"></span>
+          <strong style="font-size:14.5px;">${esc(o.short)}</strong>
+          <span style="font-size:12px;color:var(--muted);">${esc(o.area)}</span>
+          ${pinnedTag}
+        </div>
+        <div style="font-size:12.5px;color:var(--muted);margin-top:2px;font-variant-numeric:tabular-nums;">
+          <strong>${fmtMoney(getPrice(o))}</strong> · ${getSqft(o) ? getSqft(o).toLocaleString() + ' sq ft' : 'sq ft n/a'} · ${fmtTogetherShort(o)} · ${o.food?.n10 ?? 0} places (${o.food?.cafes10 ?? 0} cafes) · ${fmtBeachShort(o)} · <strong style="color:var(--teal);">Fit ${sc.fit}/100</strong>
         </div>
       </div>
     </div>
-    <div style="display:flex;gap:6px;">
+    <div style="display:flex;gap:6px;flex-shrink:0;">
       <button class="btn btn-sm" onclick="showOnMap('${o.id}')">Show on map</button>
       <button class="btn btn-primary btn-sm" onclick="jumpToStay('${o.id}')">Open details →</button>
     </div>
@@ -597,7 +761,9 @@ function renderFallbackSvgMap() {
   document.getElementById('mapCanvas').innerHTML = `<div style="padding:24px;color:var(--muted);">MapLibre WebGL unavailable; use the right-hand directory to browse stays by area.</div>`;
 }
 
-/* SECTION 3: ALL 6 SCATTER PLOTS ("Better on both ↗" + Faded Context Marks) + PRIORITY RANKER */
+/* SECTION 3: ALL 6 SCATTER PLOTS (CROSSHAIRS + SYNCED HOVER) + PERPLEXITY STACKED PRIORITY RANKER + LIVE SLIDER OVERLAY */
+let _SCATTER_META = [];
+
 function renderTradeoffs(items) {
   const shownIds = new Set(items.map(o => o.id));
   const allPriced = DATA.options.filter(o => o.available && getPrice(o) != null);
@@ -605,15 +771,17 @@ function renderTradeoffs(items) {
 
   // Price X-axis is reversed (39k left -> 4k right) so top-right is ALWAYS "Better on both ↗"
   const specs = [
-    { title: 'Price vs beach', sub: 'Top-right = cheaper AND closer to the sand', x: o => getPrice(o), xmin: 4000, xmax: 39000, revX: true, xfmt: v => '$' + Math.round(v/1000) + 'k', y: o => calcScores(o).sBeach, ymin: 0, ymax: 105, band: true },
-    { title: 'Price vs together', sub: 'Top-right = cheaper AND under one roof / ≤2 units', x: o => getPrice(o), xmin: 4000, xmax: 39000, revX: true, xfmt: v => '$' + Math.round(v/1000) + 'k', y: o => calcScores(o).sTogether, ymin: 0, ymax: 105, band: true },
-    { title: 'Price vs food on foot', sub: 'Top-right = cheaper AND packed with walkable dining', x: o => getPrice(o), xmin: 4000, xmax: 39000, revX: true, xfmt: v => '$' + Math.round(v/1000) + 'k', y: o => o.food?.n10 ?? 0, ymin: 0, ymax: 320, band: true },
-    { title: 'Price vs space', sub: 'Houses buy the most sq ft per dollar (unpublished omitted)', x: o => getPrice(o), xmin: 4000, xmax: 39000, revX: true, xfmt: v => '$' + Math.round(v/1000) + 'k', y: o => getSqft(o), ymin: 0, ymax: 5500, band: true },
-    { title: 'Beach vs food on foot', sub: 'Your two strongest preferences together — top-right = on sand + dining', x: o => calcScores(o).sBeach, xmin: 0, xmax: 105, revX: false, xfmt: v => v === 100 ? 'Sand' : v + '', y: o => o.food?.n10 ?? 0, ymin: 0, ymax: 320, band: false },
-    { title: 'Together vs beach', sub: 'Top-right = one roof / 2 units AND on or steps to sand', x: o => calcScores(o).sBeach, xmin: 0, xmax: 105, revX: false, xfmt: v => v === 100 ? 'Sand' : v + '', y: o => calcScores(o).sTogether, ymin: 0, ymax: 105, band: false }
+    { id: 'sp0', title: 'Price vs beach', sub: 'Top-right = cheaper AND closer to the sand', x: o => getPrice(o), xmin: 4000, xmax: 39000, revX: true, xfmt: v => '$' + Math.round(v/1000) + 'k', y: o => calcScores(o).sBeach, ymin: 0, ymax: 105, band: true },
+    { id: 'sp1', title: 'Price vs together', sub: 'Top-right = cheaper AND under one roof / ≤2 units', x: o => getPrice(o), xmin: 4000, xmax: 39000, revX: true, xfmt: v => '$' + Math.round(v/1000) + 'k', y: o => calcScores(o).sTogether, ymin: 0, ymax: 105, band: true },
+    { id: 'sp2', title: 'Price vs food on foot', sub: 'Top-right = cheaper AND packed with walkable dining', x: o => getPrice(o), xmin: 4000, xmax: 39000, revX: true, xfmt: v => '$' + Math.round(v/1000) + 'k', y: o => o.food?.n10 ?? 0, ymin: 0, ymax: 320, band: true },
+    { id: 'sp3', title: 'Price vs space', sub: 'Houses buy the most sq ft per dollar (unpublished omitted)', x: o => getPrice(o), xmin: 4000, xmax: 39000, revX: true, xfmt: v => '$' + Math.round(v/1000) + 'k', y: o => getSqft(o), ymin: 0, ymax: 5500, band: true },
+    { id: 'sp4', title: 'Beach vs food on foot', sub: 'Your two strongest preferences together — top-right = on sand + dining', x: o => calcScores(o).sBeach, xmin: 0, xmax: 105, revX: false, xfmt: v => v === 100 ? 'Sand' : v + '', y: o => o.food?.n10 ?? 0, ymin: 0, ymax: 320, band: false },
+    { id: 'sp5', title: 'Together vs beach', sub: 'Top-right = one roof / 2 units AND on or steps to sand', x: o => calcScores(o).sBeach, xmin: 0, xmax: 105, revX: false, xfmt: v => v === 100 ? 'Sand' : v + '', y: o => calcScores(o).sTogether, ymin: 0, ymax: 105, band: false }
   ];
 
-  const keyIds = new Set(['lyfe4111','w_rescue','carillon','seacoast','marlinkey','greekgod','bw6','conrad','harbor','marg']);
+  const keyIds = new Set(['lyfe4111','w_rescue','carillon','seacoast','marlinkey','greekgod','bw6','conrad','harbor','marg','roami250']);
+  _SCATTER_META = [];
+
   document.getElementById('scatterGrid').innerHTML = specs.map(sp => {
     const W = 380, H = 225, pl = 42, pr = 14, pt = 18, pb = 28, pw = W - pl - pr, ph = H - pt - pb;
     const sx = v => sp.revX
@@ -631,64 +799,200 @@ function renderTradeoffs(items) {
     [0, 0.5, 1].forEach(t => {
       const y = pt + ph - t * ph;
       const yv = Math.round(sp.ymin + t * (sp.ymax - sp.ymin));
-      svg += `<line x1="${pl}" y1="${y}" x2="${W - pr}" y2="${y}" stroke="#EAE5DC" />`;
+      svg += `<line x1="${pl}" y1="${y}" x2="${W - pr}" y2="${y}" stroke="#EAE5DC" stroke-dasharray="2 3" />`;
       svg += `<text x="${pl - 6}" y="${y + 4}" text-anchor="end" font-size="10" fill="#7A827D">${yv}</text>`;
       const x = pl + t * pw;
       const xv = sp.revX ? (sp.xmax - t * (sp.xmax - sp.xmin)) : (sp.xmin + t * (sp.xmax - sp.xmin));
       svg += `<text x="${x}" y="${H - 8}" text-anchor="middle" font-size="10" fill="#7A827D">${sp.xfmt(xv)}</text>`;
     });
 
+    const pts = {};
     const ordered = [...allPriced.filter(o => !shownIds.has(o.id)), ...allPriced.filter(o => shownIds.has(o.id))];
     ordered.forEach(o => {
       const xv = sp.x(o), yv = sp.y(o);
       if (xv == null || yv == null) return;
       const cx = Math.max(pl + 4, Math.min(W - pr - 4, sx(xv)));
       const cy = Math.max(pt + 4, Math.min(pt + ph - 4, sy(yv)));
+      pts[o.id] = { cx, cy, col: shownIds.has(o.id) ? tierColor(o) : '#B8B3A8' };
       const isShown = shownIds.has(o.id);
       const col = isShown ? tierColor(o) : '#B8B3A8';
       const big = isShown && keyIds.has(o.id);
       const op = !isShown ? 0.2 : big ? 0.96 : 0.72;
-      svg += `<circle cx="${cx}" cy="${cy}" r="${big ? 5.2 : isShown ? 3.8 : 3}" fill="${col}" stroke="#fff" stroke-width="1.2" opacity="${op}" style="cursor:pointer" onclick="jumpToStay('${o.id}')" onmouseenter="showScatterTip('${o.id}')"><title>${esc(o.short)} · ${fmtMoney(getPrice(o))}</title></circle>`;
+      svg += `<g style="cursor:pointer" onclick="pinTradeoffStay('${o.id}')" onmouseenter="hoverTradeoffStay('${o.id}')" onmouseleave="leaveTradeoffStay()">`;
+      svg += `<circle cx="${cx}" cy="${cy}" r="9" fill="transparent" />`;
+      svg += `<circle cx="${cx}" cy="${cy}" r="${big ? 5.2 : isShown ? 3.8 : 3}" fill="${col}" stroke="#fff" stroke-width="1.2" opacity="${op}" />`;
+      svg += `<title>${esc(o.short)} · ${fmtMoney(getPrice(o))}</title></g>`;
     });
+    svg += `<g id="scOv-${sp.id}" pointer-events="none"></g>`;
+    _SCATTER_META.push({ id: sp.id, pl, pr, pt, pb, W, H, pts });
     return `<div class="scatter-card"><h3>${sp.title}</h3><p>${sp.sub}</p><svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto;display:block;">${svg}</svg></div>`;
   }).join('');
 
-  // Ranked grid
-  const totalW = Object.values(STATE.weights).reduce((a, b) => a + b, 0);
+  // Perplexity-Style Stacked Horizontal Bar Ranked List
+  const w = STATE.weights;
+  const totalW = Object.values(w).reduce((a, b) => a + b, 0);
   const rg = document.getElementById('rankedGrid');
   if (totalW === 0) {
-    rg.innerHTML = `<div style="grid-column:1/-1;color:var(--muted);padding:12px;">Every slider is set to ignore. Raise at least one to rank the options.</div>`;
+    rg.innerHTML = `<div style="color:var(--muted);padding:12px;">Every slider is set to ignore. Raise at least one to rank the options.</div>`;
     return;
   }
   if (!shownPriced.length) {
-    rg.innerHTML = `<div style="grid-column:1/-1;color:var(--muted);padding:12px;">No priced options match the filters.</div>`;
+    rg.innerHTML = `<div style="color:var(--muted);padding:12px;">No priced options match the filters.</div>`;
     return;
   }
+
   const ranked = [...shownPriced].sort((a, b) => calcScores(b).fit - calcScores(a).fit);
-  const shown = STATE.showAllRanked ? ranked : ranked.slice(0, 12);
-  document.getElementById('rankShowAllBtn').textContent = STATE.showAllRanked ? 'Show the top 12' : `Show all (${ranked.length})`;
+  const shown = STATE.showAllRanked ? ranked : ranked.slice(0, 10);
+  document.getElementById('rankShowAllBtn').textContent = STATE.showAllRanked ? 'Show top 10' : `Show all ${ranked.length}`;
+
+  const segDefs = [
+    { wKey: 'beach', sKey: 'sBeach', label: 'Beach', col: '#006494' },
+    { wKey: 'food', sKey: 'sFood', label: 'Food', col: '#DA7101' },
+    { wKey: 'together', sKey: 'sTogether', label: 'Together', col: '#7A39BB' },
+    { wKey: 'family', sKey: 'sFamily', label: 'Baby/WFH', col: '#177245' },
+    { wKey: 'price', sKey: 'sPrice', label: 'Price', col: '#01696F' },
+    { wKey: 'space', sKey: 'sSpace', label: 'Space', col: '#D19900' }
+  ];
+
   rg.innerHTML = shown.map((o, i) => {
     const sc = calcScores(o);
-    const thumb = o.photos?.[0]?.thumb ? `<img src="${imgSrc(o.photos[0].thumb)}" alt="" class="rank-thumb" loading="lazy" />` : `<div class="rank-thumb" style="display:flex;align-items:center;justify-content:center;font-size:10px;color:var(--muted);">Hotel</div>`;
+    const den = segDefs.reduce((acc, d) => acc + (sc[d.sKey] != null ? w[d.wKey] : 0), 0) || 1;
+    const segsHtml = segDefs.map(d => {
+      if (sc[d.sKey] == null || w[d.wKey] === 0) return '';
+      const pct = (sc[d.sKey] * w[d.wKey]) / den;
+      return `<div class="rank-seg" style="width:${pct.toFixed(2)}%;background:${d.col};" title="${d.label}: ${sc[d.sKey]}/100"></div>`;
+    }).join('');
+    const subParts = segDefs
+      .filter(d => w[d.wKey] > 0)
+      .map(d => sc[d.sKey] != null ? `${d.label} ${sc[d.sKey]}` : (d.wKey === 'space' ? 'no size published' : ''));
+    const thumb = o.photos?.[0]?.thumb
+      ? `<img src="${imgSrc(o.photos[0].thumb)}" alt="" class="rank-thumb-sm" loading="lazy" onclick="event.stopPropagation();openLightbox('${o.id}',0)" title="Open photos" />`
+      : '';
+    const activeCls = STATE.selectedTraceId === o.id ? 'active' : '';
     return `
-      <div class="rank-item" onclick="jumpToStay('${o.id}')">
-        ${thumb}
-        <div style="min-width:0;flex:1;">
-          <div style="display:flex;justify-content:space-between;font-size:11.5px;">
-            <span style="color:var(--muted);font-weight:600;">#${i + 1}</span>
-            <strong style="color:var(--teal);">Fit ${sc.fit}/100</strong>
+      <div class="rank-row ${activeCls}" data-rank-id="${o.id}" onmouseenter="hoverTradeoffStay('${o.id}')" onmouseleave="leaveTradeoffStay()" onclick="pinTradeoffStay('${o.id}')">
+        <div class="rank-num">${i + 1}</div>
+        <div class="rank-meta">
+          ${thumb}
+          <div style="min-width:0;flex:1;">
+            <div class="rank-name"><span class="shape shape-${o.type}" style="background:${tierColor(o)}"></span><span>${esc(o.short)}</span></div>
+            <div class="rank-sub">${fmtMoney(getPrice(o))} · ${esc(o.area)}</div>
           </div>
-          <div style="font-weight:700;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${esc(o.short)}</div>
-          <div style="font-size:11.5px;color:var(--muted);">${fmtMoney(getPrice(o))} · ${esc(o.beach?.catLabel)} · ${o.food?.n10 ?? 0} food</div>
         </div>
+        <div class="rank-bar-col">
+          <div class="rank-stack-bar">${segsHtml}</div>
+          <div class="rank-subscores">${subParts.filter(Boolean).join(' · ')}</div>
+        </div>
+        <div class="rank-score">${sc.fit}</div>
       </div>
     `;
   }).join('');
+
+  const initId = STATE.hoverTraceId || STATE.selectedTraceId || ranked[0]?.id;
+  if (initId) {
+    highlightScatterStay(initId);
+    updateSliderInspection(initId);
+  }
 }
+
+function hoverTradeoffStay(id) {
+  STATE.hoverTraceId = id;
+  showScatterTip(id);
+  highlightScatterStay(id);
+  updateSliderInspection(id);
+  renderDotTraceOverlay();
+}
+function leaveTradeoffStay() {
+  STATE.hoverTraceId = null;
+  const fallbackId = STATE.selectedTraceId;
+  if (fallbackId) {
+    showScatterTip(fallbackId);
+    highlightScatterStay(fallbackId);
+    updateSliderInspection(fallbackId);
+  }
+  renderDotTraceOverlay();
+}
+function pinTradeoffStay(id) {
+  STATE.selectedTraceId = id;
+  STATE.hoverTraceId = null;
+  document.querySelectorAll('.rank-row').forEach(r => r.classList.toggle('active', r.dataset.rankId === id));
+  showScatterTip(id);
+  highlightScatterStay(id);
+  updateSliderInspection(id);
+  renderDotTraceOverlay();
+}
+
+function highlightScatterStay(id) {
+  const o = DATA.options.find(x => x.id === id);
+  _SCATTER_META.forEach(m => {
+    const ov = document.getElementById('scOv-' + m.id);
+    if (!ov) return;
+    const pt = o ? m.pts[o.id] : null;
+    if (!pt) { ov.innerHTML = ''; return; }
+    const label = o.short;
+    const pillW = Math.min(148, Math.max(54, label.length * 6.2 + 12));
+    const px = Math.max(m.pl, Math.min(m.W - m.pr - pillW, pt.cx - pillW / 2));
+    const py = pt.cy > m.pt + 28 ? pt.cy - 25 : pt.cy + 10;
+    ov.innerHTML = `
+      <line x1="${pt.cx}" y1="${m.pt}" x2="${pt.cx}" y2="${m.H - m.pb}" stroke="#1A1E1C" stroke-width="1" stroke-dasharray="3 3" opacity="0.45" />
+      <line x1="${m.pl}" y1="${pt.cy}" x2="${m.W - m.pr}" y2="${pt.cy}" stroke="#1A1E1C" stroke-width="1" stroke-dasharray="3 3" opacity="0.45" />
+      <circle cx="${pt.cx}" cy="${pt.cy}" r="6.8" fill="${pt.col}" stroke="#1A1E1C" stroke-width="2.2" />
+      <rect x="${px}" y="${py}" width="${pillW}" height="18" rx="4" fill="#1A1E1C" opacity="0.93" />
+      <text x="${px + pillW / 2}" y="${py + 12.5}" text-anchor="middle" font-size="10.5" font-weight="600" fill="#FFFFFF">${esc(label.length > 22 ? label.slice(0, 21) + '…' : label)}</text>
+    `;
+  });
+}
+
+function updateSliderInspection(id) {
+  const o = DATA.options.find(x => x.id === id);
+  const bar = document.getElementById('sliderInspectBar');
+  if (!o || !bar) return;
+  const sc = calcScores(o);
+  const isHover = STATE.hoverTraceId === id;
+  bar.classList.add('active');
+  bar.innerHTML = `
+    <div style="min-width:0;">
+      <div style="font-weight:700;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">
+        <span class="shape shape-${o.type}" style="background:${tierColor(o)};margin-right:4px;"></span>${esc(o.short)}
+      </div>
+      <div style="font-size:11px;color:var(--muted);">${isHover ? 'Live hover values' : 'Pinned stay'} · Fit <strong>${sc.fit}/100</strong></div>
+    </div>
+    <button class="btn btn-sm" style="padding:2px 8px;font-size:11px;flex-shrink:0;" onclick="jumpToStay('${o.id}')">Details →</button>
+  `;
+
+  const metrics = [
+    { id: 'Beach', val: fmtBeachShort(o), score: sc.sBeach },
+    { id: 'Food', val: `${o.food?.n10 ?? 0} (${o.food?.cafes10 ?? 0} cafes)`, score: sc.sFood },
+    { id: 'Together', val: fmtTogetherShort(o), score: sc.sTogether },
+    { id: 'Family', val: o.sdVibe != null ? `V${o.sdVibe}·W${o.wfh}·B${o.baby}` : `${sc.sFamily}/100`, score: sc.sFamily },
+    { id: 'Price', val: fmtMoney(getPrice(o)), score: sc.sPrice },
+    { id: 'Space', val: getSqft(o) ? `${getSqft(o).toLocaleString()} sq ft` : 'Not published', score: sc.sSpace }
+  ];
+
+  metrics.forEach(m => {
+    const pill = document.getElementById('sv' + m.id);
+    const marker = document.getElementById('sm' + m.id);
+    if (pill) {
+      pill.textContent = m.score != null ? `${m.val} (${m.score})` : m.val;
+      pill.classList.remove('hidden');
+    }
+    if (marker) {
+      if (m.score == null) {
+        marker.classList.add('hidden');
+        marker.innerHTML = '';
+      } else {
+        const pct = Math.max(0, Math.min(100, m.score));
+        marker.classList.remove('hidden');
+        marker.innerHTML = `<div class="slider-score-fill" style="width:${pct}%"></div><div class="slider-score-dot" style="left:${pct}%"></div>`;
+      }
+    }
+  });
+}
+
 function showScatterTip(id) {
   const o = DATA.options.find(x => x.id === id);
   if (!o) return;
-  document.getElementById('scatterTip').textContent = `${o.short} · ${fmtMoney(getPrice(o))} · ${o.beach?.catLabel} · ${o.food?.n10 ?? 0} food (${o.food?.cafes10 ?? 0} cafes) · Fit ${calcScores(o).fit}/100`;
+  document.getElementById('scatterTip').textContent = `${o.short} · ${fmtMoney(getPrice(o))} · ${fmtBeachShort(o)} · ${o.food?.n10 ?? 0} food (${o.food?.cafes10 ?? 0} cafes) · Fit ${calcScores(o).fit}/100`;
 }
 
 /* SECTION 4: HEAD-TO-HEAD */
