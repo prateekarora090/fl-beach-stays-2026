@@ -26,7 +26,12 @@ export const outlook={
   'winston-at-rosemary':'Private pool and putting green',
   'white-haven-rosemary':'Small porch and shared pool',
   'feeling-good-seaside':'Colonnaded porch and roof',
-  'selah-seaside':'Gulf-view roof and pool'
+  'selah-seaside':'Gulf-view roof and pool',
+  'seven-isles-8br':'Saltwater pool and yacht dock',
+  'saltaire-key':'Curved pool and boat canal',
+  'hollywood-north-lake-7br':'Fenced pool and lake dock',
+  'luna-seven-isles':'Intracoastal pool and dock',
+  'all-glass-las-olas':'All-glass pool and canal'
 }
 const events=[
   [['kokomo-30a'],'Local Catch','https://www.localcatch30afl.com/',
@@ -35,8 +40,10 @@ const events=[
     'Plan a ride south for the nightly family celebration. Allow extra time for parking.'],
   [['modern-oceana'],'Treasure Island Beach Trail','https://treasureislandbeachtrail.com/',
     'The paved mile along the shore is a separate outing to the north. Check access with a stroller.'],
-  [['bw6','surfside-house','hollywood-broadwalk-pool'],'Hollywood Beach Theatre','https://www.hollywoodfl.org/calendar.aspx?CID=27%2C28%2C37&month=12&view=list&year=2026',
+  [['bw6','surfside-house','hollywood-broadwalk-pool','hollywood-north-lake-7br'],'Hollywood Beach Theatre','https://www.hollywoodfl.org/calendar.aspx?CID=27%2C28%2C37&month=12&view=list&year=2026',
     'Walk along the Broadwalk to the Johnson Street stage. Music runs 7–9 pm Dec 27, 30 and 31.'],
+  [['seven-isles-8br','saltaire-key','luna-seven-isles','all-glass-las-olas'],'Las Olas & FLL Orange Bowl Downtown NYE','https://www.fortlauderdale.gov/government/departments-i-z/parks-and-recreation/special-events/downtown-countdown',
+    'Free family street festival, kids’ zone and midnight Anchor Drop in Downtown Fort Lauderdale on Dec 31, plus daily dining along Las Olas Blvd.'],
   [['perfect-view','pugsys-paradise','reel-lucky','french-kiss','burnt-bottom'],'Pier Park','https://www.visitpanamacitybeach.com/events/holiday-events/new-years-eve/',
     'Kids’ beach ball drop and fireworks at 8 pm Dec 31.'],
   [['rendon-house','ocean-vistas-502'],'Daytona Main Street','https://www.daytonabeach.com/event/new-years-eve-on-main-street/54313/',

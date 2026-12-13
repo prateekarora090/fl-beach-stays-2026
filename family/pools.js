@@ -59,7 +59,12 @@ export const pools = {
   'winston-at-rosemary': p('private', 'good', '🏊 Private pool', 'Private pool', 'Private walled courtyard pool ($65/day heating option) beside putting green and carriage house; confirm barrier.'),
   'white-haven-rosemary': p('shared', 'warn', '🏊 Shared pool (8 homes)', 'Shared pool', 'Neighborhood pool shared among 8 Pinecrest homes; no private pool.'),
   'feeling-good-seaside': p('shared', 'warn', '🏊 Community pool ($280/day)', 'Paid pool pass', 'No private pool; access to Seaside’s 3 community pools costs $280/day extra.'),
-  'selah-seaside': p('private', 'good', '🏊 Private covered pool', 'Covered pool', 'Private ground-floor indoor/covered plunge pool ($65/day heating option) plus Seaside community pool access; verify toddler door locks.')
+  'selah-seaside': p('private', 'good', '🏊 Private covered pool', 'Covered pool', 'Private ground-floor indoor/covered plunge pool ($65/day heating option) plus Seaside community pool access; verify toddler door locks.'),
+  'seven-isles-8br': p('private', 'good', '🏊 Heated saltwater pool', 'Saltwater pool', 'Heated saltwater waterfront pool with shaded sun shelf overlooking 100-ft Seven Isles dock; unfenced—verify door alarms.'),
+  'saltaire-key': p('private', 'good', '🏊 Private heated pool', 'Heated pool', 'Curved heated waterfront backyard pool shared across the 4 private suites; unfenced by canal seawall.'),
+  'hollywood-north-lake-7br': p('private', 'good', '🏊 Fenced heated pool', 'Fenced pool', 'Fenced heated waterfront backyard pool by North Lake dock (rare toddler-fenced pool in South Florida; heating fee extra).'),
+  'luna-seven-isles': p('private', 'good', '🏊 Heated pool + hot tub', 'Pool + hot tub', 'Private heated waterfront pool and hot tub right beside the Intracoastal dock; unfenced.'),
+  'all-glass-las-olas': p('private', 'good', '🏊 Waterfront pool + hot tub', 'Pool + hot tub', 'All-glass pavilion opens directly onto an unfenced waterfront pool and hot tub; strict toddler watch.')
 }
 
 export function poolInfo(s) {

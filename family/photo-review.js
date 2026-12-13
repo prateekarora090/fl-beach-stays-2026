@@ -1,9 +1,9 @@
-import {outlook,outing} from './shore.js?v=lively6'
-import {neighborhoods,locationLine,neighborhoodNote} from './neighborhoods.js?v=lively6'
+import {outlook,outing} from './shore.js?v=fll5'
+import {neighborhoods,locationLine,neighborhoodNote} from './neighborhoods.js?v=fll5'
 import {delivery,menus,foodScore} from './food-check.js?v=porch3'
 import {deliveryChipHtml} from './delivery.js?v=deliv1'
-import {poolChipHtml,poolInfo} from './pools.js?v=lively6'
-import {dimensions} from './rankings.js?v=picks3'
+import {poolChipHtml,poolInfo} from './pools.js?v=fll5'
+import {dimensions} from './rankings.js?v=fll5'
 import {pending,listed} from './shortlist.js?v=picks3'
 
 // Same scene order across homes. Each number refers to the credited photo ID.
@@ -144,7 +144,27 @@ const additions=[
   {id:'selah-seaside',shots:[0,20,1,19,17,10],tag:'23 Seaside walks · Pool + Gulf tower',short:'Selah · Seaside',extra:'Pool',route:'Aerial',access:'2 min to sand',
     take:'Steps from Seaside Square (23 stops inside 5 min) and ~2 min flat walk to Ruskin beach pavilion, featuring a private covered ground-floor pool and a Gulf-view rooftop tower porch.',
     beds:'Three King en-suites in the main house + 1 Queen en-suite in the detached Carriage House + four 3rd-floor daybeds for adult nine.',
-    caveat:'1 Indian delivery option only (Holi Miramar Beach ~17 mi west, lunch/dinner hours), only 3 main-house bedrooms (couple four uses Carriage House, adult nine uses daybed), spiral staircase in tower, indoor pool safety, strict 2-car max, nonrefundable.',stops:[2,5,8]}
+    caveat:'1 Indian delivery option only (Holi Miramar Beach ~17 mi west, lunch/dinner hours), only 3 main-house bedrooms (couple four uses Carriage House, adult nine uses daybed), spiral staircase in tower, indoor pool safety, strict 2-car max, nonrefundable.',stops:[2,5,8]},
+  {id:'seven-isles-8br',shots:[3,0,20,8,23,4],tag:'7,100 ft² Seven Isles · Elevator + Roof',short:'Seven Isles 8BR',extra:'Dock',route:'Aerial',access:'Waterfront · 10m beach',
+    take:'Showstopping 7,100 ft² gated Seven Isles waterfront mansion with elevator, heated saltwater pool, 360° rooftop terrace, 100-ft dock, 14-seat dining and 23 Indian UE spots — $7,307 less than Broadwalk House!',
+    beds:'Eight bedrooms / 9 baths (4 Kings + Queens across 1st-floor waterfront and 2nd-floor balcony suites) — everyone gets a private room with suites to spare.',
+    caveat:'Waterfront canal rather than direct sand (~10 min walk to Fort Lauderdale Beach; ~10–12 min walk out the finger-island bridge to Las Olas cafés); Vrbo is nonrefundable (Airbnb adds $1,309 for 24h cancel / partial refund Dec 19); unfenced pool & seawall.'},
+  {id:'saltaire-key',shots:[3,0,9,16,5,12],tag:'5.0★ Coral Ridge · 4-Suite Compound',short:'SaltAire Key',extra:'Patio',route:'Canal',access:'Waterfront · 8m drive',
+    take:'5.0★/28-review Coral Ridge waterfront compound for 7 nights ($2,786/nt on Vrbo!) with curved heated pool, wide yacht canal, al-fresco dining for 8, built-in office and 23 Indian UE spots.',
+    beds:'Six bedrooms / 6 baths split across 4 private suites (Suite 1 3BR + Suites 2, 3 & 4 1BR each with mini kitchens) booked exclusively as one compound.',
+    caveat:'NOT one single open house (4 separate exterior suite doors around the pool yard), secluded Coral Ridge canal with 0 walkable stops (~8 min drive to beach), owner’s boat may be parked at dock, and Vrbo 7.4/10 vs Airbnb 5.0★.'},
+  {id:'hollywood-north-lake-7br',shots:[0,2,19,32,21,15],tag:'7BR Waterfront + Fenced Pool · 7–10m Beach',short:'North Lake 7BR',extra:'Dock',route:'Aerial',access:'Waterfront · 7–10m beach',
+    take:'True waterfront dock + fenced heated backyard pool on Hollywood’s North Lake just a 7–10 min walk across the bridge to Hollywood Beach Broadwalk (20 Indian UE, 4.82★ across 108 reviews, saves $1,824 on Airbnb).',
+    beds:'Seven real bedrooms under one roof: 5 private King rooms (four en-suite) plus two pool-access rooms with 2 Queens each.',
+    caveat:'Requires $1,000–$2,000 refundable holiday security deposit, 7–10 min bridge walk to sand/Broadwalk, extra fee for pool heating, and one review noted sleek modern feel with few bathroom hooks/shelves.'},
+  {id:'luna-seven-isles',shots:[0,1,4,15,34,8],tag:'Gated Seven Isles · 3 Walks · 8m Beach',short:'Luna Seven Isles',extra:'Billiards',route:'Dock',access:'Waterfront · 8m beach',
+    take:'Closest Seven Isles waterfront mansion to Fort Lauderdale Beach (~8 min walk) and the only FLL waterfront home with 3 mapped OSM cafés inside 800 m, plus heated pool, hot tub, outdoor kitchen, billiards and 23 Indian UE.',
+    beds:'Five bedrooms / 5 baths: BR1 King, BR2–BR4 XL-twin pairs (host bridges into Kings on request), BR5 two double bunk beds.',
+    caveat:'BR2–4 use convertible twin-XL pairs rather than native Kings, 4.5★ across 6 reviews (one flagged rude booking agent), Request to book, unfenced pool & canal dock.',stops:[0,1,2]},
+  {id:'all-glass-las-olas',shots:[3,5,0,4,2,26],tag:'All-Glass Las Olas · Free Cancel Dec 25',short:'All-Glass Las Olas',extra:'Dock',route:'Canal',access:'Waterfront · 12m beach',
+    take:'Architectural all-glass indoor-outdoor Seven Isles waterfront villa with RARE Free Cancellation until Dec 25 — $20,746 (6 nts, 5BR) or $22,034 (7 nts, 6BR), waterfront pool + hot tub + 23 Indian UE.',
+    beds:'5–6 en-suite bedrooms (confirm exact bed sizes per room in writing; photos show King and double-Queen glass-wrapped suites).',
+    caveat:'Zero listing-specific reviews yet (host has 3–10 reviews on other homes), Request to book, bed grid unitemized in text, and unfenced glass-edge pool & canal seawall.'}
 ]
 
 const earlier=[
@@ -165,7 +185,7 @@ const price=(n,precise=true)=>n.toLocaleString('en-US',{style:'currency',currenc
 const notes=[...benchmarks,...additions,...doorDashNotes,...earlier]
 const referenceIds=new Set(benchmarks.map(r=>r.id))
 const newIds=new Set(additions.map(r=>r.id))
-const first=['gritz-carlton','villa-del-sol','hollywood-broadwalk-pool','toast-to-the-coast','winston-at-rosemary','feeling-good-seaside','selah-seaside','white-haven-rosemary','le-fortune','the-brookie','perfect-view','great-expectations','winston-224','surfside-house','bw6','azure-201','rendon-house','quiet-tide','kokomo-30a','el-dorado-clearwater','modern-oceana','burnt-bottom','dunes-101']
+const first=['seven-isles-8br','hollywood-north-lake-7br','saltaire-key','luna-seven-isles','all-glass-las-olas','gritz-carlton','villa-del-sol','hollywood-broadwalk-pool','toast-to-the-coast','winston-at-rosemary','feeling-good-seaside','selah-seaside','white-haven-rosemary','le-fortune','the-brookie','perfect-view','great-expectations','winston-224','surfside-house','bw6','azure-201','rendon-house','quiet-tide','kokomo-30a','el-dorado-clearwater','modern-oceana','burnt-bottom','dunes-101']
 const order=id=>first.includes(id)?first.indexOf(id):first.length
 const dateLabel=q=>[q.checkin,q.checkout].map(d=>new Date(d+'T12:00:00Z').toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'America/New_York'})).join('–')
 
@@ -265,7 +285,10 @@ const flags={
   'el-dorado-clearwater':'Across street · older home','modern-oceana':'0 reviews · 2 joined units',
   'hollywood-broadwalk-pool':'$1,520 over $25k','toast-to-the-coast':'0 reviews · elevator check',
   'winston-at-rosemary':'2–5 min walk · carriage house','white-haven-rosemary':'Not beachfront · spiral stair',
-  'feeling-good-seaside':'1 Indian (Holi) · 3 min walk','selah-seaside':'1 Indian (Holi) · 3 main BR + carriage'
+  'feeling-good-seaside':'1 Indian (Holi) · 3 min walk','selah-seaside':'1 Indian (Holi) · 3 main BR + carriage',
+  'seven-isles-8br':'Waterfront · 10m to beach','saltaire-key':'4 suites · 8m drive to beach',
+  'hollywood-north-lake-7br':'Waterfront · $1k–$2k deposit','luna-seven-isles':'BR2–4 twin-XL convertibles',
+  'all-glass-las-olas':'0 reviews · Free cancel Dec 25'
 }
 function tile({s,r,dates,walk,indian,tests,isRef}){
   const flag=flags[s.id]
@@ -396,7 +419,7 @@ export function wireReview(root){
     budget:'Group totals from $12,000 through $15,000 · Includes homes set back from the beach',
     upgrade:'Direct beach · one unit · 4+ food stops in 10 min · includes New Year’s Eve · up to $15k. Check beds and child policies.',
     close:'At least 3 mapped food stops within about 5 minutes (400 m). Counts include cafés and snacks.',
-    miami:'Hollywood Beach · about 35 min to downtown Miami in light traffic. All three homes sit just behind the Broadwalk.',
+    miami:'Fort Lauderdale & Hollywood Beach · ~35–42 min to downtown Miami in light traffic. Includes Broadwalk houses and Intracoastal waterfront estates.',
     lively:'About 10 min to a village, music or a busy dining strip · Check crossings and holiday hours',
     both:'One unit on the beach · 4+ food stops in 10 min · 2+ Indian delivery options',
     indian:'4+ Indian delivery options at the time of the check',
