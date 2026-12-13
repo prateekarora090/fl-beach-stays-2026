@@ -105,7 +105,11 @@ assert.deepEqual(row('bungalow').values,[17410.87,1249,3,8,3])
 assert.equal(row('surfside-house').uncertain,false)
 assert.equal(row('bungalow').uncertain,false)
 assert(!row('roami250')&&!row('alexander'))
-assert.equal(place(rows,row('surfside-house'),0).rank,1)
+assert.equal(place(rows,row('esmeralda'),0).rank,1)
+assert.equal(place(rows,row('surfside-house'),0).rank,3)
+assert.deepEqual(row('gritz-carlton').values,[13567,3300,4,5,0])
+assert.deepEqual(row('five-oclock').values,[14659.03,null,4,null,0])
+assert.equal(row('double-jack').values[3],null)
 assert.equal(place(rows,row('bw6'),2).tie,true)
 assert.equal(place(rows,row('bw6'),2).rank,1)
 assert(place(rows,row('bungalow'),2).rank>1)
@@ -116,7 +120,7 @@ assert.equal(place(rows,row('happy-ours'),4).rank,1)
 assert.equal(place(rows,row('happy-ours'),0),null)
 assert.equal(place(rows,row('bungalow'),0),null)
 const six=priceRows(rows,'6'),nightly=priceRows(rows,'nightly')
-assert.equal(six.filter(r=>r.values[0]!=null).length,5)
+assert.equal(six.filter(r=>r.values[0]!=null).length,11)
 assert(six.filter(r=>r.id==='happy-ours'||r.id==='bungalow').every(r=>r.values[0]==null))
 assert.deepEqual(six.map(r=>r.values.slice(1)),nightly.map(r=>r.values.slice(1)))
 assert.equal(nightly.find(r=>r.id===happy.id).values[0],happy.price/5)
@@ -192,19 +196,19 @@ assert.deepEqual(countVotes('🌊 Alex → A missing home',stays),[])
 import {shortlist,listed,pending,highlights} from '../public/family/shortlist.js'
 import {spread} from '../public/family/explore.js'
 const picks=shortlist(stays,'picks'), pairs=shortlist(stays,'pairs')
-assert.deepEqual(picks.map(s=>s.id),['bw6','villa-del-sol'])
+assert.deepEqual(picks.map(s=>s.id),['bw6','villa-del-sol','gritz-carlton'])
 assert(picks.every(s=>highlights[s.id]&&s.hero.length))
 assert.deepEqual(pairs.map(s=>s.id),['lyfe4111','roami250','sole_pair','alexander'])
 assert(pairs.every(s=>s.units===2&&!s.joined))
-const mainIds=['bw6','villa-del-sol','surfside-house','bungalow','southern-exposure','summer-house','happy-ours']
+const mainIds=['bw6','villa-del-sol','surfside-house','bungalow','southern-exposure','summer-house','happy-ours','gritz-carlton','five-oclock','esmeralda','dunes-205','double-jack','sea-winds-9']
 const testLead={...stays[0],id:'future-candidate'}
 assert(pending(testLead))
 for(const tab of ['stays','home','map','rankings','compare','vote']){
   assert.deepEqual(shortlist([testLead,...stays.toReversed()],'all',tab).map(s=>s.id),mainIds,tab)
 }
 assert.deepEqual(rows.map(r=>r.id),mainIds)
-assert.deepEqual(shortlist(stays,'beach').map(s=>s.id),['happy-ours'])
-assert.equal(shortlist(populated,'new').length,3)
+assert.deepEqual(shortlist(stays,'beach').map(s=>s.id),['happy-ours','gritz-carlton','five-oclock','esmeralda','dunes-205','double-jack','sea-winds-9'])
+assert.equal(shortlist(populated,'new').length,9)
 for(const [width,height] of [[275,255],[357,329],[397,272],[745,423]]){
   const points=rows.map(r=>r.gulf?{x:60,y:50}:{x:width-73,y:height-86})
   const pins=spread(points,width,height)
@@ -213,7 +217,7 @@ for(const [width,height] of [[275,255],[357,329],[397,272],[745,423]]){
     for(const q of pins.slice(0,i))assert(Math.hypot(q.x-p.x,q.y-p.y)>=35)
   }
 }
-console.log('Verified two approved picks, seven main stays, four isolated pairs and map targets across four map sizes.')
+console.log('Verified three approved picks, thirteen main stays, four isolated pairs and map targets across four map sizes.')
 
 // Keep the Dec 13 audit reproducible. Search cards are observations, not checkout totals.
 const statewide=data('vrbo-statewide'), seen=new Set()
@@ -260,3 +264,19 @@ for(const id of ['whale-rested','stargazer','little-house','rendon-house','flagl
   if(pending(s))assert.equal((overview(populated,id,true).match(/data-hint=/g)||[]).length,5,id)
 }
 console.log('Verified 52 statewide results pages, 493 listing paths, 174 map pins and seven original checkout records.')
+
+const panhandleIds=['gritz-carlton','five-oclock','esmeralda','dunes-205','double-jack','sea-winds-9','sunchase-1','blue-mountain','beachside-paradise']
+const vrboPaths=['1502681','2504962','1991956','9665114ha','3846255','4028573','1395400','90949','935164']
+for (const [index,id] of panhandleIds.entries()){
+  const s=populated.find(x=>x.id===id)
+  const path='/'+vrboPaths[index]
+  const matches=market.quotes.filter(q=>new URL(q.url).pathname===path)
+  assert.deepEqual([...new Set(matches.map(q=>q.id))],[id],path)
+  assert.equal(s.evidence.checkin,'2026-12-26')
+  assert.equal(s.evidence.checkout,'2027-01-01')
+  assert(s.taxIncluded&&s.price<=25000&&s.nights===6)
+  assert.equal(s.hero[0],approaches[id].photo)
+  assert.equal(s.compare[0],s.hero[0])
+  assert.equal(pending(s),index>=6)
+  assert.equal((overview(populated,id,true).match(/data-hint=/g)||[]).length,5,id)
+}

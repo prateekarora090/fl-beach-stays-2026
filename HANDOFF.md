@@ -1,6 +1,6 @@
 # Local / Non-Remote Conversation Handoff (Bot-Gated OTA & Arbitrage Queue)
 
-**Before adding a house**, read [AGENTS.md](AGENTS.md) and [house registration](HOUSE_REGISTRATION.md). Research can proceed independently. Stays edits need explicit approval. Only Broadwalk and Villa Del Sol are Top Picks. Southern Exposure is a Candidate. Beachside Bungalow is the approved connected duplex. Other split plans stay in Two units unless separately authorized. Run `node tools/check-release.mjs` before merging.
+**Before adding a house**, read [AGENTS.md](AGENTS.md) and [house registration](HOUSE_REGISTRATION.md). Research can proceed independently. Stays edits need explicit approval. Only Broadwalk, Villa Del Sol and Gritz Carlton are Top Picks. Southern Exposure is a Candidate. Beachside Bungalow is the approved connected duplex. Other split plans stay in Two units unless separately authorized. Run `node tools/check-release.mjs` before merging.
 
 This file lists the exact websites and URLs that blocked our remote sandbox browser with CAPTCHAs / WAF challenges on **Dec 12–13, 2026** (never bypassed), plus the active search brief so any local or remote session can pick up seamlessly.
 

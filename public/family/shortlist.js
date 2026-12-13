@@ -1,4 +1,4 @@
-import {placements,splitExceptions} from './approvals.js?v=tide1'
+import {placements,splitExceptions} from './approvals.js?v=gulf4'
 
 export const placement=s=>placements.find(p=>p.id===s?.id)
 export const together=s=>s.units===1||!!(s.units===2&&s.joined&&placement(s)?.connected)
@@ -28,6 +28,12 @@ export function shortlist(stays,group='all',surface='stays'){
     (group==='pairs'?placement(s).view==='pairs':listed(s,surface))&&filters[group][1](s))
 }
 export const highlights={
+  "gritz-carlton":["Porches above the Gulf","The first-floor lounge opens onto a covered porch. The upstairs table overlooks the pool and dune, with people visible on the beach below. Five food stops are within about eight minutes, including coffee and breakfast.","Nonrefundable · deposit or $59 waiver"],
+  "five-oclock":["Private walkover","A covered balcony off the great room has a 16-seat table. Five king rooms let everyone retire behind a door.","Third-floor dining · food walk unknown"],
+  "esmeralda":["Patio behind a dune","Slide the living room open to a low beach terrace with chairs and a grill. A dune partly screens the sand. There is a café and restaurant at one address about five minutes away.","Confirm A/C repairs and bedrooms"],
+  "dunes-205":["Shared beach access","Watch beachgoers from a low balcony. The four double rooms suit the couples, with a fifth room for adult nine.","Adult nine needs a lower bunk"],
+  "sea-winds-9":["Deck over the sand","The small table looks directly down on umbrellas on the beach. Coffee and casual food are about four to five minutes away.","Two couples may need to share"],
+  'double-jack':['Covered dining balcony','Private beach and a regular bed for adult nine.','Café walk about 16 min'],
   bw6:['Room for everyone','Six bedrooms and two lounges, with the Broadwalk just down the lane.','$1,203 over target'],
   'villa-del-sol':['A Gulf Coast escape','Four king rooms and an elevator, two houses back from the Gulf.','4½ hours to Miami'],
   'surfside-house':['By the Broadwalk','Stay near the Broadwalk for less if two couples can share a bedroom.','Dec 27 arrival · sofa bed'],
