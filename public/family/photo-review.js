@@ -162,6 +162,7 @@ export function comparisons(stays,uber={}){
     const dates=s.evidence?.checkin?dateLabel(s.evidence):s.date
     const tests=['all']
     if(newIds.has(s.id))tests.push('latest')
+    if(s.price>=12000&&s.price<=15000)tests.push('budget')
     const onSand=d.beach===0&&s.units===1&&s.evidence.checkout>='2027-01-01'
     if(onSand&&count>=4&&s.price<=15000)tests.push('upgrade')
     if(neighborhoods[s.id]?.lively){
@@ -287,8 +288,10 @@ function card(item,offline){
 export function photoReview(stays,uber={},offline=false){
   const items=comparisons(stays,uber)
   const dates=[...new Set(items.map(item=>item.dates))].sort()
-  const groups=[['all','All homes'],['latest','New search'],['lively','Lively walks'],['shore','Lively + sand'],['upgrade','Sand + food ≤$15k'],['close','5-min walks'],['miami','Near Miami'],['both','Beach + food'],['walk','5+ on foot'],['indian','4+ Indian']]
+  const groups=[['all','All homes'],['latest','New search'],['lively','Lively walks'],['shore','Lively + sand'],['budget','$12k–$15k'],['upgrade','Sand + food ≤$15k'],['close','5-min walks'],['miami','Near Miami'],['both','Beach + food'],['walk','5+ on foot'],['indian','4+ Indian']]
   const get=id=>stays.find(s=>s.id===id)
+  const mainBeach=items.filter(x=>x.s.units===1&&x.d.beach===0&&x.dates==='Dec 26–Jan 1')
+  const livelyShare=homes=>homes.filter(x=>x.tests.includes('lively')).length+' of '+homes.length
   return `<section class="porch-review" aria-labelledby="porch-heading">
     <div class="porch-head">
       <div class="kicker">Research · 9 adults + 1 infant · $25,000 limit</div>
@@ -316,11 +319,19 @@ export function photoReview(stays,uber={},offline=false){
         <strong>Gritz costs ${price(get('gritz-carlton').price-get('le-fortune').price)} more than Le Fortune</strong>
         <p>Both living rooms open onto covered beachfront tables for the same Dec 26–Jan 1 stay. Gritz shows seats for nine and has live music about 7 minutes away. Le Fortune has the shorter coffee walk, a smaller table and four Indian delivery options in the sample. Both are over 10 hours from Miami.</p>
       </div>
+      <div data-band-comparison hidden>
+        <strong>What does $12k–$15k buy for Dec 26–Jan 1?</strong>
+        <p>Among single rentals directly on the beach, ${livelyShare(mainBeach.filter(x=>x.tests.includes('budget')))} in this range have a lively walk, compared with ${livelyShare(mainBeach.filter(x=>x.s.price<12000))} below $12k. These counts describe only the homes in this guide.</p>
+        <p><strong>Gritz Carlton</strong> costs ${price(get('villa-del-sol').price-get('gritz-carlton').price)} less than Villa Del Sol before any optional fees. Gritz has the beach table. Villa has more cafés close by and cuts about six hours off the drive to Miami. The nearby Gulf Place check found just one open Indian kitchen. Delivery to Gritz remains unconfirmed.</p>
+      </div>
       <details data-miami-check>
         <summary>Can $12k–$15k get all ten on the beach near Miami?</summary>
-        <p><strong>No confirmed match in this search.</strong> Across five date windows, 25 of 134 properties showed a price in range. At 24, the largest unit returned slept just two to five. The one home for ten was inland in Hollywood, about a mile from the Broadwalk even in a straight line.</p>
+        <p><strong>No confirmed match in this search.</strong> On Booking.com across five date windows, 25 of 134 properties showed a price in range. At 24, the largest unit returned slept just two to five. The one home for ten was inland in Hollywood, about a mile from the Broadwalk even in a straight line.</p>
         <p>Among the 13 tagged beachfront, the largest unit shown slept four. Both Hollywood houses in the photo guide sit one row back. Surf Side has three bedrooms and the six-bedroom Broadwalk House exceeds $25k.</p>
         <small>Booking.com · Dec 13, 2026 · Hollywood, Fort Lauderdale, Sunny Isles and South Beach. We checked all 51 matching prices against room capacity. Search totals can cover multiple rooms. Availability and final charges can change.${offline?'':' <a href="data/miami-room-check.json" target="_blank" rel="noreferrer">See the search records ↗</a>'}</small>
+        <p><strong>Airbnb</strong> · Across 14 coastal areas, four of 58 results fell in range for Dec 26–Jan 1. One was Villa Del Sol again. Two faced sheltered water and one required a drive to the beach.</p>
+        <p><strong>Vrbo</strong> · The 13 statewide results in range included Gritz and 224 Winston. The other listings offered no clear gain on both beach access and local activity. Even the $21,762 listing at 408 Blue Mountain warned that its private beach access was closed for repairs.</p>
+        <small>Dec 13, 2026 · Search prices can change at checkout. We reused the dated Vrbo results after a fresh map request was blocked.${offline?'':' <a href="data/shore-budget.json" target="_blank" rel="noreferrer">Read the listing checks ↗</a>'}</small>
       </details>
     </aside>
     <div class="porch-summary" tabindex="-1">
@@ -344,6 +355,7 @@ export function wireReview(root){
   const defaultKey=key.textContent
   const guidance={
     shore:'Direct beach · one unit · lively walk · includes New Year’s Eve · within $25k. Check beds and entrances.',
+    budget:'Group totals from $12,000 through $15,000 · Includes homes set back from the beach',
     upgrade:'Direct beach · one unit · 4+ food stops in 10 min · includes New Year’s Eve · up to $15k. Check beds and child policies.',
     close:'At least 3 mapped food stops within about 5 minutes (400 m). Counts include cafés and snacks.',
     miami:'Hollywood Beach · about 35 min to downtown Miami in light traffic. Both homes are set back from the sand.',
@@ -383,7 +395,9 @@ export function wireReview(root){
     const filtered=date.value!=='all'||group.value!=='all'
     const budget=panel.querySelector('.porch-budget')
     const compareTables=group.value==='upgrade'&&['gritz-carlton','le-fortune'].every(id=>!grid.querySelector('#review-'+id).hidden)
-    budget.hidden=!count||(!compareTables&&(date.value!=='all'||!['all','miami'].includes(group.value)))
+    const compareBand=group.value==='budget'&&['all','Dec 26–Jan 1'].includes(date.value)
+    budget.querySelector('[data-band-comparison]').hidden=!compareBand
+    budget.hidden=!count||(!compareBand&&!compareTables&&(date.value!=='all'||!['all','miami'].includes(group.value)))
     budget.querySelector('[data-price-comparison]').hidden=!compareTables
     budget.querySelector('[data-miami-check]').open=group.value==='miami'
     key.textContent=guidance[group.value]?guidance[group.value]+' · Food stops within 5 and 10 min · Indian delivery (? = unchecked)':defaultKey
@@ -395,6 +409,7 @@ export function wireReview(root){
   const preset=location.hash.match(/^#research\/([a-z]+)$/)?.[1]
   if(preset&&Array.from(group.options).some(o=>o.value===preset)){
     group.value=preset
+    if(preset==='budget')date.value='Dec 26–Jan 1'
     filter()
   }
   panel.querySelector('[data-reset-porch]').onclick=()=>{date.value=group.value='all';filter();date.focus()}
