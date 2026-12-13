@@ -6,6 +6,8 @@ Interactive family trip planner & live availability/arbitrage tracker for **9 ad
 
 ## Beach week photo guide
 
+The [map of all ten stays](https://prateekarora090.github.io/fl-beach-stays-2026/family/#map) links each pin to its neighborhood and food stops. [Top picks](https://prateekarora090.github.io/fl-beach-stays-2026/family/#stays) starts with five houses and a connected duplex. [Four two-unit alternatives](https://prateekarora090.github.io/fl-beach-stays-2026/family/#stays/pairs) and the [63 historical records](https://prateekarora090.github.io/fl-beach-stays-2026/family/#rankings/bw6/original) are separate comparisons.
+
 The [welcome page](https://prateekarora090.github.io/fl-beach-stays-2026/family/) opens the family guide. Use [top picks](https://prateekarora090.github.io/fl-beach-stays-2026/family/#stays) or the [ballot](https://prateekarora090.github.io/fl-beach-stays-2026/family/#vote) for a direct link. Sharing and tallying votes is manual in the family chat. No ballot, roster or family media is stored in the public project.
 
 [Browse the stays](https://prateekarora090.github.io/fl-beach-stays-2026/family/) · [Rank all five measures](https://prateekarora090.github.io/fl-beach-stays-2026/family/#rankings) · [Two Vrbo finds and Broadwalk](https://prateekarora090.github.io/fl-beach-stays-2026/family/#compare/surfside-house,bungalow,bw6) · [Compare photos](https://prateekarora090.github.io/fl-beach-stays-2026/family/#compare/bw6,villa-del-sol,alexander) · [Search evidence](https://prateekarora090.github.io/fl-beach-stays-2026/family/#research) · [Maintainer guide](FAMILY_GUIDE.md)

@@ -1,4 +1,4 @@
-import {locator,mapRow} from './locator.js'
+import {locator,mapRow} from './locator.js?v=coast3'
 import {trace} from './trace.js'
 // Direct measurements for the reader. Keep these independent of editorial scores.
 // Area in square feet. Beach time in minutes, zero denotes direct frontage.

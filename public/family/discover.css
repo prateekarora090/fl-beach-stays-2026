@@ -1,0 +1,124 @@
+/* Family shortlist and two-coast map */
+.update-guide{position:fixed;bottom:15px;right:15px;box-shadow:0 5px 25px #153e4236;z-index:5}
+.stay-head{padding:25px 0 18px;align-items:center}
+.stay-head .primary{flex-shrink:0}
+.stay-head h1{font-size:clamp(34px,4vw,52px);margin:4px 0 5px}
+.stay-filters{margin-bottom:16px;gap:7px}
+.stay-filters button{padding:7px 13px}
+.stay-filters b{font-weight:500;opacity:.8;margin-left:3px;font-variant-numeric:tabular-nums}
+.pick-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+.peek{background:white;text-align:left;display:grid;grid-template-columns:34% 1fr;align-items:stretch;border:1px solid var(--line);border-radius:13px;overflow:hidden}
+.peek img,.map-list img{width:100%;height:100%;object-fit:cover;min-height:0}
+.peek img{aspect-ratio:1;max-height:150px}
+.peek span{display:grid;align-content:center;padding:13px;gap:3px}
+.peek small,.peek b{font-size:13px;line-height:1.35}
+.peek strong{font:500 clamp(20px,1.6vw,23px)/1.1 var(--serif);letter-spacing:-.03em}
+.peek i{font-style:normal;font-weight:500;color:var(--teal)}
+.peek .trade{color:var(--ochre)}
+.peek:hover,.map-list button:hover{background:#f0f8f5;border-color:#74a8a2}
+.picks-more{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px 14px;font-size:14px;padding:16px 0;border-bottom:1px solid var(--line)}
+.picks-more+.line{margin-top:24px}
+#pair-options .more{grid-template-columns:repeat(4,minmax(0,1fr));margin:15px 0}
+#pair-options .line{margin-bottom:7px}
+#pair-options p,.map-intro p,#map-note p{color:var(--sub);font-size:15px}
+#pair-options,.card,#stay-map{scroll-margin-top:10px}
+#pair-options:focus,.card:focus{outline:none}
+.map-intro{display:flex;align-items:baseline;gap:4px 26px;flex-wrap:wrap;padding:18px 0}
+.map-intro h1{font-size:clamp(32px,3.2vw,46px);margin:0}
+.atlas{display:grid;grid-template-columns:1fr 35%;gap:18px;min-height:480px;height:clamp(480px,100dvh - 200px,830px);margin-bottom:10px}
+.map-pane{display:flex;flex-direction:column;gap:10px;min-width:0}
+#stay-map{flex:1;display:grid;grid-template-columns:1fr auto;grid-template-rows:auto 1fr auto}
+#stay-map .loc-head{justify-content:center;grid-column:1;grid-row:1}
+#stay-map[data-view=all] .loc-head,#stay-map[data-view=all] .loc-tail a{display:none}
+#stay-map[data-view=all] .loc-tools{grid-column:1/-1}
+#stay-map .loc-tools{grid-row:1;grid-column:2;padding:10px}
+#stay-map .loc-view,#stay-map .loc-tail{grid-column:1/-1}
+#stay-map .loc-view{grid-row:2;min-height:220px}
+#stay-map .loc-tail{padding:6px 12px}
+#stay-map .loc-key{margin-top:0}
+#stay-map[data-view=all] .loc-expand,.loc-tools[hidden]{display:none}
+#stay-map[data-view=all] .loc-tail:after{content:"Select a pin for nearby food & coffee";font-size:12px;color:var(--sub)}
+#map-note{padding:14px 18px;background:#dfefe9;border-radius:14px}
+#map-note>div{display:flex;justify-content:space-between;align-items:center;gap:6px}
+#map-note a{font:500 clamp(20px,2vw,28px) var(--serif);letter-spacing:-.03em}
+#map-note p{margin-top:2px;line-height:1.4}
+.map-list{position:relative;min-width:0;overflow:auto;scrollbar-width:thin;display:flex;flex-direction:column;gap:6px;padding:2px 6px 2px 2px}
+.map-list h3{font-size:23px;margin:5px 0}
+.map-list button{display:grid;grid-template-columns:auto 23% 1fr;align-items:center;flex-shrink:0;gap:11px;text-align:left;background:white;border:1px solid var(--line);border-radius:11px;padding:9px}
+.map-list button[aria-pressed=true]{border-color:var(--teal);background:#dfefe9}
+.map-list img{border-radius:6px;max-height:76px;aspect-ratio:1.2}
+.map-list small,.map-list strong{display:block;line-height:1.4}
+.map-list span,.atlas-pin{width:26px;height:26px;display:grid;place-items:center;border-radius:50%;background:var(--teal);color:white;font-weight:650;font-size:14px}
+.atlas-pins{display:none;position:absolute;inset:0;pointer-events:none;overflow:hidden}
+[data-view=all] .atlas-pins{display:block}
+.atlas-pin{position:absolute;left:0;top:0;z-index:1;pointer-events:auto;width:32px;height:32px;border:2px solid white;box-shadow:0 2px 6px #12343d4a}
+.atlas-pins i{height:1.5px;background:var(--teal);position:absolute;top:0;left:0;transform-origin:left center}
+.atlas-pin[aria-pressed=true],.map-list [aria-pressed=true] span,.atlas-pin:hover{background:#ae5022}
+@media(min-width:961px){.tour-tabs{grid-template-columns:repeat(5,1fr)}}
+@media(max-width:960px){
+ nav{gap:16px}
+ .pick-grid{grid-template-columns:1fr 1fr;gap:9px}
+ .tour-tabs{grid-template-columns:repeat(2,1fr)}
+ .tour-tabs a:last-child{grid-column:1/-1}
+ #pair-options .more{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .atlas{grid-template-columns:minmax(0,1fr) 37%;gap:10px}
+ .map-list button{gap:6px;padding:7px;grid-template-columns:50px 1fr;position:relative}
+ .map-list button span{position:absolute;top:4px;left:4px;font-size:12px;width:23px;height:23px;border:1px solid white}
+ .map-list small{font-size:12px}
+ .map-list strong{font-size:14px}
+ #stay-map .loc-head{display:none}
+ #stay-map .loc-tools{grid-column:1/-1}
+ #map-note{padding:10px}
+ #map-note p{font-size:14px}
+ .map-intro{padding:14px 0 10px}
+ .atlas{margin:0 0 7px;height:clamp(460px,100dvh - 174px,680px);min-height:460px}
+ .map-intro p{font-size:14px}
+}
+@media(max-width:780px){
+ .stay-head{display:grid;grid-template-columns:1fr auto;gap:6px;position:relative;padding:17px 0 10px}
+ .stay-head>div{display:contents}
+ .stay-head h1{grid-row:2;grid-column:1;margin:0}
+ .stay-head p,.stay-head .kicker{grid-column:1/-1}
+ .stay-head .primary{grid-row:2;grid-column:2;padding:7px 10px;font-size:13px}
+ .stay-filters{margin-bottom:11px}
+ .stay-filters button{padding:6px 11px;font-size:13px}
+ .peek span{padding:9px}
+ .peek small,.peek b{font-size:12px}
+ .peek strong{font-size:19px}
+ .peek{grid-template-columns:31% 1fr}
+ .picks-more,.picks-more button{font-size:13px}
+}
+@media(max-width:760px){nav{gap:5px}}
+@media(min-width:729px) and (max-width:760px){body:has(.rank-head) .bar{height:auto}}
+@media(max-width:655px){
+ .atlas{height:auto;display:block}
+ .map-list{overflow:visible;margin-top:13px}
+ .map-list button{grid-template-columns:auto 70px 1fr;gap:10px}
+ .map-list img{height:56px}
+ .map-list button span{position:static}
+ #stay-map .loc-view{height:clamp(255px,39dvh,410px)}
+ #stay-map .loc-tools{padding:8px;gap:4px}
+ #stay-map .loc-tools button{padding:5px 8px}
+ #stay-map[data-view=all] .loc-tail:after{content:"Select a pin to explore"}
+ .map-list small{font-size:13px}
+ .map-list strong{font-size:16px}
+ .pick-grid{grid-template-columns:1fr}
+ .peek{grid-template-columns:30% 1fr}
+ .peek img{max-height:110px}
+ .peek strong{font-size:21px}
+ .peek span{gap:2px;padding:9px 11px}
+ .peek b,.peek small{font-size:13px}
+ .stay-head h1{font-size:29px}
+}
+@media(max-width:500px){
+ nav a{font-size:clamp(10px,3.08vw,14px)}
+ .stay-head .primary{font-size:12px;padding:7px 8px}
+ .picks-more{padding:12px 0}
+ .stay-head p{font-size:14px}
+ .stay-head .kicker{letter-spacing:1px}
+}
+@media(max-width:360px){
+ .stay-head h1{font-size:24px}
+ .stay-head .primary{padding:7px 6px}
+ #stay-map .loc-tools button{font-size:12px;padding:5px 6px}
+}

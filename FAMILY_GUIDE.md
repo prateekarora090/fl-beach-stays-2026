@@ -25,6 +25,12 @@ python3 -m http.server 8765 --bind 127.0.0.1 --directory public
 - `research.js` contains the map, regional evidence, listing index and adjustable scoring table. MapLibre uses the original vendor files and OpenFreeMap. Example area labels sit near the target communities. The highlighted rectangle is the selected Vrbo viewport when explicit bounds were recorded. Destination searches may extend beyond it.
 - Baseline audit on Dec 12 found the 49 original IDs, 403 photos, 1,200 food pins, 35 beach polygons and seven notes sections in the GitHub data. There were 63 options at that point. These counts describe data records. The planner can change independently. Original card names and prices can refer to older dates and different room combinations.
 
+## Shortlist and map
+
+Use `shortlist.js` for the stay filters, landing page carousel and map. An item with a status is a reference. Top picks include all five whole homes and the connected duplex. The four separate pairs stay on the same page below and have their own `#stays/pairs` filter. `#stays/all` shows all ten full cards. Keep the main list ordered with whole properties first and maintain the short summaries in `highlights`. The original planner's 63 records remain a separate historical comparison.
+
+The [Map tab](https://prateekarora090.github.io/fl-beach-stays-2026/family/#map) plots all ten approximate origins from `walks.json`. `explore.js` separates overlapping labels in screen space. Select a number or photo to see the neighborhood at `#map/<id>`. In Rankings the active map is above the chart at window widths up to 1,000 pixels. Check the phone layout and a 706 × 647 window, including pin selection, hover and the return to all stays. Update the module query in `index.html` and changed imports together on release. Returning tabs can offer a refresh without interrupting an open ballot.
+
 ## Welcome and voting
 
 The family landing page lives at `/family/` and `#home`. `#stays` remains the direct top picks link. The illustrated header, featured stays, search summary and ballot are in `welcome.js`, `welcome.css` and `shore.svg`. The original planner remains available at the repository site root.

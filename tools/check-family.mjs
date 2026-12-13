@@ -157,3 +157,24 @@ for(const r of [...rows,...original]){
 import {countVotes} from '../public/family/welcome.js'
 assert.deepEqual(countVotes('🌊 Guest → The Broadwalk House\n🌸 Tiny → Villa Del Sol\n🌊 Guest → Villa Del Sol\nOther text',stays),[{name:'Villa Del Sol',n:2}])
 assert.deepEqual(countVotes('🌊 Alex → A missing home',stays),[])
+
+import {shortlist,highlights} from '../public/family/shortlist.js'
+import {spread} from '../public/family/explore.js'
+const picks=shortlist(stays,'picks'), pairs=shortlist(stays,'pairs')
+assert.equal(picks.filter(s=>s.units===1).length,5)
+assert.equal(picks.filter(s=>s.joined).length,1)
+assert(picks.every(s=>highlights[s.id]&&s.hero.length))
+assert.equal(pairs.length,4)
+assert(pairs.every(s=>s.units===2&&!s.joined))
+assert.deepEqual([...picks,...pairs].map(s=>s.id),rows.map(r=>r.id))
+assert.deepEqual(shortlist(stays).map(s=>s.id),rows.map(r=>r.id))
+assert.equal(shortlist(stays,'beach').length,3)
+for(const [width,height] of [[275,255],[357,329],[397,272],[745,423]]){
+  const points=rows.map(r=>r.gulf?{x:60,y:50}:{x:width-73,y:height-86})
+  const pins=spread(points,width,height)
+  for(const [i,p] of pins.entries()){
+    assert(p.x>=16&&p.x<=width-16&&p.y>=16&&p.y<=height-40)
+    for(const q of pins.slice(0,i))assert(Math.hypot(q.x-p.x,q.y-p.y)>=35)
+  }
+}
+console.log('Verified all six top picks, four alternatives and 10 separate map targets across four map sizes.')
