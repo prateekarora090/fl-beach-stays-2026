@@ -2,7 +2,7 @@
 
 **Owner decisions · December 13, 2026**
 
-The owner approved the fifteen main entries in the order below, four separate-unit alternatives in their own view and five [Top Picks](https://prateekarora090.github.io/fl-beach-stays-2026/family/#stays/picks) — **The Broadwalk House**, **Villa Del Sol**, **Gritz Carlton**, **Feeling Good Again · Seaside Ave** and **Selah · Seaside Pool & Tower**. Keep Broadwalk’s over-budget warning. Southern Exposure is an ordinary Candidate at position five. There is no separate pinned homepage endorsement.
+The owner approved the eighteen main entries in the order below, four separate-unit alternatives in their own view and eight [Top Picks](https://prateekarora090.github.io/fl-beach-stays-2026/family/#stays/picks) — **The Broadwalk House**, **Villa Del Sol**, **Gritz Carlton**, **Feeling Good Again · Seaside Ave**, **Selah · Seaside Pool & Tower**, **Toast to the Coast**, **Winston at Rosemary** and **Hollywood Broadwalk Pool Villa**. Keep Broadwalk’s and Hollywood Broadwalk Pool Villa’s over-budget warnings. Southern Exposure is an ordinary Candidate at position five. There is no separate pinned homepage endorsement.
 
 ## Approval boundaries
 
@@ -14,7 +14,7 @@ Any agent may research or stage a property. **Ask the owner before adding or upd
 - **Separate units** require explicit permission for each exception beyond their dedicated section, even for a highly rated or inexpensive home. There are zero such exceptions. Beachside Bungalow has a specific approval as a connected duplex. No other duplex inherits that decision. Older shared comparison links that include separate units reopen inside the Two units section. Preserve original search evidence and the historical explorer.
 - **Archive** keeps the detail URL, evidence and historical ballot recognition. Flag closures or material changes immediately for review. Obtain approval to change the displayed record and its placement. A reopened property goes through review again.
 
-### Main list of fifteen stays
+### Main list of eighteen stays
 
 Saved quotes are for nine adults and one child. Dates in the source column are price checks in December 2026. Rounded amounts are for browsing. An availability check is separate from a page or photo review.
 
@@ -35,8 +35,11 @@ Saved quotes are for nine adults and one child. Dates in the source column are p
 | 13 | [Sea Winds 9](https://prateekarora090.github.io/fl-beach-stays-2026/family/#stay/sea-winds-9) | $6,662.66 · Dec 26 – Jan 1 | [Vrbo](https://www.vrbo.com/4028573?chkin=2026-12-26&chkout=2027-01-01&adults=9&children=1_1) · Dec 13 | Low deck. Sharing or bunks required. |
 | 14 | [Feeling Good Again · Seaside Ave](https://prateekarora090.github.io/fl-beach-stays-2026/family/#stay/feeling-good-seaside) | $13,504.46 · Dec 26 – Jan 1 | [Vrbo](https://www.vrbo.com/1561103?chkin=2026-12-26&chkout=2027-01-01&adults=9&children=1_1) · Dec 13 | Top Pick. All 8 en-suite bedrooms in main house, 23 Seaside Town Center stops within 5 min, 3 min walk to private beach, Holi Indian Kitchen delivers ($0.49 long-range fee). Nonrefundable; optional Seaside pool pass $280/day. |
 | 15 | [Selah · Seaside Pool & Tower](https://prateekarora090.github.io/fl-beach-stays-2026/family/#stay/selah-seaside) | $16,112.70 · Dec 26 – Jan 1 | [Vrbo](https://www.vrbo.com/4504082?chkin=2026-12-26&chkout=2027-01-01&adults=9&children=1_1) · Dec 13 | Top Pick. Private covered ground-floor pool, Gulf-view rooftop tower, 23 Seaside stops within 5 min, 2 min walk to beach, Holi Indian Kitchen delivers. Nonrefundable; 3 main BR + carriage house Queen + 3rd-floor daybeds; 2 cars max. |
+| 16 | [Toast to the Coast](https://prateekarora090.github.io/fl-beach-stays-2026/family/#stay/toast-to-the-coast) | $20,626.34 · Dec 26 – Jan 1 | [Vrbo](https://www.vrbo.com/5360356?chkin=2026-12-26&chkout=2027-01-01&adults=9&children=1_1) · Dec 13 | Top Pick. 5,239 ft² direct Gulf-front estate bordering Rosemary Beach with private oceanfront pool, direct sand boardwalk, 5 King en-suites + bunk room and 4 Indian UE options. Nonrefundable; 0 reviews; elevator requires pre-arrangement. |
+| 17 | [Winston at Rosemary](https://prateekarora090.github.io/fl-beach-stays-2026/family/#stay/winston-at-rosemary) | $12,480.97 · Dec 26 – Jan 1 | [Vrbo](https://www.vrbo.com/5057410?chkin=2026-12-26&chkout=2027-01-01&adults=9&children=1_1) · Dec 13 | Top Pick. Walled private pool compound with 6 King suites (4 main + 2 carriage house), putting green, 10 walkable Rosemary stops, 9.6/10 reviews and 4 Indian UE options. Nonrefundable; 2–5 min walk to sand. |
+| 18 | [Hollywood Broadwalk Pool Villa](https://prateekarora090.github.io/fl-beach-stays-2026/family/#stay/hollywood-broadwalk-pool) | $26,519.78 · Dec 26 – Jan 1 | [Vrbo](https://www.vrbo.com/3003845?chkin=2026-12-26&chkout=2027-01-01&adults=9&children=1_1) · Dec 13 | Top Pick. Half a block to Hollywood Broadwalk (~77°F, 35 min MIA), 6 real BRs, heated pool + hot tub + game room, 21 walkable stops, 20 Indian UE. **$1,520 over target** + $500 refundable deposit; nonrefundable. |
 
-Dec 13 approvals cover the original six Vrbo placements (including Gritz Carlton as third Top Pick) plus Feeling Good Again · Seaside Ave and Selah · Seaside Pool & Tower as the fourth and fifth Top Picks. All Vrbo previews were nonrefundable. Sunchase 1, Oceanfront Getaway, Beachside Paradise and other new research homes remain in Research.
+Dec 13 approvals cover the original six Vrbo placements (including Gritz Carlton as third Top Pick), the two Seaside Top Picks (#14–15), plus Toast to the Coast, Winston at Rosemary and Hollywood Broadwalk Pool Villa (#16–18). All Vrbo previews were nonrefundable. White Haven and other research homes remain in Research.
 
 ### Candidates restricted to Stays → Two units
 

@@ -1,7 +1,7 @@
 import {locationLine} from './neighborhoods.js?v=lively6'
 import {label} from './evidence.js?v=lively6'
 import {locator,mapRow} from './locator.js?v=deliv1'
-import {shortlist,together} from './shortlist.js?v=picks2'
+import {shortlist,together} from './shortlist.js?v=picks3'
 import {poolInfo} from './pools.js?v=lively6'
 
 // Separate overlapping map labels at state scale. Leader lines end on the

@@ -20,8 +20,8 @@ const open=hash=>{
 }
 const names=html=>Array.from(html.matchAll(/<article class="card" id="card-([^"]+)"/g),m=>m[1])
 const main=names(page.innerHTML)
-assert.equal(main.length,15,'Stays failed to load')
-assert.deepEqual(names(open('#stays/picks')),['bw6','villa-del-sol','gritz-carlton','feeling-good-seaside','selah-seaside'])
+assert.equal(main.length,18,'Stays failed to load')
+assert.deepEqual(names(open('#stays/picks')),['bw6','villa-del-sol','gritz-carlton','feeling-good-seaside','selah-seaside','toast-to-the-coast','winston-at-rosemary','hollywood-broadwalk-pool'])
 assert.match(page.innerHTML,/\$1,203 over \$25k/)
 assert.match(page.innerHTML,/SkyRun.*Checked Dec 13/)
 assert.equal(names(open('#stays/pairs')).length,4)
@@ -68,7 +68,7 @@ assert.match(page.innerHTML,/30A crossing/)
 
 // Verify Indian delivery and Pool emoji chips appear on every Stays, Two units, Detail and Compare view.
 const cardsOf=html=>html.split('<article class="card"').slice(1)
-for(const [route,expected] of [['#stays',15],['#stays/pairs',4]]){
+for(const [route,expected] of [['#stays',18],['#stays/pairs',4]]){
   const html=open(route)
   const cards=cardsOf(html)
   assert.equal(cards.length,expected,route)
@@ -78,7 +78,7 @@ for(const [route,expected] of [['#stays',15],['#stays/pairs',4]]){
   }
 }
 const staysHtml=open('#stays')
-assert.equal((staysHtml.match(/class="peek-chips"/g)||[]).length,15,'Every quick-pick card should show Indian & Pool chips')
+assert.equal((staysHtml.match(/class="peek-chips"/g)||[]).length,18,'Every quick-pick card should show Indian & Pool chips')
 assert.match(staysHtml,/data-food-hint="bw6"/)
 assert.match(staysHtml,/36 Indian delivery/)
 assert.match(staysHtml,/2 Indian delivery/)
