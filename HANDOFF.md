@@ -1,6 +1,16 @@
 # Local / Non-Remote Conversation Handoff (Bot-Gated OTA & Arbitrage Queue)
 
-This file lists the exact websites and URLs that blocked our remote sandbox browser with CAPTCHAs / WAF challenges on **Dec 12, 2026** (never bypassed), so a local/non-remote browser session can verify them directly and register any lower cross-platform prices or newly uncovered beachfront gems.
+This file lists the exact websites and URLs that blocked our remote sandbox browser with CAPTCHAs / WAF challenges on **Dec 12–13, 2026** (never bypassed), plus the active search brief so any local or remote session can pick up seamlessly.
+
+## Active Discovery Brief (Dec 13 — Statewide Warm Florida · "San Diego Porch-on-the-Beach")
+See **[GitHub Issue #3](https://github.com/prateekarora090/fl-beach-stays-2026/issues/3)** for the full 6-zone Florida research plan and checklist:
+- **Location scope is RELAXED statewide across warm Florida:** Neighborhood/coast does **not** matter — the **5 core requirements** matter (Beach/porch + Walkable cafes & dining + Safe neighborhood + Bedrooms/togetherness + Dates/price flexibility). Target zones include **Pinellas barrier islands** (Pass-a-Grille, St. Pete Beach, Treasure Island, Madeira Beach / John's Pass, Indian Rocks Beach, Clearwater Beach), **Anna Maria / Lido / Siesta Key / Venice**, **SWFL** (Naples, Bonita Beach, Fort Myers Beach, Sanibel), **Palm Beach / Delray / Deerfield**, **Hollywood Broadwalk / LBTS**, and **Vero / Cocoa / New Smyrna Flagler Ave**. Always report nearest airport & late-Dec avg temps transparently.
+- **The "San Diego Porch-on-the-Beach" Standard:** Prioritize homes **DIRECTLY ON THE BEACH or BOARDWALK-FRONT** where the dining patio/porch off the living room feels part of the beach itself — plugged straight into the lively hustle & bustle of the beach community so family, WFH adults, and a 1-year-old can hang out effortlessly right on the property. Explicitly distinguish **true sand/boardwalk-front** from **behind a parking lot or across a road** (e.g., `Villa Del Sol` sits 2 houses back behind The Sandbar's parking lot).
+- **Strict Anti-1BR-Split Rule:** Only **1 roof (whole house)** or **≤2 units with real multi-BR layouts** (`2×2BR`, `3BR+2BR`, joined duplex). Never split across 3+ separate 1BR units.
+- **Anna Maria Island Municipal VRC Permit Law & 4 Bot-Blocked Local Agencies (Dec 13):**
+  - Anna Maria City & Holmes Beach strictly enforce **VRC occupancy permits capped at `max 8`** (eviction without refund if exceeded), making 10-guest Gulf-front homes rare (`Anna Maria Life` has open Gulf-front `Bikini's & Martini's` at `$21,466` 7nt & `Villa Marianne` at `$12,905`, both strictly capped at max 8).
+  - **4 AMI direct agencies hit anti-bot/Cloudflare gates in the remote sandbox (check locally on Vrbo/direct):** `annamaria.com`, `islandreal.com`, `amilocals.com`, `beachhouseami.com`.
+  - **2 OTAs still red-flagged everywhere (see [Issue #1](https://github.com/prateekarora090/fl-beach-stays-2026/issues/1)):** `TripAdvisor / FlipKey` (DataDome HTTP 403), `Priceline` (PerimeterX HTTP 403).
 
 ## Dec 12 local browser follow-up
 
