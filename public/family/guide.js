@@ -1,12 +1,12 @@
-import {dining,delivery} from './food-check.js?v=porch1'
+import {dining,delivery} from './food-check.js?v=porch3'
 import {pricing,source,checked,warning,overage,approaches} from './evidence.js?v=coast2'
 import {shortlist,filters,highlights,listed,pending,topPick,placement,together} from './shortlist.js?v=gulf4'
 import {showMap} from './explore.js?v=coast2'
 import {welcome,ballot,invitation} from './welcome.js?v=coast2'
 import {mapRow,openLocator,metricHints} from './locator.js?v=tide3'
 import {overview,showRankings,dimensions} from './rankings.js?v=coast2'
-import {stays, axes, weights} from './stays.js?v=coast2'
-import {research} from './research.js?v=coast3'
+import {stays, axes, weights} from './stays.js?v=porch3'
+import {research} from './research.js?v=porch3'
 
 const page = document.querySelector('#page')
 const dialog = document.querySelector('#gallery')
@@ -425,7 +425,7 @@ function render(){
   else if(view==='vote')ballot(page,stays,id)
   else if(view==='rankings')showRankings(page,stays,site,id,scope)
   else if(section==='compare')compare()
-  else if(view==='research')research({site,coverage,stays,axes,weights,page,escape,join,link,fit,tile,dollars,researchLink})
+  else if(view==='research')research({site,coverage,uberDelivery,stays,axes,weights,page,escape,join,link,fit,tile,dollars,researchLink})
   else if(section==='stay'&&get(id))detail(get(id))
   else home()
   window.scrollTo(0,0)
