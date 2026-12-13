@@ -9,7 +9,7 @@ import {overview,showRankings,dimensions} from './rankings.js?v=lively6'
 import {deliveryChipHtml,deliveryChipInfo,deliveryPlain,deliveryShort,deliveryTier,foodHoverHtml,deliverySectionHtml,deliveryCompareHtml} from './delivery.js?v=deliv1'
 import {poolChipHtml,poolInfo} from './pools.js?v=lively6'
 import {stays, axes, weights} from './stays.js?v=seaside1'
-import {research} from './research.js?v=seaside1'
+import {research} from './research.js?v=south1'
 
 const page = document.querySelector('#page')
 const dialog = document.querySelector('#gallery')
@@ -29,7 +29,7 @@ const isPair=s=>placement(s)?.view==='pairs'
 const homeHref=s=>isPair(s)?'#stays/pairs/'+s.id:'#stay/'+s.id
 const categories = {'Beach and location':'Beach & area','Living and kitchen':'Living','Pool and outdoor':'Outdoors','Dining and amenities':'Meals'}
 async function start(){
-  ;[site,quotes,walks,photos,coverage,screened,uberDelivery]=await Promise.all(['../data/site_data.json','data/quotes.json?v=lively6','data/walks.json?v=lively6','data/photos.json?v=lively6','data/coverage.json','data/screened-photos.json','data/delivery.json?v=seaside1'].map(file))
+  ;[site,quotes,walks,photos,coverage,screened,uberDelivery]=await Promise.all(['../data/site_data.json','data/quotes.json?v=lively6','data/walks.json?v=lively6','data/photos.json?v=lively6','data/coverage.json','data/screened-photos.json?v=south1','data/delivery.json?v=seaside1'].map(file))
   for(const s of stays){
     s.pics = s.folder ? photos[s.folder].map(p=>{
       const path = 'photos/'+s.folder+'/'+String(p.id).padStart(2,'0')
@@ -337,9 +337,9 @@ function compare(){
 function openGallery(button){
   fromButton=button
   const s=button.dataset.screen?{
-    name:{surf:'Surf Side Beach House',coastal:'Coastal Sunset',delray:'Highland Beach'}[button.dataset.screen],
+    name:{surf:'Surf Side Beach House',coastal:'Coastal Sunset',delray:'Highland Beach Estate','surf-song':'Surf Song'}[button.dataset.screen],
     pics:screened.filter(v=>v.folder===button.dataset.screen).map(p=>{
-      const base='photos/'+p.folder+'/0'+p.id
+      const base='photos/'+p.folder+'/'+String(p.id).padStart(2,'0')
       return {...p,src:base+'.webp',thumb:base+'_t.webp'}
     })
   }:get(button.dataset.show)
@@ -434,7 +434,7 @@ function render(){
   else if(view==='vote')ballot(page,stays,id)
   else if(view==='rankings')showRankings(page,stays,site,id,scope)
   else if(section==='compare')compare()
-  else if(view==='research')research({site,coverage,uberDelivery,stays,axes,weights,page,escape,join,link,fit,tile,dollars,researchLink})
+  else if(view==='research')research({site,coverage,screened,uberDelivery,stays,axes,weights,page,escape,join,link,fit,tile,dollars,researchLink})
   else if(section==='stay'&&get(id))detail(get(id))
   else home()
   window.scrollTo(0,0)
