@@ -1,4 +1,4 @@
-import {label} from './evidence.js?v=tide1'
+import {label} from './evidence.js?v=tide2'
 import {locator,mapRow} from './locator.js?v=tide1'
 import {shortlist,together} from './shortlist.js?v=tide1'
 

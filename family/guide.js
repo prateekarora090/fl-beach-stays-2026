@@ -1,10 +1,10 @@
-import {pricing,source,checked,warning,overage,approaches} from './evidence.js?v=tide1'
+import {pricing,source,checked,warning,overage,approaches} from './evidence.js?v=tide2'
 import {shortlist,filters,highlights,listed,pending,topPick,placement,together} from './shortlist.js?v=tide1'
-import {showMap} from './explore.js?v=tide1'
-import {welcome,ballot,invitation} from './welcome.js?v=tide1'
+import {showMap} from './explore.js?v=tide2'
+import {welcome,ballot,invitation} from './welcome.js?v=tide2'
 import {mapRow,openLocator,metricHints} from './locator.js?v=tide1'
-import {overview,showRankings} from './rankings.js?v=tide1'
-import {stays, axes, weights} from './stays.js?v=tide1'
+import {overview,showRankings} from './rankings.js?v=tide2'
+import {stays, axes, weights} from './stays.js?v=tide2'
 import {research} from './research.js?v=tide1'
 
 const page = document.querySelector('#page')
@@ -183,10 +183,10 @@ function detail(s){
     ${pending(s)?'<p class="short-stay">Research only · Awaiting approval for Stays.</p>':''}
     <div class="split heading"><div>${title(s)}${facts(s)}</div>${price(s)}</div>
     ${!listed(s,'vote')?'':`<div class="stay-vote"><a href="#vote/${s.id}">Vote for this stay →</a></div>`}
-    ${home?`<p class="short-stay">${s.catch}</p>`:''}
+    ${s.banner||home?`<p class="short-stay">${s.banner||s.catch}</p>`:''}
     ${mosaic(s,true)}${orientation(s)}${overview(stays,s.id,true)}
     <div class="details"><div><h2>${home?s.sand:s.status||s.sand}</h2><p class="standfirst">${s.note}</p>
-      ${home?'':`<p class="caution">${s.catch}</p>`}
+      ${s.banner||home?'':`<p class="caution">${s.catch}</p>`}
       <div class="life">${join([['Sleeping',s.beds,s.compare[3]],['Meals together',s.table,s.compare[2]],['With the baby',s.baby,s.compare[4]],['Working remotely',s.work,s.compare[1]]].map(([label,note,n])=>`<div>${photosButton(s,n,'mini')}<div><h3>${label}</h3><p>${note}</p></div></div>`))}</div>
     </div><aside>${costs(s)}${ratings(s)}</aside></div>
     ${join(alternatives.map(researchLink))}${area(s)}
