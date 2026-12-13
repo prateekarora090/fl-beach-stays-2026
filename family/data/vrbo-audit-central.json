@@ -1,0 +1,444 @@
+{
+  "checked": "2026-12-12",
+  "timezone": "America/New_York",
+  "source": "Vrbo US live desktop results and map. Recommended sort.",
+  "party": {
+    "adults": 9,
+    "children": 0,
+    "infants": 1,
+    "age": 1
+  },
+  "minimumBedrooms": 0,
+  "appliedFilters": 0,
+  "priceCap": null,
+  "beachFilter": false,
+  "currency": "USD",
+  "area": "Dania Beach, Hollywood Beach, Hallandale Beach and Golden Beach. Includes adjacent Fort Lauderdale and Sunny Isles spillover.",
+  "bounds": {
+    "sw": [
+      25.89715,
+      -80.1264
+    ],
+    "ne": [
+      26.13566,
+      -79.94912
+    ]
+  },
+  "method": "Reopened the earlier Dec 25–31 map and cleared Rooms & spaces to zero bedrooms. Used Vrbo’s calendar for the other windows. Verified the adult, child and infant counters, zero filters and same map bounds. Each displayed total matched the number of priced markers. No second results page was offered. Unpriced unavailable rows and recommendations were excluded.",
+  "evidence": "Every displayed priced title is in candidates. Each nightly array follows windows order. Amounts are rounded map nightly quotes, not stay totals. Null means no priced marker in that view. Beach and dining notes combine this pass with the previous listing checks. A property returned by a shoreline map is not necessarily on the sand.",
+  "limits": "Covers what Vrbo displayed in these exact map views, not all possible inventory. Unconfirmed items include precise addresses, adjoining rooms, walkable routes, changes in availability and fees not expressly stated. Possible duplicate homes remain separate IDs. No new contacts or reservations.",
+  "totals": {
+    "windows": 5,
+    "pricedAppearances": 74,
+    "distinctListingIds": 20,
+    "possibleDuplicateIds": [
+      "3003845",
+      "4901775"
+    ],
+    "newIdsComparedWithFourBedroomFilter": [
+      "5448096",
+      "3606743",
+      "4003034",
+      "4535771"
+    ]
+  },
+  "windows": [
+    {
+      "start": "2026-12-25",
+      "end": "2026-12-31",
+      "priced": 12,
+      "pages": [
+        12
+      ],
+      "url": "https://www.vrbo.com/search?startDate=2026-12-25&endDate=2026-12-31&adults=9&children=1_1&sort=RECOMMENDED&latLong=26.01647%2C-80.03776&previousRegionId=183098&mapBounds=25.89715%2C-80.1264&mapBounds=26.13566%2C-79.94912&dateSelectedByUser=true",
+      "ids": [
+        "5434660",
+        "4091657",
+        "3720928",
+        "2362854",
+        "2540221",
+        "3003845",
+        "2256764",
+        "4901775",
+        "2256765",
+        "3428289",
+        "2751885",
+        "4942898"
+      ]
+    },
+    {
+      "start": "2026-12-25",
+      "end": "2027-01-01",
+      "priced": 16,
+      "pages": [
+        16
+      ],
+      "url": "https://www.vrbo.com/search?startDate=2026-12-25&endDate=2027-01-01&adults=9&children=1_1&sort=RECOMMENDED&latLong=26.01647%2C-80.03776&previousRegionId=183098&mapBounds=25.89715%2C-80.1264&mapBounds=26.13566%2C-79.94912&dateSelectedByUser=true",
+      "ids": [
+        "5434660",
+        "4091657",
+        "3720928",
+        "2362854",
+        "2540221",
+        "3003845",
+        "2256764",
+        "4901775",
+        "2256765",
+        "3428289",
+        "2751885",
+        "4942898",
+        "5448096",
+        "3606743",
+        "3499388",
+        "2988923"
+      ]
+    },
+    {
+      "start": "2026-12-26",
+      "end": "2027-01-01",
+      "priced": 15,
+      "pages": [
+        15
+      ],
+      "url": "https://www.vrbo.com/search?startDate=2026-12-26&endDate=2027-01-01&adults=9&children=1_1&sort=RECOMMENDED&latLong=26.01647%2C-80.03776&previousRegionId=183098&mapBounds=25.89715%2C-80.1264&mapBounds=26.13566%2C-79.94912&dateSelectedByUser=true",
+      "ids": [
+        "3720928",
+        "2362854",
+        "2540221",
+        "3003845",
+        "2256764",
+        "4901775",
+        "2256765",
+        "3428289",
+        "2751885",
+        "4942898",
+        "5448096",
+        "3606743",
+        "4069383",
+        "4003034",
+        "5346502"
+      ]
+    },
+    {
+      "start": "2026-12-26",
+      "end": "2027-01-02",
+      "priced": 17,
+      "pages": [
+        17
+      ],
+      "url": "https://www.vrbo.com/search?startDate=2026-12-26&endDate=2027-01-02&adults=9&children=1_1&sort=RECOMMENDED&latLong=26.01647%2C-80.03776&previousRegionId=183098&mapBounds=25.89715%2C-80.1264&mapBounds=26.13566%2C-79.94912&dateSelectedByUser=true",
+      "ids": [
+        "5434660",
+        "4091657",
+        "3720928",
+        "2362854",
+        "2540221",
+        "3003845",
+        "2256764",
+        "4901775",
+        "2256765",
+        "3428289",
+        "2751885",
+        "4942898",
+        "3606743",
+        "3499388",
+        "2988923",
+        "4003034",
+        "5346502"
+      ]
+    },
+    {
+      "start": "2026-12-27",
+      "end": "2027-01-02",
+      "priced": 14,
+      "pages": [
+        14
+      ],
+      "url": "https://www.vrbo.com/search?startDate=2026-12-27&endDate=2027-01-02&adults=9&children=1_1&sort=RECOMMENDED&latLong=26.01647%2C-80.03776&previousRegionId=183098&mapBounds=25.89715%2C-80.1264&mapBounds=26.13566%2C-79.94912&dateSelectedByUser=true",
+      "ids": [
+        "3720928",
+        "2362854",
+        "2540221",
+        "3003845",
+        "2256764",
+        "4901775",
+        "2256765",
+        "3428289",
+        "2751885",
+        "4942898",
+        "3606743",
+        "4003034",
+        "5346502",
+        "4535771"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "id": "5434660",
+      "name": "Walk To Beach / Heated Pool / Serenity at its Finest / Mango Key",
+      "url": "https://www.vrbo.com/5434660",
+      "nightly": [
+        2226,
+        2276,
+        null,
+        2383,
+        null
+      ],
+      "decision": "Fort Lauderdale overlap. Vrbo search card said 7 min drive despite the title."
+    },
+    {
+      "id": "4091657",
+      "name": "Walk to beach / Heated Pool / Ample residence / Marlin Key",
+      "url": "https://www.vrbo.com/4091657",
+      "nightly": [
+        2113,
+        1945,
+        null,
+        1997,
+        null
+      ],
+      "decision": "Fort Lauderdale overlap. Vrbo search card said 11 min drive despite the title."
+    },
+    {
+      "id": "3720928",
+      "name": "Beautiful House w/Pool Near The Beach",
+      "url": "https://www.vrbo.com/3720928",
+      "nightly": [
+        1125,
+        1046,
+        1052,
+        1046,
+        1125
+      ],
+      "decision": "Hollywood Lakes mainland pool house. 9–11 min walk by listing and card, route unverified."
+    },
+    {
+      "id": "2362854",
+      "name": "Lifestyle Villa on the water",
+      "url": "https://www.vrbo.com/2362854",
+      "nightly": [
+        2370,
+        2357,
+        2370,
+        2357,
+        2370
+      ],
+      "decision": "Hallandale Beach, six-minute drive by card."
+    },
+    {
+      "id": "2540221",
+      "name": "Charming Waterfront 5BR/4BTH Villa North of Miami",
+      "url": "https://www.vrbo.com/2540221",
+      "nightly": [
+        3336,
+        3437,
+        3436,
+        3521,
+        3536
+      ],
+      "decision": "Vrbo gives an on-beach label. Gallery photo 16 instead shows a seawall, boat slip, yard and pool. No confirmed back-door sand or usable pedestrian route. The lone review is 4/10.",
+      "photo": "https://media.vrbo.com/lodging/73000000/72610000/72602900/72602871/43316eb6.jpg",
+      "detail": "Dec 27–Jan 2 displayed $21,213 for 10 travelers. Sleeps ten. The host says 3,777 sq ft and 85 feet of boat frontage. An external rental with matching dimensions and wording describes Golden Isles, but room counts differ. Identity unconfirmed.",
+      "possibleMatch": "https://smilinghouse.com/property/G-61cd374db345d100339a0f40"
+    },
+    {
+      "id": "3003845",
+      "name": "Beachfront by Boardwalk, Heated Pool/Gameroom",
+      "url": "https://www.vrbo.com/3003845",
+      "nightly": [
+        3963,
+        3843,
+        4167,
+        3993,
+        4235
+      ],
+      "decision": "Hollywood Beach benchmark. Six bedrooms. A short walk to sand and restaurants. No proof of direct back-door beach access."
+    },
+    {
+      "id": "2256764",
+      "name": "Waterfront 7BR | Pool | Beach 7 Min Walk",
+      "url": "https://www.vrbo.com/2256764",
+      "nightly": [
+        4253,
+        3865,
+        4018,
+        3727,
+        3781
+      ],
+      "decision": "Mainland Hollywood Lakes. 10–13 min walk according to Vrbo page and card, despite the seven-minute title."
+    },
+    {
+      "id": "4901775",
+      "name": "Beachfront by Boardwalk/Heated Pool/Gameroom - N",
+      "url": "https://www.vrbo.com/4901775",
+      "nightly": [
+        4156,
+        4030,
+        4167,
+        4187,
+        4441
+      ],
+      "decision": "Likely duplicate of 3003845. Same pin, beds and host description."
+    },
+    {
+      "id": "2256765",
+      "name": "Luxe Modern Design 5000sf/Heated pool/Gameroom",
+      "url": "https://www.vrbo.com/2256765",
+      "nightly": [
+        4833,
+        4624,
+        4862,
+        4731,
+        4927
+      ],
+      "decision": "Hollywood Lakes. No verified direct access."
+    },
+    {
+      "id": "3428289",
+      "name": "★★★★★ A Designers 5 Bedroom Home - Heated Pool/BBQ/ Boat Dock 55ft",
+      "url": "https://www.vrbo.com/3428289",
+      "nightly": [
+        5938,
+        5660,
+        5938,
+        5660,
+        5938
+      ],
+      "decision": "Hallandale Beach, eight-minute drive."
+    },
+    {
+      "id": "2751885",
+      "name": "8500sf Intracoastal Mansion/Cinema/Dock/Pool",
+      "url": "https://www.vrbo.com/2751885",
+      "nightly": [
+        7664,
+        7436,
+        8013,
+        7668,
+        8109
+      ],
+      "decision": "Three-minute drive, Intracoastal."
+    },
+    {
+      "id": "4942898",
+      "name": "Luxury 7BR Waterfront Villa w/ Rooftop, Pool & Dock – Sleeps 14 near Las Olas",
+      "url": "https://www.vrbo.com/4942898",
+      "nightly": [
+        7574,
+        7667,
+        7970,
+        7948,
+        8227
+      ],
+      "decision": "Fort Lauderdale overlap, five-minute drive."
+    },
+    {
+      "id": "5448096",
+      "name": "Relaxing 3BR Stay w/ Pool Access & Parking",
+      "url": "https://www.vrbo.com/5448096",
+      "nightly": [
+        null,
+        496,
+        502,
+        null,
+        null
+      ],
+      "decision": "Fort Lauderdale overlap, nine-minute drive. No confirmed walk to beach."
+    },
+    {
+      "id": "3606743",
+      "name": "Enjoy a Hassle-Free and Comfortable Stay! Outdoor Swimming Pool, Pets Allowed",
+      "url": "https://www.vrbo.com/3606743",
+      "nightly": [
+        null,
+        1595,
+        1630,
+        1657,
+        1702
+      ],
+      "decision": "Fort Lauderdale overlap. Hotel listing explicitly says three separate rooms are not adjoining and might be apart.",
+      "detail": "Three rooms with two queens each, sleeps 12 in total. Search card gave $10,210 Dec 27–Jan 2. Host notes a $45.20 nightly resort fee and $300 per night refundable deposit. Confirm fee basis before using either amount."
+    },
+    {
+      "id": "3499388",
+      "name": "Furnished Waterfront Rental House with Dock and Boat Access",
+      "url": "https://www.vrbo.com/3499388",
+      "nightly": [
+        null,
+        2780,
+        null,
+        2819,
+        null
+      ],
+      "decision": "Mainland Intracoastal. Walk to sand unverified. Listing places nearby food 6–8 minutes away by car."
+    },
+    {
+      "id": "2988923",
+      "name": "Spectacular Tropical Glass Masterpiece ~ Heated Pool ~ Game Room ~ Private Dock!",
+      "url": "https://www.vrbo.com/2988923",
+      "nightly": [
+        null,
+        3920,
+        null,
+        3739,
+        null
+      ],
+      "decision": "Fort Lauderdale overlap, six-minute drive."
+    },
+    {
+      "id": "4069383",
+      "name": "Amazing Waterfront Home with Generous Outdoor Space in Seven Isles/Las Olas",
+      "url": "https://www.vrbo.com/4069383",
+      "nightly": [
+        null,
+        null,
+        4771,
+        null,
+        null
+      ],
+      "decision": "Fort Lauderdale overlap, nine-minute drive."
+    },
+    {
+      "id": "4003034",
+      "name": "3 Beachfront Studios | 2 Queens, Ocean Views & Easy Beach Access",
+      "url": "https://www.vrbo.com/4003034",
+      "nightly": [
+        null,
+        null,
+        2105,
+        2123,
+        2130
+      ],
+      "decision": "Fort Lauderdale overlap. Three hotel studios, no confirmation of connecting doors. Vrbo shows a one-minute beach walk.",
+      "detail": "Direct listing for 10 travelers, 3 rooms with two queens each and 3 baths, sleeps 12. Displayed $12,778 Dec 27–Jan 2. Separate on-site fees unverified."
+    },
+    {
+      "id": "5346502",
+      "name": "Waterfront Hallendale Beach Modern Stylish Home, Grill & Pool",
+      "url": "https://www.vrbo.com/5346502",
+      "nightly": [
+        null,
+        null,
+        2720,
+        2523,
+        2774
+      ],
+      "decision": "Hallandale Beach, 11-minute drive."
+    },
+    {
+      "id": "4535771",
+      "name": "Surf Side Beach House + Steps to sand & free parking!",
+      "url": "https://www.vrbo.com/4535771",
+      "nightly": [
+        null,
+        null,
+        null,
+        null,
+        1086
+      ],
+      "decision": "One Hollywood Beach house with 3 bedrooms and 3 baths. Short walk to beach and restaurants. Two couples would share the twin-queen bedroom, and the ninth adult would need a sofa bed in the lounge.",
+      "detail": "Dec 27–Jan 2 card $6,516. The prior verified quote for 10 was $7,295.96 including tax with a required choice of a $3,000 refundable deposit or $89 protection. Price review was not repeated in this audit."
+    }
+  ]
+}

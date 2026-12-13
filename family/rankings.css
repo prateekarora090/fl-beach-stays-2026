@@ -149,3 +149,16 @@
  .plot .symbol{height:12px;width:12px}
  .tick small{top:5px;font-size:11px}
 }
+
+#tracks{position:relative;isolation:isolate}
+.trace-layer,.trace-layer *{pointer-events:none;user-select:none}
+.trace-layer{position:absolute;inset:0;z-index:1}
+.trace-layer svg{display:block;overflow:visible;filter:drop-shadow(0 1px 1px #fff)}
+.trace-layer line{stroke:#153b3f;stroke-width:1.85;stroke-dasharray:5 4;stroke-linecap:round}
+.trace-layer .missing{stroke-dasharray:1 6;opacity:.55}
+.trace-value{position:absolute;top:0;left:0;white-space:nowrap;background:#13373b;color:white;padding:3px 8px;border-radius:5px;box-shadow:0 0 0 1.5px #fff,0 1px 4px #10262d22;font-size:12px;line-height:1.25;font-weight:600;font-variant-numeric:tabular-nums}
+.plot .chosen-dot{z-index:2}
+.plot .chosen-dot .symbol{box-shadow:0 0 0 2px white,0 0 0 4px #13373b,0 0 0 7px #14343414}
+.plot button:not(.chosen-dot) .symbol{opacity:.68}
+.tick small{z-index:2;background:var(--bg);padding:0 2px;line-height:1.25}
+@media(max-width:728px){.trace-value{font-size:11px;padding:3px 6px}.trace-layer line{stroke-width:1.6}.track-label{position:relative;z-index:2}.track-label>div,.track-label output{background:var(--bg)}}

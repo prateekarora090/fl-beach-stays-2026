@@ -1,0 +1,878 @@
+{
+  "checked": "2026-12-12",
+  "timezone": "America/New_York",
+  "source": "Vrbo US map results in public desktop UI",
+  "currency": "USD",
+  "party": {
+    "adults": 9,
+    "infants": 1,
+    "age": 1
+  },
+  "minimumBedrooms": 0,
+  "priceCap": null,
+  "filtersApplied": 0,
+  "area": "Miami Beach through Surfside and Bal Harbour, including South of Fifth and North Beach",
+  "bounds": {
+    "sw": "25.71087,-80.15426",
+    "ne": "25.95142,-79.97573",
+    "center": "25.8312,-80.06499"
+  },
+  "method": "Started from the previous four-bedroom Miami Beach map. Cleared bedrooms to zero. Guests showed nine adults, zero children aged 2–17 and one infant aged 0–1. Search URLs retained adults=9 and children=1_1. Used the visible date picker for each remaining window. Each settled page showed ten guests, zero filters, no price limit, identical map bounds, 27 properties and 27 priced map labels. No next-page control appeared. Sold-out suggestions excluded. Title and price counts matched the earlier four-bedroom rows plus the listed additions.",
+  "totalPriced": 135,
+  "distinctTitles": 14,
+  "windows": [
+    {
+      "area": "south",
+      "start": "2026-12-25",
+      "end": "2026-12-31",
+      "nights": 6,
+      "url": "https://www.vrbo.com/search?startDate=2026-12-25&endDate=2026-12-31&adults=9&children=1_1&sort=RECOMMENDED&latLong=25.8312%2C-80.06499&dateSelectedByUser=true&mapBounds=25.71087%2C-80.15426&mapBounds=25.95142%2C-79.97573",
+      "bounds": {
+        "sw": "25.71087,-80.15426",
+        "ne": "25.95142,-79.97573",
+        "center": "25.8312,-80.06499"
+      },
+      "priced": 27,
+      "pages": [
+        27
+      ],
+      "distinctTitles": 12,
+      "rows": [
+        {
+          "title": "Enjoy Atlantic Sunsets | 4 Stylish Miami Rooms 2.9 mi to South Beach",
+          "count": 1,
+          "nightlyUSD": [
+            1596
+          ]
+        },
+        {
+          "title": "World Cup 2026 Miami Dream Villa",
+          "count": 1,
+          "nightlyUSD": [
+            18908
+          ]
+        },
+        {
+          "title": "CasaGrandeSouthBeach Reunion Bachelor/ette Privacy",
+          "count": 1,
+          "nightlyUSD": [
+            6233
+          ]
+        },
+        {
+          "title": "9BR CasaGrandeSouthBeach by AmericanVacationLiving",
+          "count": 1,
+          "nightlyUSD": [
+            5511
+          ]
+        },
+        {
+          "title": "CasaGrandeSouthBeach Reunion Bachelorette Privacy",
+          "count": 1,
+          "nightlyUSD": [
+            5691
+          ]
+        },
+        {
+          "title": "3 Grande Deluxe 2BR Suite With Balcony at The Altair Hotel Bay Harbor Miami!",
+          "count": 1,
+          "nightlyUSD": [
+            4264
+          ]
+        },
+        {
+          "title": "Villa Shore - Stunning Modern Villa on the Shores of Biscayne Bay",
+          "count": 1,
+          "nightlyUSD": [
+            12886
+          ]
+        },
+        {
+          "title": "2 X 2 Bedroom Suites Partial OceanView, beachaccess adjacent rooms C D E F units",
+          "count": 16,
+          "nightlyUSD": [
+            11049,
+            11135,
+            10786,
+            10786,
+            10786,
+            10786,
+            10786,
+            10786,
+            10786,
+            10786,
+            10786,
+            10786,
+            10786,
+            10786,
+            10786,
+            10786
+          ]
+        },
+        {
+          "title": "Villa Violette by Sobevillas-Enjoy the Breathtaking Open Bay Views",
+          "count": 1,
+          "nightlyUSD": [
+            7425
+          ]
+        },
+        {
+          "title": "4 Bayview Units, Outdoor Swimming Pools, Pets Are Allowed, Close to Miami Beach",
+          "count": 1,
+          "nightlyUSD": [
+            4579
+          ]
+        },
+        {
+          "title": "Sun-Soaked Beach Getaway | 3 Convenient Rooms w/ Outdoor Pool Near Museums",
+          "count": 1,
+          "nightlyUSD": [
+            1227
+          ]
+        },
+        {
+          "title": "2 BUNK BED HOTEL SUITES - SLEEPS 24: WALK TO EVERYTHING!",
+          "count": 1,
+          "nightlyUSD": [
+            861
+          ]
+        }
+      ]
+    },
+    {
+      "area": "south",
+      "start": "2026-12-25",
+      "end": "2027-01-01",
+      "nights": 7,
+      "url": "https://www.vrbo.com/search?startDate=2026-12-25&endDate=2027-01-01&adults=9&children=1_1&sort=RECOMMENDED&latLong=25.8312%2C-80.06499&dateSelectedByUser=true&mapBounds=25.71087%2C-80.15426&mapBounds=25.95142%2C-79.97573",
+      "bounds": {
+        "sw": "25.71087,-80.15426",
+        "ne": "25.95142,-79.97573",
+        "center": "25.8312,-80.06499"
+      },
+      "priced": 27,
+      "pages": [
+        27
+      ],
+      "distinctTitles": 12,
+      "rows": [
+        {
+          "title": "Enjoy Atlantic Sunsets | 4 Stylish Miami Rooms 2.9 mi to South Beach",
+          "count": 1,
+          "nightlyUSD": [
+            1666
+          ]
+        },
+        {
+          "title": "World Cup 2026 Miami Dream Villa",
+          "count": 1,
+          "nightlyUSD": [
+            18882
+          ]
+        },
+        {
+          "title": "CasaGrandeSouthBeach Reunion Bachelor/ette Privacy",
+          "count": 1,
+          "nightlyUSD": [
+            6502
+          ]
+        },
+        {
+          "title": "9BR CasaGrandeSouthBeach by AmericanVacationLiving",
+          "count": 1,
+          "nightlyUSD": [
+            5523
+          ]
+        },
+        {
+          "title": "CasaGrandeSouthBeach Reunion Bachelorette Privacy",
+          "count": 1,
+          "nightlyUSD": [
+            5920
+          ]
+        },
+        {
+          "title": "3 Grande Deluxe 2BR Suite With Balcony at The Altair Hotel Bay Harbor Miami!",
+          "count": 1,
+          "nightlyUSD": [
+            3835
+          ]
+        },
+        {
+          "title": "Villa Shore - Stunning Modern Villa on the Shores of Biscayne Bay",
+          "count": 1,
+          "nightlyUSD": [
+            11060
+          ]
+        },
+        {
+          "title": "2 X 2 Bedroom Suites Partial OceanView, beachaccess adjacent rooms C D E F units",
+          "count": 16,
+          "nightlyUSD": [
+            9935,
+            10022,
+            9701,
+            9701,
+            9701,
+            9701,
+            9701,
+            9701,
+            9701,
+            9701,
+            9701,
+            9701,
+            9701,
+            9701,
+            9701,
+            9701
+          ]
+        },
+        {
+          "title": "Villa Violette by Sobevillas-Enjoy the Breathtaking Open Bay Views",
+          "count": 1,
+          "nightlyUSD": [
+            6733
+          ]
+        },
+        {
+          "title": "5 minutes to sunny isles beach",
+          "count": 1,
+          "nightlyUSD": [
+            2171
+          ]
+        },
+        {
+          "title": "Sun-Soaked Beach Getaway | 3 Convenient Rooms w/ Outdoor Pool Near Museums",
+          "count": 1,
+          "nightlyUSD": [
+            1279
+          ]
+        },
+        {
+          "title": "2 BUNK BED HOTEL SUITES - SLEEPS 24: WALK TO EVERYTHING!",
+          "count": 1,
+          "nightlyUSD": [
+            776
+          ]
+        }
+      ]
+    },
+    {
+      "area": "south",
+      "start": "2026-12-26",
+      "end": "2027-01-01",
+      "nights": 6,
+      "url": "https://www.vrbo.com/search?startDate=2026-12-26&endDate=2027-01-01&adults=9&children=1_1&sort=RECOMMENDED&latLong=25.8312%2C-80.06499&mapBounds=25.71087%2C-80.15426&mapBounds=25.95142%2C-79.97573",
+      "bounds": {
+        "sw": "25.71087,-80.15426",
+        "ne": "25.95142,-79.97573",
+        "center": "25.8312,-80.06499"
+      },
+      "priced": 27,
+      "pages": [
+        27
+      ],
+      "distinctTitles": 11,
+      "rows": [
+        {
+          "title": "Enjoy Atlantic Sunsets | 4 Stylish Miami Rooms 2.9 mi to South Beach",
+          "count": 1,
+          "nightlyUSD": [
+            1716
+          ]
+        },
+        {
+          "title": "World Cup 2026 Miami Dream Villa",
+          "count": 1,
+          "nightlyUSD": [
+            18908
+          ]
+        },
+        {
+          "title": "CasaGrandeSouthBeach Reunion Bachelor/ette Privacy",
+          "count": 1,
+          "nightlyUSD": [
+            6598
+          ]
+        },
+        {
+          "title": "9BR CasaGrandeSouthBeach by AmericanVacationLiving",
+          "count": 1,
+          "nightlyUSD": [
+            5511
+          ]
+        },
+        {
+          "title": "CasaGrandeSouthBeach Reunion Bachelorette Privacy",
+          "count": 1,
+          "nightlyUSD": [
+            6016
+          ]
+        },
+        {
+          "title": "3 Grande Deluxe 2BR Suite With Balcony at The Altair Hotel Bay Harbor Miami!",
+          "count": 1,
+          "nightlyUSD": [
+            4292
+          ]
+        },
+        {
+          "title": "Villa Shore - Stunning Modern Villa on the Shores of Biscayne Bay",
+          "count": 1,
+          "nightlyUSD": [
+            12994
+          ]
+        },
+        {
+          "title": "2 X 2 Bedroom Suites Partial OceanView, beachaccess adjacent rooms C D E F units",
+          "count": 17,
+          "nightlyUSD": [
+            11049,
+            11135,
+            10786,
+            10786,
+            10786,
+            10786,
+            10786,
+            10786,
+            10786,
+            10786,
+            10786,
+            10786,
+            10786,
+            10786,
+            10786,
+            10786,
+            10786
+          ]
+        },
+        {
+          "title": "Villa Violette by Sobevillas-Enjoy the Breathtaking Open Bay Views",
+          "count": 1,
+          "nightlyUSD": [
+            7585
+          ]
+        },
+        {
+          "title": "Sun-Soaked Beach Getaway | 3 Convenient Rooms w/ Outdoor Pool Near Museums",
+          "count": 1,
+          "nightlyUSD": [
+            1316
+          ]
+        },
+        {
+          "title": "2 BUNK BED HOTEL SUITES - SLEEPS 24: WALK TO EVERYTHING!",
+          "count": 1,
+          "nightlyUSD": [
+            843
+          ]
+        }
+      ]
+    },
+    {
+      "area": "south",
+      "start": "2026-12-26",
+      "end": "2027-01-02",
+      "nights": 7,
+      "url": "https://www.vrbo.com/search?startDate=2026-12-26&endDate=2027-01-02&adults=9&children=1_1&sort=RECOMMENDED&latLong=25.8312%2C-80.06499&dateSelectedByUser=true&mapBounds=25.71087%2C-80.15426&mapBounds=25.95142%2C-79.97573",
+      "bounds": {
+        "sw": "25.71087,-80.15426",
+        "ne": "25.95142,-79.97573",
+        "center": "25.8312,-80.06499"
+      },
+      "priced": 27,
+      "pages": [
+        27
+      ],
+      "distinctTitles": 11,
+      "rows": [
+        {
+          "title": "Enjoy Atlantic Sunsets | 4 Stylish Miami Rooms 2.9 mi to South Beach",
+          "count": 1,
+          "nightlyUSD": [
+            1744
+          ]
+        },
+        {
+          "title": "World Cup 2026 Miami Dream Villa",
+          "count": 1,
+          "nightlyUSD": [
+            18882
+          ]
+        },
+        {
+          "title": "CasaGrandeSouthBeach Reunion Bachelor/ette Privacy",
+          "count": 1,
+          "nightlyUSD": [
+            6812
+          ]
+        },
+        {
+          "title": "9BR CasaGrandeSouthBeach by AmericanVacationLiving",
+          "count": 1,
+          "nightlyUSD": [
+            5523
+          ]
+        },
+        {
+          "title": "3 Grande Deluxe 2BR Suite With Balcony at The Altair Hotel Bay Harbor Miami!",
+          "count": 1,
+          "nightlyUSD": [
+            3832
+          ]
+        },
+        {
+          "title": "Villa Shore - Stunning Modern Villa on the Shores of Biscayne Bay",
+          "count": 1,
+          "nightlyUSD": [
+            11060
+          ]
+        },
+        {
+          "title": "2 X 2 Bedroom Suites Partial OceanView, beachaccess adjacent rooms C D E F units",
+          "count": 17,
+          "nightlyUSD": [
+            9935,
+            10022,
+            9701,
+            9701,
+            9701,
+            9701,
+            9701,
+            9701,
+            9701,
+            9701,
+            9701,
+            9701,
+            9701,
+            9701,
+            9701,
+            9701,
+            9701
+          ]
+        },
+        {
+          "title": "Villa Violette by Sobevillas-Enjoy the Breathtaking Open Bay Views",
+          "count": 1,
+          "nightlyUSD": [
+            6856
+          ]
+        },
+        {
+          "title": "5 minutes to sunny isles beach",
+          "count": 1,
+          "nightlyUSD": [
+            2171
+          ]
+        },
+        {
+          "title": "Sun-Soaked Beach Getaway | 3 Convenient Rooms w/ Outdoor Pool Near Museums",
+          "count": 1,
+          "nightlyUSD": [
+            1338
+          ]
+        },
+        {
+          "title": "2 BUNK BED HOTEL SUITES - SLEEPS 24: WALK TO EVERYTHING!",
+          "count": 1,
+          "nightlyUSD": [
+            776
+          ]
+        }
+      ]
+    },
+    {
+      "area": "south",
+      "start": "2026-12-27",
+      "end": "2027-01-02",
+      "nights": 6,
+      "url": "https://www.vrbo.com/search?startDate=2026-12-27&endDate=2027-01-02&adults=9&children=1_1&sort=RECOMMENDED&latLong=25.8312%2C-80.06499&dateSelectedByUser=true&mapBounds=25.71087%2C-80.15426&mapBounds=25.95142%2C-79.97573",
+      "bounds": {
+        "sw": "25.71087,-80.15426",
+        "ne": "25.95142,-79.97573",
+        "center": "25.8312,-80.06499"
+      },
+      "priced": 27,
+      "pages": [
+        27
+      ],
+      "distinctTitles": 11,
+      "rows": [
+        {
+          "title": "Enjoy Atlantic Sunsets | 4 Stylish Miami Rooms 2.9 mi to South Beach",
+          "count": 1,
+          "nightlyUSD": [
+            1795
+          ]
+        },
+        {
+          "title": "World Cup 2026 Miami Dream Villa",
+          "count": 1,
+          "nightlyUSD": [
+            18908
+          ]
+        },
+        {
+          "title": "CasaGrandeSouthBeach Reunion Bachelor/ette Privacy",
+          "count": 1,
+          "nightlyUSD": [
+            6963
+          ]
+        },
+        {
+          "title": "9BR CasaGrandeSouthBeach by AmericanVacationLiving",
+          "count": 1,
+          "nightlyUSD": [
+            5511
+          ]
+        },
+        {
+          "title": "3 Grande Deluxe 2BR Suite With Balcony at The Altair Hotel Bay Harbor Miami!",
+          "count": 1,
+          "nightlyUSD": [
+            4287
+          ]
+        },
+        {
+          "title": "Villa Shore - Stunning Modern Villa on the Shores of Biscayne Bay",
+          "count": 1,
+          "nightlyUSD": [
+            12994
+          ]
+        },
+        {
+          "title": "2 X 2 Bedroom Suites Partial OceanView, beachaccess adjacent rooms C D E F units",
+          "count": 17,
+          "nightlyUSD": [
+            11049,
+            11135,
+            10786,
+            10786,
+            10786,
+            10786,
+            10786,
+            10786,
+            10786,
+            10786,
+            10786,
+            10786,
+            10786,
+            10786,
+            10786,
+            10786,
+            10786
+          ]
+        },
+        {
+          "title": "Villa Violette by Sobevillas-Enjoy the Breathtaking Open Bay Views",
+          "count": 1,
+          "nightlyUSD": [
+            7744
+          ]
+        },
+        {
+          "title": "Sun-Soaked Beach Getaway | 3 Convenient Rooms w/ Outdoor Pool Near Museums",
+          "count": 1,
+          "nightlyUSD": [
+            1376
+          ]
+        },
+        {
+          "title": "2 BUNK BED HOTEL SUITES - SLEEPS 24: WALK TO EVERYTHING!",
+          "count": 1,
+          "nightlyUSD": [
+            843
+          ]
+        },
+        {
+          "title": "Luxurious 3/3 Direct Ocean Condo 1540 - Located at 1 Hotel & Homes South Beach",
+          "count": 1,
+          "nightlyUSD": [
+            6362
+          ]
+        }
+      ]
+    }
+  ],
+  "records": [
+    {
+      "title": "Enjoy Atlantic Sunsets | 4 Stylish Miami Rooms 2.9 mi to South Beach",
+      "id": "4624551",
+      "nightly": [
+        1596,
+        1666,
+        1716,
+        1744,
+        1795
+      ],
+      "url": "https://www.vrbo.com/4624551"
+    },
+    {
+      "title": "World Cup 2026 Miami Dream Villa",
+      "id": "4887437",
+      "nightly": [
+        18908,
+        18882,
+        18908,
+        18882,
+        18908
+      ],
+      "url": "https://www.vrbo.com/4887437"
+    },
+    {
+      "title": "CasaGrandeSouthBeach Reunion Bachelor/ette Privacy",
+      "id": "20336151ha",
+      "nightly": [
+        6233,
+        6502,
+        6598,
+        6812,
+        6963
+      ],
+      "url": "https://www.vrbo.com/20336151ha"
+    },
+    {
+      "title": "9BR CasaGrandeSouthBeach by AmericanVacationLiving",
+      "nightly": [
+        5511,
+        5523,
+        5511,
+        5523,
+        5511
+      ]
+    },
+    {
+      "title": "CasaGrandeSouthBeach Reunion Bachelorette Privacy",
+      "id": "5547564",
+      "nightly": [
+        5691,
+        5920,
+        6016,
+        null,
+        null
+      ],
+      "url": "https://www.vrbo.com/5547564"
+    },
+    {
+      "title": "3 Grande Deluxe 2BR Suite With Balcony at The Altair Hotel Bay Harbor Miami!",
+      "id": "3168895",
+      "nightly": [
+        4264,
+        3835,
+        4292,
+        3832,
+        4287
+      ],
+      "url": "https://www.vrbo.com/3168895"
+    },
+    {
+      "title": "Villa Shore - Stunning Modern Villa on the Shores of Biscayne Bay",
+      "nightly": [
+        12886,
+        11060,
+        12994,
+        11060,
+        12994
+      ],
+      "id": "2051879",
+      "url": "https://www.vrbo.com/2051879"
+    },
+    {
+      "title": "2 X 2 Bedroom Suites Partial OceanView, beachaccess adjacent rooms C D E F units",
+      "nightly": [
+        [
+          11049,
+          11135,
+          10786,
+          10786,
+          10786,
+          10786,
+          10786,
+          10786,
+          10786,
+          10786,
+          10786,
+          10786,
+          10786,
+          10786,
+          10786,
+          10786
+        ],
+        [
+          9935,
+          10022,
+          9701,
+          9701,
+          9701,
+          9701,
+          9701,
+          9701,
+          9701,
+          9701,
+          9701,
+          9701,
+          9701,
+          9701,
+          9701,
+          9701
+        ],
+        [
+          11049,
+          11135,
+          10786,
+          10786,
+          10786,
+          10786,
+          10786,
+          10786,
+          10786,
+          10786,
+          10786,
+          10786,
+          10786,
+          10786,
+          10786,
+          10786,
+          10786
+        ],
+        [
+          9935,
+          10022,
+          9701,
+          9701,
+          9701,
+          9701,
+          9701,
+          9701,
+          9701,
+          9701,
+          9701,
+          9701,
+          9701,
+          9701,
+          9701,
+          9701,
+          9701
+        ],
+        [
+          11049,
+          11135,
+          10786,
+          10786,
+          10786,
+          10786,
+          10786,
+          10786,
+          10786,
+          10786,
+          10786,
+          10786,
+          10786,
+          10786,
+          10786,
+          10786,
+          10786
+        ]
+      ]
+    },
+    {
+      "title": "Villa Violette by Sobevillas-Enjoy the Breathtaking Open Bay Views",
+      "nightly": [
+        7425,
+        6733,
+        7585,
+        6856,
+        7744
+      ]
+    },
+    {
+      "title": "4 Bayview Units, Outdoor Swimming Pools, Pets Are Allowed, Close to Miami Beach",
+      "nightly": [
+        4579,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "title": "5 minutes to sunny isles beach",
+      "id": "2821218",
+      "nightly": [
+        null,
+        2171,
+        null,
+        2171,
+        null
+      ],
+      "url": "https://www.vrbo.com/2821218"
+    },
+    {
+      "title": "Sun-Soaked Beach Getaway | 3 Convenient Rooms w/ Outdoor Pool Near Museums",
+      "id": "4624549",
+      "nightly": [
+        1227,
+        1279,
+        1316,
+        1338,
+        1376
+      ],
+      "stay": [
+        null,
+        null,
+        7897,
+        null,
+        null
+      ],
+      "note": "Hotel card reports three rooms, six double beds, on beach, 7.6/10 on eight reviews. No shared private living room or internal connection confirmed.",
+      "url": "https://www.vrbo.com/4624549"
+    },
+    {
+      "title": "2 BUNK BED HOTEL SUITES - SLEEPS 24: WALK TO EVERYTHING!",
+      "id": "7351419ha",
+      "nightly": [
+        861,
+        776,
+        843,
+        776,
+        843
+      ],
+      "stay": [
+        null,
+        null,
+        null,
+        null,
+        5059
+      ],
+      "note": "Hotel card reports two bedrooms, seven minutes by car to the beach, 4.0/10 on one review. Beach walk fails and no connection established.",
+      "url": "https://www.vrbo.com/7351419ha"
+    },
+    {
+      "title": "Luxurious 3/3 Direct Ocean Condo 1540 - Located at 1 Hotel & Homes South Beach",
+      "id": "967618",
+      "nightly": [
+        null,
+        null,
+        null,
+        null,
+        6362
+      ],
+      "stay": [
+        null,
+        null,
+        null,
+        null,
+        38172
+      ],
+      "note": "Card reports on the beach, three bedrooms, four beds and 9.2/10 on 33 reviews. Over budget even before taxes.",
+      "url": "https://www.vrbo.com/967618"
+    }
+  ],
+  "limits": "Prices on pins are rounded nightly US dollars. Stay totals only where the listing card was opened, fees included as displayed, taxes unverified. Prices for each title follow the window order. Arrays inside a nightly cell represent separate pins under a shared title and can include duplicate apartments. A missing title is not proof of unavailability. Listing IDs for previously seen titles come from prior search cards. No checkout checks or bookings.",
+  "keyBiscayne": {
+    "status": "blocked",
+    "successfulWindows": 0,
+    "requestedWindows": 5,
+    "detail": "The first unfiltered Key Biscayne attempt stopped at human verification before the filters could be cleared. No clicks on the challenge and no additional attempts. The five four-bedroom Key Biscayne checks in vrbo-south.json are separate evidence."
+  }
+}

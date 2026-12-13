@@ -1,3 +1,4 @@
+import {loadAudit} from './audit.js'
 // This view surfaces search evidence. A hit in a date column never means a booking.
 let activeMap
 const dates=['Dec 25–31','Dec 25–Jan 1','Dec 26–Jan 1','Dec 26–Jan 2','Dec 27–Jan 2']
@@ -56,11 +57,13 @@ export function research({site,coverage,stays,axes,weights,page,escape:e,join,li
   const reference=stays.filter(s=>s.status)
   const shots=(folder,n)=>join(Array.from({length:n},(_,i)=>`<button class="photo" data-screen="${folder}" data-index="${i}"><img src="photos/${folder}/0${i}_t.webp" alt="${folder} · listing image ${i+1}"></button>`))
   page.innerHTML=`<section class="intro"><div><span class="kicker">Research · Dec 12, 2026 ET</span><h1>What did we actually check?</h1>
-   <p>Vrbo map results for nine adults and a one-year-old, with four or more bedrooms.</p></div><a href="../">Full original explorer ↗</a></section>
-   <div class="links subnav"><a href="#zones" data-anchor="zones">Coverage</a><a href="#leads" data-anchor="leads">Vrbo listings</a><a href="#watch" data-anchor="watch">Near misses</a><a href="#rank" data-anchor="rank">Ratings</a><a href="#index" data-anchor="index">Original index</a></div>
+   <p>Vrbo searches for nine adults and a one-year-old. See the dates, prices and titles behind the shortlist.</p></div><a href="../">Full original explorer ↗</a></section>
+   <div class="links subnav"><a href="#full-party" data-anchor="full-party">All bedroom counts</a><a href="#zones" data-anchor="zones">4+ bedrooms</a><a href="#leads" data-anchor="leads">Vrbo listings</a><a href="#watch" data-anchor="watch">Near misses</a><a href="#rank" data-anchor="rank">Ratings</a><a href="#index" data-anchor="index">Original index</a></div>
+   <section id="full-party" aria-label="Full party, all bedroom counts"><p>Loading full-party search records…</p></section>
    <section id="zones" class="zones"><div id="coast" aria-label="Map of regional search centers"></div><div>
+   <div class="kicker">Initial search · 4+ bedrooms only</div>
    <h2>${priced.toLocaleString()} priced appearances</h2>
-   <p>${groups.length} overlapping searches × five date windows. Counts repeat homes across dates and areas. Choose an area for its method and map bounds where recorded. Select a count to reopen that search.</p>
+   <p>${groups.length} overlapping searches × five date windows. These searches overlap the table above. Do not add the totals. Counts repeat homes across dates and areas. Choose an area for its method and map bounds where recorded. Select a count to reopen that search.</p>
    <div class="scroll"><table class="audit"><thead><tr><th>Search area</th>${join(dates.map(s=>`<th>${s}</th>`))}</tr></thead><tbody>
    ${join(groups.map(([key,g])=>`<tr data-region="${key}"><th><button data-zone="${key}">${areas[key][0]}</button></th>${join(g.windows.map(w=>`<td>${w.url?link(w.url,String(w.priced)):w.priced}</td>`))}</tr>`))}</tbody></table></div>
    <div id="explain" class="paper"></div></div></section>
@@ -86,6 +89,7 @@ export function research({site,coverage,stays,axes,weights,page,escape:e,join,li
    <section id="index"><div class="line"><h2>Original planner index</h2><input type="search" id="legacy" aria-label="Filter original planner" placeholder="Filter ${site.options.length} records"></div>
    <p>The December 7 import carried over 49 listings, 403 photo records, 1,200 food pins and 35 beach polygons. The December 12 review found 63 listings on GitHub. Availability labels and estimates in the original planner are historical.</p>
    <div class="links">${link('https://fl-beach-stays-2026.pplx.app/','Perplexity original')}${link('../','Main planner')}${link('data/quotes.json','Quote records')}${link('data/walks.json','Walk estimates')}</div><div id="legacyList"></div></section>`
+  loadAudit(page.querySelector('#full-party'),dates,e,link,dollars)
   page.querySelectorAll('[data-anchor]').forEach(a=>a.onclick=ev=>{ev.preventDefault();document.getElementById(a.dataset.anchor).scrollIntoView()})
   function focus(key){
     const g=coverage[key]

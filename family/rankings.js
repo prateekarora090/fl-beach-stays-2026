@@ -1,3 +1,4 @@
+import {trace} from './trace.js'
 // Direct measurements for the reader. Keep these independent of editorial scores.
 // Area in square feet. Beach time in minutes, zero denotes direct frontage.
 // A missing observation never contributes a rank.
@@ -149,7 +150,7 @@ export function showRankings(page,stays,site,selected,scope='all'){
   let order=2
   let rows=[],taxOnly=false,mainDates=false
   page.innerHTML=`<section class="rank-head"><h1>How the stays rank</h1>
-    <p>Farther right is better. Point to a mark to follow one stay across all five rows. Click or tap to pin it.</p>
+    <p>Farther right is better. Hover to trace a stay across all five rows. Click or tap to pin it.</p>
     <div class="rank-controls"><div class="filters">${join(Object.entries(choices).map(([key,label])=>`<button data-group="${key}" aria-pressed="${scope===key}">${label}</button>`))}</div>
     ${archive?'':`<div class="checks"><label><input type="checkbox" id="mainDate"> Dec 26 – Jan 1</label><label><input type="checkbox" id="taxOnly"> Tax included only</label></div>`}</div>
     </section><div class="rank-surface"><div id="picked"></div><div id="tracks"></div><div id="chart-notes"></div>
@@ -176,6 +177,7 @@ export function showRankings(page,stays,site,selected,scope='all'){
           return `<span class="tick" style="left:${x*100}%"><small style="transform:translateX(-${x<.04?0:x>.96?100:50}%)">${l}</small></span>`
         }))}</div></div>`
     }))
+    tracks.insertAdjacentHTML('beforeend','<div aria-hidden="true" class="trace-layer"></div>')
     highlight(current())
   }
   function highlight(r){
@@ -193,6 +195,7 @@ export function showRankings(page,stays,site,selected,scope='all'){
         <small>${text([r.town,r.date,r.kind].filter(Boolean).join(' · '))}</small></div>
         <a class="text" href="${text(r.href)}" ${archive?'target="_blank" rel="noreferrer"':''}>${archive?'Source ↗':'Explore stay →'}</a>`
     }
+    trace(tracks)
     page.querySelectorAll('#standings tr[data-row]').forEach(t=>t.classList.toggle('current-row',t.dataset.row===r.id))
   }
   function standings(){
@@ -210,7 +213,7 @@ export function showRankings(page,stays,site,selected,scope='all'){
     if(selected&&selected!==pin)history.replaceState(null,'',href(pin))
     standings();draw()
     page.querySelector('#chart-notes').innerHTML=`<div class="key"><span><i class="symbol home"></i>One home</span><span><i class="symbol units"></i>Multiple units</span><span><i class="symbol joined"></i>Joined</span>${archive?'<span><i class="symbol rooms"></i>Rooms</span>':''}<span>~ Estimate</span><span>T = tied</span></div>
-    <p class="fine">${archive?'Earlier planner snapshot. These price and food records use their original sources and may refer to different dates, rooms or availability.':'Full stay for all ten. Beachside Bungalow covers seven nights. Other stays cover six. The shaded band is at or below $25k. Estimates can exclude taxes and resort fees. Food counts are mapped samples, with on-site venues only for The Alexander. Walk ranges use the longer time.'} Unreported values are excluded from that row. Space combines both units for pairs.</p>`
+    <p class="fine">${archive?'Earlier planner snapshot. These price and food records use their original sources and may refer to different dates, rooms or availability.':'Full stay for all ten. Beachside Bungalow covers seven nights. Other stays cover six. The shaded band is at or below $25k. Estimates can exclude taxes and resort fees. Food counts are mapped samples, with on-site venues only for The Alexander. Walk ranges use the longer time.'} Unreported values are excluded from that row. Space combines both units for pairs. A dotted line skips an unknown value.</p>`
   }
   function select(id){
     pin=selected=id
@@ -230,9 +233,16 @@ export function showRankings(page,stays,site,selected,scope='all'){
     const id=e.target.closest('[data-point]')?.dataset.point
     if(id)highlight(rows.find(r=>r.id===id))
   }
+  tracks.onpointerout=e=>{
+    const dot=e.target.closest('[data-point]')
+    if(dot&&!dot.contains(e.relatedTarget)&&!e.relatedTarget?.closest?.('[data-point]'))highlight(current())
+  }
   tracks.onpointerover=preview
   tracks.onfocusin=preview
-  tracks.onpointerleave=tracks.onfocusout=()=>highlight(current())
+  tracks.onfocusout=()=>highlight(current())
+  tracks.onkeydown=e=>{
+    if(e.key==='Escape'){e.target.blur();highlight(current())}
+  }
   tracks.onclick=e=>{const b=e.target.closest('[data-point]');if(b)select(b.dataset.point)}
   table.onclick=e=>{
     const b=e.target.closest('button')
@@ -241,7 +251,13 @@ export function showRankings(page,stays,site,selected,scope='all'){
     if(b.dataset.order!=null){order=Number(b.dataset.order);standings();highlight(current())}
   }
   populate()
-  const ro=new ResizeObserver(()=>{if(rows.length)draw()})
+  let size=[tracks.clientWidth,window.innerWidth<=728,window.innerHeight<=925].join('/')
+  const ro=new ResizeObserver(()=>{
+    const next=[tracks.clientWidth,window.innerWidth<=728,window.innerHeight<=925].join('/')
+    if(size!==next){size=next;if(rows.length)draw()}
+    else trace(tracks)
+  })
+  ro.observe(tracks)
   ro.observe(page.querySelector('.rank-head'))
   window.addEventListener('hashchange',()=>ro.disconnect(),{once:true})
 }

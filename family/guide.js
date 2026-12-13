@@ -1,6 +1,6 @@
-import {overview,showRankings} from './rankings.js'
+import {overview,showRankings} from './rankings.js?v=trace2'
 import {stays, axes, weights} from './stays.js'
-import {research} from './research.js'
+import {research} from './research.js?v=shoreline2'
 
 const page = document.querySelector('#page')
 const dialog = document.querySelector('#gallery')

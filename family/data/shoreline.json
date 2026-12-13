@@ -1,0 +1,2835 @@
+{
+  "checked": "2026-12-12",
+  "adults": 9,
+  "infants": 1,
+  "age": 1,
+  "minimumBedrooms": 0,
+  "areas": [
+    {
+      "key": "barrier",
+      "name": "Fort Lauderdale",
+      "core": true,
+      "source": "vrbo-second-north.json",
+      "priceNote": "Pin counts retained. Mixed US and Canadian currency, so most prices are omitted.",
+      "days": [
+        {
+          "start": "2026-12-25",
+          "end": "2026-12-31",
+          "priced": 13,
+          "results": [
+            {
+              "title": "A beautiful beach paradise",
+              "count": 1,
+              "url": "https://www.vrbo.com/1939329",
+              "note": "Two-minute beach claim and restaurants 6–10 minutes away. Verify five bedrooms versus only three detailed kings. See vrbo-north.json."
+            },
+            {
+              "title": "Magnificent estate in the prestigious area.2 miles from the beach .",
+              "count": 1,
+              "url": "https://www.vrbo.com/2762266",
+              "note": "Inland. Vrbo shows Fort Lauderdale Beach 3.3 km or a six-minute drive, Seasons 52 a 12-minute walk and Tamarindo Harbor 19 minutes on foot."
+            },
+            {
+              "title": "Waterfront Luxury Retreat on the Intracoastal",
+              "count": 1,
+              "url": "https://www.vrbo.com/1827051",
+              "note": "Above cap every window. Intracoastal frontage."
+            },
+            {
+              "title": "Waterfront Residence / Heated Pool / grand outdoor / Lime Key",
+              "count": 1,
+              "url": "https://www.vrbo.com/4464999",
+              "note": "Above cap every window. Canal dock access is not a beach."
+            },
+            {
+              "title": "Villa Allure - Luxury Beach Villa with Heated Pool & Spa and Rooftop",
+              "count": 1,
+              "url": "https://www.vrbo.com/5525675",
+              "note": "Above cap every window, starting over $36k."
+            },
+            {
+              "title": "5BR | Theater + Arcade | Heated Pool & Hot Tub",
+              "count": 1,
+              "url": "https://www.vrbo.com/5552393",
+              "note": "Useful nearby food, with Dunkin’ five minutes on foot and Chipotle and Starbucks six minutes. Beach mismatch. Vrbo lists Lauderdale-by-the-Sea Beach at 1.9 km or a four-minute drive."
+            },
+            {
+              "title": "Walk to beach / Heated Pool / Ample residence / Marlin Key",
+              "count": 1,
+              "url": "https://www.vrbo.com/4091657",
+              "note": "Fort Lauderdale overlap. Vrbo search card said 11 min drive despite the title."
+            },
+            {
+              "title": "Waterfront Compound / 2 Heated Pools / SaltAire & Lime Keys",
+              "count": 1,
+              "url": "https://www.vrbo.com/4289448",
+              "note": "Above cap every window. Combined canal properties."
+            },
+            {
+              "title": "Waterfront | Heated pool | Dock Access | Your Own Resort | SaltAire Key | RESlDENCES",
+              "count": 1,
+              "url": "https://www.vrbo.com/3156541",
+              "note": "Vrbo lists Fort Lauderdale Beach at 2.3 km or a four-minute drive. Seasons 52 and Auntie Anne’s each take an estimated 18 minutes on foot."
+            },
+            {
+              "title": "Walk To Beach / Heated Pool / Serenity at its Finest / Mango Key",
+              "count": 1,
+              "url": "https://www.vrbo.com/5434660",
+              "note": "Fort Lauderdale overlap. Vrbo search card said 7 min drive despite the title."
+            },
+            {
+              "title": "Enjoy a Hassle-Free and Comfortable Stay! Outdoor Swimming Pool, Pets Allowed",
+              "count": 1,
+              "url": "https://www.vrbo.com/3606743",
+              "note": "Fort Lauderdale overlap. Hotel listing explicitly says three separate rooms are not adjoining and might be apart."
+            },
+            {
+              "title": "Bayview Regency Apartments By Lowkl",
+              "count": 1,
+              "note": "Listing on Booking.com estimates 17 minutes on foot to Lauderdale-by-the-Sea Beach.",
+              "info": "https://www.booking.com/hotel/us/bayview-regency.html"
+            },
+            {
+              "title": "Group Friendly Retreat | 3 Modern Units | Outdoor Pool | Near South Beach Park",
+              "count": 1,
+              "url": "https://www.vrbo.com/4997509",
+              "note": "Three hotel units. No confirmed connecting layout."
+            }
+          ]
+        },
+        {
+          "start": "2026-12-25",
+          "end": "2027-01-01",
+          "priced": 14,
+          "results": [
+            {
+              "title": "A beautiful beach paradise",
+              "count": 1,
+              "url": "https://www.vrbo.com/1939329",
+              "note": "Two-minute beach claim and restaurants 6–10 minutes away. Verify five bedrooms versus only three detailed kings. See vrbo-north.json."
+            },
+            {
+              "title": "Magnificent estate in the prestigious area.2 miles from the beach .",
+              "count": 1,
+              "url": "https://www.vrbo.com/2762266",
+              "note": "Inland. Vrbo shows Fort Lauderdale Beach 3.3 km or a six-minute drive, Seasons 52 a 12-minute walk and Tamarindo Harbor 19 minutes on foot."
+            },
+            {
+              "title": "Waterfront Luxury Retreat on the Intracoastal",
+              "count": 1,
+              "url": "https://www.vrbo.com/1827051",
+              "note": "Above cap every window. Intracoastal frontage."
+            },
+            {
+              "title": "Waterfront Residence / Heated Pool / grand outdoor / Lime Key",
+              "count": 1,
+              "url": "https://www.vrbo.com/4464999",
+              "note": "Above cap every window. Canal dock access is not a beach."
+            },
+            {
+              "title": "Villa Allure - Luxury Beach Villa with Heated Pool & Spa and Rooftop",
+              "count": 1,
+              "url": "https://www.vrbo.com/5525675",
+              "note": "Above cap every window, starting over $36k."
+            },
+            {
+              "title": "5BR | Theater + Arcade | Heated Pool & Hot Tub",
+              "count": 1,
+              "url": "https://www.vrbo.com/5552393",
+              "note": "Useful nearby food, with Dunkin’ five minutes on foot and Chipotle and Starbucks six minutes. Beach mismatch. Vrbo lists Lauderdale-by-the-Sea Beach at 1.9 km or a four-minute drive."
+            },
+            {
+              "title": "Walk to beach / Heated Pool / Ample residence / Marlin Key",
+              "count": 1,
+              "url": "https://www.vrbo.com/4091657",
+              "note": "Fort Lauderdale overlap. Vrbo search card said 11 min drive despite the title."
+            },
+            {
+              "title": "Waterfront Compound / 2 Heated Pools / SaltAire & Lime Keys",
+              "count": 1,
+              "url": "https://www.vrbo.com/4289448",
+              "note": "Above cap every window. Combined canal properties."
+            },
+            {
+              "title": "Waterfront | Heated pool | Dock Access | Your Own Resort | SaltAire Key | RESlDENCES",
+              "count": 1,
+              "url": "https://www.vrbo.com/3156541",
+              "note": "Vrbo lists Fort Lauderdale Beach at 2.3 km or a four-minute drive. Seasons 52 and Auntie Anne’s each take an estimated 18 minutes on foot."
+            },
+            {
+              "title": "Walk To Beach / Heated Pool / Serenity at its Finest / Mango Key",
+              "count": 1,
+              "url": "https://www.vrbo.com/5434660",
+              "note": "Fort Lauderdale overlap. Vrbo search card said 7 min drive despite the title."
+            },
+            {
+              "title": "Spectacular Tropical Glass Masterpiece ~ Heated Pool ~ Game Room ~ Private Dock!",
+              "count": 1,
+              "url": "https://www.vrbo.com/2988923",
+              "note": "Fort Lauderdale overlap, six-minute drive."
+            },
+            {
+              "title": "Enjoy a Hassle-Free and Comfortable Stay! Outdoor Swimming Pool, Pets Allowed",
+              "count": 1,
+              "url": "https://www.vrbo.com/3606743",
+              "note": "Fort Lauderdale overlap. Hotel listing explicitly says three separate rooms are not adjoining and might be apart."
+            },
+            {
+              "title": "Bayview Regency Apartments By Lowkl",
+              "count": 1,
+              "note": "Listing on Booking.com estimates 17 minutes on foot to Lauderdale-by-the-Sea Beach.",
+              "info": "https://www.booking.com/hotel/us/bayview-regency.html"
+            },
+            {
+              "title": "Villa by the Sea Heated Pool 3/3",
+              "count": 1,
+              "url": "https://www.vrbo.com/2008344",
+              "note": "Three bedrooms, four beds and a five-minute drive to the beach."
+            }
+          ]
+        },
+        {
+          "start": "2026-12-26",
+          "end": "2027-01-01",
+          "priced": 14,
+          "results": [
+            {
+              "title": "Amazing Waterfront Home with Generous Outdoor Space in Seven Isles/Las Olas",
+              "count": 1,
+              "url": "https://www.vrbo.com/4069383",
+              "note": "Fort Lauderdale overlap, nine-minute drive."
+            },
+            {
+              "title": "A beautiful beach paradise",
+              "count": 1,
+              "url": "https://www.vrbo.com/1939329",
+              "note": "Two-minute beach claim and restaurants 6–10 minutes away. Verify five bedrooms versus only three detailed kings. See vrbo-north.json."
+            },
+            {
+              "title": "Magnificent estate in the prestigious area.2 miles from the beach .",
+              "count": 1,
+              "url": "https://www.vrbo.com/2762266",
+              "note": "Inland. Vrbo shows Fort Lauderdale Beach 3.3 km or a six-minute drive, Seasons 52 a 12-minute walk and Tamarindo Harbor 19 minutes on foot."
+            },
+            {
+              "title": "Waterfront Luxury Retreat on the Intracoastal",
+              "count": 1,
+              "url": "https://www.vrbo.com/1827051",
+              "note": "Above cap every window. Intracoastal frontage."
+            },
+            {
+              "title": "Waterfront Residence / Heated Pool / grand outdoor / Lime Key",
+              "count": 1,
+              "url": "https://www.vrbo.com/4464999",
+              "note": "Above cap every window. Canal dock access is not a beach."
+            },
+            {
+              "title": "Villa Allure - Luxury Beach Villa with Heated Pool & Spa and Rooftop",
+              "count": 1,
+              "url": "https://www.vrbo.com/5525675",
+              "note": "Above cap every window, starting over $36k."
+            },
+            {
+              "title": "★★★★★ Spacious Modern Coastal Retreat w/ Pool Minutes from the Beach- NO SMOKING",
+              "count": 1,
+              "url": "https://www.vrbo.com/3507274",
+              "note": "Vrbo lists named beach 1.7 km away and First Watch 18 minutes on foot. A closer public access point is unverified."
+            },
+            {
+              "title": "Bel Air Beauty: 4BR, Private Pool & Comfort Steps from the Beach - NO SMOKING",
+              "count": 1,
+              "url": "https://www.vrbo.com/4516650",
+              "note": "Vrbo lists named beach 1.4 km away and First Watch 17 minutes on foot. A closer public access point is unverified."
+            },
+            {
+              "title": "5BR | Theater + Arcade | Heated Pool & Hot Tub",
+              "count": 1,
+              "url": "https://www.vrbo.com/5552393",
+              "note": "Useful nearby food, with Dunkin’ five minutes on foot and Chipotle and Starbucks six minutes. Beach mismatch. Vrbo lists Lauderdale-by-the-Sea Beach at 1.9 km or a four-minute drive."
+            },
+            {
+              "title": "Enjoy a Hassle-Free and Comfortable Stay! Outdoor Swimming Pool, Pets Allowed",
+              "count": 1,
+              "url": "https://www.vrbo.com/3606743",
+              "note": "Fort Lauderdale overlap. Hotel listing explicitly says three separate rooms are not adjoining and might be apart."
+            },
+            {
+              "title": "Bayview Regency Apartments By Lowkl",
+              "count": 1,
+              "note": "Listing on Booking.com estimates 17 minutes on foot to Lauderdale-by-the-Sea Beach.",
+              "info": "https://www.booking.com/hotel/us/bayview-regency.html"
+            },
+            {
+              "title": "Renovated 6BR | Pool | Pickleball",
+              "count": 1,
+              "url": "https://www.vrbo.com/5527052",
+              "note": "Both similar ads showed a nine-minute drive to the beach. Possible duplicate."
+            },
+            {
+              "title": "3 Beachfront Studios | 2 Queens, Ocean Views & Easy Beach Access",
+              "count": 1,
+              "url": "https://www.vrbo.com/4003034",
+              "total": 12632,
+              "note": "Separate cross-check in USD, all fees included. Three hotel studios. Connection unconfirmed."
+            },
+            {
+              "title": "Renovated 6BR w/ Pool Pickleball",
+              "count": 1,
+              "url": "https://www.vrbo.com/5300274",
+              "note": "Both similar ads showed a nine-minute drive to the beach. Possible duplicate."
+            }
+          ]
+        },
+        {
+          "start": "2026-12-26",
+          "end": "2027-01-02",
+          "priced": 16,
+          "results": [
+            {
+              "title": "A beautiful beach paradise",
+              "count": 1,
+              "url": "https://www.vrbo.com/1939329",
+              "note": "Two-minute beach claim and restaurants 6–10 minutes away. Verify five bedrooms versus only three detailed kings. See vrbo-north.json."
+            },
+            {
+              "title": "Magnificent estate in the prestigious area.2 miles from the beach .",
+              "count": 1,
+              "url": "https://www.vrbo.com/2762266",
+              "note": "Inland. Vrbo shows Fort Lauderdale Beach 3.3 km or a six-minute drive, Seasons 52 a 12-minute walk and Tamarindo Harbor 19 minutes on foot."
+            },
+            {
+              "title": "Waterfront Luxury Retreat on the Intracoastal",
+              "count": 1,
+              "url": "https://www.vrbo.com/1827051",
+              "note": "Above cap every window. Intracoastal frontage."
+            },
+            {
+              "title": "Waterfront Residence / Heated Pool / grand outdoor / Lime Key",
+              "count": 1,
+              "url": "https://www.vrbo.com/4464999",
+              "note": "Above cap every window. Canal dock access is not a beach."
+            },
+            {
+              "title": "Villa Allure - Luxury Beach Villa with Heated Pool & Spa and Rooftop",
+              "count": 1,
+              "url": "https://www.vrbo.com/5525675",
+              "note": "Above cap every window, starting over $36k."
+            },
+            {
+              "title": "5BR | Theater + Arcade | Heated Pool & Hot Tub",
+              "count": 1,
+              "url": "https://www.vrbo.com/5552393",
+              "note": "Useful nearby food, with Dunkin’ five minutes on foot and Chipotle and Starbucks six minutes. Beach mismatch. Vrbo lists Lauderdale-by-the-Sea Beach at 1.9 km or a four-minute drive."
+            },
+            {
+              "title": "Walk to beach / Heated Pool / Ample residence / Marlin Key",
+              "count": 1,
+              "url": "https://www.vrbo.com/4091657",
+              "note": "Fort Lauderdale overlap. Vrbo search card said 11 min drive despite the title."
+            },
+            {
+              "title": "Waterfront Compound / 2 Heated Pools / SaltAire & Lime Keys",
+              "count": 1,
+              "url": "https://www.vrbo.com/4289448",
+              "note": "Above cap every window. Combined canal properties."
+            },
+            {
+              "title": "Waterfront | Heated pool | Dock Access | Your Own Resort | SaltAire Key | RESlDENCES",
+              "count": 1,
+              "url": "https://www.vrbo.com/3156541",
+              "note": "Vrbo lists Fort Lauderdale Beach at 2.3 km or a four-minute drive. Seasons 52 and Auntie Anne’s each take an estimated 18 minutes on foot."
+            },
+            {
+              "title": "Walk To Beach / Heated Pool / Serenity at its Finest / Mango Key",
+              "count": 1,
+              "url": "https://www.vrbo.com/5434660",
+              "note": "Fort Lauderdale overlap. Vrbo search card said 7 min drive despite the title."
+            },
+            {
+              "title": "Spectacular Tropical Glass Masterpiece ~ Heated Pool ~ Game Room ~ Private Dock!",
+              "count": 1,
+              "url": "https://www.vrbo.com/2988923",
+              "note": "Fort Lauderdale overlap, six-minute drive."
+            },
+            {
+              "title": "Enjoy a Hassle-Free and Comfortable Stay! Outdoor Swimming Pool, Pets Allowed",
+              "count": 1,
+              "url": "https://www.vrbo.com/3606743",
+              "note": "Fort Lauderdale overlap. Hotel listing explicitly says three separate rooms are not adjoining and might be apart."
+            },
+            {
+              "title": "Villa by the Sea Heated Pool 3/3",
+              "count": 1,
+              "url": "https://www.vrbo.com/2008344",
+              "note": "Three bedrooms, four beds and a five-minute drive to the beach."
+            },
+            {
+              "title": "Renovated 6BR | Pool | Pickleball",
+              "count": 1,
+              "url": "https://www.vrbo.com/5527052",
+              "note": "Both similar ads showed a nine-minute drive to the beach. Possible duplicate."
+            },
+            {
+              "title": "3 Beachfront Studios | 2 Queens, Ocean Views & Easy Beach Access",
+              "count": 1,
+              "url": "https://www.vrbo.com/4003034",
+              "note": "Fort Lauderdale overlap. Three hotel studios, no confirmation of connecting doors. Vrbo shows a one-minute beach walk."
+            },
+            {
+              "title": "Renovated 6BR w/ Pool Pickleball",
+              "count": 1,
+              "url": "https://www.vrbo.com/5300274",
+              "note": "Both similar ads showed a nine-minute drive to the beach. Possible duplicate."
+            }
+          ]
+        },
+        {
+          "start": "2026-12-27",
+          "end": "2027-01-02",
+          "priced": 14,
+          "results": [
+            {
+              "title": "A beautiful beach paradise",
+              "count": 1,
+              "url": "https://www.vrbo.com/1939329",
+              "note": "Two-minute beach claim and restaurants 6–10 minutes away. Verify five bedrooms versus only three detailed kings. See vrbo-north.json."
+            },
+            {
+              "title": "Magnificent estate in the prestigious area.2 miles from the beach .",
+              "count": 1,
+              "url": "https://www.vrbo.com/2762266",
+              "note": "Inland. Vrbo shows Fort Lauderdale Beach 3.3 km or a six-minute drive, Seasons 52 a 12-minute walk and Tamarindo Harbor 19 minutes on foot."
+            },
+            {
+              "title": "Waterfront Luxury Retreat on the Intracoastal",
+              "count": 1,
+              "url": "https://www.vrbo.com/1827051",
+              "note": "Above cap every window. Intracoastal frontage."
+            },
+            {
+              "title": "Waterfront Residence / Heated Pool / grand outdoor / Lime Key",
+              "count": 1,
+              "url": "https://www.vrbo.com/4464999",
+              "note": "Above cap every window. Canal dock access is not a beach."
+            },
+            {
+              "title": "Villa Allure - Luxury Beach Villa with Heated Pool & Spa and Rooftop",
+              "count": 1,
+              "url": "https://www.vrbo.com/5525675",
+              "note": "Above cap every window, starting over $36k."
+            },
+            {
+              "title": "5BR | Theater + Arcade | Heated Pool & Hot Tub",
+              "count": 1,
+              "url": "https://www.vrbo.com/5552393",
+              "note": "Useful nearby food, with Dunkin’ five minutes on foot and Chipotle and Starbucks six minutes. Beach mismatch. Vrbo lists Lauderdale-by-the-Sea Beach at 1.9 km or a four-minute drive."
+            },
+            {
+              "title": "Fort Lauderdale Beach 8BR Modern Retreat",
+              "count": 1,
+              "url": "https://www.vrbo.com/5527053",
+              "note": "Inland 3.4 km from Fort Lauderdale Beach. Possible duplicate of #5300280."
+            },
+            {
+              "title": "Modern 8Br Beach Home",
+              "count": 1,
+              "url": "https://www.vrbo.com/5300280",
+              "note": "Inland marker coincides with #5527053 and the only review scored 4/10. Starbucks and Dunkin’ 14 minutes on foot."
+            },
+            {
+              "title": "Enjoy a Hassle-Free and Comfortable Stay! Outdoor Swimming Pool, Pets Allowed",
+              "count": 1,
+              "url": "https://www.vrbo.com/3606743",
+              "note": "Fort Lauderdale overlap. Hotel listing explicitly says three separate rooms are not adjoining and might be apart."
+            },
+            {
+              "title": "Renovated 6BR | Pool | Pickleball",
+              "count": 1,
+              "url": "https://www.vrbo.com/5527052",
+              "note": "Both similar ads showed a nine-minute drive to the beach. Possible duplicate."
+            },
+            {
+              "title": "3 Beachfront Studios | 2 Queens, Ocean Views & Easy Beach Access",
+              "count": 1,
+              "url": "https://www.vrbo.com/4003034",
+              "note": "Fort Lauderdale overlap. Three hotel studios, no confirmation of connecting doors. Vrbo shows a one-minute beach walk."
+            },
+            {
+              "title": "Renovated 6BR w/ Pool Pickleball",
+              "count": 1,
+              "url": "https://www.vrbo.com/5300274",
+              "note": "Both similar ads showed a nine-minute drive to the beach. Possible duplicate."
+            },
+            {
+              "title": "Chic 3 BR Villa with Private Pool – Fort Lauderdale",
+              "count": 1,
+              "url": "https://www.vrbo.com/4509959",
+              "note": "Describes a drive to the beach. Bed counts conflict."
+            },
+            {
+              "title": "★★★★★ Bright & Modern Villa with Private Pool in Fort Lauderdale - NO SMOKING",
+              "count": 1,
+              "url": "https://www.vrbo.com/4269035",
+              "note": "Nine-minute drive to the beach."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "central",
+      "name": "Hollywood & Hallandale",
+      "core": true,
+      "source": "vrbo-audit-central.json",
+      "priceNote": "USD · tax unverified unless stated. Prices can change.",
+      "days": [
+        {
+          "start": "2026-12-25",
+          "end": "2026-12-31",
+          "priced": 12,
+          "url": "https://www.vrbo.com/search?startDate=2026-12-25&endDate=2026-12-31&adults=9&children=1_1&sort=RECOMMENDED&latLong=26.01647%2C-80.03776&previousRegionId=183098&mapBounds=25.89715%2C-80.1264&mapBounds=26.13566%2C-79.94912&dateSelectedByUser=true",
+          "results": [
+            {
+              "title": "Walk To Beach / Heated Pool / Serenity at its Finest / Mango Key",
+              "count": 1,
+              "nightly": [
+                2226
+              ],
+              "url": "https://www.vrbo.com/5434660",
+              "note": "Fort Lauderdale overlap. Vrbo search card said 7 min drive despite the title."
+            },
+            {
+              "title": "Walk to beach / Heated Pool / Ample residence / Marlin Key",
+              "count": 1,
+              "nightly": [
+                2113
+              ],
+              "url": "https://www.vrbo.com/4091657",
+              "note": "Fort Lauderdale overlap. Vrbo search card said 11 min drive despite the title."
+            },
+            {
+              "title": "Beautiful House w/Pool Near The Beach",
+              "count": 1,
+              "nightly": [
+                1125
+              ],
+              "url": "https://www.vrbo.com/3720928",
+              "note": "Hollywood Lakes mainland pool house. 9–11 min walk by listing and card, route unverified."
+            },
+            {
+              "title": "Lifestyle Villa on the water",
+              "count": 1,
+              "nightly": [
+                2370
+              ],
+              "url": "https://www.vrbo.com/2362854",
+              "note": "Hallandale Beach, six-minute drive by card."
+            },
+            {
+              "title": "Charming Waterfront 5BR/4BTH Villa North of Miami",
+              "count": 1,
+              "nightly": [
+                3336
+              ],
+              "url": "https://www.vrbo.com/2540221",
+              "note": "Vrbo gives an on-beach label. Gallery photo 16 instead shows a seawall, boat slip, yard and pool. No confirmed back-door sand or usable pedestrian route. The lone review is 4/10."
+            },
+            {
+              "title": "Beachfront by Boardwalk, Heated Pool/Gameroom",
+              "count": 1,
+              "nightly": [
+                3963
+              ],
+              "url": "https://www.vrbo.com/3003845",
+              "note": "Hollywood Beach benchmark. Six bedrooms. A short walk to sand and restaurants. No proof of direct back-door beach access."
+            },
+            {
+              "title": "Waterfront 7BR | Pool | Beach 7 Min Walk",
+              "count": 1,
+              "nightly": [
+                4253
+              ],
+              "url": "https://www.vrbo.com/2256764",
+              "note": "Mainland Hollywood Lakes. 10–13 min walk according to Vrbo page and card, despite the seven-minute title."
+            },
+            {
+              "title": "Beachfront by Boardwalk/Heated Pool/Gameroom - N",
+              "count": 1,
+              "nightly": [
+                4156
+              ],
+              "url": "https://www.vrbo.com/4901775",
+              "note": "Likely duplicate of 3003845. Same pin, beds and host description."
+            },
+            {
+              "title": "Luxe Modern Design 5000sf/Heated pool/Gameroom",
+              "count": 1,
+              "nightly": [
+                4833
+              ],
+              "url": "https://www.vrbo.com/2256765",
+              "note": "Hollywood Lakes. No verified direct access."
+            },
+            {
+              "title": "★★★★★ A Designers 5 Bedroom Home - Heated Pool/BBQ/ Boat Dock 55ft",
+              "count": 1,
+              "nightly": [
+                5938
+              ],
+              "url": "https://www.vrbo.com/3428289",
+              "note": "Hallandale Beach, eight-minute drive."
+            },
+            {
+              "title": "8500sf Intracoastal Mansion/Cinema/Dock/Pool",
+              "count": 1,
+              "nightly": [
+                7664
+              ],
+              "url": "https://www.vrbo.com/2751885",
+              "note": "Three-minute drive, Intracoastal."
+            },
+            {
+              "title": "Luxury 7BR Waterfront Villa w/ Rooftop, Pool & Dock – Sleeps 14 near Las Olas",
+              "count": 1,
+              "nightly": [
+                7574
+              ],
+              "url": "https://www.vrbo.com/4942898",
+              "note": "Fort Lauderdale overlap, five-minute drive."
+            }
+          ]
+        },
+        {
+          "start": "2026-12-25",
+          "end": "2027-01-01",
+          "priced": 16,
+          "url": "https://www.vrbo.com/search?startDate=2026-12-25&endDate=2027-01-01&adults=9&children=1_1&sort=RECOMMENDED&latLong=26.01647%2C-80.03776&previousRegionId=183098&mapBounds=25.89715%2C-80.1264&mapBounds=26.13566%2C-79.94912&dateSelectedByUser=true",
+          "results": [
+            {
+              "title": "Walk To Beach / Heated Pool / Serenity at its Finest / Mango Key",
+              "count": 1,
+              "nightly": [
+                2276
+              ],
+              "url": "https://www.vrbo.com/5434660",
+              "note": "Fort Lauderdale overlap. Vrbo search card said 7 min drive despite the title."
+            },
+            {
+              "title": "Walk to beach / Heated Pool / Ample residence / Marlin Key",
+              "count": 1,
+              "nightly": [
+                1945
+              ],
+              "url": "https://www.vrbo.com/4091657",
+              "note": "Fort Lauderdale overlap. Vrbo search card said 11 min drive despite the title."
+            },
+            {
+              "title": "Beautiful House w/Pool Near The Beach",
+              "count": 1,
+              "nightly": [
+                1046
+              ],
+              "url": "https://www.vrbo.com/3720928",
+              "note": "Hollywood Lakes mainland pool house. 9–11 min walk by listing and card, route unverified."
+            },
+            {
+              "title": "Lifestyle Villa on the water",
+              "count": 1,
+              "nightly": [
+                2357
+              ],
+              "url": "https://www.vrbo.com/2362854",
+              "note": "Hallandale Beach, six-minute drive by card."
+            },
+            {
+              "title": "Charming Waterfront 5BR/4BTH Villa North of Miami",
+              "count": 1,
+              "nightly": [
+                3437
+              ],
+              "url": "https://www.vrbo.com/2540221",
+              "note": "Vrbo gives an on-beach label. Gallery photo 16 instead shows a seawall, boat slip, yard and pool. No confirmed back-door sand or usable pedestrian route. The lone review is 4/10."
+            },
+            {
+              "title": "Beachfront by Boardwalk, Heated Pool/Gameroom",
+              "count": 1,
+              "nightly": [
+                3843
+              ],
+              "url": "https://www.vrbo.com/3003845",
+              "note": "Hollywood Beach benchmark. Six bedrooms. A short walk to sand and restaurants. No proof of direct back-door beach access."
+            },
+            {
+              "title": "Waterfront 7BR | Pool | Beach 7 Min Walk",
+              "count": 1,
+              "nightly": [
+                3865
+              ],
+              "url": "https://www.vrbo.com/2256764",
+              "note": "Mainland Hollywood Lakes. 10–13 min walk according to Vrbo page and card, despite the seven-minute title."
+            },
+            {
+              "title": "Beachfront by Boardwalk/Heated Pool/Gameroom - N",
+              "count": 1,
+              "nightly": [
+                4030
+              ],
+              "url": "https://www.vrbo.com/4901775",
+              "note": "Likely duplicate of 3003845. Same pin, beds and host description."
+            },
+            {
+              "title": "Luxe Modern Design 5000sf/Heated pool/Gameroom",
+              "count": 1,
+              "nightly": [
+                4624
+              ],
+              "url": "https://www.vrbo.com/2256765",
+              "note": "Hollywood Lakes. No verified direct access."
+            },
+            {
+              "title": "★★★★★ A Designers 5 Bedroom Home - Heated Pool/BBQ/ Boat Dock 55ft",
+              "count": 1,
+              "nightly": [
+                5660
+              ],
+              "url": "https://www.vrbo.com/3428289",
+              "note": "Hallandale Beach, eight-minute drive."
+            },
+            {
+              "title": "8500sf Intracoastal Mansion/Cinema/Dock/Pool",
+              "count": 1,
+              "nightly": [
+                7436
+              ],
+              "url": "https://www.vrbo.com/2751885",
+              "note": "Three-minute drive, Intracoastal."
+            },
+            {
+              "title": "Luxury 7BR Waterfront Villa w/ Rooftop, Pool & Dock – Sleeps 14 near Las Olas",
+              "count": 1,
+              "nightly": [
+                7667
+              ],
+              "url": "https://www.vrbo.com/4942898",
+              "note": "Fort Lauderdale overlap, five-minute drive."
+            },
+            {
+              "title": "Relaxing 3BR Stay w/ Pool Access & Parking",
+              "count": 1,
+              "nightly": [
+                496
+              ],
+              "url": "https://www.vrbo.com/5448096",
+              "note": "Fort Lauderdale overlap, nine-minute drive. No confirmed walk to beach."
+            },
+            {
+              "title": "Enjoy a Hassle-Free and Comfortable Stay! Outdoor Swimming Pool, Pets Allowed",
+              "count": 1,
+              "nightly": [
+                1595
+              ],
+              "url": "https://www.vrbo.com/3606743",
+              "note": "Fort Lauderdale overlap. Hotel listing explicitly says three separate rooms are not adjoining and might be apart."
+            },
+            {
+              "title": "Furnished Waterfront Rental House with Dock and Boat Access",
+              "count": 1,
+              "nightly": [
+                2780
+              ],
+              "url": "https://www.vrbo.com/3499388",
+              "note": "Mainland Intracoastal. Walk to sand unverified. Listing places nearby food 6–8 minutes away by car."
+            },
+            {
+              "title": "Spectacular Tropical Glass Masterpiece ~ Heated Pool ~ Game Room ~ Private Dock!",
+              "count": 1,
+              "nightly": [
+                3920
+              ],
+              "url": "https://www.vrbo.com/2988923",
+              "note": "Fort Lauderdale overlap, six-minute drive."
+            }
+          ]
+        },
+        {
+          "start": "2026-12-26",
+          "end": "2027-01-01",
+          "priced": 15,
+          "url": "https://www.vrbo.com/search?startDate=2026-12-26&endDate=2027-01-01&adults=9&children=1_1&sort=RECOMMENDED&latLong=26.01647%2C-80.03776&previousRegionId=183098&mapBounds=25.89715%2C-80.1264&mapBounds=26.13566%2C-79.94912&dateSelectedByUser=true",
+          "results": [
+            {
+              "title": "Beautiful House w/Pool Near The Beach",
+              "count": 1,
+              "nightly": [
+                1052
+              ],
+              "url": "https://www.vrbo.com/3720928",
+              "note": "Hollywood Lakes mainland pool house. 9–11 min walk by listing and card, route unverified."
+            },
+            {
+              "title": "Lifestyle Villa on the water",
+              "count": 1,
+              "nightly": [
+                2370
+              ],
+              "url": "https://www.vrbo.com/2362854",
+              "note": "Hallandale Beach, six-minute drive by card."
+            },
+            {
+              "title": "Charming Waterfront 5BR/4BTH Villa North of Miami",
+              "count": 1,
+              "nightly": [
+                3436
+              ],
+              "url": "https://www.vrbo.com/2540221",
+              "note": "Vrbo gives an on-beach label. Gallery photo 16 instead shows a seawall, boat slip, yard and pool. No confirmed back-door sand or usable pedestrian route. The lone review is 4/10."
+            },
+            {
+              "title": "Beachfront by Boardwalk, Heated Pool/Gameroom",
+              "count": 1,
+              "nightly": [
+                4167
+              ],
+              "url": "https://www.vrbo.com/3003845",
+              "note": "Hollywood Beach benchmark. Six bedrooms. A short walk to sand and restaurants. No proof of direct back-door beach access."
+            },
+            {
+              "title": "Waterfront 7BR | Pool | Beach 7 Min Walk",
+              "count": 1,
+              "nightly": [
+                4018
+              ],
+              "url": "https://www.vrbo.com/2256764",
+              "note": "Mainland Hollywood Lakes. 10–13 min walk according to Vrbo page and card, despite the seven-minute title."
+            },
+            {
+              "title": "Beachfront by Boardwalk/Heated Pool/Gameroom - N",
+              "count": 1,
+              "nightly": [
+                4167
+              ],
+              "url": "https://www.vrbo.com/4901775",
+              "note": "Likely duplicate of 3003845. Same pin, beds and host description."
+            },
+            {
+              "title": "Luxe Modern Design 5000sf/Heated pool/Gameroom",
+              "count": 1,
+              "nightly": [
+                4862
+              ],
+              "url": "https://www.vrbo.com/2256765",
+              "note": "Hollywood Lakes. No verified direct access."
+            },
+            {
+              "title": "★★★★★ A Designers 5 Bedroom Home - Heated Pool/BBQ/ Boat Dock 55ft",
+              "count": 1,
+              "nightly": [
+                5938
+              ],
+              "url": "https://www.vrbo.com/3428289",
+              "note": "Hallandale Beach, eight-minute drive."
+            },
+            {
+              "title": "8500sf Intracoastal Mansion/Cinema/Dock/Pool",
+              "count": 1,
+              "nightly": [
+                8013
+              ],
+              "url": "https://www.vrbo.com/2751885",
+              "note": "Three-minute drive, Intracoastal."
+            },
+            {
+              "title": "Luxury 7BR Waterfront Villa w/ Rooftop, Pool & Dock – Sleeps 14 near Las Olas",
+              "count": 1,
+              "nightly": [
+                7970
+              ],
+              "url": "https://www.vrbo.com/4942898",
+              "note": "Fort Lauderdale overlap, five-minute drive."
+            },
+            {
+              "title": "Relaxing 3BR Stay w/ Pool Access & Parking",
+              "count": 1,
+              "nightly": [
+                502
+              ],
+              "url": "https://www.vrbo.com/5448096",
+              "note": "Fort Lauderdale overlap, nine-minute drive. No confirmed walk to beach."
+            },
+            {
+              "title": "Enjoy a Hassle-Free and Comfortable Stay! Outdoor Swimming Pool, Pets Allowed",
+              "count": 1,
+              "nightly": [
+                1630
+              ],
+              "url": "https://www.vrbo.com/3606743",
+              "note": "Fort Lauderdale overlap. Hotel listing explicitly says three separate rooms are not adjoining and might be apart."
+            },
+            {
+              "title": "Amazing Waterfront Home with Generous Outdoor Space in Seven Isles/Las Olas",
+              "count": 1,
+              "nightly": [
+                4771
+              ],
+              "url": "https://www.vrbo.com/4069383",
+              "note": "Fort Lauderdale overlap, nine-minute drive."
+            },
+            {
+              "title": "3 Beachfront Studios | 2 Queens, Ocean Views & Easy Beach Access",
+              "count": 1,
+              "nightly": [
+                2105
+              ],
+              "url": "https://www.vrbo.com/4003034",
+              "note": "Fort Lauderdale overlap. Three hotel studios, no confirmation of connecting doors. Vrbo shows a one-minute beach walk."
+            },
+            {
+              "title": "Waterfront Hallendale Beach Modern Stylish Home, Grill & Pool",
+              "count": 1,
+              "nightly": [
+                2720
+              ],
+              "url": "https://www.vrbo.com/5346502",
+              "note": "Hallandale Beach, 11-minute drive."
+            }
+          ]
+        },
+        {
+          "start": "2026-12-26",
+          "end": "2027-01-02",
+          "priced": 17,
+          "url": "https://www.vrbo.com/search?startDate=2026-12-26&endDate=2027-01-02&adults=9&children=1_1&sort=RECOMMENDED&latLong=26.01647%2C-80.03776&previousRegionId=183098&mapBounds=25.89715%2C-80.1264&mapBounds=26.13566%2C-79.94912&dateSelectedByUser=true",
+          "results": [
+            {
+              "title": "Walk To Beach / Heated Pool / Serenity at its Finest / Mango Key",
+              "count": 1,
+              "nightly": [
+                2383
+              ],
+              "url": "https://www.vrbo.com/5434660",
+              "note": "Fort Lauderdale overlap. Vrbo search card said 7 min drive despite the title."
+            },
+            {
+              "title": "Walk to beach / Heated Pool / Ample residence / Marlin Key",
+              "count": 1,
+              "nightly": [
+                1997
+              ],
+              "url": "https://www.vrbo.com/4091657",
+              "note": "Fort Lauderdale overlap. Vrbo search card said 11 min drive despite the title."
+            },
+            {
+              "title": "Beautiful House w/Pool Near The Beach",
+              "count": 1,
+              "nightly": [
+                1046
+              ],
+              "url": "https://www.vrbo.com/3720928",
+              "note": "Hollywood Lakes mainland pool house. 9–11 min walk by listing and card, route unverified."
+            },
+            {
+              "title": "Lifestyle Villa on the water",
+              "count": 1,
+              "nightly": [
+                2357
+              ],
+              "url": "https://www.vrbo.com/2362854",
+              "note": "Hallandale Beach, six-minute drive by card."
+            },
+            {
+              "title": "Charming Waterfront 5BR/4BTH Villa North of Miami",
+              "count": 1,
+              "nightly": [
+                3521
+              ],
+              "url": "https://www.vrbo.com/2540221",
+              "note": "Vrbo gives an on-beach label. Gallery photo 16 instead shows a seawall, boat slip, yard and pool. No confirmed back-door sand or usable pedestrian route. The lone review is 4/10."
+            },
+            {
+              "title": "Beachfront by Boardwalk, Heated Pool/Gameroom",
+              "count": 1,
+              "nightly": [
+                3993
+              ],
+              "url": "https://www.vrbo.com/3003845",
+              "note": "Hollywood Beach benchmark. Six bedrooms. A short walk to sand and restaurants. No proof of direct back-door beach access."
+            },
+            {
+              "title": "Waterfront 7BR | Pool | Beach 7 Min Walk",
+              "count": 1,
+              "nightly": [
+                3727
+              ],
+              "url": "https://www.vrbo.com/2256764",
+              "note": "Mainland Hollywood Lakes. 10–13 min walk according to Vrbo page and card, despite the seven-minute title."
+            },
+            {
+              "title": "Beachfront by Boardwalk/Heated Pool/Gameroom - N",
+              "count": 1,
+              "nightly": [
+                4187
+              ],
+              "url": "https://www.vrbo.com/4901775",
+              "note": "Likely duplicate of 3003845. Same pin, beds and host description."
+            },
+            {
+              "title": "Luxe Modern Design 5000sf/Heated pool/Gameroom",
+              "count": 1,
+              "nightly": [
+                4731
+              ],
+              "url": "https://www.vrbo.com/2256765",
+              "note": "Hollywood Lakes. No verified direct access."
+            },
+            {
+              "title": "★★★★★ A Designers 5 Bedroom Home - Heated Pool/BBQ/ Boat Dock 55ft",
+              "count": 1,
+              "nightly": [
+                5660
+              ],
+              "url": "https://www.vrbo.com/3428289",
+              "note": "Hallandale Beach, eight-minute drive."
+            },
+            {
+              "title": "8500sf Intracoastal Mansion/Cinema/Dock/Pool",
+              "count": 1,
+              "nightly": [
+                7668
+              ],
+              "url": "https://www.vrbo.com/2751885",
+              "note": "Three-minute drive, Intracoastal."
+            },
+            {
+              "title": "Luxury 7BR Waterfront Villa w/ Rooftop, Pool & Dock – Sleeps 14 near Las Olas",
+              "count": 1,
+              "nightly": [
+                7948
+              ],
+              "url": "https://www.vrbo.com/4942898",
+              "note": "Fort Lauderdale overlap, five-minute drive."
+            },
+            {
+              "title": "Enjoy a Hassle-Free and Comfortable Stay! Outdoor Swimming Pool, Pets Allowed",
+              "count": 1,
+              "nightly": [
+                1657
+              ],
+              "url": "https://www.vrbo.com/3606743",
+              "note": "Fort Lauderdale overlap. Hotel listing explicitly says three separate rooms are not adjoining and might be apart."
+            },
+            {
+              "title": "Furnished Waterfront Rental House with Dock and Boat Access",
+              "count": 1,
+              "nightly": [
+                2819
+              ],
+              "url": "https://www.vrbo.com/3499388",
+              "note": "Mainland Intracoastal. Walk to sand unverified. Listing places nearby food 6–8 minutes away by car."
+            },
+            {
+              "title": "Spectacular Tropical Glass Masterpiece ~ Heated Pool ~ Game Room ~ Private Dock!",
+              "count": 1,
+              "nightly": [
+                3739
+              ],
+              "url": "https://www.vrbo.com/2988923",
+              "note": "Fort Lauderdale overlap, six-minute drive."
+            },
+            {
+              "title": "3 Beachfront Studios | 2 Queens, Ocean Views & Easy Beach Access",
+              "count": 1,
+              "nightly": [
+                2123
+              ],
+              "url": "https://www.vrbo.com/4003034",
+              "note": "Fort Lauderdale overlap. Three hotel studios, no confirmation of connecting doors. Vrbo shows a one-minute beach walk."
+            },
+            {
+              "title": "Waterfront Hallendale Beach Modern Stylish Home, Grill & Pool",
+              "count": 1,
+              "nightly": [
+                2523
+              ],
+              "url": "https://www.vrbo.com/5346502",
+              "note": "Hallandale Beach, 11-minute drive."
+            }
+          ]
+        },
+        {
+          "start": "2026-12-27",
+          "end": "2027-01-02",
+          "priced": 14,
+          "url": "https://www.vrbo.com/search?startDate=2026-12-27&endDate=2027-01-02&adults=9&children=1_1&sort=RECOMMENDED&latLong=26.01647%2C-80.03776&previousRegionId=183098&mapBounds=25.89715%2C-80.1264&mapBounds=26.13566%2C-79.94912&dateSelectedByUser=true",
+          "results": [
+            {
+              "title": "Beautiful House w/Pool Near The Beach",
+              "count": 1,
+              "nightly": [
+                1125
+              ],
+              "url": "https://www.vrbo.com/3720928",
+              "note": "Hollywood Lakes mainland pool house. 9–11 min walk by listing and card, route unverified."
+            },
+            {
+              "title": "Lifestyle Villa on the water",
+              "count": 1,
+              "nightly": [
+                2370
+              ],
+              "url": "https://www.vrbo.com/2362854",
+              "note": "Hallandale Beach, six-minute drive by card."
+            },
+            {
+              "title": "Charming Waterfront 5BR/4BTH Villa North of Miami",
+              "count": 1,
+              "nightly": [
+                3536
+              ],
+              "url": "https://www.vrbo.com/2540221",
+              "note": "Vrbo gives an on-beach label. Gallery photo 16 instead shows a seawall, boat slip, yard and pool. No confirmed back-door sand or usable pedestrian route. The lone review is 4/10."
+            },
+            {
+              "title": "Beachfront by Boardwalk, Heated Pool/Gameroom",
+              "count": 1,
+              "nightly": [
+                4235
+              ],
+              "url": "https://www.vrbo.com/3003845",
+              "note": "Hollywood Beach benchmark. Six bedrooms. A short walk to sand and restaurants. No proof of direct back-door beach access."
+            },
+            {
+              "title": "Waterfront 7BR | Pool | Beach 7 Min Walk",
+              "count": 1,
+              "nightly": [
+                3781
+              ],
+              "url": "https://www.vrbo.com/2256764",
+              "note": "Mainland Hollywood Lakes. 10–13 min walk according to Vrbo page and card, despite the seven-minute title."
+            },
+            {
+              "title": "Beachfront by Boardwalk/Heated Pool/Gameroom - N",
+              "count": 1,
+              "nightly": [
+                4441
+              ],
+              "url": "https://www.vrbo.com/4901775",
+              "note": "Likely duplicate of 3003845. Same pin, beds and host description."
+            },
+            {
+              "title": "Luxe Modern Design 5000sf/Heated pool/Gameroom",
+              "count": 1,
+              "nightly": [
+                4927
+              ],
+              "url": "https://www.vrbo.com/2256765",
+              "note": "Hollywood Lakes. No verified direct access."
+            },
+            {
+              "title": "★★★★★ A Designers 5 Bedroom Home - Heated Pool/BBQ/ Boat Dock 55ft",
+              "count": 1,
+              "nightly": [
+                5938
+              ],
+              "url": "https://www.vrbo.com/3428289",
+              "note": "Hallandale Beach, eight-minute drive."
+            },
+            {
+              "title": "8500sf Intracoastal Mansion/Cinema/Dock/Pool",
+              "count": 1,
+              "nightly": [
+                8109
+              ],
+              "url": "https://www.vrbo.com/2751885",
+              "note": "Three-minute drive, Intracoastal."
+            },
+            {
+              "title": "Luxury 7BR Waterfront Villa w/ Rooftop, Pool & Dock – Sleeps 14 near Las Olas",
+              "count": 1,
+              "nightly": [
+                8227
+              ],
+              "url": "https://www.vrbo.com/4942898",
+              "note": "Fort Lauderdale overlap, five-minute drive."
+            },
+            {
+              "title": "Enjoy a Hassle-Free and Comfortable Stay! Outdoor Swimming Pool, Pets Allowed",
+              "count": 1,
+              "nightly": [
+                1702
+              ],
+              "url": "https://www.vrbo.com/3606743",
+              "note": "Fort Lauderdale overlap. Hotel listing explicitly says three separate rooms are not adjoining and might be apart."
+            },
+            {
+              "title": "3 Beachfront Studios | 2 Queens, Ocean Views & Easy Beach Access",
+              "count": 1,
+              "nightly": [
+                2130
+              ],
+              "url": "https://www.vrbo.com/4003034",
+              "note": "Fort Lauderdale overlap. Three hotel studios, no confirmation of connecting doors. Vrbo shows a one-minute beach walk."
+            },
+            {
+              "title": "Waterfront Hallendale Beach Modern Stylish Home, Grill & Pool",
+              "count": 1,
+              "nightly": [
+                2774
+              ],
+              "url": "https://www.vrbo.com/5346502",
+              "note": "Hallandale Beach, 11-minute drive."
+            },
+            {
+              "title": "Surf Side Beach House + Steps to sand & free parking!",
+              "count": 1,
+              "nightly": [
+                1086
+              ],
+              "url": "https://www.vrbo.com/4535771",
+              "note": "One Hollywood Beach house with 3 bedrooms and 3 baths. Short walk to beach and restaurants. Two couples would share the twin-queen bedroom, and the ninth adult would need a sofa bed in the lounge."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sunny",
+      "name": "Sunny Isles & Surfside",
+      "core": true,
+      "source": "vrbo-audit-sunny.json",
+      "priceNote": "USD · tax unverified unless stated. Prices can change.",
+      "days": [
+        {
+          "start": "2026-12-25",
+          "end": "2026-12-31",
+          "priced": 14,
+          "url": "https://www.vrbo.com/search?startDate=2026-12-25&endDate=2026-12-31&adults=9&children=1_1&sort=RECOMMENDED&latLong=25.97157%2C-80.04991&dateSelectedByUser=true&mapBounds=25.85138%2C-80.13918&mapBounds=26.09164%2C-79.96065",
+          "results": [
+            {
+              "title": "Waterfront Paradise w/pool and hot tub 5 minutes to the beach",
+              "count": 1,
+              "nightly": [
+                2478
+              ],
+              "url": "https://www.vrbo.com/1939581",
+              "note": "Four-minute drive to beach."
+            },
+            {
+              "title": "Waterfront 7BR | Pool | Beach 7 Min Walk",
+              "count": 1,
+              "nightly": [
+                4253
+              ],
+              "url": "https://www.vrbo.com/2256764",
+              "note": "Seven-bedroom, nine-bed house. Card says 13 minutes walking, longer than the title suggests."
+            },
+            {
+              "title": "Luxe Modern Design 5000sf/Heated pool/Gameroom",
+              "count": 1,
+              "nightly": [
+                4833
+              ],
+              "url": "https://www.vrbo.com/2256765",
+              "note": "Hollywood Lakes, over cap."
+            },
+            {
+              "title": "Lifestyle Villa on the water",
+              "count": 1,
+              "nightly": [
+                2370
+              ],
+              "url": "https://www.vrbo.com/2362854",
+              "note": "Hallandale, six-minute drive to beach."
+            },
+            {
+              "title": "Charming Waterfront 5BR/4BTH Villa North of Miami",
+              "count": 1,
+              "nightly": [
+                3336
+              ],
+              "url": "https://www.vrbo.com/2540221",
+              "note": "5BR, 3,777 square feet, sleeps 10. Vrbo claims beach one minute away while the host describes boating frontage. Ocean access unresolved. Sole review 4/10. Dec 27 nonrefundable. Avoid."
+            },
+            {
+              "title": "8500sf Intracoastal Mansion/Cinema/Dock/Pool",
+              "count": 1,
+              "nightly": [
+                7664
+              ],
+              "url": "https://www.vrbo.com/2751885",
+              "note": "Three-minute drive, over cap."
+            },
+            {
+              "title": "Beachfront by Boardwalk, Heated Pool/Gameroom",
+              "count": 1,
+              "nightly": [
+                3963
+              ],
+              "url": "https://www.vrbo.com/3003845",
+              "note": "Existing six-bedroom Broadwalk benchmark. Treat #4901775 as a likely duplicate."
+            },
+            {
+              "title": "3 Grande Deluxe 2BR Suite With Balcony at The Altair Hotel Bay Harbor Miami!",
+              "count": 1,
+              "nightly": [
+                4264
+              ],
+              "url": "https://www.vrbo.com/3168895",
+              "note": "Three two-bedroom suites at the Altair Hotel, Bay Harbor Islands. Adjacency unverified. Vrbo card gives 15-minute walk to beach. This is a room bundle."
+            },
+            {
+              "title": "★★★★★ A Designers 5 Bedroom Home - Heated Pool/BBQ/ Boat Dock 55ft",
+              "count": 1,
+              "nightly": [
+                5938
+              ],
+              "url": "https://www.vrbo.com/3428289",
+              "note": "Eight-minute drive to beach."
+            },
+            {
+              "title": "Beautiful House w/Pool Near The Beach",
+              "count": 1,
+              "nightly": [
+                1125
+              ],
+              "url": "https://www.vrbo.com/3720928",
+              "note": "Five bedrooms and six beds. Beach 11 minutes walking on card vs 9 in listing. Billy’s Stone Crab, Taverna Opa and Sardelli’s seven minutes on foot. A 2/10 verified guest alleged missing reservation records, delayed access, dirty linens and a front door that would not lock. Hold."
+            },
+            {
+              "title": "5 Million Dollar Villa!",
+              "count": 1,
+              "nightly": [
+                3853
+              ],
+              "url": "https://www.vrbo.com/3766687",
+              "note": "Eight-minute drive to beach."
+            },
+            {
+              "title": "Beachfront by Boardwalk/Heated Pool/Gameroom - N",
+              "count": 1,
+              "nightly": [
+                4156
+              ],
+              "url": "https://www.vrbo.com/4901775",
+              "note": "Likely duplicate of #3003845. Do not count as independent inventory."
+            },
+            {
+              "title": "Luxury 6BR Near Beach w/ Pool & Game Room",
+              "count": 1,
+              "nightly": [
+                2605
+              ],
+              "url": "https://www.vrbo.com/5172416",
+              "note": "Seven-minute drive to beach."
+            },
+            {
+              "title": "Spacious 5bedroom house in amazing Hollywood with AC and Heated Pool",
+              "count": 1,
+              "nightly": [
+                2022
+              ],
+              "url": "https://www.vrbo.com/5605366",
+              "note": "Five-minute drive to the beach."
+            }
+          ]
+        },
+        {
+          "start": "2026-12-25",
+          "end": "2027-01-01",
+          "priced": 17,
+          "url": "https://www.vrbo.com/search?startDate=2026-12-25&endDate=2027-01-01&adults=9&children=1_1&sort=RECOMMENDED&latLong=25.97157%2C-80.04991&dateSelectedByUser=true&mapBounds=25.85138%2C-80.13918&mapBounds=26.09164%2C-79.96065",
+          "results": [
+            {
+              "title": "Waterfront Paradise w/pool and hot tub 5 minutes to the beach",
+              "count": 1,
+              "nightly": [
+                2465
+              ],
+              "url": "https://www.vrbo.com/1939581",
+              "note": "Four-minute drive to beach."
+            },
+            {
+              "title": "Waterfront 7BR | Pool | Beach 7 Min Walk",
+              "count": 1,
+              "nightly": [
+                3865
+              ],
+              "url": "https://www.vrbo.com/2256764",
+              "note": "Seven-bedroom, nine-bed house. Card says 13 minutes walking, longer than the title suggests."
+            },
+            {
+              "title": "Luxe Modern Design 5000sf/Heated pool/Gameroom",
+              "count": 1,
+              "nightly": [
+                4624
+              ],
+              "url": "https://www.vrbo.com/2256765",
+              "note": "Hollywood Lakes, over cap."
+            },
+            {
+              "title": "Lifestyle Villa on the water",
+              "count": 1,
+              "nightly": [
+                2357
+              ],
+              "url": "https://www.vrbo.com/2362854",
+              "note": "Hallandale, six-minute drive to beach."
+            },
+            {
+              "title": "Charming Waterfront 5BR/4BTH Villa North of Miami",
+              "count": 1,
+              "nightly": [
+                3437
+              ],
+              "url": "https://www.vrbo.com/2540221",
+              "note": "5BR, 3,777 square feet, sleeps 10. Vrbo claims beach one minute away while the host describes boating frontage. Ocean access unresolved. Sole review 4/10. Dec 27 nonrefundable. Avoid."
+            },
+            {
+              "title": "8500sf Intracoastal Mansion/Cinema/Dock/Pool",
+              "count": 1,
+              "nightly": [
+                7436
+              ],
+              "url": "https://www.vrbo.com/2751885",
+              "note": "Three-minute drive, over cap."
+            },
+            {
+              "title": "5 minutes to sunny isles beach",
+              "count": 1,
+              "nightly": [
+                2171
+              ],
+              "url": "https://www.vrbo.com/2821218",
+              "note": "Four king beds. Card locates the house on a North Miami Beach lake. No verified walk to ocean."
+            },
+            {
+              "title": "Beachfront by Boardwalk, Heated Pool/Gameroom",
+              "count": 1,
+              "nightly": [
+                3843
+              ],
+              "url": "https://www.vrbo.com/3003845",
+              "note": "Existing six-bedroom Broadwalk benchmark. Treat #4901775 as a likely duplicate."
+            },
+            {
+              "title": "3 Grande Deluxe 2BR Suite With Balcony at The Altair Hotel Bay Harbor Miami!",
+              "count": 1,
+              "nightly": [
+                3835
+              ],
+              "url": "https://www.vrbo.com/3168895",
+              "note": "Three two-bedroom suites at the Altair Hotel, Bay Harbor Islands. Adjacency unverified. Vrbo card gives 15-minute walk to beach. This is a room bundle."
+            },
+            {
+              "title": "★★★★★ A Designers 5 Bedroom Home - Heated Pool/BBQ/ Boat Dock 55ft",
+              "count": 1,
+              "nightly": [
+                5660
+              ],
+              "url": "https://www.vrbo.com/3428289",
+              "note": "Eight-minute drive to beach."
+            },
+            {
+              "title": "Furnished Waterfront Rental House with Dock and Boat Access",
+              "count": 1,
+              "nightly": [
+                2780
+              ],
+              "url": "https://www.vrbo.com/3499388",
+              "note": "Hollywood. Five bedrooms, six beds. Six-minute walk per card. Check actual sand route."
+            },
+            {
+              "title": "Beautiful House w/Pool Near The Beach",
+              "count": 1,
+              "nightly": [
+                1046
+              ],
+              "url": "https://www.vrbo.com/3720928",
+              "note": "Five bedrooms and six beds. Beach 11 minutes walking on card vs 9 in listing. Billy’s Stone Crab, Taverna Opa and Sardelli’s seven minutes on foot. A 2/10 verified guest alleged missing reservation records, delayed access, dirty linens and a front door that would not lock. Hold."
+            },
+            {
+              "title": "5 Million Dollar Villa!",
+              "count": 1,
+              "nightly": [
+                3838
+              ],
+              "url": "https://www.vrbo.com/3766687",
+              "note": "Eight-minute drive to beach."
+            },
+            {
+              "title": "Beachfront by Boardwalk/Heated Pool/Gameroom - N",
+              "count": 1,
+              "nightly": [
+                4030
+              ],
+              "url": "https://www.vrbo.com/4901775",
+              "note": "Likely duplicate of #3003845. Do not count as independent inventory."
+            },
+            {
+              "title": "Luxury 6BR Near Beach w/ Pool & Game Room",
+              "count": 1,
+              "nightly": [
+                2533
+              ],
+              "url": "https://www.vrbo.com/5172416",
+              "note": "Seven-minute drive to beach."
+            },
+            {
+              "title": "Private Hollywood Oasis, Heated Pool, Spa and BBQ",
+              "count": 1,
+              "nightly": [
+                1243
+              ],
+              "url": "https://www.vrbo.com/5372945",
+              "note": "Ten-minute drive to beach."
+            },
+            {
+              "title": "Spacious 5bedroom house in amazing Hollywood with AC and Heated Pool",
+              "count": 1,
+              "nightly": [
+                2009
+              ],
+              "url": "https://www.vrbo.com/5605366",
+              "note": "Five-minute drive to the beach."
+            }
+          ]
+        },
+        {
+          "start": "2026-12-26",
+          "end": "2027-01-01",
+          "priced": 17,
+          "url": "https://www.vrbo.com/search?startDate=2026-12-26&endDate=2027-01-01&adults=9&children=1_1&sort=RECOMMENDED&latLong=25.97157%2C-80.04991&dateSelectedByUser=true&mapBounds=25.85138%2C-80.13918&mapBounds=26.09164%2C-79.96065",
+          "results": [
+            {
+              "title": "Waterfront Paradise w/pool and hot tub 5 minutes to the beach",
+              "count": 1,
+              "nightly": [
+                2478
+              ],
+              "url": "https://www.vrbo.com/1939581",
+              "note": "Four-minute drive to beach."
+            },
+            {
+              "title": "Waterfront 7BR | Pool | Beach 7 Min Walk",
+              "count": 1,
+              "nightly": [
+                4018
+              ],
+              "url": "https://www.vrbo.com/2256764",
+              "note": "Seven-bedroom, nine-bed house. Card says 13 minutes walking, longer than the title suggests."
+            },
+            {
+              "title": "Luxe Modern Design 5000sf/Heated pool/Gameroom",
+              "count": 1,
+              "nightly": [
+                4862
+              ],
+              "url": "https://www.vrbo.com/2256765",
+              "note": "Hollywood Lakes, over cap."
+            },
+            {
+              "title": "Lifestyle Villa on the water",
+              "count": 1,
+              "nightly": [
+                2370
+              ],
+              "url": "https://www.vrbo.com/2362854",
+              "note": "Hallandale, six-minute drive to beach."
+            },
+            {
+              "title": "Charming Waterfront 5BR/4BTH Villa North of Miami",
+              "count": 1,
+              "nightly": [
+                3436
+              ],
+              "url": "https://www.vrbo.com/2540221",
+              "note": "5BR, 3,777 square feet, sleeps 10. Vrbo claims beach one minute away while the host describes boating frontage. Ocean access unresolved. Sole review 4/10. Dec 27 nonrefundable. Avoid."
+            },
+            {
+              "title": "8500sf Intracoastal Mansion/Cinema/Dock/Pool",
+              "count": 1,
+              "nightly": [
+                8013
+              ],
+              "url": "https://www.vrbo.com/2751885",
+              "note": "Three-minute drive, over cap."
+            },
+            {
+              "title": "Beachfront by Boardwalk, Heated Pool/Gameroom",
+              "count": 1,
+              "nightly": [
+                4167
+              ],
+              "url": "https://www.vrbo.com/3003845",
+              "note": "Existing six-bedroom Broadwalk benchmark. Treat #4901775 as a likely duplicate."
+            },
+            {
+              "title": "3 Grande Deluxe 2BR Suite With Balcony at The Altair Hotel Bay Harbor Miami!",
+              "count": 1,
+              "nightly": [
+                4292
+              ],
+              "url": "https://www.vrbo.com/3168895",
+              "note": "Three two-bedroom suites at the Altair Hotel, Bay Harbor Islands. Adjacency unverified. Vrbo card gives 15-minute walk to beach. This is a room bundle."
+            },
+            {
+              "title": "★★★★★ A Designers 5 Bedroom Home - Heated Pool/BBQ/ Boat Dock 55ft",
+              "count": 1,
+              "nightly": [
+                5938
+              ],
+              "url": "https://www.vrbo.com/3428289",
+              "note": "Eight-minute drive to beach."
+            },
+            {
+              "title": "Beautiful House w/Pool Near The Beach",
+              "count": 1,
+              "nightly": [
+                1052
+              ],
+              "url": "https://www.vrbo.com/3720928",
+              "note": "Five bedrooms and six beds. Beach 11 minutes walking on card vs 9 in listing. Billy’s Stone Crab, Taverna Opa and Sardelli’s seven minutes on foot. A 2/10 verified guest alleged missing reservation records, delayed access, dirty linens and a front door that would not lock. Hold."
+            },
+            {
+              "title": "5 Million Dollar Villa!",
+              "count": 1,
+              "nightly": [
+                3932
+              ],
+              "url": "https://www.vrbo.com/3766687",
+              "note": "Eight-minute drive to beach."
+            },
+            {
+              "title": "Luxury 5BR | Heated pool | Playground",
+              "count": 1,
+              "nightly": [
+                1199
+              ],
+              "url": "https://www.vrbo.com/3883624",
+              "note": "Eleven-minute drive to beach."
+            },
+            {
+              "title": "Great Location Heated Pool near Hollywood Beach",
+              "count": 1,
+              "nightly": [
+                1152
+              ],
+              "url": "https://www.vrbo.com/4322368",
+              "note": "Hollywood overlap. Ocean walk not verified."
+            },
+            {
+              "title": "Beachfront by Boardwalk/Heated Pool/Gameroom - N",
+              "count": 1,
+              "nightly": [
+                4167
+              ],
+              "url": "https://www.vrbo.com/4901775",
+              "note": "Likely duplicate of #3003845. Do not count as independent inventory."
+            },
+            {
+              "title": "Luxury 6BR Near Beach w/ Pool & Game Room",
+              "count": 1,
+              "nightly": [
+                2721
+              ],
+              "url": "https://www.vrbo.com/5172416",
+              "note": "Seven-minute drive to beach."
+            },
+            {
+              "title": "Waterfront Hallendale Beach Modern Stylish Home, Grill & Pool",
+              "count": 1,
+              "nightly": [
+                2720
+              ],
+              "url": "https://www.vrbo.com/5346502",
+              "note": "Eleven-minute drive to beach."
+            },
+            {
+              "title": "Spacious 5bedroom house in amazing Hollywood with AC and Heated Pool",
+              "count": 1,
+              "nightly": [
+                1932
+              ],
+              "url": "https://www.vrbo.com/5605366",
+              "note": "Five-minute drive to the beach."
+            }
+          ]
+        },
+        {
+          "start": "2026-12-26",
+          "end": "2027-01-02",
+          "priced": 20,
+          "url": "https://www.vrbo.com/search?startDate=2026-12-26&endDate=2027-01-02&adults=9&children=1_1&sort=RECOMMENDED&latLong=25.97157%2C-80.04991&dateSelectedByUser=true&mapBounds=25.85138%2C-80.13918&mapBounds=26.09164%2C-79.96065",
+          "results": [
+            {
+              "title": "Waterfront Paradise w/pool and hot tub 5 minutes to the beach",
+              "count": 1,
+              "nightly": [
+                2465
+              ],
+              "url": "https://www.vrbo.com/1939581",
+              "note": "Four-minute drive to beach."
+            },
+            {
+              "title": "Waterfront 7BR | Pool | Beach 7 Min Walk",
+              "count": 1,
+              "nightly": [
+                3727
+              ],
+              "url": "https://www.vrbo.com/2256764",
+              "note": "Seven-bedroom, nine-bed house. Card says 13 minutes walking, longer than the title suggests."
+            },
+            {
+              "title": "Luxe Modern Design 5000sf/Heated pool/Gameroom",
+              "count": 1,
+              "nightly": [
+                4731
+              ],
+              "url": "https://www.vrbo.com/2256765",
+              "note": "Hollywood Lakes, over cap."
+            },
+            {
+              "title": "Lifestyle Villa on the water",
+              "count": 1,
+              "nightly": [
+                2357
+              ],
+              "url": "https://www.vrbo.com/2362854",
+              "note": "Hallandale, six-minute drive to beach."
+            },
+            {
+              "title": "Charming Waterfront 5BR/4BTH Villa North of Miami",
+              "count": 1,
+              "nightly": [
+                3521
+              ],
+              "url": "https://www.vrbo.com/2540221",
+              "note": "5BR, 3,777 square feet, sleeps 10. Vrbo claims beach one minute away while the host describes boating frontage. Ocean access unresolved. Sole review 4/10. Dec 27 nonrefundable. Avoid."
+            },
+            {
+              "title": "8500sf Intracoastal Mansion/Cinema/Dock/Pool",
+              "count": 1,
+              "nightly": [
+                7668
+              ],
+              "url": "https://www.vrbo.com/2751885",
+              "note": "Three-minute drive, over cap."
+            },
+            {
+              "title": "5 minutes to sunny isles beach",
+              "count": 1,
+              "nightly": [
+                2171
+              ],
+              "url": "https://www.vrbo.com/2821218",
+              "note": "Four king beds. Card locates the house on a North Miami Beach lake. No verified walk to ocean."
+            },
+            {
+              "title": "Beachfront by Boardwalk, Heated Pool/Gameroom",
+              "count": 1,
+              "nightly": [
+                3993
+              ],
+              "url": "https://www.vrbo.com/3003845",
+              "note": "Existing six-bedroom Broadwalk benchmark. Treat #4901775 as a likely duplicate."
+            },
+            {
+              "title": "3 Grande Deluxe 2BR Suite With Balcony at The Altair Hotel Bay Harbor Miami!",
+              "count": 1,
+              "nightly": [
+                3832
+              ],
+              "url": "https://www.vrbo.com/3168895",
+              "note": "Three two-bedroom suites at the Altair Hotel, Bay Harbor Islands. Adjacency unverified. Vrbo card gives 15-minute walk to beach. This is a room bundle."
+            },
+            {
+              "title": "★★★★★ A Designers 5 Bedroom Home - Heated Pool/BBQ/ Boat Dock 55ft",
+              "count": 1,
+              "nightly": [
+                5660
+              ],
+              "url": "https://www.vrbo.com/3428289",
+              "note": "Eight-minute drive to beach."
+            },
+            {
+              "title": "Furnished Waterfront Rental House with Dock and Boat Access",
+              "count": 1,
+              "nightly": [
+                2819
+              ],
+              "url": "https://www.vrbo.com/3499388",
+              "note": "Hollywood. Five bedrooms, six beds. Six-minute walk per card. Check actual sand route."
+            },
+            {
+              "title": "Beautiful House w/Pool Near The Beach",
+              "count": 1,
+              "nightly": [
+                1046
+              ],
+              "url": "https://www.vrbo.com/3720928",
+              "note": "Five bedrooms and six beds. Beach 11 minutes walking on card vs 9 in listing. Billy’s Stone Crab, Taverna Opa and Sardelli’s seven minutes on foot. A 2/10 verified guest alleged missing reservation records, delayed access, dirty linens and a front door that would not lock. Hold."
+            },
+            {
+              "title": "5 Million Dollar Villa!",
+              "count": 1,
+              "nightly": [
+                3905
+              ],
+              "url": "https://www.vrbo.com/3766687",
+              "note": "Eight-minute drive to beach."
+            },
+            {
+              "title": "Luxury 5BR | Heated pool | Playground",
+              "count": 1,
+              "nightly": [
+                1161
+              ],
+              "url": "https://www.vrbo.com/3883624",
+              "note": "Eleven-minute drive to beach."
+            },
+            {
+              "title": "Great Location Heated Pool near Hollywood Beach",
+              "count": 1,
+              "nightly": [
+                1012
+              ],
+              "url": "https://www.vrbo.com/4322368",
+              "note": "Hollywood overlap. Ocean walk not verified."
+            },
+            {
+              "title": "Beachfront by Boardwalk/Heated Pool/Gameroom - N",
+              "count": 1,
+              "nightly": [
+                4187
+              ],
+              "url": "https://www.vrbo.com/4901775",
+              "note": "Likely duplicate of #3003845. Do not count as independent inventory."
+            },
+            {
+              "title": "Luxury 6BR Near Beach w/ Pool & Game Room",
+              "count": 1,
+              "nightly": [
+                2636
+              ],
+              "url": "https://www.vrbo.com/5172416",
+              "note": "Seven-minute drive to beach."
+            },
+            {
+              "title": "Waterfront Hallendale Beach Modern Stylish Home, Grill & Pool",
+              "count": 1,
+              "nightly": [
+                2523
+              ],
+              "url": "https://www.vrbo.com/5346502",
+              "note": "Eleven-minute drive to beach."
+            },
+            {
+              "title": "Private Hollywood Oasis, Heated Pool, Spa and BBQ",
+              "count": 1,
+              "nightly": [
+                1269
+              ],
+              "url": "https://www.vrbo.com/5372945",
+              "note": "Ten-minute drive to beach."
+            },
+            {
+              "title": "Spacious 5bedroom house in amazing Hollywood with AC and Heated Pool",
+              "count": 1,
+              "nightly": [
+                2009
+              ],
+              "url": "https://www.vrbo.com/5605366",
+              "note": "Five-minute drive to the beach."
+            }
+          ]
+        },
+        {
+          "start": "2026-12-27",
+          "end": "2027-01-02",
+          "priced": 18,
+          "url": "https://www.vrbo.com/search?startDate=2026-12-27&endDate=2027-01-02&adults=9&children=1_1&sort=RECOMMENDED&latLong=25.97157%2C-80.04991&dateSelectedByUser=true&mapBounds=25.85138%2C-80.13918&mapBounds=26.09164%2C-79.96065",
+          "results": [
+            {
+              "title": "Waterfront Paradise w/pool and hot tub 5 minutes to the beach",
+              "count": 1,
+              "nightly": [
+                2478
+              ],
+              "url": "https://www.vrbo.com/1939581",
+              "total": 14868,
+              "note": "Four-minute drive to beach."
+            },
+            {
+              "title": "Waterfront 7BR | Pool | Beach 7 Min Walk",
+              "count": 1,
+              "nightly": [
+                3781
+              ],
+              "url": "https://www.vrbo.com/2256764",
+              "total": 22684,
+              "note": "Seven-bedroom, nine-bed house. Card says 13 minutes walking, longer than the title suggests."
+            },
+            {
+              "title": "Luxe Modern Design 5000sf/Heated pool/Gameroom",
+              "count": 1,
+              "nightly": [
+                4927
+              ],
+              "url": "https://www.vrbo.com/2256765",
+              "total": 29563,
+              "note": "Hollywood Lakes, over cap."
+            },
+            {
+              "title": "Lifestyle Villa on the water",
+              "count": 1,
+              "nightly": [
+                2370
+              ],
+              "url": "https://www.vrbo.com/2362854",
+              "total": 14217,
+              "note": "Hallandale, six-minute drive to beach."
+            },
+            {
+              "title": "Charming Waterfront 5BR/4BTH Villa North of Miami",
+              "count": 1,
+              "nightly": [
+                3536
+              ],
+              "url": "https://www.vrbo.com/2540221",
+              "total": 21213,
+              "note": "5BR, 3,777 square feet, sleeps 10. Vrbo claims beach one minute away while the host describes boating frontage. Ocean access unresolved. Sole review 4/10. Dec 27 nonrefundable. Avoid."
+            },
+            {
+              "title": "8500sf Intracoastal Mansion/Cinema/Dock/Pool",
+              "count": 1,
+              "nightly": [
+                8109
+              ],
+              "url": "https://www.vrbo.com/2751885",
+              "total": 48655,
+              "note": "Three-minute drive, over cap."
+            },
+            {
+              "title": "Beachfront by Boardwalk, Heated Pool/Gameroom",
+              "count": 1,
+              "nightly": [
+                4235
+              ],
+              "url": "https://www.vrbo.com/3003845",
+              "total": 25409,
+              "note": "Existing six-bedroom Broadwalk benchmark. Treat #4901775 as a likely duplicate."
+            },
+            {
+              "title": "3 Grande Deluxe 2BR Suite With Balcony at The Altair Hotel Bay Harbor Miami!",
+              "count": 1,
+              "nightly": [
+                4287
+              ],
+              "url": "https://www.vrbo.com/3168895",
+              "total": 25724,
+              "note": "Three two-bedroom suites at the Altair Hotel, Bay Harbor Islands. Adjacency unverified. Vrbo card gives 15-minute walk to beach. This is a room bundle."
+            },
+            {
+              "title": "★★★★★ A Designers 5 Bedroom Home - Heated Pool/BBQ/ Boat Dock 55ft",
+              "count": 1,
+              "nightly": [
+                5938
+              ],
+              "url": "https://www.vrbo.com/3428289",
+              "total": 35626,
+              "note": "Eight-minute drive to beach."
+            },
+            {
+              "title": "Beautiful House w/Pool Near The Beach",
+              "count": 1,
+              "nightly": [
+                1125
+              ],
+              "url": "https://www.vrbo.com/3720928",
+              "total": 6752,
+              "note": "Five bedrooms and six beds. Beach 11 minutes walking on card vs 9 in listing. Billy’s Stone Crab, Taverna Opa and Sardelli’s seven minutes on foot. A 2/10 verified guest alleged missing reservation records, delayed access, dirty linens and a front door that would not lock. Hold."
+            },
+            {
+              "title": "5 Million Dollar Villa!",
+              "count": 1,
+              "nightly": [
+                4012
+              ],
+              "url": "https://www.vrbo.com/3766687",
+              "total": 24070,
+              "note": "Eight-minute drive to beach."
+            },
+            {
+              "title": "Luxury 5BR | Heated pool | Playground",
+              "count": 1,
+              "nightly": [
+                1239
+              ],
+              "url": "https://www.vrbo.com/3883624",
+              "total": 7436,
+              "note": "Eleven-minute drive to beach."
+            },
+            {
+              "title": "Great Location Heated Pool near Hollywood Beach",
+              "count": 1,
+              "nightly": [
+                1198
+              ],
+              "url": "https://www.vrbo.com/4322368",
+              "total": 7189,
+              "note": "Hollywood overlap. Ocean walk not verified."
+            },
+            {
+              "title": "Surf Side Beach House + Steps to sand & free parking!",
+              "count": 1,
+              "nightly": [
+                1086
+              ],
+              "url": "https://www.vrbo.com/4535771",
+              "total": 6516,
+              "note": "Dec 27 only. Full listing priced for 10. 3BR, five beds, sleeps 10, crib listed, score 10/10 from 15 reviews. Hollywood Beach and North Broadwalk one minute on foot, four named restaurants one minute. No direct sand entrance verified. Same as vrbo-second-central.json, where a price review found $7,295.96 after tax before damage options. Ninth adult would use the living-room sofa bed."
+            },
+            {
+              "title": "Beachfront by Boardwalk/Heated Pool/Gameroom - N",
+              "count": 1,
+              "nightly": [
+                4441
+              ],
+              "url": "https://www.vrbo.com/4901775",
+              "total": 26647,
+              "note": "Likely duplicate of #3003845. Do not count as independent inventory."
+            },
+            {
+              "title": "Luxury 6BR Near Beach w/ Pool & Game Room",
+              "count": 1,
+              "nightly": [
+                2792
+              ],
+              "url": "https://www.vrbo.com/5172416",
+              "total": 16750,
+              "note": "Seven-minute drive to beach."
+            },
+            {
+              "title": "Waterfront Hallendale Beach Modern Stylish Home, Grill & Pool",
+              "count": 1,
+              "nightly": [
+                2774
+              ],
+              "url": "https://www.vrbo.com/5346502",
+              "total": 16643,
+              "note": "Eleven-minute drive to beach."
+            },
+            {
+              "title": "Spacious 5bedroom house in amazing Hollywood with AC and Heated Pool",
+              "count": 1,
+              "nightly": [
+                1932
+              ],
+              "url": "https://www.vrbo.com/5605366",
+              "total": 11592,
+              "note": "Five-minute drive to the beach."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "south",
+      "name": "Miami Beach",
+      "core": true,
+      "source": "vrbo-audit-south.json",
+      "priceNote": "USD · tax unverified unless stated. Prices can change.",
+      "days": [
+        {
+          "start": "2026-12-25",
+          "end": "2026-12-31",
+          "priced": 27,
+          "url": "https://www.vrbo.com/search?startDate=2026-12-25&endDate=2026-12-31&adults=9&children=1_1&sort=RECOMMENDED&latLong=25.8312%2C-80.06499&dateSelectedByUser=true&mapBounds=25.71087%2C-80.15426&mapBounds=25.95142%2C-79.97573",
+          "results": [
+            {
+              "title": "Enjoy Atlantic Sunsets | 4 Stylish Miami Rooms 2.9 mi to South Beach",
+              "count": 1,
+              "nightly": [
+                1596
+              ],
+              "url": "https://www.vrbo.com/4624551",
+              "note": "Four hotel rooms, eight doubles, one review at 6/10. Beach tag is positive but no shared living room."
+            },
+            {
+              "title": "World Cup 2026 Miami Dream Villa",
+              "count": 1,
+              "nightly": [
+                18908
+              ],
+              "url": "https://www.vrbo.com/4887437",
+              "note": "Seven-minute drive to the beach, far above cap."
+            },
+            {
+              "title": "CasaGrandeSouthBeach Reunion Bachelor/ette Privacy",
+              "count": 1,
+              "nightly": [
+                6233
+              ],
+              "url": "https://www.vrbo.com/20336151ha",
+              "note": "Three-minute walk to the beach. Above cap."
+            },
+            {
+              "title": "9BR CasaGrandeSouthBeach by AmericanVacationLiving",
+              "count": 1,
+              "nightly": [
+                5511
+              ],
+              "note": "Over cap in every window."
+            },
+            {
+              "title": "CasaGrandeSouthBeach Reunion Bachelorette Privacy",
+              "count": 1,
+              "nightly": [
+                5691
+              ],
+              "url": "https://www.vrbo.com/5547564",
+              "note": "Above cap. ID matched from separate smaller-group search by title."
+            },
+            {
+              "title": "3 Grande Deluxe 2BR Suite With Balcony at The Altair Hotel Bay Harbor Miami!",
+              "count": 1,
+              "nightly": [
+                4264
+              ],
+              "url": "https://www.vrbo.com/3168895",
+              "note": "Three two-bedroom suites at the Altair Hotel, Bay Harbor Islands. Adjacency unverified. Vrbo card gives 15-minute walk to beach. This is a room bundle."
+            },
+            {
+              "title": "Villa Shore - Stunning Modern Villa on the Shores of Biscayne Bay",
+              "count": 1,
+              "nightly": [
+                12886
+              ],
+              "url": "https://www.vrbo.com/2051879",
+              "note": "Above cap."
+            },
+            {
+              "title": "2 X 2 Bedroom Suites Partial OceanView, beachaccess adjacent rooms C D E F units",
+              "count": 16,
+              "nightly": [
+                11049,
+                11135,
+                10786,
+                10786,
+                10786,
+                10786,
+                10786,
+                10786,
+                10786,
+                10786,
+                10786,
+                10786,
+                10786,
+                10786,
+                10786,
+                10786
+              ],
+              "note": "Each nested array contains all separate priced pins under this title. They may refer to overlapping suites. Even the lowest quote exceeds the cap."
+            },
+            {
+              "title": "Villa Violette by Sobevillas-Enjoy the Breathtaking Open Bay Views",
+              "count": 1,
+              "nightly": [
+                7425
+              ],
+              "note": "Above cap."
+            },
+            {
+              "title": "4 Bayview Units, Outdoor Swimming Pools, Pets Are Allowed, Close to Miami Beach",
+              "count": 1,
+              "nightly": [
+                4579
+              ],
+              "note": "Four units above cap."
+            },
+            {
+              "title": "Sun-Soaked Beach Getaway | 3 Convenient Rooms w/ Outdoor Pool Near Museums",
+              "count": 1,
+              "nightly": [
+                1227
+              ],
+              "url": "https://www.vrbo.com/4624549",
+              "note": "Hotel card reports three rooms, six double beds, on beach, 7.6/10 on eight reviews. No shared private living room or internal connection confirmed."
+            },
+            {
+              "title": "2 BUNK BED HOTEL SUITES - SLEEPS 24: WALK TO EVERYTHING!",
+              "count": 1,
+              "nightly": [
+                861
+              ],
+              "url": "https://www.vrbo.com/7351419ha",
+              "note": "Hotel card reports two bedrooms, seven minutes by car to the beach, 4.0/10 on one review. Beach walk fails and no connection established."
+            }
+          ]
+        },
+        {
+          "start": "2026-12-25",
+          "end": "2027-01-01",
+          "priced": 27,
+          "url": "https://www.vrbo.com/search?startDate=2026-12-25&endDate=2027-01-01&adults=9&children=1_1&sort=RECOMMENDED&latLong=25.8312%2C-80.06499&dateSelectedByUser=true&mapBounds=25.71087%2C-80.15426&mapBounds=25.95142%2C-79.97573",
+          "results": [
+            {
+              "title": "Enjoy Atlantic Sunsets | 4 Stylish Miami Rooms 2.9 mi to South Beach",
+              "count": 1,
+              "nightly": [
+                1666
+              ],
+              "url": "https://www.vrbo.com/4624551",
+              "note": "Four hotel rooms, eight doubles, one review at 6/10. Beach tag is positive but no shared living room."
+            },
+            {
+              "title": "World Cup 2026 Miami Dream Villa",
+              "count": 1,
+              "nightly": [
+                18882
+              ],
+              "url": "https://www.vrbo.com/4887437",
+              "note": "Seven-minute drive to the beach, far above cap."
+            },
+            {
+              "title": "CasaGrandeSouthBeach Reunion Bachelor/ette Privacy",
+              "count": 1,
+              "nightly": [
+                6502
+              ],
+              "url": "https://www.vrbo.com/20336151ha",
+              "note": "Three-minute walk to the beach. Above cap."
+            },
+            {
+              "title": "9BR CasaGrandeSouthBeach by AmericanVacationLiving",
+              "count": 1,
+              "nightly": [
+                5523
+              ],
+              "note": "Over cap in every window."
+            },
+            {
+              "title": "CasaGrandeSouthBeach Reunion Bachelorette Privacy",
+              "count": 1,
+              "nightly": [
+                5920
+              ],
+              "url": "https://www.vrbo.com/5547564",
+              "note": "Above cap. ID matched from separate smaller-group search by title."
+            },
+            {
+              "title": "3 Grande Deluxe 2BR Suite With Balcony at The Altair Hotel Bay Harbor Miami!",
+              "count": 1,
+              "nightly": [
+                3835
+              ],
+              "url": "https://www.vrbo.com/3168895",
+              "note": "Three two-bedroom suites at the Altair Hotel, Bay Harbor Islands. Adjacency unverified. Vrbo card gives 15-minute walk to beach. This is a room bundle."
+            },
+            {
+              "title": "Villa Shore - Stunning Modern Villa on the Shores of Biscayne Bay",
+              "count": 1,
+              "nightly": [
+                11060
+              ],
+              "url": "https://www.vrbo.com/2051879",
+              "note": "Above cap."
+            },
+            {
+              "title": "2 X 2 Bedroom Suites Partial OceanView, beachaccess adjacent rooms C D E F units",
+              "count": 16,
+              "nightly": [
+                9935,
+                10022,
+                9701,
+                9701,
+                9701,
+                9701,
+                9701,
+                9701,
+                9701,
+                9701,
+                9701,
+                9701,
+                9701,
+                9701,
+                9701,
+                9701
+              ],
+              "note": "Each nested array contains all separate priced pins under this title. They may refer to overlapping suites. Even the lowest quote exceeds the cap."
+            },
+            {
+              "title": "Villa Violette by Sobevillas-Enjoy the Breathtaking Open Bay Views",
+              "count": 1,
+              "nightly": [
+                6733
+              ],
+              "note": "Above cap."
+            },
+            {
+              "title": "5 minutes to sunny isles beach",
+              "count": 1,
+              "nightly": [
+                2171
+              ],
+              "url": "https://www.vrbo.com/2821218",
+              "note": "Four king beds. Card locates the house on a North Miami Beach lake. No verified walk to ocean."
+            },
+            {
+              "title": "Sun-Soaked Beach Getaway | 3 Convenient Rooms w/ Outdoor Pool Near Museums",
+              "count": 1,
+              "nightly": [
+                1279
+              ],
+              "url": "https://www.vrbo.com/4624549",
+              "note": "Hotel card reports three rooms, six double beds, on beach, 7.6/10 on eight reviews. No shared private living room or internal connection confirmed."
+            },
+            {
+              "title": "2 BUNK BED HOTEL SUITES - SLEEPS 24: WALK TO EVERYTHING!",
+              "count": 1,
+              "nightly": [
+                776
+              ],
+              "url": "https://www.vrbo.com/7351419ha",
+              "note": "Hotel card reports two bedrooms, seven minutes by car to the beach, 4.0/10 on one review. Beach walk fails and no connection established."
+            }
+          ]
+        },
+        {
+          "start": "2026-12-26",
+          "end": "2027-01-01",
+          "priced": 27,
+          "url": "https://www.vrbo.com/search?startDate=2026-12-26&endDate=2027-01-01&adults=9&children=1_1&sort=RECOMMENDED&latLong=25.8312%2C-80.06499&mapBounds=25.71087%2C-80.15426&mapBounds=25.95142%2C-79.97573",
+          "results": [
+            {
+              "title": "Enjoy Atlantic Sunsets | 4 Stylish Miami Rooms 2.9 mi to South Beach",
+              "count": 1,
+              "nightly": [
+                1716
+              ],
+              "url": "https://www.vrbo.com/4624551",
+              "note": "Four hotel rooms, eight doubles, one review at 6/10. Beach tag is positive but no shared living room."
+            },
+            {
+              "title": "World Cup 2026 Miami Dream Villa",
+              "count": 1,
+              "nightly": [
+                18908
+              ],
+              "url": "https://www.vrbo.com/4887437",
+              "note": "Seven-minute drive to the beach, far above cap."
+            },
+            {
+              "title": "CasaGrandeSouthBeach Reunion Bachelor/ette Privacy",
+              "count": 1,
+              "nightly": [
+                6598
+              ],
+              "url": "https://www.vrbo.com/20336151ha",
+              "note": "Three-minute walk to the beach. Above cap."
+            },
+            {
+              "title": "9BR CasaGrandeSouthBeach by AmericanVacationLiving",
+              "count": 1,
+              "nightly": [
+                5511
+              ],
+              "note": "Over cap in every window."
+            },
+            {
+              "title": "CasaGrandeSouthBeach Reunion Bachelorette Privacy",
+              "count": 1,
+              "nightly": [
+                6016
+              ],
+              "url": "https://www.vrbo.com/5547564",
+              "note": "Above cap. ID matched from separate smaller-group search by title."
+            },
+            {
+              "title": "3 Grande Deluxe 2BR Suite With Balcony at The Altair Hotel Bay Harbor Miami!",
+              "count": 1,
+              "nightly": [
+                4292
+              ],
+              "url": "https://www.vrbo.com/3168895",
+              "note": "Three two-bedroom suites at the Altair Hotel, Bay Harbor Islands. Adjacency unverified. Vrbo card gives 15-minute walk to beach. This is a room bundle."
+            },
+            {
+              "title": "Villa Shore - Stunning Modern Villa on the Shores of Biscayne Bay",
+              "count": 1,
+              "nightly": [
+                12994
+              ],
+              "url": "https://www.vrbo.com/2051879",
+              "note": "Above cap."
+            },
+            {
+              "title": "2 X 2 Bedroom Suites Partial OceanView, beachaccess adjacent rooms C D E F units",
+              "count": 17,
+              "nightly": [
+                11049,
+                11135,
+                10786,
+                10786,
+                10786,
+                10786,
+                10786,
+                10786,
+                10786,
+                10786,
+                10786,
+                10786,
+                10786,
+                10786,
+                10786,
+                10786,
+                10786
+              ],
+              "note": "Each nested array contains all separate priced pins under this title. They may refer to overlapping suites. Even the lowest quote exceeds the cap."
+            },
+            {
+              "title": "Villa Violette by Sobevillas-Enjoy the Breathtaking Open Bay Views",
+              "count": 1,
+              "nightly": [
+                7585
+              ],
+              "note": "Above cap."
+            },
+            {
+              "title": "Sun-Soaked Beach Getaway | 3 Convenient Rooms w/ Outdoor Pool Near Museums",
+              "count": 1,
+              "nightly": [
+                1316
+              ],
+              "url": "https://www.vrbo.com/4624549",
+              "total": 7897,
+              "note": "Hotel card reports three rooms, six double beds, on beach, 7.6/10 on eight reviews. No shared private living room or internal connection confirmed."
+            },
+            {
+              "title": "2 BUNK BED HOTEL SUITES - SLEEPS 24: WALK TO EVERYTHING!",
+              "count": 1,
+              "nightly": [
+                843
+              ],
+              "url": "https://www.vrbo.com/7351419ha",
+              "note": "Hotel card reports two bedrooms, seven minutes by car to the beach, 4.0/10 on one review. Beach walk fails and no connection established."
+            }
+          ]
+        },
+        {
+          "start": "2026-12-26",
+          "end": "2027-01-02",
+          "priced": 27,
+          "url": "https://www.vrbo.com/search?startDate=2026-12-26&endDate=2027-01-02&adults=9&children=1_1&sort=RECOMMENDED&latLong=25.8312%2C-80.06499&dateSelectedByUser=true&mapBounds=25.71087%2C-80.15426&mapBounds=25.95142%2C-79.97573",
+          "results": [
+            {
+              "title": "Enjoy Atlantic Sunsets | 4 Stylish Miami Rooms 2.9 mi to South Beach",
+              "count": 1,
+              "nightly": [
+                1744
+              ],
+              "url": "https://www.vrbo.com/4624551",
+              "note": "Four hotel rooms, eight doubles, one review at 6/10. Beach tag is positive but no shared living room."
+            },
+            {
+              "title": "World Cup 2026 Miami Dream Villa",
+              "count": 1,
+              "nightly": [
+                18882
+              ],
+              "url": "https://www.vrbo.com/4887437",
+              "note": "Seven-minute drive to the beach, far above cap."
+            },
+            {
+              "title": "CasaGrandeSouthBeach Reunion Bachelor/ette Privacy",
+              "count": 1,
+              "nightly": [
+                6812
+              ],
+              "url": "https://www.vrbo.com/20336151ha",
+              "note": "Three-minute walk to the beach. Above cap."
+            },
+            {
+              "title": "9BR CasaGrandeSouthBeach by AmericanVacationLiving",
+              "count": 1,
+              "nightly": [
+                5523
+              ],
+              "note": "Over cap in every window."
+            },
+            {
+              "title": "3 Grande Deluxe 2BR Suite With Balcony at The Altair Hotel Bay Harbor Miami!",
+              "count": 1,
+              "nightly": [
+                3832
+              ],
+              "url": "https://www.vrbo.com/3168895",
+              "note": "Three two-bedroom suites at the Altair Hotel, Bay Harbor Islands. Adjacency unverified. Vrbo card gives 15-minute walk to beach. This is a room bundle."
+            },
+            {
+              "title": "Villa Shore - Stunning Modern Villa on the Shores of Biscayne Bay",
+              "count": 1,
+              "nightly": [
+                11060
+              ],
+              "url": "https://www.vrbo.com/2051879",
+              "note": "Above cap."
+            },
+            {
+              "title": "2 X 2 Bedroom Suites Partial OceanView, beachaccess adjacent rooms C D E F units",
+              "count": 17,
+              "nightly": [
+                9935,
+                10022,
+                9701,
+                9701,
+                9701,
+                9701,
+                9701,
+                9701,
+                9701,
+                9701,
+                9701,
+                9701,
+                9701,
+                9701,
+                9701,
+                9701,
+                9701
+              ],
+              "note": "Each nested array contains all separate priced pins under this title. They may refer to overlapping suites. Even the lowest quote exceeds the cap."
+            },
+            {
+              "title": "Villa Violette by Sobevillas-Enjoy the Breathtaking Open Bay Views",
+              "count": 1,
+              "nightly": [
+                6856
+              ],
+              "note": "Above cap."
+            },
+            {
+              "title": "5 minutes to sunny isles beach",
+              "count": 1,
+              "nightly": [
+                2171
+              ],
+              "url": "https://www.vrbo.com/2821218",
+              "note": "Four king beds. Card locates the house on a North Miami Beach lake. No verified walk to ocean."
+            },
+            {
+              "title": "Sun-Soaked Beach Getaway | 3 Convenient Rooms w/ Outdoor Pool Near Museums",
+              "count": 1,
+              "nightly": [
+                1338
+              ],
+              "url": "https://www.vrbo.com/4624549",
+              "note": "Hotel card reports three rooms, six double beds, on beach, 7.6/10 on eight reviews. No shared private living room or internal connection confirmed."
+            },
+            {
+              "title": "2 BUNK BED HOTEL SUITES - SLEEPS 24: WALK TO EVERYTHING!",
+              "count": 1,
+              "nightly": [
+                776
+              ],
+              "url": "https://www.vrbo.com/7351419ha",
+              "note": "Hotel card reports two bedrooms, seven minutes by car to the beach, 4.0/10 on one review. Beach walk fails and no connection established."
+            }
+          ]
+        },
+        {
+          "start": "2026-12-27",
+          "end": "2027-01-02",
+          "priced": 27,
+          "url": "https://www.vrbo.com/search?startDate=2026-12-27&endDate=2027-01-02&adults=9&children=1_1&sort=RECOMMENDED&latLong=25.8312%2C-80.06499&dateSelectedByUser=true&mapBounds=25.71087%2C-80.15426&mapBounds=25.95142%2C-79.97573",
+          "results": [
+            {
+              "title": "Enjoy Atlantic Sunsets | 4 Stylish Miami Rooms 2.9 mi to South Beach",
+              "count": 1,
+              "nightly": [
+                1795
+              ],
+              "url": "https://www.vrbo.com/4624551",
+              "note": "Four hotel rooms, eight doubles, one review at 6/10. Beach tag is positive but no shared living room."
+            },
+            {
+              "title": "World Cup 2026 Miami Dream Villa",
+              "count": 1,
+              "nightly": [
+                18908
+              ],
+              "url": "https://www.vrbo.com/4887437",
+              "note": "Seven-minute drive to the beach, far above cap."
+            },
+            {
+              "title": "CasaGrandeSouthBeach Reunion Bachelor/ette Privacy",
+              "count": 1,
+              "nightly": [
+                6963
+              ],
+              "url": "https://www.vrbo.com/20336151ha",
+              "note": "Three-minute walk to the beach. Above cap."
+            },
+            {
+              "title": "9BR CasaGrandeSouthBeach by AmericanVacationLiving",
+              "count": 1,
+              "nightly": [
+                5511
+              ],
+              "note": "Over cap in every window."
+            },
+            {
+              "title": "3 Grande Deluxe 2BR Suite With Balcony at The Altair Hotel Bay Harbor Miami!",
+              "count": 1,
+              "nightly": [
+                4287
+              ],
+              "url": "https://www.vrbo.com/3168895",
+              "note": "Three two-bedroom suites at the Altair Hotel, Bay Harbor Islands. Adjacency unverified. Vrbo card gives 15-minute walk to beach. This is a room bundle."
+            },
+            {
+              "title": "Villa Shore - Stunning Modern Villa on the Shores of Biscayne Bay",
+              "count": 1,
+              "nightly": [
+                12994
+              ],
+              "url": "https://www.vrbo.com/2051879",
+              "note": "Above cap."
+            },
+            {
+              "title": "2 X 2 Bedroom Suites Partial OceanView, beachaccess adjacent rooms C D E F units",
+              "count": 17,
+              "nightly": [
+                11049,
+                11135,
+                10786,
+                10786,
+                10786,
+                10786,
+                10786,
+                10786,
+                10786,
+                10786,
+                10786,
+                10786,
+                10786,
+                10786,
+                10786,
+                10786,
+                10786
+              ],
+              "note": "Each nested array contains all separate priced pins under this title. They may refer to overlapping suites. Even the lowest quote exceeds the cap."
+            },
+            {
+              "title": "Villa Violette by Sobevillas-Enjoy the Breathtaking Open Bay Views",
+              "count": 1,
+              "nightly": [
+                7744
+              ],
+              "note": "Above cap."
+            },
+            {
+              "title": "Sun-Soaked Beach Getaway | 3 Convenient Rooms w/ Outdoor Pool Near Museums",
+              "count": 1,
+              "nightly": [
+                1376
+              ],
+              "url": "https://www.vrbo.com/4624549",
+              "note": "Hotel card reports three rooms, six double beds, on beach, 7.6/10 on eight reviews. No shared private living room or internal connection confirmed."
+            },
+            {
+              "title": "2 BUNK BED HOTEL SUITES - SLEEPS 24: WALK TO EVERYTHING!",
+              "count": 1,
+              "nightly": [
+                843
+              ],
+              "url": "https://www.vrbo.com/7351419ha",
+              "total": 5059,
+              "note": "Hotel card reports two bedrooms, seven minutes by car to the beach, 4.0/10 on one review. Beach walk fails and no connection established."
+            },
+            {
+              "title": "Luxurious 3/3 Direct Ocean Condo 1540 - Located at 1 Hotel & Homes South Beach",
+              "count": 1,
+              "nightly": [
+                6362
+              ],
+              "url": "https://www.vrbo.com/967618",
+              "total": 38172,
+              "note": "Card reports on the beach, three bedrooms, four beds and 9.2/10 on 33 reviews. Over budget even before taxes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "outer",
+      "name": "Pompano to Delray",
+      "core": false,
+      "source": "vrbo-second-north.json",
+      "priceNote": "Pin counts retained. Mixed US and Canadian currency, so most prices are omitted.",
+      "days": [
+        {
+          "start": "2026-12-25",
+          "end": "2026-12-31",
+          "priced": 4,
+          "results": [
+            {
+              "title": "Direct Oceanfront newly remodeled estate",
+              "count": 1,
+              "url": "https://www.vrbo.com/2581017",
+              "note": "High-risk hold. Only verified review reported serious issues, including ant traps within child reach. See vrbo-extension.json."
+            },
+            {
+              "title": "Heated Salt Water Pool - 1.5 Miles to the Beach",
+              "count": 1,
+              "url": "https://www.vrbo.com/5060901",
+              "note": "Listing title puts the beach 1.5 miles away."
+            },
+            {
+              "title": "4-bedroom Beach Mansion 3 minute Drive to perfect Pompano Beach",
+              "count": 1,
+              "url": "https://www.vrbo.com/5160914",
+              "note": "Vrbo lists Pompano Beach at 2 km or a five-minute drive. Dandee Donut Factory six minutes and Starbucks seven minutes on foot."
+            },
+            {
+              "title": "Family-Friendly Boca Gem: 4BR/3BA w/Heated Pool & Sauna",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "start": "2026-12-25",
+          "end": "2027-01-01",
+          "priced": 5,
+          "results": [
+            {
+              "title": "Direct Oceanfront newly remodeled estate",
+              "count": 1,
+              "url": "https://www.vrbo.com/2581017",
+              "note": "High-risk hold. Only verified review reported serious issues, including ant traps within child reach. See vrbo-extension.json."
+            },
+            {
+              "title": "Heated Salt Water Pool - 1.5 Miles to the Beach",
+              "count": 1,
+              "url": "https://www.vrbo.com/5060901",
+              "note": "Listing title puts the beach 1.5 miles away."
+            },
+            {
+              "title": "4-bedroom Beach Mansion 3 minute Drive to perfect Pompano Beach",
+              "count": 1,
+              "url": "https://www.vrbo.com/5160914",
+              "note": "Vrbo lists Pompano Beach at 2 km or a five-minute drive. Dandee Donut Factory six minutes and Starbucks seven minutes on foot."
+            },
+            {
+              "title": "New Luxurious Modern Home with Custom Glass Elevator To The Rooftop Veranda",
+              "count": 1,
+              "url": "https://www.vrbo.com/5586859",
+              "note": "Above cap for both seven-night windows."
+            },
+            {
+              "title": "Family-Friendly Boca Gem: 4BR/3BA w/Heated Pool & Sauna",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "start": "2026-12-26",
+          "end": "2027-01-01",
+          "priced": 5,
+          "results": [
+            {
+              "title": "Direct Oceanfront newly remodeled estate",
+              "count": 1,
+              "url": "https://www.vrbo.com/2581017",
+              "note": "High-risk hold. Only verified review reported serious issues, including ant traps within child reach. See vrbo-extension.json."
+            },
+            {
+              "title": "Heated Salt Water Pool - 1.5 Miles to the Beach",
+              "count": 1,
+              "url": "https://www.vrbo.com/5060901",
+              "note": "Listing title puts the beach 1.5 miles away."
+            },
+            {
+              "title": "4-bedroom Beach Mansion 3 minute Drive to perfect Pompano Beach",
+              "count": 1,
+              "url": "https://www.vrbo.com/5160914",
+              "note": "Vrbo lists Pompano Beach at 2 km or a five-minute drive. Dandee Donut Factory six minutes and Starbucks seven minutes on foot."
+            },
+            {
+              "title": "Bel Air Beauty: 4BR, Private Pool & Comfort Steps from the Beach - NO SMOKING",
+              "count": 1,
+              "url": "https://www.vrbo.com/4516650",
+              "note": "Vrbo lists named beach 1.4 km away and First Watch 17 minutes on foot. A closer public access point is unverified."
+            },
+            {
+              "title": "Family-Friendly Boca Gem: 4BR/3BA w/Heated Pool & Sauna",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "start": "2026-12-26",
+          "end": "2027-01-02",
+          "priced": 5,
+          "results": [
+            {
+              "title": "Direct Oceanfront newly remodeled estate",
+              "count": 1,
+              "url": "https://www.vrbo.com/2581017",
+              "note": "High-risk hold. Only verified review reported serious issues, including ant traps within child reach. See vrbo-extension.json."
+            },
+            {
+              "title": "Heated Salt Water Pool - 1.5 Miles to the Beach",
+              "count": 1,
+              "url": "https://www.vrbo.com/5060901",
+              "note": "Listing title puts the beach 1.5 miles away."
+            },
+            {
+              "title": "4-bedroom Beach Mansion 3 minute Drive to perfect Pompano Beach",
+              "count": 1,
+              "url": "https://www.vrbo.com/5160914",
+              "note": "Vrbo lists Pompano Beach at 2 km or a five-minute drive. Dandee Donut Factory six minutes and Starbucks seven minutes on foot."
+            },
+            {
+              "title": "New Luxurious Modern Home with Custom Glass Elevator To The Rooftop Veranda",
+              "count": 1,
+              "url": "https://www.vrbo.com/5586859",
+              "note": "Above cap for both seven-night windows."
+            },
+            {
+              "title": "Family-Friendly Boca Gem: 4BR/3BA w/Heated Pool & Sauna",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "start": "2026-12-27",
+          "end": "2027-01-02",
+          "priced": 4,
+          "results": [
+            {
+              "title": "Direct Oceanfront newly remodeled estate",
+              "count": 1,
+              "url": "https://www.vrbo.com/2581017",
+              "note": "High-risk hold. Only verified review reported serious issues, including ant traps within child reach. See vrbo-extension.json."
+            },
+            {
+              "title": "Heated Salt Water Pool - 1.5 Miles to the Beach",
+              "count": 1,
+              "url": "https://www.vrbo.com/5060901",
+              "note": "Listing title puts the beach 1.5 miles away."
+            },
+            {
+              "title": "4-bedroom Beach Mansion 3 minute Drive to perfect Pompano Beach",
+              "count": 1,
+              "url": "https://www.vrbo.com/5160914",
+              "note": "Vrbo lists Pompano Beach at 2 km or a five-minute drive. Dandee Donut Factory six minutes and Starbucks seven minutes on foot."
+            },
+            {
+              "title": "Family-Friendly Boca Gem: 4BR/3BA w/Heated Pool & Sauna",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
