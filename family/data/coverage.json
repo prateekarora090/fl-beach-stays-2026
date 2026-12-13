@@ -1,0 +1,1877 @@
+{
+ "north": {
+  "checked": "2026-12-12",
+  "timezone": "America/New_York",
+  "source": "Vrbo US desktop search, sorted by Recommended",
+  "party": {
+   "adults": 9,
+   "infants": 1,
+   "age": 1
+  },
+  "minimumBedrooms": 4,
+  "currency": "USD",
+  "evidence": "Dates below follow chronological order. Each map pin price is a rounded nightly amount. Search-card stay prices include fees. Taxes and final checkout were not verified. An absent pin does not establish unavailability.",
+  "method": "Counted priced map pins in every results page, ignoring fillers explicitly labeled sold out. Deduplicated across dates by map title after removing the nightly price. Different titles may be duplicate homes. Used marker placement and title to screen coastal prospects, then checked selected cards and listing pages.",
+  "area": "Lauderdale-by-the-Sea through Galt Mile, Fort Lauderdale Beach, Las Olas and Harbor Beach to Port Everglades",
+  "geography": "Fort Lauderdale Beach destination region 6221384. Primary map was centered near 26.134, -80.140 at zoom 11.31. Reviewed shoreline near 26.08 to 26.22 N and checked nearby eastern pins plus walk-to-beach titles. Result totals include much broader inland and neighboring-city inventory.",
+  "limits": "Ranked regional search. Individual pins can be approximate. No claim to exhaust off-platform inventory, pairings, unlisted homes, hidden pins or all possible map boundaries. Prices reflect discovery, not booking commitments.",
+  "windows": [
+   {
+    "start": "2026-12-25",
+    "end": "2026-12-31",
+    "priced": 57,
+    "pages": [
+     50,
+     7
+    ],
+    "soldOutPins": 43,
+    "url": "https://www.vrbo.com/search?destination=Fort+Lauderdale+Beach%2C+Fort+Lauderdale%2C+Florida%2C+United+States+of+America&startDate=2026-12-25&endDate=2026-12-31&adults=9&children=1_1&bedroom_count_gt=4&regionId=6221384&sort=RECOMMENDED"
+   },
+   {
+    "start": "2026-12-25",
+    "end": "2027-01-01",
+    "priced": 60,
+    "pages": [
+     50,
+     10
+    ],
+    "soldOutPins": 40,
+    "url": "https://www.vrbo.com/search?destination=Fort+Lauderdale+Beach%2C+Fort+Lauderdale%2C+Florida%2C+United+States+of+America&startDate=2026-12-25&endDate=2027-01-01&adults=9&children=1_1&bedroom_count_gt=4&regionId=6221384&sort=RECOMMENDED"
+   },
+   {
+    "start": "2026-12-26",
+    "end": "2027-01-01",
+    "priced": 63,
+    "pages": [
+     50,
+     13
+    ],
+    "soldOutPins": 37,
+    "url": "https://www.vrbo.com/search?destination=Fort+Lauderdale+Beach%2C+Fort+Lauderdale%2C+Florida%2C+United+States+of+America&startDate=2026-12-26&endDate=2027-01-01&adults=9&children=1_1&bedroom_count_gt=4&regionId=6221384&sort=RECOMMENDED"
+   },
+   {
+    "start": "2026-12-26",
+    "end": "2027-01-02",
+    "priced": 68,
+    "pages": [
+     50,
+     18
+    ],
+    "soldOutPins": 32,
+    "url": "https://www.vrbo.com/search?destination=Fort+Lauderdale+Beach%2C+Fort+Lauderdale%2C+Florida%2C+United+States+of+America&startDate=2026-12-26&endDate=2027-01-02&adults=9&children=1_1&bedroom_count_gt=4&regionId=6221384&sort=RECOMMENDED"
+   },
+   {
+    "start": "2026-12-27",
+    "end": "2027-01-02",
+    "priced": 65,
+    "pages": [
+     50,
+     15
+    ],
+    "soldOutPins": 35,
+    "url": "https://www.vrbo.com/search?destination=Fort+Lauderdale+Beach%2C+Fort+Lauderdale%2C+Florida%2C+United+States+of+America&startDate=2026-12-27&endDate=2027-01-02&adults=9&children=1_1&bedroom_count_gt=4&regionId=6221384&sort=RECOMMENDED"
+   }
+  ],
+  "totals": {
+   "pages": 10,
+   "pricedPins": 313,
+   "soldOutFillers": 187,
+   "distinctPricedTitles": 78
+  },
+  "candidates": [
+   {
+    "name": "A beautiful beach paradise",
+    "url": "https://www.vrbo.com/1939329",
+    "existingId": "vrbo1939329",
+    "nightly": [
+     1009,
+     1002,
+     1009,
+     1002,
+     1009
+    ],
+    "layout": "Advertises five bedrooms and capacity 14. Room details list only three kings. Verify before shortlisting.",
+    "beach": "Vrbo estimates 2 minutes on foot, 0.2 km.",
+    "food": "Mastro’s 6, Shooters 7, Greek Islands Taverna 8, FL’s 9 and Bokamper’s 10 minutes on foot per Vrbo.",
+    "decision": "Hold for bed count, host and existing verification concerns.",
+    "screen": "Two-minute beach claim and restaurants 6–10 minutes away. Verify five bedrooms versus only three detailed kings. See vrbo-north.json.",
+    "stay": [
+     6056,
+     7011,
+     6056,
+     7011,
+     6056
+    ]
+   },
+   {
+    "name": "Bel Air Beauty",
+    "url": "https://www.vrbo.com/4516650",
+    "nightly": [
+     null,
+     null,
+     1319,
+     null,
+     null
+    ],
+    "stay": [
+     null,
+     null,
+     7913,
+     null,
+     null
+    ],
+    "layout": "4BR/2BA, private pool, sleeps 10. Description lists two kings, a queen and two doubles while the header says seven beds. Pack ’n Play costs $100 with one week’s notice. Washer, kitchen and internet. 9.6/10 from 32 external reviews.",
+    "beach": "Named Lauderdale-by-the-Sea Beach 1.4 km or a two-minute drive. Verify any nearer public entrance.",
+    "food": "First Watch 17 minutes on foot. Other four listings were seven to eight minutes by car.",
+    "decision": "Poor fit for walking to independent meals. Verify adult capacity and bed count.",
+    "screen": "Vrbo lists named beach 1.4 km away and First Watch 17 minutes on foot. A closer public access point is unverified."
+   },
+   {
+    "name": "Spacious Modern Coastal Retreat",
+    "url": "https://www.vrbo.com/3507274",
+    "nightly": [
+     null,
+     null,
+     2206,
+     null,
+     null
+    ],
+    "stay": [
+     null,
+     null,
+     13237,
+     null,
+     null
+    ],
+    "layout": "4BR/2BA, sleeps 10, two kings, one queen and two doubles. Private pool, kitchen, internet. 9/10 across four reviews.",
+    "beach": "Named Lauderdale-by-the-Sea Beach is listed as 1.7 km or a three-minute drive. A nearer usable beach entrance remains unverified.",
+    "food": "First Watch is listed at an 18-minute walk.",
+    "decision": "Poor fit for independent meals. Check nearest public beach path.",
+    "screen": "Vrbo lists named beach 1.7 km away and First Watch 18 minutes on foot. A closer public access point is unverified."
+   },
+   {
+    "name": "Villa Allure",
+    "nightly": [
+     6079,
+     6165,
+     6271,
+     6431,
+     6411
+    ],
+    "decision": "At least $36k for six nights. Above cap."
+   },
+   {
+    "name": "Waterfront Luxury Retreat on the Intracoastal",
+    "nightly": [
+     5110,
+     4912,
+     5289,
+     5058,
+     5468
+    ],
+    "decision": "Above cap, canal frontage."
+   },
+   {
+    "name": "Fort Lauderdale Beach 8BR Modern Retreat",
+    "url": "https://www.vrbo.com/5527053",
+    "nightly": [
+     null,
+     null,
+     null,
+     null,
+     2994
+    ],
+    "decision": "Vrbo states 3.4 km from Fort Lauderdale Beach. Marker colocated with #5300280. Possible duplicate.",
+    "screen": "Inland 3.4 km from Fort Lauderdale Beach. Possible duplicate of #5300280.",
+    "stay": [
+     null,
+     null,
+     null,
+     null,
+     17965
+    ]
+   },
+   {
+    "name": "Modern 8Br Beach Home",
+    "url": "https://www.vrbo.com/5300280",
+    "nightly": [
+     null,
+     null,
+     null,
+     null,
+     3062
+    ],
+    "decision": "Inland, 4/10 across one review. Possible duplicate of #5527053.",
+    "screen": "Inland marker coincides with #5527053 and the only review scored 4/10. Starbucks and Dunkin’ 14 minutes on foot.",
+    "stay": [
+     null,
+     null,
+     null,
+     null,
+     18374
+    ]
+   }
+  ],
+  "titleCode": "Each digit counts priced pins with this normalized title in the corresponding date window. Zero means absent, not confirmed unavailable. A two means there were two pins with this title.",
+  "titles": {
+   "Amazing Waterfront Home with Generous Outdoor Space in Seven Isles/Las Olas": "00100",
+   "Fort Lauderdale 8BR Duplex for 24 | 2 Saltwater Pools, Near Las Olas & Beach": "11111",
+   "Casa Las Olas | Pool, Hot Tub & Cold Plunge Pool": "11111",
+   "Freedom House • Urban Oasis • Eclectic Retreat • Fort Lauderdale FL • SLEEPS 25!": "11111",
+   "A beautiful beach paradise": "11111",
+   "Magnificent estate in the prestigious area.2 miles from the beach .": "11111",
+   "Luxury 7BR Waterfront Villa w/ Rooftop, Pool & Dock – Sleeps 14 near Las Olas": "11111",
+   "Waterfront Luxury Retreat on the Intracoastal": "11111",
+   "Waterfront Residence / Heated Pool / grand outdoor / Lime Key": "11111",
+   "\"MIA Casa\"! 4BR 3Bath 2500Sqft home 5 min to Beach": "11111",
+   "Villa Allure - Luxury Beach Villa with Heated Pool & Spa and Rooftop": "11111",
+   "4BR Fort Lauderdale Townhome | Heated Pool": "22222",
+   "Luxury 5 Villa Heated Pool near Beach & Casino": "00111",
+   "Great Location Heated Pool near Hollywood Beach": "00111",
+   "Waterfront 7BR | Pool | Beach 7 Min Walk": "11111",
+   "Amazing 5BR/3BA Villa Heated Pool near Hard Rock": "00111",
+   "Beachfront by Boardwalk, Heated Pool/Gameroom": "11111",
+   "Lifestyle Villa on the water": "11111",
+   "AMAZING LARGE NEWLY REMODELED ESTATE HOME": "11111",
+   "Luxe Modern Design 5000sf/Heated pool/Gameroom": "11111",
+   "Great for Large Gatherings–Sleeps 30–PalmWaveStays": "11111",
+   "Luxury 5BR | Heated pool | Playground": "00111",
+   "Charming Waterfront 5BR/4BTH Villa North of Miami": "11111",
+   "★★★★★ Spacious Modern Coastal Retreat w/ Pool Minutes from the Beach- NO SMOKING": "00100",
+   "NEW STUNNING LUXURY SPACIOUS 5/3 NEW !!!": "11111",
+   "Spacious 5bedroom house in amazing Hollywood with AC and Heated Pool": "11111",
+   "Salty Fox – 5BD Oasis w/ Spa, Beach & Downtown": "11111",
+   "Hot Tub! Roof Top w/ Firepit and Water Front Views": "00222",
+   "Villa Utopia Waterfront Pool Hollywood beach 8 min": "11111",
+   "Spacious 7-bedroom house in amazing Fort Lauderdale with AC": "11111",
+   "Heated Salt Water Pool - 1.5 Miles to the Beach": "11111",
+   "Bel Air Beauty: 4BR, Private Pool & Comfort Steps from the Beach - NO SMOKING": "00100",
+   "NEW MODERN LUXURY HOME IN HOLLYWOOD 5 BR 3BTH + POOL": "11111",
+   "8500sf Intracoastal Mansion/Cinema/Dock/Pool": "11111",
+   "4-bedroom 3 bathroom room house with AC with Private Pool in great Pompano Beach": "11111",
+   "5 Million Dollar Villa!": "11111",
+   "Pompano beach, Florida house": "11111",
+   "Beautiful House w/Pool Near The Beach": "11111",
+   "Great for Large Gatherings–Sleeps 19–PalmWaveStays": "00111",
+   "STUNNING 4/3 W PRIVATE POOL IN HOLLYWOOD , FREE PARKING": "11111",
+   "Luxury 6BR Near Beach w/ Pool & Game Room": "11111",
+   "★★★★★ A Designers 5 Bedroom Home - Heated Pool/BBQ/ Boat Dock 55ft": "11111",
+   "Modern luxe home | Heated pool | Game room": "11111",
+   "4BR - 2BA Modern Home w Private POOL - BBQ-FLL-MIAMI": "11111",
+   "Modern 4BR Home w/ Pool, Games near Beach & FLL": "11111",
+   "\"MIA GETAWAY!\" 4BR 2100Sqft in Fort Lauderdale": "11111",
+   "5BR | Theater + Arcade | Heated Pool & Hot Tub": "11111",
+   "\"MIA Retreat\"! 4BR 2300Sqft in Ft Lauderdale": "11111",
+   "Waterfront Hallendale Beach Modern Stylish Home, Grill & Pool": "00111",
+   "LARGE 5 Bedroom POOL HOME IN HOLLYWOOD WOW!!! plus POOL and more": "11111",
+   "4 bedroom, 2 bath, king bed, near FTL marine center & Port Everglades": "00111",
+   "Waterfront Paradise w/pool and hot tub 5 minutes to the beach": "11111",
+   "Beachfront by Boardwalk/Heated Pool/Gameroom - N": "11111",
+   "Spacious 4-bedroom house in adorable Hollywood with AC, pool and patio": "11111",
+   "Private gated house close to the beach. 5 bed rooms , 4 bathrooms , POMPANO": "11111",
+   "Home w Guest House Managed by BNR Vacation Rentals": "11100",
+   "4-bedroom Beach Mansion 3 minute Drive to perfect Pompano Beach": "11111",
+   "Deluxe Haven: Modern Elegance & Comfort, Beach": "11111",
+   "Lovely 4br Newly redone pool home": "11111",
+   "Bliss by V • Luxury Retreat • 5 Mi to Beach": "11111",
+   "4/2 Home w/pool Near Casino/Beach": "11111",
+   "Walk to beach / Heated Pool / Ample residence / Marlin Key": "11010",
+   "Waterfront Compound / 2 Heated Pools / SaltAire & Lime Keys": "11010",
+   "Waterfront | Heated pool | Dock Access | Your Own Resort | SaltAire Key | RESlDENCES": "11010",
+   "Walk To Beach / Heated Pool / Serenity at its Finest / Mango Key": "11010",
+   "Furnished Waterfront Rental House with Dock and Boat Access": "01010",
+   "New Luxurious Modern Home with Custom Glass Elevator To The Rooftop Veranda": "01010",
+   "Spacious Luxury Oasis Getaway w/pool 15 mins from beach": "11000",
+   "Private Hollywood Oasis, Heated Pool, Spa and BBQ": "01010",
+   "Spectacular Tropical Glass Masterpiece ~ Heated Pool ~ Game Room ~ Private Dock!": "01010",
+   "Heated Pool, Sunny Escape, 4 bedroom, 9 beds, 4 bathrooms": "10000",
+   "4BD Villa: 4-Hole Mini Putt, Heated Salt Pool, Wooden Playset": "00010",
+   "Caribbean Paradise Compound | Pool, Hot Tub & Bar": "00001",
+   "Fort Lauderdale Beach 8BR Modern Retreat": "00001",
+   "Modern 8Br Beach Home": "00001",
+   "Blackrock Lux ~ High-End Designer Oasis ~ 7min from Airport ~ EV Charger": "00001",
+   "New Year’s Joy | Private Pool & Tropical Garden": "00001",
+   "Lauderdale Luxe Retreat- spacious 4 bedroom with pool": "00001"
+  }
+ },
+ "central": {
+  "checked": "2026-12-12",
+  "timezone": "America/New_York",
+  "source": "Vrbo US desktop search, sorted by Recommended",
+  "party": {
+   "adults": 9,
+   "infants": 1,
+   "age": 1
+  },
+  "minimumBedrooms": 4,
+  "currency": "USD",
+  "evidence": "Stay totals in USD in the order shown under windows. All fees included is the Vrbo display label. Tax and checkout amounts remain unverified. Null means absent from these filtered results. Distances and walk times are listing estimates.",
+  "method": "Manually framed the coastline with Vrbo’s search-as-map-moves enabled. Kept identical bounds, changed dates with the calendar and scrolled all matching result cards for each stay. Excluded recommendations that missed minimum filters. Followed promising entries to their listings. Separate 3+ BR and 2+ BR tests below.",
+  "area": "Port Everglades through Dania, Hollywood Beach, Hallandale Beach and Golden Beach to the Sunny Isles border.",
+  "geography": "Southwest 25.89715, -80.12640 to northeast 26.13566, -79.94912. Extends into Fort Lauderdale and beyond Golden Beach. Counts include spillover into adjacent regions. Wider main-date map tested western approaches.",
+  "limits": "Describes all displayed matches in these map views at check time. Vrbo may hide inventory or place pins approximately. Pair searches were targeted. No assurance of exhaustive combinations, room availability, taxes, same floor, visitor policy or uninterrupted pedestrian routes.",
+  "windows": [
+   {
+    "start": "2026-12-25",
+    "end": "2026-12-31",
+    "priced": 12,
+    "pages": [
+     12
+    ],
+    "url": "https://www.vrbo.com/search?startDate=2026-12-25&endDate=2026-12-31&adults=9&children=1_1&bedroom_count_gt=4&sort=RECOMMENDED&latLong=26.01647%2C-80.03776&previousRegionId=183098&mapBounds=25.89715%2C-80.1264&mapBounds=26.13566%2C-79.94912&dateSelectedByUser=true"
+   },
+   {
+    "start": "2026-12-25",
+    "end": "2027-01-01",
+    "priced": 14,
+    "pages": [
+     14
+    ],
+    "url": "https://www.vrbo.com/search?startDate=2026-12-25&endDate=2027-01-01&adults=9&children=1_1&bedroom_count_gt=4&sort=RECOMMENDED&latLong=26.01647%2C-80.03776&previousRegionId=183098&mapBounds=25.89715%2C-80.1264&mapBounds=26.13566%2C-79.94912&dateSelectedByUser=true"
+   },
+   {
+    "start": "2026-12-26",
+    "end": "2027-01-01",
+    "priced": 12,
+    "pages": [
+     12
+    ],
+    "url": "https://www.vrbo.com/search?startDate=2026-12-26&endDate=2027-01-01&adults=9&children=1_1&bedroom_count_gt=4&sort=RECOMMENDED&latLong=26.01647%2C-80.03776&previousRegionId=183098&mapBounds=25.89715%2C-80.1264&mapBounds=26.13566%2C-79.94912&dateSelectedByUser=true"
+   },
+   {
+    "start": "2026-12-26",
+    "end": "2027-01-02",
+    "priced": 15,
+    "pages": [
+     15
+    ],
+    "url": "https://www.vrbo.com/search?startDate=2026-12-26&endDate=2027-01-02&adults=9&children=1_1&bedroom_count_gt=4&sort=RECOMMENDED&latLong=26.01647%2C-80.03776&previousRegionId=183098&mapBounds=25.89715%2C-80.1264&mapBounds=26.13566%2C-79.94912&dateSelectedByUser=true"
+   },
+   {
+    "start": "2026-12-27",
+    "end": "2027-01-02",
+    "priced": 11,
+    "pages": [
+     11
+    ],
+    "url": "https://www.vrbo.com/search?startDate=2026-12-27&endDate=2027-01-02&adults=9&children=1_1&bedroom_count_gt=4&sort=RECOMMENDED&latLong=26.01647%2C-80.03776&previousRegionId=183098&mapBounds=25.89715%2C-80.1264&mapBounds=26.13566%2C-79.94912&dateSelectedByUser=true"
+   }
+  ],
+  "totals": {
+   "priced": 64,
+   "distinctListingIds": 16,
+   "centralListingIds": 11,
+   "likelyDuplicateIds": [
+    3003845,
+    4901775
+   ]
+  },
+  "candidates": [
+   {
+    "id": "3003845",
+    "name": "Beachfront by Boardwalk, Heated Pool/Gameroom",
+    "url": "https://www.vrbo.com/3003845",
+    "stay": [
+     23778,
+     26899,
+     25001,
+     27949,
+     25409
+    ],
+    "decision": "Keep as the Broadwalk benchmark. Confirm final tax-inclusive price and path before booking.",
+    "layout": "6 BR, 7 beds. Private pool and game room.",
+    "beach": "The beach and Broadwalk are a short walk from this house. Vrbo gives 1 minute and 0.2 km. Do not treat this as sand at the back door.",
+    "food": "Vrbo walking times are 3 min to Why Not? and Mamacita’s, 5 to Elaleph Coffee Haus and 9 to Le Tub.",
+    "nightly": [
+     3963,
+     3843,
+     4167,
+     3993,
+     4235
+    ]
+   },
+   {
+    "id": "4901775",
+    "name": "Beachfront by Boardwalk/Heated Pool/Gameroom - N",
+    "url": "https://www.vrbo.com/4901775",
+    "stay": [
+     24937,
+     28210,
+     25001,
+     29311,
+     26647
+    ],
+    "decision": "Likely same property as 3003845. Same map pin, room count, description and area distances. Do not count as independent inventory.",
+    "layout": "6 BR, 7 beds.",
+    "beach": "Same 1 min and 0.2 km estimate as 3003845.",
+    "food": "Mamacita’s 3 min and Elaleph Coffee Haus 5 min per Vrbo.",
+    "nightly": [
+     4156,
+     4030,
+     4167,
+     4187,
+     4441
+    ]
+   },
+   {
+    "id": "2256764",
+    "name": "Waterfront 7BR | Pool | Beach 7 Min Walk",
+    "url": "https://www.vrbo.com/2256764",
+    "stay": [
+     25517,
+     27053,
+     24108,
+     26089,
+     22684
+    ],
+    "decision": "Secondary option if a longer walk is acceptable. Dec 27–Jan 2 showed nonrefundable. Check tax before comparing to $25k.",
+    "layout": "Sleeps 14 in 7 bedrooms. Five kings and two rooms with two queens each. 5.5 baths. Pool.",
+    "rating": "9.4/10 from 19",
+    "beach": "Hollywood Lakes on the mainland. Vrbo result says 13 minutes, detail page says 10 minutes and 0.9 km, title and one guest say 7 minutes. Confirm bridge route.",
+    "food": "Vrbo estimates a 14-minute walk to Why Not?, Elaleph Coffee Haus and Mamacita’s, 17 minutes to Le Tub.",
+    "nightly": [
+     4253,
+     3865,
+     4018,
+     3727,
+     3781
+    ]
+   },
+   {
+    "id": "3499388",
+    "name": "Furnished Waterfront Rental House with Dock and Boat Access",
+    "url": "https://www.vrbo.com/3499388",
+    "stay": [
+     null,
+     19461,
+     null,
+     19736,
+     null
+    ],
+    "decision": "Hold unless host can demonstrate pedestrian access. Only surfaced for seven nights. Dec 25–Jan 1 showed partial refund before Dec 18.",
+    "layout": "5 BR, 7 bathrooms, sleeps 12, three kings, a queen, a double and office space.",
+    "beach": "Mainland Hollywood Lakes on the Intracoastal. Search says 6 min walk but listing gives 0.4 km and 1 min drive. Distance across the water may be misleading.",
+    "food": "Vrbo lists drives of 6 minutes to Patagonia Nahuen, Diplomat Prime and ETARU, 8 min to Logan’s. No verified walk to a food cluster.",
+    "nightly": [
+     null,
+     2780,
+     null,
+     2819,
+     null
+    ]
+   },
+   {
+    "id": "2540221",
+    "name": "Charming Waterfront 5BR/4BTH Villa North of Miami",
+    "url": "https://www.vrbo.com/2540221",
+    "stay": [
+     20017,
+     24057,
+     20615,
+     24648,
+     21213
+    ],
+    "decision": "Hold. One 4/10 review, inconsistent bath count and unverified ocean access.",
+    "layout": "5 BR, sleeps 10. Header says 4 baths and description says 5.5.",
+    "beach": "Vrbo labels it on the beach and says 1 min to Hallandale Beach. Host describes an 85-foot boating waterfront. Verify actual address and beach route.",
+    "food": "If map pin is accurate, Terrazas 1 min, Patagonia Nahuen 5 min and Padrino’s 9 min on foot.",
+    "nightly": [
+     3336,
+     3437,
+     3436,
+     3521,
+     3536
+    ]
+   },
+   {
+    "id": "3720928",
+    "name": "Beautiful House w/Pool Near The Beach",
+    "url": "https://www.vrbo.com/3720928",
+    "stay": [
+     6752,
+     7320,
+     6314,
+     7320,
+     6752
+    ],
+    "decision": "Budget fallback only. Confirm the bridge route and investigate the 6/10 rating.",
+    "layout": "5 bedrooms, 6 beds, private pool.",
+    "beach": "Mainland, search card says 11 min on foot vs 9 min on listing page.",
+    "food": "Host mentions nearby restaurants. No verified walking time.",
+    "nightly": [
+     1125,
+     1046,
+     1052,
+     1046,
+     1125
+    ]
+   },
+   {
+    "id": "2256765",
+    "name": "Luxe Modern Design 5000sf/Heated pool/Gameroom",
+    "url": "https://www.vrbo.com/2256765",
+    "stay": [
+     29000,
+     32365,
+     29170,
+     33114,
+     29563
+    ],
+    "decision": "Hollywood Lakes. Above budget.",
+    "nightly": [
+     4833,
+     4624,
+     4862,
+     4731,
+     4927
+    ]
+   },
+   {
+    "id": "2362854",
+    "name": "Lifestyle Villa on the water",
+    "url": "https://www.vrbo.com/2362854",
+    "stay": [
+     14217,
+     16496,
+     14217,
+     16496,
+     14217
+    ],
+    "decision": "Hallandale Beach, 6 min drive to beach.",
+    "nightly": [
+     2370,
+     2357,
+     2370,
+     2357,
+     2370
+    ]
+   },
+   {
+    "id": "2751885",
+    "name": "8500sf Intracoastal Mansion/Cinema/Dock/Pool",
+    "url": "https://www.vrbo.com/2751885",
+    "stay": [
+     45981,
+     52054,
+     48079,
+     53676,
+     48655
+    ],
+    "decision": "3 min drive to beach. Above budget.",
+    "nightly": [
+     7664,
+     7436,
+     8013,
+     7668,
+     8109
+    ]
+   },
+   {
+    "id": "3428289",
+    "name": "A Designers 5 Bedroom Home - Heated Pool/BBQ/ Boat Dock 55ft",
+    "url": "https://www.vrbo.com/3428289",
+    "stay": [
+     35626,
+     39620,
+     35626,
+     39620,
+     35626
+    ],
+    "decision": "8 min drive to beach. Above budget.",
+    "nightly": [
+     5938,
+     5660,
+     5938,
+     5660,
+     5938
+    ]
+   },
+   {
+    "id": "5346502",
+    "name": "Waterfront Hallendale Beach Modern Stylish Home, Grill & Pool",
+    "url": "https://www.vrbo.com/5346502",
+    "stay": [
+     null,
+     null,
+     16319,
+     17662,
+     16643
+    ],
+    "decision": "11 min drive to beach.",
+    "nightly": [
+     null,
+     null,
+     2720,
+     2523,
+     2774
+    ]
+   },
+   {
+    "id": "4091657",
+    "name": "Walk to beach / Heated Pool / Ample residence / Marlin Key",
+    "url": "https://www.vrbo.com/4091657",
+    "stay": [
+     12679,
+     13613,
+     null,
+     13976,
+     null
+    ],
+    "decision": "Fort Lauderdale overlap. Vrbo says 11 min drive to beach.",
+    "food": "B Ocean and Wreck Bar 12 min, Riva 14 min, Olive & Sea 17 min on foot per Vrbo.",
+    "beach": "Vrbo estimates 15 minutes to Fort Lauderdale Beach. Site estimate of 10 minutes appears optimistic.",
+    "nightly": [
+     2113,
+     1945,
+     null,
+     1997,
+     null
+    ],
+    "screen": "Flex alternative. Vrbo shows Fort Lauderdale Beach 15 minutes on foot, B Ocean and Wreck Bar 12 minutes and Riva 14 minutes."
+   },
+   {
+    "id": "5434660",
+    "name": "Walk To Beach / Heated Pool / Serenity at its Finest / Mango Key",
+    "url": "https://www.vrbo.com/5434660",
+    "stay": [
+     13358,
+     15931,
+     null,
+     16678,
+     null
+    ],
+    "decision": "Fort Lauderdale overlap. Vrbo says 7 min drive to beach.",
+    "nightly": [
+     2226,
+     2276,
+     null,
+     2383,
+     null
+    ],
+    "screen": "Flex alternative. Vrbo lists Fort Lauderdale Beach 11 minutes on foot or 0.9 km, B Ocean and Wreck Bar 10 minutes and The Shorely 14 minutes. Score 7.4/10 from three external reviews."
+   },
+   {
+    "id": "4942898",
+    "name": "Luxury 7BR Waterfront Villa w/ Rooftop, Pool & Dock",
+    "url": "https://www.vrbo.com/4942898",
+    "stay": [
+     45442,
+     53672,
+     47820,
+     55637,
+     49360
+    ],
+    "decision": "Fort Lauderdale overlap. 5 min drive, over budget."
+   },
+   {
+    "id": "2988923",
+    "name": "Spectacular Tropical Glass…",
+    "url": "https://www.vrbo.com/2988923",
+    "stay": [
+     null,
+     27439,
+     null,
+     26172,
+     null
+    ],
+    "decision": "Fort Lauderdale overlap. 6 min drive, over budget.",
+    "screen": "Above cap for both seven-night windows."
+   },
+   {
+    "id": "4069383",
+    "name": "Amazing Waterfront Home with Generous Outdoor Space in Seven Isles/Las Olas",
+    "url": "https://www.vrbo.com/4069383",
+    "stay": [
+     null,
+     null,
+     28628,
+     null,
+     null
+    ],
+    "decision": "Fort Lauderdale overlap. 9 min drive, over budget.",
+    "screen": "Above $25k before separately unverified taxes. Seven Isles waterfront, not evidence of sand access."
+   }
+  ],
+  "westernBuffer": {
+   "start": "2026-12-26",
+   "end": "2027-01-01",
+   "url": "https://www.vrbo.com/search?startDate=2026-12-26&endDate=2027-01-01&adults=9&children=1_1&bedroom_count_gt=4&sort=RECOMMENDED&latLong=26.01647%2C-80.08063&previousRegionId=183098&mapBounds=25.89715%2C-80.16927&mapBounds=26.13566%2C-79.99199",
+   "priced": 32,
+   "additional": 20,
+   "decision": "Scrolled all 32 cards. No additional property advertised a verified short walk to the sand. Names shortened for reference.",
+   "extras": [
+    {
+     "name": "Waterfront Paradise w/pool and hot tub",
+     "url": "https://www.vrbo.com/1939581"
+    },
+    {
+     "name": "4 bedroom near FTL marine center & Port Everglades",
+     "url": "https://www.vrbo.com/2562112"
+    },
+    {
+     "name": "Lux Miami Villa - 10min to Beach",
+     "url": "https://www.vrbo.com/2873700"
+    },
+    {
+     "name": "Luxury 5 Villa Heated Pool near Beach & Casino",
+     "url": "https://www.vrbo.com/3122186"
+    },
+    {
+     "name": "9BR Opulent Villa Emerald",
+     "url": "https://www.vrbo.com/3260901"
+    },
+    {
+     "name": "Freedom House Urban Oasis",
+     "url": "https://www.vrbo.com/3550694"
+    },
+    {
+     "name": "5 Million Dollar Villa!",
+     "url": "https://www.vrbo.com/3766687"
+    },
+    {
+     "name": "Luxury 5BR Heated pool Playground",
+     "url": "https://www.vrbo.com/3883624"
+    },
+    {
+     "name": "Great Location Heated Pool near Hollywood Beach",
+     "url": "https://www.vrbo.com/4322368"
+    },
+    {
+     "name": "Waterfront House Arcades, Tiki & Firepit, Golf",
+     "url": "https://www.vrbo.com/4754596"
+    },
+    {
+     "name": "Miami Spacious 4BR Retreat",
+     "url": "https://www.vrbo.com/4941584"
+    },
+    {
+     "name": "Salty Fox",
+     "url": "https://www.vrbo.com/4982597"
+    },
+    {
+     "name": "Lux Miami Villa Heated Pool",
+     "url": "https://www.vrbo.com/4996060"
+    },
+    {
+     "name": "Villa Onyx",
+     "url": "https://www.vrbo.com/5029163"
+    },
+    {
+     "name": "Luxury 6BR Near Beach w/ Pool & Game Room",
+     "url": "https://www.vrbo.com/5172416"
+    },
+    {
+     "name": "Modern luxe home Heated pool",
+     "url": "https://www.vrbo.com/5527059"
+    },
+    {
+     "name": "Casa Las Olas",
+     "url": "https://www.vrbo.com/5593794"
+    },
+    {
+     "name": "Villa Utopia Waterfront Pool",
+     "url": "https://www.vrbo.com/5595951"
+    },
+    {
+     "name": "Spacious 5bedroom house in amazing Hollywood",
+     "url": "https://www.vrbo.com/5605366"
+    },
+    {
+     "name": "Fort Lauderdale 8BR Duplex",
+     "url": "https://www.vrbo.com/9817629ha"
+    }
+   ]
+  },
+  "pair": {
+   "start": "2026-12-27",
+   "end": "2027-01-02",
+   "area": "Hollywood Beach near Charnow Park",
+   "subtotal": 9902,
+   "decision": "A two-home fallback with five closed bedrooms across two bookings. Map pins roughly 180 m apart by the visible scale. Verify addresses, route, visitor rules, taxes and both bookings together. The weaker apartment rating matters.",
+   "method": "A three-bedroom result in the additional recommendations was checked separately using a 3+ bedroom minimum and the full group, then again for five adults and the infant. Scanned 16 priced map hits for the other four adults in the immediate area. The nearest apparent match with two private bedrooms was Coastal Sunset. Room and stay totals confirmed on both property pages.",
+   "anchorSearch": "https://www.vrbo.com/search?startDate=2026-12-27&endDate=2027-01-02&adults=5&children=1_1&sort=RECOMMENDED&dateSelectedByUser=true&destination=Hollywood+Beach+Theatre%2C+Hollywood%2C+Florida%2C+United+States+of+America&regionId=553248633877751417&latLong=26.019539%2C-80.115209&bedroom_count_gt=3",
+   "partnerSearch": "https://www.vrbo.com/search?startDate=2026-12-27&endDate=2027-01-02&adults=4&sort=RECOMMENDED&dateSelectedByUser=true&bedroom_count_gt=2&latLong=26.0199%2C-80.12208&previousRegionId=553248633877751417&mapBounds=26.00804%2C-80.1309&mapBounds=26.03175%2C-80.11327",
+   "units": [
+    {
+     "name": "Surf Side Beach House + Steps to sand & free parking!",
+     "url": "https://www.vrbo.com/4535771",
+     "party": "5 adults + infant. Also quoted for 9 adults and the infant at the same price.",
+     "stay": 6516,
+     "layout": "3 bedrooms with king, king and two queens. 3 bathrooms and queen sofa bed. Advertised capacity 10.",
+     "rating": "10/10 from 15 verified reviews",
+     "beach": "Vrbo gives a 1 min walk to Hollywood Beach and North Broadwalk, 3 min to Charnow Park.",
+     "food": "Broadwalk Restaurant & Grille 1 min, Nick’s Bar & Grill 2 min, Margaritaville Coffee Shop 4 min on foot.",
+     "terms": "Full refund before Dec 13. Partial refund before Dec 20. Confirm terms and cutoff for the final party size.",
+     "photos": [
+      "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/e0efc720.jpg",
+      "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/48fb5e69.jpg",
+      "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/846092ad.jpg",
+      "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/ed24e6b2.jpg",
+      "https://media.vrbo.com/lodging/115000000/114950000/114943500/114943434/7e0d9a01.jpg"
+     ]
+    },
+    {
+     "name": "Coastal Sunset · Exclusive Apartment",
+     "url": "https://www.vrbo.com/pdp/lo/100924322",
+     "party": "4 adults",
+     "stay": 3386,
+     "layout": "2 bedrooms with one king and one queen. Verify two distinct bedrooms at booking.",
+     "rating": "6.8/10 from 90",
+     "beach": "1 min walk to Hollywood Beach and North Broadwalk, 2 min to Charnow Park.",
+     "food": "Broadwalk Restaurant & Grille 6 min, Nick’s and Margaritaville Coffee Shop 7 min on foot.",
+     "terms": "Nonrefundable rate. $100 deposit and service fee of $28.25/night listed at property. Check if fee is already included. Optional covered self-parking $19.26/night.",
+     "photos": [
+      "https://media.vrbo.com/lodging/101000000/100930000/100924400/100924322/51d5e8bc.jpg",
+      "https://media.vrbo.com/lodging/101000000/100930000/100924400/100924322/w2047h1364x1y1-6705c176.jpg",
+      "https://media.vrbo.com/lodging/101000000/100930000/100924400/100924322/w2047h1364x1y1-552413df.jpg",
+      "https://media.vrbo.com/lodging/101000000/100930000/100924400/100924322/w4027h3024x3y0-aad15e8d.jpg",
+      "https://media.vrbo.com/lodging/101000000/100930000/100924400/100924322/w2047h1364x1y1-9e895b8b.jpg"
+     ]
+    }
+   ],
+   "partnerAlternates": "Costa Hollywood $3,144, Vista Del Mar by Atlantikos $2,226, two-master-bedroom property 5514770 $3,281, 5515406 $2,933 and 5331786 $4,617 were farther away by map. The Sunrise showed only one bedroom despite the filter."
+  }
+ },
+ "extension": {
+  "checked": "2026-12-12",
+  "timezone": "America/New_York",
+  "source": "Vrbo US desktop search, sorted by Recommended",
+  "party": {
+   "adults": 9,
+   "infants": 1,
+   "age": 1
+  },
+  "minimumBedrooms": 4,
+  "currency": "USD",
+  "evidence": "Dates below follow chronological order. Each map pin price is a rounded nightly amount. Search-card stay prices include fees. Taxes and final checkout were not verified. An absent pin does not establish unavailability.",
+  "method": "Counted priced map pins in every results page, ignoring fillers explicitly labeled sold out. Deduplicated across dates by map title after removing the nightly price. Different titles may be duplicate homes. Used marker placement and title to screen coastal prospects, then checked selected cards and listing pages.",
+  "area": "Northern extension from Pompano through Hillsboro, Deerfield, Boca, Highland Beach and Delray",
+  "geography": "Deerfield Beach Pier destination (6127757), centered on 26.3164, -80.0756. Core map centered near 26.273, -80.171 at zoom 11.02, approximate displayed extent 26.10–26.45 N and -80.31 to -80.035 W. Inspected northern extension coastal markers from 26.215 N and east of -80.102 W. Delray Beach special listing search covered 26.46 N separately.",
+  "limits": "The ranked hub includes spillover into Fort Lauderdale and inland homes. Individual city searches and a finely tiled coast remain open. Delray #2373711 was tested directly and excluded from ranked-hub counts. Drive to Miami requires separate checking.",
+  "windows": [
+   {
+    "start": "2026-12-25",
+    "end": "2026-12-31",
+    "priced": 37,
+    "pages": [
+     37
+    ],
+    "soldOutPins": 13,
+    "url": "https://www.vrbo.com/search?destination=Deerfield+Beach+Pier%2C+Deerfield+Beach%2C+Florida%2C+United+States+of+America&startDate=2026-12-25&endDate=2026-12-31&adults=9&children=1_1&regionId=6127757&sort=RECOMMENDED&latLong=26.316405%2C-80.075646&bedroom_count_gt=4"
+   },
+   {
+    "start": "2026-12-25",
+    "end": "2027-01-01",
+    "priced": 39,
+    "pages": [
+     39
+    ],
+    "soldOutPins": 11,
+    "url": "https://www.vrbo.com/search?destination=Deerfield+Beach+Pier%2C+Deerfield+Beach%2C+Florida%2C+United+States+of+America&startDate=2026-12-25&endDate=2027-01-01&adults=9&children=1_1&regionId=6127757&sort=RECOMMENDED&latLong=26.316405%2C-80.075646&bedroom_count_gt=4"
+   },
+   {
+    "start": "2026-12-26",
+    "end": "2027-01-01",
+    "priced": 39,
+    "pages": [
+     39
+    ],
+    "soldOutPins": 11,
+    "url": "https://www.vrbo.com/search?destination=Deerfield+Beach+Pier%2C+Deerfield+Beach%2C+Florida%2C+United+States+of+America&startDate=2026-12-26&endDate=2027-01-01&adults=9&children=1_1&regionId=6127757&sort=RECOMMENDED&latLong=26.316405%2C-80.075646&bedroom_count_gt=4"
+   },
+   {
+    "start": "2026-12-26",
+    "end": "2027-01-02",
+    "priced": 43,
+    "pages": [
+     43
+    ],
+    "soldOutPins": 7,
+    "url": "https://www.vrbo.com/search?destination=Deerfield+Beach+Pier%2C+Deerfield+Beach%2C+Florida%2C+United+States+of+America&startDate=2026-12-26&endDate=2027-01-02&adults=9&children=1_1&regionId=6127757&sort=RECOMMENDED&latLong=26.316405%2C-80.075646&bedroom_count_gt=4"
+   },
+   {
+    "start": "2026-12-27",
+    "end": "2027-01-02",
+    "priced": 42,
+    "pages": [
+     42
+    ],
+    "soldOutPins": 8,
+    "url": "https://www.vrbo.com/search?destination=Deerfield+Beach+Pier%2C+Deerfield+Beach%2C+Florida%2C+United+States+of+America&startDate=2026-12-27&endDate=2027-01-02&adults=9&children=1_1&regionId=6127757&sort=RECOMMENDED&latLong=26.316405%2C-80.075646&bedroom_count_gt=4"
+   }
+  ],
+  "totals": {
+   "pages": 5,
+   "pricedPins": 200,
+   "soldOutFillers": 50,
+   "distinctPricedTitles": 54,
+   "titlesAlsoInFortLauderdaleBeach": 48,
+   "uniqueTitlesAcrossBoth": 84
+  },
+  "candidates": [
+   {
+    "name": "Direct Oceanfront newly remodeled estate",
+    "url": "https://www.vrbo.com/2581017",
+    "area": "Highland Beach",
+    "stay": [
+     21379,
+     24852,
+     20390,
+     24852,
+     21379
+    ],
+    "stage": "Each stay priced on a corresponding search card. The December 27 listing offered a request to book. Acceptance and taxes unresolved.",
+    "layout": "6BR, sleeps 12. Three kings and three queens, 5.5 baths. Kitchen, lawn, private heated pool. Listing claims 6,000 square feet.",
+    "beach": "Direct oceanfront per listing and guest review. Vrbo gives a one-minute walk to Atlantic Dunes Park Beach.",
+    "food": "Vrbo lists Latitudes at Delray Sands and Cabanas Bar and Grille six minutes on foot. Next three restaurant examples require drives. No cafe cluster established.",
+    "rating": "4/10 from one verified stay in November 2023, reviewed Dec 22, 2023. Host acceptance field 0% when checked.",
+    "decision": "High-risk hold. Guest reported ant traps within child reach, discolored water, hot water issues, failed air conditioning, a dirty pool and poor host response. Current condition unknown.",
+    "screen": "High-risk hold. Only verified review reported serious issues, including ant traps within child reach. See vrbo-extension.json."
+   },
+   {
+    "name": "Charming Delray Beach House",
+    "url": "https://www.vrbo.com/2373711",
+    "searchExample": "https://www.vrbo.com/search?startDate=2026-12-26&endDate=2027-01-01&selected=69389534&regionId=7640&adults=9&children=1_1&destination=Delray+Beach%2C+Florida%2C+United+States+of+America&sort=RECOMMENDED",
+    "stage": "Directly tested listing with nine adults and one child age one. Each of the five date windows returned a check-in restriction on the selected property and a sold-out map marker.",
+    "layout": "5BR, nine beds, sleeps 10. A three-bedroom main house and two-bedroom guest house share a courtyard with a heated saltwater pool and spa. 3.5 baths.",
+    "rating": "10/10 from 25 reviews.",
+    "beach": "Delray Public Beach 3 min, 0.3 km.",
+    "food": "Atlantic Avenue 3 min, Boston’s 4 min, Pura Vida Miami 5 min, Deck 84 9 min on foot via Vrbo neighborhood information.",
+    "decision": "Exclude on dates. An apparently selectable calendar was contradicted by the dated search response."
+   }
+  ],
+  "titleCode": "Each digit counts priced pins with this normalized title in the corresponding date window. Zero means absent, not confirmed unavailable. A two means there were two pins with this title.",
+  "titles": {
+   "Amazing Waterfront Home with Generous Outdoor Space in Seven Isles/Las Olas": "00100",
+   "Fort Lauderdale 8BR Duplex for 24 | 2 Saltwater Pools, Near Las Olas & Beach": "11111",
+   "Casa Las Olas | Pool, Hot Tub & Cold Plunge Pool": "11111",
+   "Freedom House • Urban Oasis • Eclectic Retreat • Fort Lauderdale FL • SLEEPS 25!": "11111",
+   "A beautiful beach paradise": "11111",
+   "Magnificent estate in the prestigious area.2 miles from the beach .": "11111",
+   "Luxury 7BR Waterfront Villa w/ Rooftop, Pool & Dock – Sleeps 14 near Las Olas": "11111",
+   "Waterfront Luxury Retreat on the Intracoastal": "11111",
+   "Waterfront Residence / Heated Pool / grand outdoor / Lime Key": "11111",
+   "\"MIA Casa\"! 4BR 3Bath 2500Sqft home 5 min to Beach": "11111",
+   "Villa Allure - Luxury Beach Villa with Heated Pool & Spa and Rooftop": "11111",
+   "4BR Fort Lauderdale Townhome | Heated Pool": "22222",
+   "Luxury 5 Villa Heated Pool near Beach & Casino": "00111",
+   "Great for Large Gatherings–Sleeps 30–PalmWaveStays": "11111",
+   "★★★★★ Spacious Modern Coastal Retreat w/ Pool Minutes from the Beach- NO SMOKING": "00100",
+   "Salty Fox – 5BD Oasis w/ Spa, Beach & Downtown": "11111",
+   "Hot Tub! Roof Top w/ Firepit and Water Front Views": "00222",
+   "Spacious 7-bedroom house in amazing Fort Lauderdale with AC": "11111",
+   "Heated Salt Water Pool - 1.5 Miles to the Beach": "11111",
+   "Bel Air Beauty: 4BR, Private Pool & Comfort Steps from the Beach - NO SMOKING": "00100",
+   "4-bedroom 3 bathroom room house with AC with Private Pool in great Pompano Beach": "11111",
+   "Pompano beach, Florida house": "11111",
+   "Great for Large Gatherings–Sleeps 19–PalmWaveStays": "00111",
+   "Modern luxe home | Heated pool | Game room": "11111",
+   "Modern 4BR Home w/ Pool, Games near Beach & FLL": "11111",
+   "\"MIA GETAWAY!\" 4BR 2100Sqft in Fort Lauderdale": "11111",
+   "5BR | Theater + Arcade | Heated Pool & Hot Tub": "11111",
+   "\"MIA Retreat\"! 4BR 2300Sqft in Ft Lauderdale": "11111",
+   "4 bedroom, 2 bath, king bed, near FTL marine center & Port Everglades": "00111",
+   "Private gated house close to the beach. 5 bed rooms , 4 bathrooms , POMPANO": "11111",
+   "Home w Guest House Managed by BNR Vacation Rentals": "11100",
+   "4-bedroom Beach Mansion 3 minute Drive to perfect Pompano Beach": "11111",
+   "Deluxe Haven: Modern Elegance & Comfort, Beach": "11111",
+   "Bliss by V • Luxury Retreat • 5 Mi to Beach": "11111",
+   "Walk to beach / Heated Pool / Ample residence / Marlin Key": "11010",
+   "Waterfront Compound / 2 Heated Pools / SaltAire & Lime Keys": "11010",
+   "Waterfront | Heated pool | Dock Access | Your Own Resort | SaltAire Key | RESlDENCES": "11010",
+   "Walk To Beach / Heated Pool / Serenity at its Finest / Mango Key": "11010",
+   "New Luxurious Modern Home with Custom Glass Elevator To The Rooftop Veranda": "01010",
+   "Spacious Luxury Oasis Getaway w/pool 15 mins from beach": "11000",
+   "Spectacular Tropical Glass Masterpiece ~ Heated Pool ~ Game Room ~ Private Dock!": "01010",
+   "Heated Pool, Sunny Escape, 4 bedroom, 9 beds, 4 bathrooms": "10000",
+   "4BD Villa: 4-Hole Mini Putt, Heated Salt Pool, Wooden Playset": "00010",
+   "Caribbean Paradise Compound | Pool, Hot Tub & Bar": "00001",
+   "Fort Lauderdale Beach 8BR Modern Retreat": "00001",
+   "Modern 8Br Beach Home": "00001",
+   "Blackrock Lux ~ High-End Designer Oasis ~ 7min from Airport ~ EV Charger": "00001",
+   "Lauderdale Luxe Retreat- spacious 4 bedroom with pool": "00001",
+   "Renovated house w/ saltwater pool & huge backyard In Coral Springs": "11111",
+   "A Place You'll Surely Enjoy! 4 Relaxing Units, Short Drive to Boca Tierra Park": "11111",
+   "Direct Oceanfront newly remodeled estate": "11111",
+   "Beautiful Two-Story Waterfront Home 4 BR And 3 1/2 Bath with pool and hot tub. .": "01010",
+   "Spacious 5-bedroom house in wonderful Lauderhill with AC": "00001",
+   "Family Paradise | Pool •Tennis CT •Treehouse & Fire Pit": "00001"
+  }
+ },
+ "barrier": {
+  "checked": "2026-12-12",
+  "timezone": "America/New_York",
+  "source": "Vrbo US desktop search, sorted by Recommended",
+  "party": {
+   "adults": 9,
+   "infants": 1,
+   "age": 1
+  },
+  "minimumBedrooms": 4,
+  "currency": "USD",
+  "evidence": "The search-card prices include fees. Taxes and checkout were not verified. Distinct listing IDs can represent the same house.",
+  "method": "Panned and zoomed the live Vrbo map so the western edge sat near the Intracoastal, including a few inland neighborhoods. Eastern margin runs over open ocean. Verified both mapBounds coordinates and the party, dates and bedroom minimum on all five searches. Opened the result card for every returned pin and captured the listing path and displayed total for the stay. Each stay array follows windows order. Null means not returned.",
+  "area": "Fort Lauderdale beach barrier from Port Everglades through Lauderdale-by-the-Sea",
+  "mapBounds": {
+   "south": 26.08191,
+   "west": -80.11667,
+   "north": 26.2231,
+   "east": -80.00589
+  },
+  "totals": {
+   "pages": 5,
+   "pricedPins": 49,
+   "distinctListingIds": 16,
+   "additionalTitlesBeyondFortLauderdale": 0
+  },
+  "comparison": "All 49 title and date pairs also appeared in the larger Fort Lauderdale Beach search. Exclude this second pass from unique property counts.",
+  "windows": [
+   {
+    "start": "2026-12-25",
+    "end": "2026-12-31",
+    "priced": 10,
+    "url": "https://www.vrbo.com/search?startDate=2026-12-25&endDate=2026-12-31&adults=9&children=1_1&bedroom_count_gt=4&sort=RECOMMENDED&latLong=26.15253%2C-80.06128&previousRegionId=6221384&mapBounds=26.08191%2C-80.11667&mapBounds=26.2231%2C-80.00589&dateSelectedByUser=true"
+   },
+   {
+    "start": "2026-12-25",
+    "end": "2027-01-01",
+    "priced": 11,
+    "url": "https://www.vrbo.com/search?startDate=2026-12-25&endDate=2027-01-01&adults=9&children=1_1&bedroom_count_gt=4&sort=RECOMMENDED&latLong=26.15253%2C-80.06128&previousRegionId=6221384&mapBounds=26.08191%2C-80.11667&mapBounds=26.2231%2C-80.00589&dateSelectedByUser=true"
+   },
+   {
+    "start": "2026-12-26",
+    "end": "2027-01-01",
+    "priced": 9,
+    "url": "https://www.vrbo.com/search?startDate=2026-12-26&endDate=2027-01-01&adults=9&children=1_1&bedroom_count_gt=4&sort=RECOMMENDED&latLong=26.15253%2C-80.06128&previousRegionId=6221384&mapBounds=26.08191%2C-80.11667&mapBounds=26.2231%2C-80.00589"
+   },
+   {
+    "start": "2026-12-26",
+    "end": "2027-01-02",
+    "priced": 11,
+    "url": "https://www.vrbo.com/search?startDate=2026-12-26&endDate=2027-01-02&adults=9&children=1_1&bedroom_count_gt=4&sort=RECOMMENDED&latLong=26.15253%2C-80.06128&previousRegionId=6221384&mapBounds=26.08191%2C-80.11667&mapBounds=26.2231%2C-80.00589&dateSelectedByUser=true"
+   },
+   {
+    "start": "2026-12-27",
+    "end": "2027-01-02",
+    "priced": 8,
+    "url": "https://www.vrbo.com/search?startDate=2026-12-27&endDate=2027-01-02&adults=9&children=1_1&bedroom_count_gt=4&sort=RECOMMENDED&latLong=26.15253%2C-80.06128&previousRegionId=6221384&mapBounds=26.08191%2C-80.11667&mapBounds=26.2231%2C-80.00589&dateSelectedByUser=true"
+   }
+  ],
+  "candidates": [
+   {
+    "name": "Magnificent estate in the prestigious area.2 miles from the beach .",
+    "url": "https://www.vrbo.com/2762266",
+    "screen": "Inland. Vrbo shows Fort Lauderdale Beach 3.3 km or a six-minute drive, Seasons 52 a 12-minute walk and Tamarindo Harbor 19 minutes on foot.",
+    "stay": [
+     13674,
+     15844,
+     13674,
+     15844,
+     13674
+    ]
+   },
+   {
+    "name": "Waterfront Luxury Retreat on the Intracoastal",
+    "url": "https://www.vrbo.com/1827051",
+    "screen": "Above cap every window. Intracoastal frontage.",
+    "stay": [
+     30657,
+     34386,
+     31732,
+     35407,
+     32806
+    ]
+   },
+   {
+    "name": "Waterfront Residence / Heated Pool / grand outdoor / Lime Key",
+    "url": "https://www.vrbo.com/4464999",
+    "screen": "Above cap every window. Canal dock access is not a beach.",
+    "stay": [
+     25456,
+     27377,
+     27472,
+     28320,
+     27740
+    ]
+   },
+   {
+    "name": "Villa Allure - Luxury Beach Villa with Heated Pool & Spa and Rooftop",
+    "url": "https://www.vrbo.com/5525675",
+    "screen": "Above cap every window, starting over $36k.",
+    "stay": [
+     36473,
+     43153,
+     37624,
+     45016,
+     38467
+    ]
+   },
+   {
+    "name": "5BR | Theater + Arcade | Heated Pool & Hot Tub",
+    "url": "https://www.vrbo.com/5552393",
+    "screen": "Useful nearby food, with Dunkin’ five minutes on foot and Chipotle and Starbucks six minutes. Beach mismatch. Vrbo lists Lauderdale-by-the-Sea Beach at 1.9 km or a four-minute drive.",
+    "stay": [
+     10207,
+     12247,
+     10932,
+     12674,
+     11375
+    ]
+   },
+   {
+    "name": "Waterfront Compound / 2 Heated Pools / SaltAire & Lime Keys",
+    "url": "https://www.vrbo.com/4289448",
+    "screen": "Above cap every window. Combined canal properties.",
+    "stay": [
+     35380,
+     37836,
+     null,
+     38400,
+     null
+    ]
+   },
+   {
+    "name": "Waterfront | Heated pool | Dock Access | Your Own Resort | SaltAire Key | RESlDENCES",
+    "url": "https://www.vrbo.com/3156541",
+    "screen": "Vrbo lists Fort Lauderdale Beach at 2.3 km or a four-minute drive. Seasons 52 and Auntie Anne’s each take an estimated 18 minutes on foot.",
+    "stay": [
+     16333,
+     17554,
+     null,
+     17874,
+     null
+    ]
+   }
+  ],
+  "geography": "Map bounds south 26.08191, west -80.11667, north 26.2231, east -80.00589. All 49 title and date pairs also appeared in the larger Fort Lauderdale Beach search. Exclude this second pass from unique property counts."
+ },
+ "outer": {
+  "checked": "2026-12-12",
+  "timezone": "America/New_York",
+  "source": "Vrbo US desktop search, sorted by Recommended",
+  "party": {
+   "adults": 9,
+   "infants": 1,
+   "age": 1
+  },
+  "minimumBedrooms": 4,
+  "currency": "USD",
+  "evidence": "The search-card prices include fees. Taxes and checkout were not verified. Distinct listing IDs can represent the same house.",
+  "method": "Panned and zoomed the live Vrbo map so the western edge sat near the Intracoastal, including a few inland neighborhoods. Eastern margin runs over open ocean. Verified both mapBounds coordinates and the party, dates and bedroom minimum on all five searches. Opened the result card for every returned pin and captured the listing path and displayed total for the stay. Each stay array follows windows order. Null means not returned.",
+  "area": "Pompano through Hillsboro, Deerfield, Boca, Highland Beach and Delray, overlapping the Fort Lauderdale tile by 0.0107 degrees latitude.",
+  "mapBounds": {
+   "south": 26.2124,
+   "west": -80.10773,
+   "north": 26.49431,
+   "east": -79.88618
+  },
+  "totals": {
+   "pages": 5,
+   "pricedPins": 18,
+   "distinctListingIds": 5,
+   "additionalTitlesBeyondDeerfieldBeachPier": 0
+  },
+  "comparison": "All 18 title and date pairs also appeared in the larger Deerfield Beach Pier search. Bel Air Beauty overlapped the lower tile in the core window. Across both bounded sweeps there were 20 distinct Vrbo IDs and 66 distinct date and ID combinations.",
+  "windows": [
+   {
+    "start": "2026-12-25",
+    "end": "2026-12-31",
+    "priced": 3,
+    "url": "https://www.vrbo.com/search?startDate=2026-12-25&endDate=2026-12-31&adults=9&children=1_1&bedroom_count_gt=4&sort=RECOMMENDED&latLong=26.35344%2C-79.99696&previousRegionId=6221384&dateSelectedByUser=true&mapBounds=26.2124%2C-80.10773&mapBounds=26.49431%2C-79.88618"
+   },
+   {
+    "start": "2026-12-25",
+    "end": "2027-01-01",
+    "priced": 4,
+    "url": "https://www.vrbo.com/search?startDate=2026-12-25&endDate=2027-01-01&adults=9&children=1_1&bedroom_count_gt=4&sort=RECOMMENDED&latLong=26.35344%2C-79.99696&previousRegionId=6221384&dateSelectedByUser=true&mapBounds=26.2124%2C-80.10773&mapBounds=26.49431%2C-79.88618"
+   },
+   {
+    "start": "2026-12-26",
+    "end": "2027-01-01",
+    "priced": 4,
+    "url": "https://www.vrbo.com/search?startDate=2026-12-26&endDate=2027-01-01&adults=9&children=1_1&bedroom_count_gt=4&sort=RECOMMENDED&latLong=26.35344%2C-79.99696&previousRegionId=6221384&dateSelectedByUser=true&mapBounds=26.2124%2C-80.10773&mapBounds=26.49431%2C-79.88618"
+   },
+   {
+    "start": "2026-12-26",
+    "end": "2027-01-02",
+    "priced": 4,
+    "url": "https://www.vrbo.com/search?startDate=2026-12-26&endDate=2027-01-02&adults=9&children=1_1&bedroom_count_gt=4&sort=RECOMMENDED&latLong=26.35344%2C-79.99696&previousRegionId=6221384&dateSelectedByUser=true&mapBounds=26.2124%2C-80.10773&mapBounds=26.49431%2C-79.88618"
+   },
+   {
+    "start": "2026-12-27",
+    "end": "2027-01-02",
+    "priced": 3,
+    "url": "https://www.vrbo.com/search?startDate=2026-12-27&endDate=2027-01-02&adults=9&children=1_1&bedroom_count_gt=4&sort=RECOMMENDED&latLong=26.35344%2C-79.99696&previousRegionId=6221384&dateSelectedByUser=true&mapBounds=26.2124%2C-80.10773&mapBounds=26.49431%2C-79.88618"
+   }
+  ],
+  "candidates": [
+   {
+    "name": "Heated Salt Water Pool - 1.5 Miles to the Beach",
+    "url": "https://www.vrbo.com/5060901",
+    "screen": "Listing title puts the beach 1.5 miles away.",
+    "stay": [
+     9557,
+     11022,
+     9557,
+     11022,
+     9557
+    ]
+   },
+   {
+    "name": "4-bedroom Beach Mansion 3 minute Drive to perfect Pompano Beach",
+    "url": "https://www.vrbo.com/5160914",
+    "screen": "Vrbo lists Pompano Beach at 2 km or a five-minute drive. Dandee Donut Factory six minutes and Starbucks seven minutes on foot.",
+    "stay": [
+     3720,
+     3896,
+     3720,
+     3896,
+     3720
+    ]
+   },
+   {
+    "name": "New Luxurious Modern Home with Custom Glass Elevator To The Rooftop Veranda",
+    "url": "https://www.vrbo.com/5586859",
+    "screen": "Above cap for both seven-night windows.",
+    "stay": [
+     null,
+     34684,
+     null,
+     34684,
+     null
+    ]
+   }
+  ],
+  "geography": "Map bounds south 26.2124, west -80.10773, north 26.49431, east -79.88618. All 18 title and date pairs also appeared in the larger Deerfield Beach Pier search. Bel Air Beauty overlapped the lower tile in the core window. Across both bounded sweeps there were 20 distinct Vrbo IDs and 66 distinct date and ID combinations."
+ },
+ "south": {
+  "ledger": "south",
+  "area": "South of Fifth through South Beach, Mid-Beach, North Beach, Surfside, Bal Harbour, Bay Harbor Islands and southern Sunny Isles",
+  "windows": [
+   {
+    "start": "2026-12-25",
+    "end": "2026-12-31",
+    "nights": 6,
+    "priced": 25,
+    "pages": [
+     25
+    ],
+    "url": "https://www.vrbo.com/search?startDate=2026-12-25&endDate=2026-12-31&adults=9&children=1_1&sort=RECOMMENDED&bedroom_count_gt=4&latLong=25.8312%2C-80.06499&dateSelectedByUser=true&mapBounds=25.71087%2C-80.15426&mapBounds=25.95142%2C-79.97573"
+   },
+   {
+    "start": "2026-12-25",
+    "end": "2027-01-01",
+    "nights": 7,
+    "priced": 25,
+    "pages": [
+     25
+    ],
+    "url": "https://www.vrbo.com/search?startDate=2026-12-25&endDate=2027-01-01&adults=9&children=1_1&sort=RECOMMENDED&bedroom_count_gt=4&latLong=25.8312%2C-80.06499&dateSelectedByUser=true&mapBounds=25.71087%2C-80.15426&mapBounds=25.95142%2C-79.97573"
+   },
+   {
+    "start": "2026-12-26",
+    "end": "2027-01-01",
+    "nights": 6,
+    "priced": 25,
+    "pages": [
+     25
+    ],
+    "url": "https://www.vrbo.com/search?startDate=2026-12-26&endDate=2027-01-01&adults=9&children=1_1&sort=RECOMMENDED&bedroom_count_gt=4&latLong=25.8312%2C-80.06499&dateSelectedByUser=true&mapBounds=25.71087%2C-80.15426&mapBounds=25.95142%2C-79.97573"
+   },
+   {
+    "start": "2026-12-26",
+    "end": "2027-01-02",
+    "nights": 7,
+    "priced": 25,
+    "pages": [
+     25
+    ],
+    "url": "https://www.vrbo.com/search?startDate=2026-12-26&endDate=2027-01-02&adults=9&children=1_1&sort=RECOMMENDED&bedroom_count_gt=4&latLong=25.8312%2C-80.06499&dateSelectedByUser=true&mapBounds=25.71087%2C-80.15426&mapBounds=25.95142%2C-79.97573"
+   },
+   {
+    "start": "2026-12-27",
+    "end": "2027-01-02",
+    "nights": 6,
+    "priced": 24,
+    "pages": [
+     24
+    ],
+    "url": "https://www.vrbo.com/search?startDate=2026-12-27&endDate=2027-01-02&adults=9&children=1_1&sort=RECOMMENDED&bedroom_count_gt=4&latLong=25.8312%2C-80.06499&dateSelectedByUser=true&mapBounds=25.71087%2C-80.15426&mapBounds=25.95142%2C-79.97573"
+   }
+  ],
+  "geography": "Map bounds from 25.71087,-80.15426 to 25.95142,-79.97573.",
+  "method": "Three overlapping map rectangles, five dates each. No price or beachfront filter. All priced pins screened in all 15 full-party searches. Card totals checked selectively, including every Key Biscayne date. Sold-out suggestions excluded. Search links reproduce recorded map parameters. Maps may recenter or rerank on other devices.",
+  "candidates": [
+   {
+    "areas": [
+     "MiamiBeach"
+    ],
+    "title": "Enjoy Atlantic Sunsets | 4 Stylish Miami Rooms 2.9 mi to South Beach",
+    "id": "4624551",
+    "url": "https://www.vrbo.com/4624551",
+    "nightly": [
+     1596,
+     1666,
+     1716,
+     1744,
+     1795
+    ],
+    "note": "Four hotel rooms, eight doubles, one review at 6/10. Beach tag is positive but no shared living room.",
+    "stay": [
+     9577,
+     11665,
+     null,
+     12209,
+     10768
+    ],
+    "name": "Enjoy Atlantic Sunsets | 4 Stylish Miami Rooms 2.9 mi to South Beach",
+    "decision": "Four hotel rooms, eight doubles, one review at 6/10. Beach tag is positive but no shared living room."
+   },
+   {
+    "areas": [
+     "MiamiBeach"
+    ],
+    "title": "World Cup 2026 Miami Dream Villa",
+    "id": "4887437",
+    "url": "https://www.vrbo.com/4887437",
+    "nightly": [
+     18908,
+     18882,
+     18908,
+     18882,
+     18908
+    ],
+    "note": "Seven-minute drive to the beach, far above cap.",
+    "name": "World Cup 2026 Miami Dream Villa",
+    "decision": "Seven-minute drive to the beach, far above cap."
+   },
+   {
+    "areas": [
+     "MiamiBeach"
+    ],
+    "title": "CasaGrandeSouthBeach Reunion Bachelor/ette Privacy",
+    "id": "20336151ha",
+    "url": "https://www.vrbo.com/20336151ha",
+    "nightly": [
+     6233,
+     6502,
+     6598,
+     6812,
+     6963
+    ],
+    "note": "Three-minute walk to the beach. Above cap.",
+    "name": "CasaGrandeSouthBeach Reunion Bachelor/ette Privacy",
+    "decision": "Three-minute walk to the beach. Above cap."
+   },
+   {
+    "areas": [
+     "MiamiBeach"
+    ],
+    "title": "9BR CasaGrandeSouthBeach by AmericanVacationLiving",
+    "nightly": [
+     5511,
+     5523,
+     5511,
+     5523,
+     5511
+    ],
+    "note": "Over cap in every window.",
+    "name": "9BR CasaGrandeSouthBeach by AmericanVacationLiving",
+    "decision": "Over cap in every window."
+   },
+   {
+    "areas": [
+     "MiamiBeach"
+    ],
+    "title": "CasaGrandeSouthBeach Reunion Bachelorette Privacy",
+    "id": "5547564",
+    "url": "https://www.vrbo.com/5547564",
+    "nightly": [
+     5691,
+     5920,
+     6016,
+     null,
+     null
+    ],
+    "note": "Above cap. ID matched from separate smaller-group search by title.",
+    "name": "CasaGrandeSouthBeach Reunion Bachelorette Privacy",
+    "decision": "Above cap. ID matched from separate smaller-group search by title."
+   },
+   {
+    "areas": [
+     "MiamiBeach",
+     "SunnyIsles"
+    ],
+    "title": "3 Grande Deluxe 2BR Suite With Balcony at The Altair Hotel Bay Harbor Miami!",
+    "id": "3168895",
+    "url": "https://www.vrbo.com/3168895",
+    "nightly": [
+     4264,
+     3835,
+     4292,
+     3832,
+     4287
+    ],
+    "note": "Bay Harbor Islands. Fifteen-minute walk to beach, three suites, over cap.",
+    "stay": [
+     25582,
+     26847,
+     25754,
+     26822,
+     null
+    ],
+    "name": "3 Grande Deluxe 2BR Suite With Balcony at The Altair Hotel Bay Harbor Miami!",
+    "decision": "Bay Harbor Islands. Fifteen-minute walk to beach, three suites, over cap."
+   },
+   {
+    "areas": [
+     "MiamiBeach"
+    ],
+    "title": "Villa Shore - Stunning Modern Villa on the Shores of Biscayne Bay",
+    "nightly": [
+     12886,
+     11060,
+     12994,
+     11060,
+     12994
+    ],
+    "note": "Above cap.",
+    "name": "Villa Shore - Stunning Modern Villa on the Shores of Biscayne Bay",
+    "decision": "Above cap."
+   },
+   {
+    "areas": [
+     "MiamiBeach"
+    ],
+    "title": "2 X 2 Bedroom Suites Partial OceanView, beachaccess adjacent rooms C D E F units",
+    "nightly": [
+     [
+      11049,
+      11135,
+      10786,
+      10786,
+      10786,
+      10786,
+      10786,
+      10786,
+      10786,
+      10786,
+      10786,
+      10786,
+      10786,
+      10786,
+      10786,
+      10786
+     ],
+     [
+      9935,
+      10022,
+      9701,
+      9701,
+      9701,
+      9701,
+      9701,
+      9701,
+      9701,
+      9701,
+      9701,
+      9701,
+      9701,
+      9701,
+      9701,
+      9701
+     ],
+     [
+      11049,
+      11135,
+      10786,
+      10786,
+      10786,
+      10786,
+      10786,
+      10786,
+      10786,
+      10786,
+      10786,
+      10786,
+      10786,
+      10786,
+      10786,
+      10786,
+      10786
+     ],
+     [
+      9935,
+      10022,
+      9701,
+      9701,
+      9701,
+      9701,
+      9701,
+      9701,
+      9701,
+      9701,
+      9701,
+      9701,
+      9701,
+      9701,
+      9701,
+      9701,
+      9701
+     ],
+     [
+      11049,
+      11135,
+      10786,
+      10786,
+      10786,
+      10786,
+      10786,
+      10786,
+      10786,
+      10786,
+      10786,
+      10786,
+      10786,
+      10786,
+      10786,
+      10786,
+      10786
+     ]
+    ],
+    "note": "Each nested array contains all separate priced pins under this title. They may refer to overlapping suites. Even the lowest quote exceeds the cap.",
+    "name": "2 X 2 Bedroom Suites Partial OceanView, beachaccess adjacent rooms C D E F units",
+    "decision": "Each nested array contains all separate priced pins under this title. They may refer to overlapping suites. Even the lowest quote exceeds the cap."
+   },
+   {
+    "areas": [
+     "MiamiBeach"
+    ],
+    "title": "Villa Violette by Sobevillas-Enjoy the Breathtaking Open Bay Views",
+    "nightly": [
+     7425,
+     6733,
+     7585,
+     6856,
+     7744
+    ],
+    "note": "Above cap.",
+    "name": "Villa Violette by Sobevillas-Enjoy the Breathtaking Open Bay Views",
+    "decision": "Above cap."
+   },
+   {
+    "areas": [
+     "MiamiBeach"
+    ],
+    "title": "4 Bayview Units, Outdoor Swimming Pools, Pets Are Allowed, Close to Miami Beach",
+    "nightly": [
+     4579,
+     null,
+     null,
+     null,
+     null
+    ],
+    "note": "Four units above cap.",
+    "name": "4 Bayview Units, Outdoor Swimming Pools, Pets Are Allowed, Close to Miami Beach",
+    "decision": "Four units above cap."
+   },
+   {
+    "areas": [
+     "MiamiBeach",
+     "SunnyIsles"
+    ],
+    "title": "5 minutes to sunny isles beach",
+    "id": "2821218",
+    "url": "https://www.vrbo.com/2821218",
+    "nightly": [
+     null,
+     2171,
+     null,
+     2171,
+     null
+    ],
+    "note": "Four king beds. Card locates the house on a North Miami Beach lake. No verified walk to ocean.",
+    "stay": [
+     null,
+     15194,
+     null,
+     15194,
+     null
+    ],
+    "name": "5 minutes to sunny isles beach",
+    "decision": "Four king beds. Card locates the house on a North Miami Beach lake. No verified walk to ocean."
+   }
+  ]
+ },
+ "sunny": {
+  "ledger": "south",
+  "area": "North Beach through Surfside, Bal Harbour, Haulover, all Sunny Isles Beach and Golden Beach, with Hallandale and Hollywood overlap",
+  "windows": [
+   {
+    "start": "2026-12-25",
+    "end": "2026-12-31",
+    "nights": 6,
+    "priced": 14,
+    "pages": [
+     14
+    ],
+    "url": "https://www.vrbo.com/search?startDate=2026-12-25&endDate=2026-12-31&adults=9&children=1_1&sort=RECOMMENDED&bedroom_count_gt=4&latLong=25.97157%2C-80.04991&dateSelectedByUser=true&mapBounds=25.85138%2C-80.13918&mapBounds=26.09164%2C-79.96065"
+   },
+   {
+    "start": "2026-12-25",
+    "end": "2027-01-01",
+    "nights": 7,
+    "priced": 17,
+    "pages": [
+     17
+    ],
+    "url": "https://www.vrbo.com/search?startDate=2026-12-25&endDate=2027-01-01&adults=9&children=1_1&sort=RECOMMENDED&bedroom_count_gt=4&latLong=25.97157%2C-80.04991&dateSelectedByUser=true&mapBounds=25.85138%2C-80.13918&mapBounds=26.09164%2C-79.96065"
+   },
+   {
+    "start": "2026-12-26",
+    "end": "2027-01-01",
+    "nights": 6,
+    "priced": 17,
+    "pages": [
+     17
+    ],
+    "url": "https://www.vrbo.com/search?startDate=2026-12-26&endDate=2027-01-01&adults=9&children=1_1&sort=RECOMMENDED&bedroom_count_gt=4&latLong=25.97157%2C-80.04991&dateSelectedByUser=true&mapBounds=25.85138%2C-80.13918&mapBounds=26.09164%2C-79.96065"
+   },
+   {
+    "start": "2026-12-26",
+    "end": "2027-01-02",
+    "nights": 7,
+    "priced": 20,
+    "pages": [
+     20
+    ],
+    "url": "https://www.vrbo.com/search?startDate=2026-12-26&endDate=2027-01-02&adults=9&children=1_1&sort=RECOMMENDED&bedroom_count_gt=4&latLong=25.97157%2C-80.04991&dateSelectedByUser=true&mapBounds=25.85138%2C-80.13918&mapBounds=26.09164%2C-79.96065"
+   },
+   {
+    "start": "2026-12-27",
+    "end": "2027-01-02",
+    "nights": 6,
+    "priced": 17,
+    "pages": [
+     17
+    ],
+    "url": "https://www.vrbo.com/search?startDate=2026-12-27&endDate=2027-01-02&adults=9&children=1_1&sort=RECOMMENDED&bedroom_count_gt=4&latLong=25.97157%2C-80.04991&dateSelectedByUser=true&mapBounds=25.85138%2C-80.13918&mapBounds=26.09164%2C-79.96065"
+   }
+  ],
+  "geography": "Map bounds from 25.85138,-80.13918 to 26.09164,-79.96065.",
+  "method": "Three overlapping map rectangles, five dates each. No price or beachfront filter. All priced pins screened in all 15 full-party searches. Card totals checked selectively, including every Key Biscayne date. Sold-out suggestions excluded. Search links reproduce recorded map parameters. Maps may recenter or rerank on other devices.",
+  "candidates": [
+   {
+    "areas": [
+     "SunnyIsles"
+    ],
+    "title": "5 Million Dollar Villa!",
+    "id": "3766687",
+    "url": "https://www.vrbo.com/3766687",
+    "nightly": [
+     3853,
+     3838,
+     3932,
+     3905,
+     4012
+    ],
+    "note": "Eight-minute drive to beach.",
+    "name": "5 Million Dollar Villa!",
+    "decision": "Eight-minute drive to beach."
+   },
+   {
+    "areas": [
+     "SunnyIsles"
+    ],
+    "title": "Spacious 5bedroom house in amazing Hollywood with AC and Heated Pool",
+    "id": "5605366",
+    "url": "https://www.vrbo.com/5605366",
+    "nightly": [
+     2022,
+     2009,
+     1932,
+     2009,
+     1932
+    ],
+    "note": "Five-minute drive to the beach.",
+    "name": "Spacious 5bedroom house in amazing Hollywood with AC and Heated Pool",
+    "decision": "Five-minute drive to the beach."
+   },
+   {
+    "areas": [
+     "SunnyIsles"
+    ],
+    "title": "Luxury 6BR Near Beach w/ Pool & Game Room",
+    "id": "5172416",
+    "url": "https://www.vrbo.com/5172416",
+    "nightly": [
+     2605,
+     2533,
+     2721,
+     2636,
+     2792
+    ],
+    "note": "Seven-minute drive to beach.",
+    "name": "Luxury 6BR Near Beach w/ Pool & Game Room",
+    "decision": "Seven-minute drive to beach."
+   },
+   {
+    "areas": [
+     "SunnyIsles"
+    ],
+    "title": "Waterfront Paradise w/pool and hot tub 5 minutes to the beach",
+    "id": "1939581",
+    "url": "https://www.vrbo.com/1939581",
+    "nightly": [
+     2478,
+     2465,
+     2478,
+     2465,
+     2478
+    ],
+    "note": "Four-minute drive to beach.",
+    "name": "Waterfront Paradise w/pool and hot tub 5 minutes to the beach",
+    "decision": "Four-minute drive to beach."
+   },
+   {
+    "areas": [
+     "SunnyIsles"
+    ],
+    "title": "Private Hollywood Oasis, Heated Pool, Spa and BBQ",
+    "id": "5372945",
+    "url": "https://www.vrbo.com/5372945",
+    "nightly": [
+     null,
+     1243,
+     null,
+     1269,
+     null
+    ],
+    "note": "Ten-minute drive to beach.",
+    "name": "Private Hollywood Oasis, Heated Pool, Spa and BBQ",
+    "decision": "Ten-minute drive to beach."
+   },
+   {
+    "areas": [
+     "SunnyIsles"
+    ],
+    "title": "Great Location Heated Pool near Hollywood Beach",
+    "id": "4322368",
+    "url": "https://www.vrbo.com/4322368",
+    "nightly": [
+     null,
+     null,
+     1152,
+     1012,
+     1198
+    ],
+    "note": "Hollywood overlap. Ocean walk not verified.",
+    "name": "Great Location Heated Pool near Hollywood Beach",
+    "decision": "Hollywood overlap. Ocean walk not verified."
+   },
+   {
+    "areas": [
+     "SunnyIsles"
+    ],
+    "title": "Luxury 5BR | Heated pool | Playground",
+    "id": "3883624",
+    "url": "https://www.vrbo.com/3883624",
+    "nightly": [
+     null,
+     null,
+     1199,
+     1161,
+     1239
+    ],
+    "note": "Eleven-minute drive to beach.",
+    "name": "Luxury 5BR | Heated pool | Playground",
+    "decision": "Eleven-minute drive to beach."
+   }
+  ]
+ },
+ "key": {
+  "ledger": "south",
+  "area": "Key Biscayne and adjacent waters, overlapping southern Miami Beach map",
+  "windows": [
+   {
+    "start": "2026-12-25",
+    "end": "2026-12-31",
+    "nights": 6,
+    "priced": 1,
+    "pages": [
+     1
+    ],
+    "url": "https://www.vrbo.com/search?startDate=2026-12-25&endDate=2026-12-31&adults=9&children=1_1&sort=RECOMMENDED&bedroom_count_gt=4&latLong=25.6196%2C-80.08653&dateSelectedByUser=true&mapBounds=25.49905%2C-80.17579&mapBounds=25.74003%2C-79.99727"
+   },
+   {
+    "start": "2026-12-25",
+    "end": "2027-01-01",
+    "nights": 7,
+    "priced": 1,
+    "pages": [
+     1
+    ],
+    "url": "https://www.vrbo.com/search?startDate=2026-12-25&endDate=2027-01-01&adults=9&children=1_1&sort=RECOMMENDED&bedroom_count_gt=4&latLong=25.6196%2C-80.08653&dateSelectedByUser=true&mapBounds=25.49905%2C-80.17579&mapBounds=25.74003%2C-79.99727"
+   },
+   {
+    "start": "2026-12-26",
+    "end": "2027-01-01",
+    "nights": 6,
+    "priced": 1,
+    "pages": [
+     1
+    ],
+    "url": "https://www.vrbo.com/search?startDate=2026-12-26&endDate=2027-01-01&adults=9&children=1_1&sort=RECOMMENDED&bedroom_count_gt=4&latLong=25.6196%2C-80.08653&dateSelectedByUser=true&mapBounds=25.49905%2C-80.17579&mapBounds=25.74003%2C-79.99727"
+   },
+   {
+    "start": "2026-12-26",
+    "end": "2027-01-02",
+    "nights": 7,
+    "priced": 1,
+    "pages": [
+     1
+    ],
+    "url": "https://www.vrbo.com/search?startDate=2026-12-26&endDate=2027-01-02&adults=9&children=1_1&sort=RECOMMENDED&bedroom_count_gt=4&latLong=25.6196%2C-80.08653&dateSelectedByUser=true&mapBounds=25.49905%2C-80.17579&mapBounds=25.74003%2C-79.99727"
+   },
+   {
+    "start": "2026-12-27",
+    "end": "2027-01-02",
+    "nights": 6,
+    "priced": 1,
+    "pages": [
+     1
+    ],
+    "url": "https://www.vrbo.com/search?startDate=2026-12-27&endDate=2027-01-02&adults=9&children=1_1&sort=RECOMMENDED&bedroom_count_gt=4&latLong=25.6196%2C-80.08653&dateSelectedByUser=true&mapBounds=25.49905%2C-80.17579&mapBounds=25.74003%2C-79.99727"
+   }
+  ],
+  "geography": "Map bounds from 25.49905,-80.17579 to 25.74003,-79.99727.",
+  "method": "Three overlapping map rectangles, five dates each. No price or beachfront filter. All priced pins screened in all 15 full-party searches. Card totals checked selectively, including every Key Biscayne date. Sold-out suggestions excluded. Search links reproduce recorded map parameters. Maps may recenter or rerank on other devices.",
+  "candidates": [
+   {
+    "areas": [
+     "KeyBiscayne"
+    ],
+    "title": "Exceptional 6-bedroom ocean villa in Key Biscayne featuring infinity pool & more",
+    "id": "5143462",
+    "url": "https://www.vrbo.com/5143462",
+    "nightly": [
+     12299,
+     null,
+     null,
+     null,
+     null
+    ],
+    "note": "Eight-minute drive to beach. Over cap each time. Exact card totals available in every window.",
+    "stay": [
+     73791,
+     85801,
+     68828,
+     85801,
+     73791
+    ],
+    "name": "Exceptional 6-bedroom ocean villa in Key Biscayne featuring infinity pool & more",
+    "decision": "Eight-minute drive to beach. Over cap each time. Exact card totals available in every window."
+   }
+  ]
+ }
+}

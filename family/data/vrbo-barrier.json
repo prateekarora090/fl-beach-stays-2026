@@ -1,0 +1,254 @@
+{
+  "checked": "2026-12-12",
+  "timezone": "America/New_York",
+  "source": "Vrbo US desktop search, sorted by Recommended",
+  "party": {
+    "adults": 9,
+    "infants": 1,
+    "age": 1
+  },
+  "minimumBedrooms": 4,
+  "currency": "USD",
+  "evidence": "The search-card prices include fees. Taxes and checkout were not verified. Distinct listing IDs can represent the same house.",
+  "method": "Panned and zoomed the live Vrbo map so the western edge sat near the Intracoastal, including a few inland neighborhoods. Eastern margin runs over open ocean. Verified both mapBounds coordinates and the party, dates and bedroom minimum on all five searches. Opened the result card for every returned pin and captured the listing path and displayed total for the stay. Each stay array follows windows order. Null means not returned.",
+  "area": "Fort Lauderdale beach barrier from Port Everglades through Lauderdale-by-the-Sea",
+  "mapBounds": {
+    "south": 26.08191,
+    "west": -80.11667,
+    "north": 26.2231,
+    "east": -80.00589
+  },
+  "totals": {
+    "pages": 5,
+    "pricedPins": 49,
+    "distinctListingIds": 16,
+    "additionalTitlesBeyondFortLauderdale": 0
+  },
+  "comparison": "All 49 title and date pairs also appeared in the larger Fort Lauderdale Beach search. Exclude this second pass from unique property counts.",
+  "windows": [
+    {
+      "start": "2026-12-25",
+      "end": "2026-12-31",
+      "priced": 10,
+      "url": "https://www.vrbo.com/search?startDate=2026-12-25&endDate=2026-12-31&adults=9&children=1_1&bedroom_count_gt=4&sort=RECOMMENDED&latLong=26.15253%2C-80.06128&previousRegionId=6221384&mapBounds=26.08191%2C-80.11667&mapBounds=26.2231%2C-80.00589&dateSelectedByUser=true"
+    },
+    {
+      "start": "2026-12-25",
+      "end": "2027-01-01",
+      "priced": 11,
+      "url": "https://www.vrbo.com/search?startDate=2026-12-25&endDate=2027-01-01&adults=9&children=1_1&bedroom_count_gt=4&sort=RECOMMENDED&latLong=26.15253%2C-80.06128&previousRegionId=6221384&mapBounds=26.08191%2C-80.11667&mapBounds=26.2231%2C-80.00589&dateSelectedByUser=true"
+    },
+    {
+      "start": "2026-12-26",
+      "end": "2027-01-01",
+      "priced": 9,
+      "url": "https://www.vrbo.com/search?startDate=2026-12-26&endDate=2027-01-01&adults=9&children=1_1&bedroom_count_gt=4&sort=RECOMMENDED&latLong=26.15253%2C-80.06128&previousRegionId=6221384&mapBounds=26.08191%2C-80.11667&mapBounds=26.2231%2C-80.00589"
+    },
+    {
+      "start": "2026-12-26",
+      "end": "2027-01-02",
+      "priced": 11,
+      "url": "https://www.vrbo.com/search?startDate=2026-12-26&endDate=2027-01-02&adults=9&children=1_1&bedroom_count_gt=4&sort=RECOMMENDED&latLong=26.15253%2C-80.06128&previousRegionId=6221384&mapBounds=26.08191%2C-80.11667&mapBounds=26.2231%2C-80.00589&dateSelectedByUser=true"
+    },
+    {
+      "start": "2026-12-27",
+      "end": "2027-01-02",
+      "priced": 8,
+      "url": "https://www.vrbo.com/search?startDate=2026-12-27&endDate=2027-01-02&adults=9&children=1_1&bedroom_count_gt=4&sort=RECOMMENDED&latLong=26.15253%2C-80.06128&previousRegionId=6221384&mapBounds=26.08191%2C-80.11667&mapBounds=26.2231%2C-80.00589&dateSelectedByUser=true"
+    }
+  ],
+  "candidates": [
+    {
+      "name": "Amazing Waterfront Home with Generous Outdoor Space in Seven Isles/Las Olas",
+      "url": "https://www.vrbo.com/4069383",
+      "screen": "Above $25k before separately unverified taxes. Seven Isles waterfront, not evidence of sand access.",
+      "stay": [
+        null,
+        null,
+        28628,
+        null,
+        null
+      ]
+    },
+    {
+      "name": "A beautiful beach paradise",
+      "url": "https://www.vrbo.com/1939329",
+      "screen": "Two-minute beach claim and restaurants 6–10 minutes away. Verify five bedrooms versus only three detailed kings. See vrbo-north.json.",
+      "stay": [
+        6056,
+        7011,
+        6056,
+        7011,
+        6056
+      ]
+    },
+    {
+      "name": "Magnificent estate in the prestigious area.2 miles from the beach .",
+      "url": "https://www.vrbo.com/2762266",
+      "screen": "Inland. Vrbo shows Fort Lauderdale Beach 3.3 km or a six-minute drive, Seasons 52 a 12-minute walk and Tamarindo Harbor 19 minutes on foot.",
+      "stay": [
+        13674,
+        15844,
+        13674,
+        15844,
+        13674
+      ]
+    },
+    {
+      "name": "Waterfront Luxury Retreat on the Intracoastal",
+      "url": "https://www.vrbo.com/1827051",
+      "screen": "Above cap every window. Intracoastal frontage.",
+      "stay": [
+        30657,
+        34386,
+        31732,
+        35407,
+        32806
+      ]
+    },
+    {
+      "name": "Waterfront Residence / Heated Pool / grand outdoor / Lime Key",
+      "url": "https://www.vrbo.com/4464999",
+      "screen": "Above cap every window. Canal dock access is not a beach.",
+      "stay": [
+        25456,
+        27377,
+        27472,
+        28320,
+        27740
+      ]
+    },
+    {
+      "name": "Villa Allure - Luxury Beach Villa with Heated Pool & Spa and Rooftop",
+      "url": "https://www.vrbo.com/5525675",
+      "screen": "Above cap every window, starting over $36k.",
+      "stay": [
+        36473,
+        43153,
+        37624,
+        45016,
+        38467
+      ]
+    },
+    {
+      "name": "★★★★★ Spacious Modern Coastal Retreat w/ Pool Minutes from the Beach- NO SMOKING",
+      "url": "https://www.vrbo.com/3507274",
+      "screen": "Vrbo lists named beach 1.7 km away and First Watch 18 minutes on foot. A closer public access point is unverified.",
+      "stay": [
+        null,
+        null,
+        13237,
+        null,
+        null
+      ]
+    },
+    {
+      "name": "Bel Air Beauty: 4BR, Private Pool & Comfort Steps from the Beach - NO SMOKING",
+      "url": "https://www.vrbo.com/4516650",
+      "screen": "Vrbo lists named beach 1.4 km away and First Watch 17 minutes on foot. A closer public access point is unverified.",
+      "stay": [
+        null,
+        null,
+        7913,
+        null,
+        null
+      ]
+    },
+    {
+      "name": "5BR | Theater + Arcade | Heated Pool & Hot Tub",
+      "url": "https://www.vrbo.com/5552393",
+      "screen": "Useful nearby food, with Dunkin’ five minutes on foot and Chipotle and Starbucks six minutes. Beach mismatch. Vrbo lists Lauderdale-by-the-Sea Beach at 1.9 km or a four-minute drive.",
+      "stay": [
+        10207,
+        12247,
+        10932,
+        12674,
+        11375
+      ]
+    },
+    {
+      "name": "Walk to beach / Heated Pool / Ample residence / Marlin Key",
+      "url": "https://www.vrbo.com/4091657",
+      "screen": "Flex alternative. Vrbo shows Fort Lauderdale Beach 15 minutes on foot, B Ocean and Wreck Bar 12 minutes and Riva 14 minutes.",
+      "stay": [
+        12679,
+        13613,
+        null,
+        13976,
+        null
+      ]
+    },
+    {
+      "name": "Waterfront Compound / 2 Heated Pools / SaltAire & Lime Keys",
+      "url": "https://www.vrbo.com/4289448",
+      "screen": "Above cap every window. Combined canal properties.",
+      "stay": [
+        35380,
+        37836,
+        null,
+        38400,
+        null
+      ]
+    },
+    {
+      "name": "Waterfront | Heated pool | Dock Access | Your Own Resort | SaltAire Key | RESlDENCES",
+      "url": "https://www.vrbo.com/3156541",
+      "screen": "Vrbo lists Fort Lauderdale Beach at 2.3 km or a four-minute drive. Seasons 52 and Auntie Anne’s each take an estimated 18 minutes on foot.",
+      "stay": [
+        16333,
+        17554,
+        null,
+        17874,
+        null
+      ]
+    },
+    {
+      "name": "Walk To Beach / Heated Pool / Serenity at its Finest / Mango Key",
+      "url": "https://www.vrbo.com/5434660",
+      "screen": "Flex alternative. Vrbo lists Fort Lauderdale Beach 11 minutes on foot or 0.9 km, B Ocean and Wreck Bar 10 minutes and The Shorely 14 minutes. Score 7.4/10 from three external reviews.",
+      "stay": [
+        13358,
+        15931,
+        null,
+        16678,
+        null
+      ]
+    },
+    {
+      "name": "Spectacular Tropical Glass Masterpiece ~ Heated Pool ~ Game Room ~ Private Dock!",
+      "url": "https://www.vrbo.com/2988923",
+      "screen": "Above cap for both seven-night windows.",
+      "stay": [
+        null,
+        27439,
+        null,
+        26172,
+        null
+      ]
+    },
+    {
+      "name": "Fort Lauderdale Beach 8BR Modern Retreat",
+      "url": "https://www.vrbo.com/5527053",
+      "screen": "Inland 3.4 km from Fort Lauderdale Beach. Possible duplicate of #5300280.",
+      "stay": [
+        null,
+        null,
+        null,
+        null,
+        17965
+      ]
+    },
+    {
+      "name": "Modern 8Br Beach Home",
+      "url": "https://www.vrbo.com/5300280",
+      "screen": "Inland marker coincides with #5527053 and the only review scored 4/10. Starbucks and Dunkin’ 14 minutes on foot.",
+      "stay": [
+        null,
+        null,
+        null,
+        null,
+        18374
+      ]
+    }
+  ]
+}

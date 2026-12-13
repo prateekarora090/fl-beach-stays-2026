@@ -1,0 +1,122 @@
+{
+  "checked": "2026-12-12",
+  "timezone": "America/New_York",
+  "source": "Vrbo US desktop search, sorted by Recommended",
+  "party": {
+    "adults": 9,
+    "infants": 1,
+    "age": 1
+  },
+  "minimumBedrooms": 4,
+  "currency": "USD",
+  "evidence": "The search-card prices include fees. Taxes and checkout were not verified. Distinct listing IDs can represent the same house.",
+  "method": "Panned and zoomed the live Vrbo map so the western edge sat near the Intracoastal, including a few inland neighborhoods. Eastern margin runs over open ocean. Verified both mapBounds coordinates and the party, dates and bedroom minimum on all five searches. Opened the result card for every returned pin and captured the listing path and displayed total for the stay. Each stay array follows windows order. Null means not returned.",
+  "area": "Pompano through Hillsboro, Deerfield, Boca, Highland Beach and Delray, overlapping the Fort Lauderdale tile by 0.0107 degrees latitude.",
+  "mapBounds": {
+    "south": 26.2124,
+    "west": -80.10773,
+    "north": 26.49431,
+    "east": -79.88618
+  },
+  "totals": {
+    "pages": 5,
+    "pricedPins": 18,
+    "distinctListingIds": 5,
+    "additionalTitlesBeyondDeerfieldBeachPier": 0
+  },
+  "comparison": "All 18 title and date pairs also appeared in the larger Deerfield Beach Pier search. Bel Air Beauty overlapped the lower tile in the core window. Across both bounded sweeps there were 20 distinct Vrbo IDs and 66 distinct date and ID combinations.",
+  "windows": [
+    {
+      "start": "2026-12-25",
+      "end": "2026-12-31",
+      "priced": 3,
+      "url": "https://www.vrbo.com/search?startDate=2026-12-25&endDate=2026-12-31&adults=9&children=1_1&bedroom_count_gt=4&sort=RECOMMENDED&latLong=26.35344%2C-79.99696&previousRegionId=6221384&dateSelectedByUser=true&mapBounds=26.2124%2C-80.10773&mapBounds=26.49431%2C-79.88618"
+    },
+    {
+      "start": "2026-12-25",
+      "end": "2027-01-01",
+      "priced": 4,
+      "url": "https://www.vrbo.com/search?startDate=2026-12-25&endDate=2027-01-01&adults=9&children=1_1&bedroom_count_gt=4&sort=RECOMMENDED&latLong=26.35344%2C-79.99696&previousRegionId=6221384&dateSelectedByUser=true&mapBounds=26.2124%2C-80.10773&mapBounds=26.49431%2C-79.88618"
+    },
+    {
+      "start": "2026-12-26",
+      "end": "2027-01-01",
+      "priced": 4,
+      "url": "https://www.vrbo.com/search?startDate=2026-12-26&endDate=2027-01-01&adults=9&children=1_1&bedroom_count_gt=4&sort=RECOMMENDED&latLong=26.35344%2C-79.99696&previousRegionId=6221384&dateSelectedByUser=true&mapBounds=26.2124%2C-80.10773&mapBounds=26.49431%2C-79.88618"
+    },
+    {
+      "start": "2026-12-26",
+      "end": "2027-01-02",
+      "priced": 4,
+      "url": "https://www.vrbo.com/search?startDate=2026-12-26&endDate=2027-01-02&adults=9&children=1_1&bedroom_count_gt=4&sort=RECOMMENDED&latLong=26.35344%2C-79.99696&previousRegionId=6221384&dateSelectedByUser=true&mapBounds=26.2124%2C-80.10773&mapBounds=26.49431%2C-79.88618"
+    },
+    {
+      "start": "2026-12-27",
+      "end": "2027-01-02",
+      "priced": 3,
+      "url": "https://www.vrbo.com/search?startDate=2026-12-27&endDate=2027-01-02&adults=9&children=1_1&bedroom_count_gt=4&sort=RECOMMENDED&latLong=26.35344%2C-79.99696&previousRegionId=6221384&dateSelectedByUser=true&mapBounds=26.2124%2C-80.10773&mapBounds=26.49431%2C-79.88618"
+    }
+  ],
+  "candidates": [
+    {
+      "name": "Direct Oceanfront newly remodeled estate",
+      "url": "https://www.vrbo.com/2581017",
+      "screen": "High-risk hold. Only verified review reported serious issues, including ant traps within child reach. See vrbo-extension.json.",
+      "stay": [
+        21379,
+        24852,
+        20390,
+        24852,
+        21379
+      ]
+    },
+    {
+      "name": "Heated Salt Water Pool - 1.5 Miles to the Beach",
+      "url": "https://www.vrbo.com/5060901",
+      "screen": "Listing title puts the beach 1.5 miles away.",
+      "stay": [
+        9557,
+        11022,
+        9557,
+        11022,
+        9557
+      ]
+    },
+    {
+      "name": "4-bedroom Beach Mansion 3 minute Drive to perfect Pompano Beach",
+      "url": "https://www.vrbo.com/5160914",
+      "screen": "Vrbo lists Pompano Beach at 2 km or a five-minute drive. Dandee Donut Factory six minutes and Starbucks seven minutes on foot.",
+      "stay": [
+        3720,
+        3896,
+        3720,
+        3896,
+        3720
+      ]
+    },
+    {
+      "name": "New Luxurious Modern Home with Custom Glass Elevator To The Rooftop Veranda",
+      "url": "https://www.vrbo.com/5586859",
+      "screen": "Above cap for both seven-night windows.",
+      "stay": [
+        null,
+        34684,
+        null,
+        34684,
+        null
+      ]
+    },
+    {
+      "name": "Bel Air Beauty: 4BR, Private Pool & Comfort Steps from the Beach - NO SMOKING",
+      "url": "https://www.vrbo.com/4516650",
+      "screen": "Vrbo lists named beach 1.4 km away and First Watch 17 minutes on foot. A closer public access point is unverified.",
+      "stay": [
+        null,
+        null,
+        7913,
+        null,
+        null
+      ]
+    }
+  ]
+}
