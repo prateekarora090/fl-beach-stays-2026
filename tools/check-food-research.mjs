@@ -79,3 +79,5 @@ for(const home of reviewHomes){
 const research=readFileSync('public/family/research.js','utf8')
 assert(research.includes('page.innerHTML=`${photoReview(stays)}'))
 console.log('Verified 40 inline photos, five scene controls and both existing benchmarks ahead of the search notes.')
+assert.equal(preview.match(/class="porch-tile"/g).length,reviewHomes.length)
+for(const home of reviewHomes)assert(preview.includes('data-home="'+home.id+'"'))
