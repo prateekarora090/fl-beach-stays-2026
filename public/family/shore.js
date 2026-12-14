@@ -31,7 +31,15 @@ export const outlook={
   'saltaire-key':'Curved pool and boat canal',
   'hollywood-north-lake-7br':'Fenced pool and lake dock',
   'luna-seven-isles':'Intracoastal pool and dock',
-  'all-glass-las-olas':'All-glass pool and canal'
+  'all-glass-las-olas':'All-glass pool and canal',
+  'mango-key':'Fenced Harbor Beach yard and pool (no canal)',
+  'victoria-park-luxe':'Walled courtyard pool (no canal)',
+  'rio-vista-5king':'Cedar-fenced pool and spa (no canal)',
+  'hollywood-modern-6br':'Single-story fenced pool (no canal)',
+  'hollywood-beach-villa':'White-fenced pool yard (no canal)',
+  'hollywood-lakes-8br':'Walled pool and mini golf (no canal)',
+  'lbts-pickleball-6br':'Fenced pool and playground (no canal)',
+  'hollywood-playground-5br':'Single-story fenced pool (no canal)'
 }
 const events=[
   [['kokomo-30a'],'Local Catch','https://www.localcatch30afl.com/',
@@ -40,9 +48,9 @@ const events=[
     'Plan a ride south for the nightly family celebration. Allow extra time for parking.'],
   [['modern-oceana'],'Treasure Island Beach Trail','https://treasureislandbeachtrail.com/',
     'The paved mile along the shore is a separate outing to the north. Check access with a stroller.'],
-  [['bw6','surfside-house','hollywood-broadwalk-pool','hollywood-north-lake-7br'],'Hollywood Beach Theatre','https://www.hollywoodfl.org/calendar.aspx?CID=27%2C28%2C37&month=12&view=list&year=2026',
+  [['bw6','surfside-house','hollywood-broadwalk-pool','hollywood-north-lake-7br','hollywood-modern-6br','hollywood-beach-villa','hollywood-lakes-8br','hollywood-playground-5br'],'Hollywood Beach Theatre','https://www.hollywoodfl.org/calendar.aspx?CID=27%2C28%2C37&month=12&view=list&year=2026',
     'Walk along the Broadwalk to the Johnson Street stage. Music runs 7–9 pm Dec 27, 30 and 31.'],
-  [['seven-isles-8br','saltaire-key','luna-seven-isles','all-glass-las-olas'],'Las Olas & FLL Orange Bowl Downtown NYE','https://www.fortlauderdale.gov/government/departments-i-z/parks-and-recreation/special-events/downtown-countdown',
+  [['seven-isles-8br','saltaire-key','luna-seven-isles','all-glass-las-olas','mango-key','victoria-park-luxe','rio-vista-5king','lbts-pickleball-6br'],'Las Olas & FLL Orange Bowl Downtown NYE','https://www.fortlauderdale.gov/government/departments-i-z/parks-and-recreation/special-events/downtown-countdown',
     'Free family street festival, kids’ zone and midnight Anchor Drop in Downtown Fort Lauderdale on Dec 31, plus daily dining along Las Olas Blvd.'],
   [['perfect-view','pugsys-paradise','reel-lucky','french-kiss','burnt-bottom'],'Pier Park','https://www.visitpanamacitybeach.com/events/holiday-events/new-years-eve/',
     'Kids’ beach ball drop and fireworks at 8 pm Dec 31.'],
