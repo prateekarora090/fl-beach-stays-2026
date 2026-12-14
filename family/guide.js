@@ -1,16 +1,16 @@
-import {locationLine,neighborhoodNote} from './neighborhoods.js?v=mrmk1'
-import {dining,delivery} from './food-check.js?v=porch3'
-import {pricing,source,checked,warning,overage,approaches} from './evidence.js?v=mrmk1'
+import {locationLine,neighborhoodNote} from './neighborhoods.js?v=cove1'
+import {dining,delivery} from './food-check.js?v=cove1'
+import {pricing,source,checked,warning,overage,approaches} from './evidence.js?v=cove1'
 import {shortlist,filters,highlights,listed,pending,topPick,placement,together} from './shortlist.js?v=picks3'
 import {showMap} from './explore.js?v=fll5'
 import {welcome,ballot,invitation} from './welcome.js?v=picks3'
 import {MAX_VOTES,getActiveVoter,toggleVote,stayVoteStripHtml,voterStatusBarHtml,syncVotesFromHash,openVoterDialog,shareVoteUrl,formatMemberVoteMessage,onVotesChange,showVoteToast} from './votes.js?v=vote2'
 import {mapRow,openLocator,metricHints,registerFoodHints} from './locator.js?v=deliv1'
-import {overview,showRankings,dimensions} from './rankings.js?v=mrmk1'
+import {overview,showRankings,dimensions} from './rankings.js?v=cove1'
 import {deliveryChipHtml,deliveryChipInfo,deliveryPlain,deliveryShort,deliveryTier,foodHoverHtml,deliverySectionHtml,deliveryCompareHtml} from './delivery.js?v=deliv1'
-import {poolChipHtml,poolInfo} from './pools.js?v=mrmk1'
-import {stays, axes, weights} from './stays.js?v=mrmk1'
-import {research} from './research.js?v=mrmk1'
+import {poolChipHtml,poolInfo} from './pools.js?v=cove1'
+import {stays, axes, weights} from './stays.js?v=cove1'
+import {research} from './research.js?v=cove1'
 
 const page = document.querySelector('#page')
 const dialog = document.querySelector('#gallery')
@@ -30,7 +30,7 @@ const isPair=s=>placement(s)?.view==='pairs'
 const homeHref=s=>isPair(s)?'#stays/pairs/'+s.id:'#stay/'+s.id
 const categories = {'Beach and location':'Beach & area','Living and kitchen':'Living','Pool and outdoor':'Outdoors','Dining and amenities':'Meals'}
 async function start(){
-  ;[site,quotes,walks,photos,coverage,screened,uberDelivery]=await Promise.all(['../data/site_data.json','data/quotes.json?v=mrmk1','data/walks.json?v=mrmk1','data/photos.json?v=mrmk1','data/coverage.json','data/screened-photos.json?v=mrmk1','data/delivery.json?v=mrmk1'].map(file))
+  ;[site,quotes,walks,photos,coverage,screened,uberDelivery]=await Promise.all(['../data/site_data.json','data/quotes.json?v=cove1','data/walks.json?v=cove1','data/photos.json?v=cove1','data/coverage.json','data/screened-photos.json?v=cove1','data/delivery.json?v=cove1'].map(file))
   for(const s of stays){
     s.pics = s.folder ? photos[s.folder].map(p=>{
       const path = 'photos/'+s.folder+'/'+String(p.id).padStart(2,'0')
@@ -104,7 +104,7 @@ function chips(s){
   else if(score10!=null&&score10<8.5)add('bad',`⭐ ${m10?m10[1]+'/10':m5[1]+'/5'} (${revCnt||'low'})`)
   else if(score10!=null)add('warn',`⭐ ${m10?m10[1]+'/10':m5[1]+'/5'}${revCnt?' ('+revCnt+')':''}`)
   else if(/0\s+review|no\s+review|new\s+listing/i.test(rev+' '+meta))add('warn','⭐ 0 reviews yet')
-  if(d.space>=2500&&s.units===1)add('good',`🏠 ${d.space.toLocaleString('en-US')} ft²`)
+  if(d.space>=2500&&s.units===1)add('good',`🏠 ${d.estimated&&pending(s)?'~':''}${d.space.toLocaleString('en-US')} ft²`)
   else if(d.space&&d.space<2000)add('warn',`🏠 Compact ${d.space.toLocaleString('en-US')} ft²`)
   if(/elevator/.test(bedsTxt)&&!/no elevator|without elevator|elevator.*extra|extra fee.*elevator/.test(bedsTxt+' '+meta))add('good','🛗 Elevator')
   if(/spiral stair/.test(bedsTxt+' '+meta))add('bad','⚠️ Spiral stairs')
@@ -250,7 +250,7 @@ function costs(s){
 }
 function area(s){
   const list=s.local.food
-  if(dimensions[s.id]?.foodUnknown)return `<section class="area"><div class="kicker">${dimensions[s.id]?.walkVerified?'On foot · verified':'On foot · unknown'}</div><h2>Where can we walk?</h2><p>${s.walk}</p><button class="map-jump" data-locate="${s.id}">Map · neighborhood pin ↗</button></section>`
+  if(dimensions[s.id]?.foodUnknown)return `<section class="area"><div class="kicker">${dimensions[s.id]?.foodLabel?'On foot · walking estimates':dimensions[s.id]?.walkVerified?'On foot · verified':'On foot · unknown'}</div><h2>Where can we walk?</h2><p>${s.walk}</p><button class="map-jump" data-locate="${s.id}">Map · neighborhood pin ↗</button></section>`
   const preferred=list.findIndex(p=>p.name.toLowerCase().includes(s.coffee.split(' ')[0].toLowerCase().replace('’',"'")))
   const ids=[...new Set([preferred,...list.map((_,i)=>i)])].filter(n=>n>=0)
   return `<section class="area"><div class="kicker">On foot</div><h2>Where can we walk?</h2><p>${s.walk}</p>
@@ -277,6 +277,12 @@ function route(i){
   <g fill="none" stroke="#07655e" stroke-width="${5*u}" stroke-linejoin="round"><polyline points="${pt(item.path)}"/><path d="M0,0 L${item.path[0]} M${end} L${item.point}" stroke-dasharray="${6*u},${5*u}"/></g>${pin(0,0,'H','#143d49')}${item.m?pin(x,y,'●','#ab532d'):''}</svg>
   <div><b>H &nbsp; Home → ${escape(item.name)}</b>${link(url,'Directions')}</div>`
 }
+function waterAccess(s){
+  if(!s.waterAccess)return ''
+  return `<section class="paper water-access"><h3>Where does the railing end?</h3>
+    <div>${join(s.waterAccess.map(([id,caption])=>`<figure>${photosButton(s,id)}<figcaption>${escape(caption)}</figcaption></figure>`))}</div>
+    <p>${escape(s.catch)}</p></section>`
+}
 function detail(s){
   current=s
   const alternatives=shortlist(stays).filter(a=>a.compareWith===s.id)
@@ -289,10 +295,10 @@ function detail(s){
     <div class="split heading"><div>${title(s)}${facts(s)}</div>${price(s)}</div>
     ${!listed(s,'vote')?'':`<div class="detail-vote-wrap">${stayVoteStripHtml(s.id)}<a class="detail-vote-all" href="#vote/${s.id}">See all family votes &amp; Myra’s corner →</a></div>`}
     ${s.banner||home?`<p class="short-stay">${s.banner||s.catch}</p>`:''}
-    ${mosaic(s,true)}${chips(s)}${orientation(s)}${overview(stays,s.id,true)}
+    ${mosaic(s,true)}${chips(s)}${orientation(s)}${waterAccess(s)}${overview(stays,s.id,true)}
     <div class="details"><div><h2>${home?s.sand:s.status||s.sand}</h2><p class="standfirst">${s.note}</p>
       ${neighborhoodNote(s)}
-      ${s.banner||home?'':`<p class="caution">${s.catch}</p>`}
+      ${s.banner||home||s.waterAccess?'':`<p class="caution">${s.catch}</p>`}
       <div class="life">${join([['Sleeping',s.beds,s.compare[3]],['Meals together',s.table,s.compare[2]],['With the baby',s.baby,s.compare[4]],['Working remotely',s.work,s.compare[1]]].map(([label,note,n])=>`<div>${photosButton(s,n,'mini')}<div><h3>${label}</h3><p>${note}</p></div></div>`))}</div>
     </div><aside>${costs(s)}${ratings(s)}</aside></div>
     ${join(alternatives.map(researchLink))}${area(s)}${dining(s,link)}${uberDining(s)}

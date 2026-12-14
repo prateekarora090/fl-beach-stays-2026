@@ -7,7 +7,7 @@ const food={
   hollywood:[[738759,'Sajna',2.3,'aloo chole'],[25122452,'Golden Chariot',3.5,'chana masala'],[27469477,'7 Spices',1.4,'falafel vegan bowl']],
   dania:[[35391455,'The Nukkad Cafe',2.9,'palak paneer'],[738759,'Sajna',4.4,'aloo chole'],[1378538,'C4eats',4.5,'veggie wrap']],
   miami:[[174004,'Bengal Indian Cuisine',0.9,'chana masala'],[46256287,'Bayside Biryani',1.5],[23859915,'Just Salad',0.3]],
-  surfside:[[1390723,'Taj Mahal',1.7,'chana masala'],[225458,'Zaika',1.8,'palak paneer'],[27865886,'Rasoi',2.1]],
+  surfside:[[1390723,'Taj Mahal',1.7,'chana masala'],[225458,'Zaika',1.8,'palak paneer'],[27865886,'Rasoi',2.1,'paneer makhani'],[1206016,'Namaste',2.4,'vegan aloo gobhi']],
   river:[[88836,'Bombay Cafe',1.5,'vegetable pakora'],[610639,'Moksha',1.5,'saag aloo'],[29865360,'Ethos',1.7,'falafel']],
   salt:[[610639,'Moksha',1.5,'saag aloo'],[88836,'Bombay Cafe',1.7,'vegetable pakora'],[29865360,'Ethos',2,'falafel']]
 }
@@ -53,13 +53,13 @@ export const views=[
   },
   {
     folder:'surfside-cove',name:'Surfside Cove',area:'Surfside · near Bal Harbour',drive:28,miles:13.5,pin:[25.87256,-80.13236],
-    label:'Single villa · open water risk',zone:'surfside',profile:'New listing · sleeps 10',
+    label:'Candidate · bayfront villa',zone:'surfside',request:true,order:[3,1,2,7,0,16],profile:'New listing · sleeps 10',
     quotes:[week('Villa','1804821679941103283',14500,1450,15950)],
     view:'A long wall of glass looks across the cove. Outdoor dining directly above the pool. The closest new house to the open, scenic feel of Hendrick Key.',
-    access:'Pass as pictured. The terrace wall ends at open steps to the pool and bay. “Protected cove” describes the location. It does not establish a child barrier.',
+    access:'A white railing runs beside the outdoor table. It ends at open steps down to the pool. Airbnb discloses a pool without a gate or lock. No continuous barrier is visible along the bay.',
     rooms:'Five bedrooms, 4½ baths, six beds. Only one king and two queens confirmed in the sleep panel. Verify the other two rooms.',
-    streets:'No food mapped within 10 minutes. Plan to ride to Harding Avenue or Bal Harbour Shops. The pin is approximate.',
-    caveat:'Host describes 6,900+ square feet. No carbon monoxide alarm listed. Confirm the full bed plan and a continuous barrier on every path before reconsidering.'
+    streets:'No food stops mapped within 10 minutes. From the approximate pin, allow 18 minutes to the 88th Street beach path and 26–28 minutes to Harding Avenue dining.',
+    caveat:'Host describes 6,900+ square feet. No carbon monoxide alarm listed. Confirm the full bed plan and a continuous barrier on every path before booking.'
   },
   {
     ...alternatives.find(x=>x.folder==='river-rail'),zone:'river',label:'Fort Lauderdale · open pool',
@@ -97,6 +97,7 @@ function panel(c,screened){
     <div class="coast-text">
       ${prices}
       <small>7 nights · tax included · ${c.request?'host acceptance required':'check extra charges'}</small>
+      ${c.folder==='surfside-cove'?'<p><a href="#stay/surfside-cove">Full candidate · water access, meals and both prices →</a></p>':''}
       <p>${c.view}</p>
       <p class="coast-warning"><b>Water access</b> · ${c.access}</p>
       <p><b>Sleeping plan</b> · ${c.rooms}</p>
@@ -127,7 +128,7 @@ export function scenicReview(screened){
     <p class="wf-intro">One booking for two neighboring condos. The 26th floor shows a workable bed for everyone. The 19th costs $2,237.40 less, but its bed list is incomplete. The gallery is shared across floors.</p>
     <div class="scenic-split">${group([views[3]])}</div>
     <h2 class="wf-band">Beautiful views with an open route to water</h2>
-    <p class="wf-intro">These are visual comparisons only. A railing on part of the terrace still leaves a problem if someone can walk around it to reach the water.</p>
+    <p class="wf-intro">Surfside Cove is a candidate. Compare the table railing and open steps below. The other two homes are here for visual comparison.</p>
     ${group(views.slice(4))}
     <details class="paper coast-log"><summary>What to verify and how we checked</summary>
       <p>Ask for one current video from the sofa and table, through each outside door, showing door locks, railings, stairs and every route to the pool, spa and shoreline. For condos, confirm the exact units, floor, connecting doors, total seating and both sets of mandatory fees.</p>

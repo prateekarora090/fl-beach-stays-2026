@@ -73,6 +73,7 @@ export const pools = {
   'hollywood-lakes-8br': p('private', 'good', '🏊 Heated pool + mini golf (no canal)', 'Pool · no canal', 'No canal or lake. Continuous solid white privacy wall around curved heated pool and putting green; confirm pool barrier.'),
   'lbts-pickleball-6br': p('private', 'good', '🏊 Heated pool + playground (no canal)', 'Pool · no canal', 'No canal or lake. Enclosed private backyard with heated pool (small fee), kids playground and pickleball court; confirm pool barrier.'),
   'hollywood-playground-5br': p('private', 'good', '🏊 Heated pool + playground (no canal)', 'Pool · no canal', 'No canal or lake, single-story home. Solid white-fenced backyard with heated pool (small fee) and playground; confirm pool barrier.'),
+  'surfside-cove': p('private', 'warn', '🏊 Private heated pool · no gate', 'Ungated pool', 'Airbnb discloses a pool without a gate or lock. The railing ends beside open steps. Verify pool heat costs, door locks and barriers to both pool and bay.'),
   'middle-river-estate': p('private', 'good', '🏊 Glass-railed waterfront pool + spa', 'Railed waterfront', 'Clear-glass seawall barrier between concrete piers + wrought-iron side fence separates patio from Middle River; heated pool & spillover spa sit inside the railed deck—confirm far-right seawall closure, pool barrier/door alarms and smoke/CO detectors.'),
 }
 

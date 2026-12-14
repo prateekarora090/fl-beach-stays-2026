@@ -2,6 +2,7 @@
 // Walking estimates come from walks.json (80 m/min) or the named listing.
 // "Lively" means a district or cluster worth strolling to, not a crowd prediction.
 const sources={
+  surfside:'https://www.townofsurfsidefl.gov/departments-services/visit-surfside/food-and-beverage',
   broadwalk:'https://www.hollywoodfl.org/Facilities/Facility/Details/Hollywood-Beach-amp-Broadwalk-109',
   stage:'https://www.hollywoodfl.org/Calendar.aspx?EID=11360',
   pine:'https://www.annamaria.com/news-and-blog/places-to-see-and-things-to-do-on-pine-avenue/',
@@ -103,6 +104,7 @@ export const neighborhoods={
   'hollywood-north-lake-7br':spot('North Lake · Broadwalk','broadwalk','Waterfront dock on Hollywood’s North Lake, ~7–10 min walk over the bridge to Hollywood Beach Broadwalk restaurants and sand. 20 open Indian Uber Eats spots.',true,'~35 min'),
   'luna-seven-isles':spot('Seven Isles · Las Olas','lasolas','Closest Seven Isles waterfront home to Fort Lauderdale Beach (~8 min walk) with 3 mapped Las Olas Beach spots inside 800 m and 23 open Indian Uber Eats options.',true,'~35 min'),
   'all-glass-las-olas':spot('Seven Isles · Las Olas','lasolas','All-glass canal villa in Seven Isles ~12 min walk to Fort Lauderdale Beach and a 2-min Uber to Las Olas Blvd dining & nightlife. 23 open Indian Uber Eats spots.',true,'~35 min'),
+  'surfside-cove':spot('Surfside · Harding Avenue','surfside','Quiet cove at the house. Walk about 26–28 minutes to cafés and restaurants on Harding Avenue or take a ride to Bal Harbour Shops. Plan extra travel time for New Year’s Eve.',false,'~28 min'),
   'middle-river-estate':spot('Middle River · Bay Harbor','a1a','Quiet riverfront street 14 min walk to George English Park playground, 17–19 min walk (3m drive) to The Galleria & Starbucks, 4m drive to FLL Beach, 5m drive to Moksha Indian and 10m drive to Brightline FLL (~30m train to Miami). 23 open Indian Uber Eats options.',false,'47m off-peak (Brightline ~40m)'),
   'mango-key':spot('Harbor Beach · No canal','lasolas','Landlocked upscale Harbor Beach street 9 min walk to Sea Level oceanfront dining, 13 min walk (1–2m golf cart) to FLL Beach & Marriott Starbucks, 21m walk to SE 17th St/Publix, 6m drive to Bombay DARBAR and 10m drive to Brightline FLL. Zero canal; 23 Indian UE.',true,'43m off-peak (Brightline ~40m)'),
   'victoria-park-luxe':spot('Victoria Park · Las Olas','lasolas','Leafy Victoria Park just 0.28 mi from Hendrick Key and ~14–15 min walk to Las Olas Blvd & Bombay DARBAR. Zero canal/lake; 23 open Indian Uber Eats options.',true,'~38 min'),
