@@ -1,12 +1,12 @@
 import {mealResearch} from './food-check.js?v=cove1'
-import {photoReview,wireReview} from './photo-review.js?v=picks4'
+import {photoReview,wireReview} from './photo-review.js?v=picks5'
 import {vrboReview} from './vrbo-coast.js?v=wf1'
 import {waterfrontReview} from './waterfront.js?v=views1'
 import {scenicReview} from './scenic.js?v=cove1'
 import {hendrickReview} from './hendrick.js?v=views1'
 import {showSweep} from './food-sweep.js?v=coast1'
 import {statewide} from './statewide.js?v=tide3'
-import {shortlist,listed} from './shortlist.js?v=picks4'
+import {shortlist,listed} from './shortlist.js?v=picks5'
 import {loadAudit} from './audit.js?v=tide1'
 // This view surfaces search evidence. A hit in a date column never means a booking.
 let activeMap
