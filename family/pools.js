@@ -73,6 +73,7 @@ export const pools = {
   'hollywood-lakes-8br': p('private', 'good', '🏊 Heated pool + mini golf (no canal)', 'Pool · no canal', 'No canal or lake. Continuous solid white privacy wall around curved heated pool and putting green; confirm pool barrier.'),
   'lbts-pickleball-6br': p('private', 'good', '🏊 Heated pool + playground (no canal)', 'Pool · no canal', 'No canal or lake. Enclosed private backyard with heated pool (small fee), kids playground and pickleball court; confirm pool barrier.'),
   'hollywood-playground-5br': p('private', 'good', '🏊 Heated pool + playground (no canal)', 'Pool · no canal', 'No canal or lake, single-story home. Solid white-fenced backyard with heated pool (small fee) and playground; confirm pool barrier.'),
+  'middle-river-estate': p('private', 'good', '🏊 Glass-railed waterfront pool + spa', 'Railed waterfront', 'Clear-glass seawall barrier + latched gate separates patio from Middle River; pool and spa sit inside the railed deck—confirm pool barrier/door alarms.'),
 }
 
 export function poolInfo(s) {

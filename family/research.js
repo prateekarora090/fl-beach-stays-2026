@@ -1,5 +1,5 @@
 import {mealResearch} from './food-check.js?v=porch3'
-import {photoReview,wireReview} from './photo-review.js?v=views1'
+import {photoReview,wireReview} from './photo-review.js?v=rail1'
 import {vrboReview} from './vrbo-coast.js?v=wf1'
 import {waterfrontReview} from './waterfront.js?v=views1'
 import {scenicReview} from './scenic.js?v=views1'
