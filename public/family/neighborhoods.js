@@ -39,7 +39,9 @@ const sources={
   clearwater:'https://www.visitstpeteclearwater.com/communities/clearwater-beach',
   treasure:'https://www.visitstpeteclearwater.com/communities/treasure-island',
   seaside:'https://www.visitsouthwalton.com/neighborhoods/seaside/',
-  lasolas:'https://lasolasboulevard.com/dining/'
+  lasolas:'https://lasolasboulevard.com/dining/',
+  designDistrict:'https://www.miamidesigndistrict.com/dine/',
+  youngCircle:'https://www.hollywoodfl.org/Facilities/Facility/Details/ArtsPark-at-Young-Circle-104'
 }
 const spot=(label,source,note,lively=false,drive)=>({label,url:sources[source],note,lively,drive})
 export const neighborhoods={
@@ -113,7 +115,12 @@ export const neighborhoods={
   'hollywood-beach-villa':spot('Hollywood Lakes · Broadwalk','broadwalk','Walkable Hollywood Lakes ~0.53 mi (~10–12 min walk) from Hollywood Beach Broadwalk, Margaritaville and 23 beachfront cafés. Zero canal/lake; 20 open Indian Uber Eats options.',true,'~30 min'),
   'hollywood-lakes-8br':spot('Hollywood Lakes · Broadwalk','broadwalk','Leafy Hollywood Lakes ~0.66 mi (~12–14 min walk) to Hollywood Beach Broadwalk and ~25–30 min to Miami. Zero canal/lake; 20 open Indian Uber Eats options.',true,'~30 min'),
   'lbts-pickleball-6br':spot('Lauderdale-by-the-Sea','a1a','Commercial Blvd / Lauderdale-by-the-Sea with 10 mapped OSM food stops inside 800 m and ~4-min drive to LBTS beach pier. Zero canal/lake; 23 open Indian Uber Eats options.',true,'~45 min'),
-  'hollywood-playground-5br':spot('Hollywood Lakes North','broadwalk','Residential Hollywood Lakes North ~1.27 mi (~5-min drive) to Hollywood Beach Broadwalk and ~25–30 min to Miami. Zero canal/lake; 20 open Indian Uber Eats options.',false,'~28 min')
+  'hollywood-playground-5br':spot('Hollywood Lakes North','broadwalk','Residential Hollywood Lakes North ~1.27 mi (~5-min drive) to Hollywood Beach Broadwalk and ~25–30 min to Miami. Zero canal/lake; 20 open Indian Uber Eats options.',false,'~28 min'),
+  'the-verdant-design':spot('Miami Design District','designDistrict','Buena Vista / Miami Design District with 23 mapped OSM food stops in 10 min (Harry’s Pizzeria 4 min, ZZ’s Sushi 5 min, Swan & Michael’s Genuine 6 min, Pura Vida 7 min). 10–15 min drive to Brickell/Downtown NYE and ~15–20 min to South Beach. Zero canal; 20 Miami Indian UE.',true,'~10–12 min'),
+  'design-district-villa':spot('Buena Vista · Design District','designDistrict','1 block north of Miami Design District with 26 mapped OSM food stops in 10 min (The District 4 min, L’Atelier & Le Jardinier 4 min, ZZ’s Sushi 5 min, MC Kitchen 5 min) plus supermarket & Walgreens 1 min away. 10 min drive to Downtown NYE & MIA, 15 min to South Beach. Zero canal; 20 Miami Indian UE.',true,'~10 min'),
+  'ivory-rook-house':spot('Upper Buena Vista · Design District','designDistrict','Walkable Upper Buena Vista with 6 mapped OSM stops in 10 min (Casa Vigil 6 min, Shokudo 8 min, Palat 9 min, Michelin-starred Boia De 9 min) and Upper Buena Vista shops. 12–15 min drive to Miami Beach, Brickell NYE & MIA. Zero canal; 20 Miami Indian UE.',true,'~12 min'),
+  'mimosa-manor':spot('Edgewater · Midtown / Design District','designDistrict','Historic Edgewater pocket tucked between Design District, Midtown & Wynwood with 10 mapped OSM stops in 10 min (Old Greg’s Pizza 7 min, Lagniappe wine garden 8 min, Sofia & COTE Miami 9 min). 10 min drive to South Beach & Downtown NYE. Zero canal; 20 Miami Indian UE.',true,'~10 min'),
+  'hollywood-young-circle-6br':spot('Downtown Hollywood · Young Circle','youngCircle','Single-story pool villa 5 min walk from ArtsPark at Young Circle & Downtown Hollywood Blvd restaurants (3 OSM stops inside 800 m: Farmer’s Milk, Iron Sushi, Lemonica; 20+ more cafes just past Young Circle) and 5–7 min drive (~18m walk) to Hollywood Beach Broadwalk. Zero canal; 20 Indian UE.',true,'~30 min')
 }
 
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;')

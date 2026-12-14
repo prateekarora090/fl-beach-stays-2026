@@ -41,18 +41,25 @@ export const outlook={
   'hollywood-beach-villa':'White-fenced pool yard (no canal)',
   'hollywood-lakes-8br':'Walled pool and mini golf (no canal)',
   'lbts-pickleball-6br':'Fenced pool and playground (no canal)',
-  'hollywood-playground-5br':'Single-story fenced pool (no canal)'
+  'hollywood-playground-5br':'Single-story fenced pool (no canal)',
+  'the-verdant-design':'Pocket-door loggia and fenced pool (no canal)',
+  'design-district-villa':'Walled pool and pergola dining (no canal)',
+  'ivory-rook-house':'4-ft raised heated pool and pergola (no canal)',
+  'mimosa-manor':'Raised-deck pool and Midtown skyline (no canal)',
+  'hollywood-young-circle-6br':'Single-story screened pool cage (no canal)'
 }
 const events=[
   [['surfside-cove'],'Bayfront Park · Miami NYE','https://www.bayfrontparkmiami.com/events/the-countdown-miami-2027',
     'About 28 minutes in light traffic. Allow extra time for Dec 31 road closures and a ride home. Quiet hours at the house start at 9 pm.'],
+  [['the-verdant-design','design-district-villa','ivory-rook-house','mimosa-manor'],'Bayfront Park NYE & Design District Galleries','https://www.bayfrontparkmiami.com/events/the-countdown-miami-2027',
+    '10–15 min ride to Downtown Miami / Brickell NYE fireworks & parties, while parents can stroll Design District galleries, Jungle Plaza & outdoor cafés right outside the door. Allow extra ride time Dec 31.'],
   [['kokomo-30a'],'Local Catch','https://www.localcatch30afl.com/',
     'A restaurant with live music about 8 minutes away across 30A. Check the holiday schedule.'],
   [['el-dorado-clearwater'],'Sunsets at Pier 60','https://www.visitstpeteclearwater.com/profile/sunsets-at-pier-60/138382',
     'Plan a ride south for the nightly family celebration. Allow extra time for parking.'],
   [['modern-oceana'],'Treasure Island Beach Trail','https://treasureislandbeachtrail.com/',
     'The paved mile along the shore is a separate outing to the north. Check access with a stroller.'],
-  [['bw6','surfside-house','hollywood-broadwalk-pool','hollywood-north-lake-7br','hollywood-modern-6br','hollywood-beach-villa','hollywood-lakes-8br','hollywood-playground-5br'],'Hollywood Beach Theatre','https://www.hollywoodfl.org/calendar.aspx?CID=27%2C28%2C37&month=12&view=list&year=2026',
+  [['bw6','surfside-house','hollywood-broadwalk-pool','hollywood-north-lake-7br','hollywood-modern-6br','hollywood-beach-villa','hollywood-lakes-8br','hollywood-playground-5br','hollywood-young-circle-6br'],'Hollywood Beach Theatre','https://www.hollywoodfl.org/calendar.aspx?CID=27%2C28%2C37&month=12&view=list&year=2026',
     'Walk along the Broadwalk to the Johnson Street stage. Music runs 7–9 pm Dec 27, 30 and 31.'],
   [['seven-isles-8br','saltaire-key','luna-seven-isles','all-glass-las-olas','middle-river-estate','mango-key','victoria-park-luxe','rio-vista-5king','lbts-pickleball-6br'],'Las Olas & FLL Orange Bowl Downtown NYE','https://www.fortlauderdale.gov/government/departments-i-z/parks-and-recreation/special-events/downtown-countdown',
     'Free family street festival, kids’ zone and midnight Anchor Drop in Downtown Fort Lauderdale on Dec 31, plus daily dining along Las Olas Blvd.'],

@@ -64,6 +64,12 @@ supplement={'whale-rested':miramar,'stargazer':miramar,'little-house':miramar,'t
                                 ('node',8641403317):[('Daytona Diner','restaurant')]}}
 # Airbnb approximate public pin in Surfside.
 statewide['surfside-cove']=('1804821679941103283',25.87256,-80.13236)
+# Dec 13 walkable zero-canal South Florida pool villas (Miami Design District / Edgewater & Downtown Hollywood).
+statewide['the-verdant-design']=('1779014503072603613',25.815,-80.19583)
+statewide['design-district-villa']=('3638746',25.81617,-80.1925)
+statewide['ivory-rook-house']=('1748800666509208676',25.8212,-80.1955)
+statewide['mimosa-manor']=('1765560718869477790',25.81118,-80.1866)
+statewide['hollywood-young-circle-6br']=('1647963894357517582',26.012,-80.13754)
 for key,(source,y,x) in statewide.items():
     sources[key]=source
     areas[key]=(y,x)

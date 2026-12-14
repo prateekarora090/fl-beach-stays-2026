@@ -670,7 +670,7 @@
       "usd_tax": 818.75,
       "usd_total": 7368.75,
       "refund": "Free cancellation for 24 hours. Cancel before December 19 for a partial refund.",
-      "stage": "Airbnb request-to-book checkout preview for 9 adults and 1 infant (confirmed same property \u2014 Sea + Slate Estate \u2014 as Vrbo 4552566, saving $4,612.75 all-in). Nothing submitted.",
+      "stage": "Airbnb request-to-book checkout preview for 9 adults and 1 infant (confirmed same property — Sea + Slate Estate — as Vrbo 4552566, saving $4,612.75 all-in). Nothing submitted.",
       "deposit": "No separate security deposit shown on Airbnb checkout.",
       "url": "https://www.airbnb.com/rooms/1339708075630437374?adults=9&infants=1&check_in=2026-12-26&check_out=2027-01-01",
       "checked_local_date": "2026-12-13"
@@ -686,7 +686,7 @@
       "usd_before_tax": 5127.24,
       "usd_tax": 547.7,
       "usd_total": 5674.94,
-      "stage": "Vrbo checkout preview (Request to book \u00b7 10 guests \u00b7 2,351 sq ft). Not submitted.",
+      "stage": "Vrbo checkout preview (Request to book · 10 guests · 2,351 sq ft). Not submitted.",
       "refund": "Non-refundable for your trip dates."
     },
     {
@@ -700,7 +700,7 @@
       "usd_before_tax": 5644.26,
       "usd_tax": 594.28,
       "usd_total": 6238.54,
-      "stage": "Vrbo checkout preview (Instant Book \u00b7 10 guests \u00b7 $390 discount applied \u00b7 2,500 sq ft). Not submitted.",
+      "stage": "Vrbo checkout preview (Instant Book · 10 guests · $390 discount applied · 2,500 sq ft). Not submitted.",
       "refund": "Non-refundable for your trip dates."
     },
     {
@@ -715,7 +715,7 @@
       "usd_tax": 719.55,
       "usd_total": 6726.55,
       "deposit": "Damage clause up to $1,000.",
-      "stage": "Vrbo checkout preview (Request to book \u00b7 7 nights Sat\u2013Sat \u00b7 $714 discount applied \u00b7 3,300 sq ft). Not submitted.",
+      "stage": "Vrbo checkout preview (Request to book · 7 nights Sat–Sat · $714 discount applied · 3,300 sq ft). Not submitted.",
       "refund": "Partial refund if you cancel by Dec 19, 2026. No refund after Sat, Dec 19."
     },
     {
@@ -730,7 +730,7 @@
       "usd_tax": 766.48,
       "usd_total": 7165.41,
       "deposit": "Damage clause up to $750.",
-      "stage": "Vrbo checkout preview (Request to book \u00b7 7 nights Sat\u2013Sat \u00b7 $1,338.44 discount applied \u00b7 3,804 sq ft across two connected units). Not submitted.",
+      "stage": "Vrbo checkout preview (Request to book · 7 nights Sat–Sat · $1,338.44 discount applied · 3,804 sq ft across two connected units). Not submitted.",
       "refund": "Non-refundable for your trip dates."
     },
     {
@@ -788,7 +788,7 @@
       "usd_total": 26519.78,
       "usd_deposit_refundable": 500,
       "refund": "Nonrefundable for your trip dates; $500 refundable damage deposit ($27,019.78 with deposit).",
-      "stage": "Live Vrbo checkout preview verified Dec 13, 2026 ET ($3,926.75 \u00d7 6 = $23,560.52 + $2,959.26 tax = $26,519.78; +$500 refundable deposit). Not submitted.",
+      "stage": "Live Vrbo checkout preview verified Dec 13, 2026 ET ($3,926.75 × 6 = $23,560.52 + $2,959.26 tax = $26,519.78; +$500 refundable deposit). Not submitted.",
       "checked_local_date": "2026-12-13",
       "url": "https://www.vrbo.com/3003845?chkin=2026-12-26&chkout=2027-01-01&adults=9&children=1_1"
     },
@@ -804,7 +804,7 @@
       "usd_tax": 1961.28,
       "usd_total": 20626.34,
       "refund": "Nonrefundable for your trip dates (50% deposit due at booking per Dune Vacation Rentals).",
-      "stage": "Live Vrbo checkout preview verified Dec 13, 2026 ET ($3,110.84 \u00d7 6 = $18,665.06 + $1,961.28 tax = $20,626.34; pool heat optional $65/day). Not submitted.",
+      "stage": "Live Vrbo checkout preview verified Dec 13, 2026 ET ($3,110.84 × 6 = $18,665.06 + $1,961.28 tax = $20,626.34; pool heat optional $65/day). Not submitted.",
       "checked_local_date": "2026-12-13",
       "url": "https://www.vrbo.com/5360356?chkin=2026-12-26&chkout=2027-01-01&adults=9&children=1_1"
     },
@@ -820,7 +820,7 @@
       "usd_tax": 1186.71,
       "usd_total": 12480.97,
       "refund": "Nonrefundable for your trip dates (50% deposit due at booking per Dune Vacation Rentals).",
-      "stage": "Live Vrbo checkout preview verified Dec 13, 2026 ET ($1,882.38 \u00d7 6 = $11,294.26 + $1,186.71 tax = $12,480.97; pool heat optional $65/day). Not submitted.",
+      "stage": "Live Vrbo checkout preview verified Dec 13, 2026 ET ($1,882.38 × 6 = $11,294.26 + $1,186.71 tax = $12,480.97; pool heat optional $65/day). Not submitted.",
       "checked_local_date": "2026-12-13",
       "url": "https://www.vrbo.com/5057410?chkin=2026-12-26&chkout=2027-01-01&adults=9&children=1_1"
     },
@@ -836,7 +836,7 @@
       "usd_tax": 1332.12,
       "usd_total": 14010.12,
       "refund": "Partial refund if you cancel by Dec 19, 2026.",
-      "stage": "Live Vrbo checkout preview verified Dec 13, 2026 ET ($2,113.00 \u00d7 6 = $12,678.00 + $1,332.12 tax = $14,010.12). Not submitted.",
+      "stage": "Live Vrbo checkout preview verified Dec 13, 2026 ET ($2,113.00 × 6 = $12,678.00 + $1,332.12 tax = $14,010.12). Not submitted.",
       "checked_local_date": "2026-12-13",
       "url": "https://www.vrbo.com/4997772?chkin=2026-12-26&chkout=2027-01-01&adults=9&children=1_1"
     },
@@ -852,7 +852,7 @@
       "usd_tax": 1305.6,
       "usd_total": 13504.46,
       "refund": "Nonrefundable for your trip dates.",
-      "stage": "Live Vrbo checkout preview verified Dec 13, 2026 ET ($2,033.14 \u00d7 6 = $12,198.86 + $1,305.60 tax = $13,504.46; main 8BR house only; optional Seaside pool passes $280/day). Not submitted.",
+      "stage": "Live Vrbo checkout preview verified Dec 13, 2026 ET ($2,033.14 × 6 = $12,198.86 + $1,305.60 tax = $13,504.46; main 8BR house only; optional Seaside pool passes $280/day). Not submitted.",
       "checked_local_date": "2026-12-13",
       "url": "https://www.vrbo.com/1561103?chkin=2026-12-26&chkout=2027-01-01&adults=9&children=1_1"
     },
@@ -868,7 +868,7 @@
       "usd_tax": 1608.5,
       "usd_total": 16112.7,
       "refund": "Nonrefundable for your trip dates (50% deposit due at booking per Dune Vacation Rentals).",
-      "stage": "Live Vrbo checkout preview verified Dec 13, 2026 ET ($2,417.37 \u00d7 6 = $14,504.20 + $1,608.50 tax = $16,112.70; pool heat optional $65/day). Not submitted.",
+      "stage": "Live Vrbo checkout preview verified Dec 13, 2026 ET ($2,417.37 × 6 = $14,504.20 + $1,608.50 tax = $16,112.70; pool heat optional $65/day). Not submitted.",
       "checked_local_date": "2026-12-13",
       "url": "https://www.vrbo.com/4504082?chkin=2026-12-26&chkout=2027-01-01&adults=9&children=1_1"
     },
@@ -884,7 +884,7 @@
       "usd_tax": 2021.5,
       "usd_total": 18896.5,
       "refund": "Nonrefundable for your trip dates.",
-      "stage": "Live Vrbo checkout preview verified Dec 13, 2026 ET ($2,812.50 \u00d7 6 = $16,875.00 + $2,021.50 tax = $18,896.50). Saves $1,309.03 vs Airbnb twin. Not submitted.",
+      "stage": "Live Vrbo checkout preview verified Dec 13, 2026 ET ($2,812.50 × 6 = $16,875.00 + $2,021.50 tax = $18,896.50). Saves $1,309.03 vs Airbnb twin. Not submitted.",
       "checked_local_date": "2026-12-13",
       "url": "https://www.vrbo.com/4069383?chkin=2026-12-26&chkout=2027-01-01&adults=9&children=1_1"
     },
@@ -916,7 +916,7 @@
       "usd_tax": 1993.35,
       "usd_total": 19504.83,
       "refund": "Nonrefundable for your trip dates.",
-      "stage": "Live Vrbo checkout preview verified Dec 13, 2026 ET ($19,139.00 \u2212 $1,627.52 discount = $17,511.48 + $1,993.35 tax = $19,504.83 for 7 nights). Saves $568.26 vs Airbnb twin. Not submitted.",
+      "stage": "Live Vrbo checkout preview verified Dec 13, 2026 ET ($19,139.00 − $1,627.52 discount = $17,511.48 + $1,993.35 tax = $19,504.83 for 7 nights). Saves $568.26 vs Airbnb twin. Not submitted.",
       "checked_local_date": "2026-12-13",
       "url": "https://www.vrbo.com/3156541?chkin=2026-12-26&chkout=2027-01-02&adults=9&children=1_1"
     },
@@ -932,7 +932,7 @@
       "usd_tax": 2309.29,
       "usd_total": 20073.09,
       "refund": "Free cancellation for 24 hours; partial refund before Dec 19, 2026.",
-      "stage": "Live Airbnb checkout preview verified Dec 13, 2026 ET ($19,670.00 \u2212 $1,906.20 weekly discount = $17,763.80 + $2,309.29 tax = $20,073.09 for 7 nights). Not submitted.",
+      "stage": "Live Airbnb checkout preview verified Dec 13, 2026 ET ($19,670.00 − $1,906.20 weekly discount = $17,763.80 + $2,309.29 tax = $20,073.09 for 7 nights). Not submitted.",
       "checked_local_date": "2026-12-13",
       "url": "https://www.airbnb.com/rooms/47710123?adults=9&infants=1&check_in=2026-12-26&check_out=2027-01-02"
     },
@@ -948,7 +948,7 @@
       "usd_tax": 2846.77,
       "usd_total": 24744.97,
       "usd_deposit_refundable": 1000,
-      "refund": "Free cancellation for 24 hours; $1,000\u2013$2,000 refundable holiday security deposit noted in house rules.",
+      "refund": "Free cancellation for 24 hours; $1,000–$2,000 refundable holiday security deposit noted in house rules.",
       "stage": "Live Airbnb checkout preview verified Dec 13, 2026 ET ($21,898.20 + $2,846.77 tax = $24,744.97; +$1,000 deposit). Saves $1,823.93 vs Vrbo twin. Not submitted.",
       "checked_local_date": "2026-12-13",
       "url": "https://www.airbnb.com/rooms/48733369?adults=9&infants=1&check_in=2026-12-26&check_out=2027-01-01"
@@ -998,7 +998,7 @@
       "usd_tax": 2386.67,
       "usd_total": 20745.67,
       "refund": "Free cancellation before Dec 25, 2026; partial refund before check-in Dec 26.",
-      "stage": "Live Airbnb Request to book checkout preview verified Dec 13, 2026 ET ($22,799.00 \u2212 $4,440.00 special offer = $18,359.00 + $2,386.67 tax = $20,745.67 for 6 nights, 5BR listing 1263884833572462317). Not submitted.",
+      "stage": "Live Airbnb Request to book checkout preview verified Dec 13, 2026 ET ($22,799.00 − $4,440.00 special offer = $18,359.00 + $2,386.67 tax = $20,745.67 for 6 nights, 5BR listing 1263884833572462317). Not submitted.",
       "checked_local_date": "2026-12-13",
       "url": "https://www.airbnb.com/rooms/1263884833572462317?adults=9&infants=1&check_in=2026-12-26&check_out=2027-01-01"
     },
@@ -1014,7 +1014,7 @@
       "usd_tax": 2534.87,
       "usd_total": 22033.87,
       "refund": "Free cancellation before Dec 25, 2026; partial refund before check-in Dec 26.",
-      "stage": "Live Airbnb Request to book checkout preview verified Dec 13, 2026 ET ($24,199.00 \u2212 $4,700.00 special offer = $19,499.00 + $2,534.87 tax = $22,033.87 for 7 nights, 6BR listing 1729634358343037172). Not submitted.",
+      "stage": "Live Airbnb Request to book checkout preview verified Dec 13, 2026 ET ($24,199.00 − $4,700.00 special offer = $19,499.00 + $2,534.87 tax = $22,033.87 for 7 nights, 6BR listing 1729634358343037172). Not submitted.",
       "checked_local_date": "2026-12-13",
       "url": "https://www.airbnb.com/rooms/1729634358343037172?adults=9&infants=1&check_in=2026-12-26&check_out=2027-01-02"
     },
@@ -1064,7 +1064,7 @@
       "checked_local_date": "2026-12-13",
       "checked_at": "2026-12-13T19:00:00-05:00",
       "url": "https://www.airbnb.com/rooms/1365234866847540566?adults=9&infants=1&check_in=2026-12-26&check_out=2027-01-01",
-      "note": "Airbnb Luxe new build 0.28 mi from Hendrick Key ($20,214.00 - $590.67 discount + $2,551.03 tax = $22,174.36). 7 nights Dec 26\u2013Jan 2 is $25,342.09."
+      "note": "Airbnb Luxe new build 0.28 mi from Hendrick Key ($20,214.00 - $590.67 discount + $2,551.03 tax = $22,174.36). 7 nights Dec 26–Jan 2 is $25,342.09."
     },
     {
       "id": "victoria-park-luxe",
@@ -1096,7 +1096,7 @@
       "checked_local_date": "2026-12-13",
       "checked_at": "2026-12-13T19:01:00-05:00",
       "url": "https://www.airbnb.com/rooms/1832958744263890387?adults=9&infants=1&check_in=2026-12-26&check_out=2027-01-01",
-      "note": "AvantStay 4,676 ft\u00b2 5-King designer home ($19,182.33 - $3,480.84 discount + $2,041.19 tax = $17,742.68)."
+      "note": "AvantStay 4,676 ft² 5-King designer home ($19,182.33 - $3,480.84 discount + $2,041.19 tax = $17,742.68)."
     },
     {
       "id": "hollywood-modern-6br",
@@ -1144,7 +1144,7 @@
       "checked_local_date": "2026-12-13",
       "checked_at": "2026-12-13T19:02:30-05:00",
       "url": "https://www.airbnb.com/rooms/10223108?adults=9&infants=1&check_in=2026-12-26&check_out=2027-01-02",
-      "note": "Duplicate Airbnb listing (4.75\u2605, 122 reviews) of the exact same physical house at $12,436.78."
+      "note": "Duplicate Airbnb listing (4.75★, 122 reviews) of the exact same physical house at $12,436.78."
     },
     {
       "id": "hollywood-lakes-8br",
@@ -1160,7 +1160,7 @@
       "checked_local_date": "2026-12-13",
       "checked_at": "2026-12-13T19:01:30-05:00",
       "url": "https://www.airbnb.com/rooms/45735323?adults=9&infants=1&check_in=2026-12-26&check_out=2027-01-01",
-      "note": "Guest Favorite 4.95\u2605 (113 reviews) 8BR estate ($422.74 over $25k limit; Request to book)."
+      "note": "Guest Favorite 4.95★ (113 reviews) 8BR estate ($422.74 over $25k limit; Request to book)."
     },
     {
       "id": "lbts-pickleball-6br",
@@ -1176,7 +1176,7 @@
       "checked_local_date": "2026-12-13",
       "checked_at": "2026-12-13T19:01:20-05:00",
       "url": "https://www.airbnb.com/rooms/1777104702339400593?adults=9&infants=1&check_in=2026-12-26&check_out=2027-01-01",
-      "note": "4,000 ft\u00b2 6BR home with pool, playground & pickleball court. Host notes $1,000\u2013$2,500 holiday/last-minute refundable security deposits + small pool heat fee."
+      "note": "4,000 ft² 6BR home with pool, playground & pickleball court. Host notes $1,000–$2,500 holiday/last-minute refundable security deposits + small pool heat fee."
     },
     {
       "id": "hollywood-playground-5br",
@@ -1192,7 +1192,7 @@
       "checked_local_date": "2026-12-13",
       "checked_at": "2026-12-13T19:03:00-05:00",
       "url": "https://www.airbnb.com/rooms/51688868?adults=9&infants=1&check_in=2026-12-26&check_out=2027-01-01",
-      "note": "Single-story 5BR home with heated pool and playground ($500\u2013$1,500 holiday/last-minute deposit + pool heat fee). Cross-listed on Vrbo 3883624."
+      "note": "Single-story 5BR home with heated pool and playground ($500–$1,500 holiday/last-minute deposit + pool heat fee). Cross-listed on Vrbo 3883624."
     },
     {
       "id": "middle-river-estate",
@@ -1238,7 +1238,7 @@
       "usd_tax": 1450,
       "usd_total": 15950,
       "usd_due_at_booking": 15950,
-      "stage": "Request to book preview \u00b7 9 adults and 1 infant \u00b7 host acceptance required",
+      "stage": "Request to book preview · 9 adults and 1 infant · host acceptance required",
       "cancellation": "Full refund within 24 hours of booking. Check the Dec 19 partial refund deadline and conditions before submitting.",
       "checked_local_date": "2026-12-13",
       "url": "https://www.airbnb.com/rooms/1804821679941103283?check_in=2026-12-26&check_out=2027-01-02&adults=9&infants=1",
@@ -1257,11 +1257,163 @@
       "usd_tax": 1250,
       "usd_total": 13750,
       "usd_due_at_booking": 13750,
-      "stage": "Request to book preview \u00b7 9 adults and 1 infant \u00b7 host acceptance required",
+      "stage": "Request to book preview · 9 adults and 1 infant · host acceptance required",
       "cancellation": "Full refund within 24 hours of booking. Check the Dec 19 partial refund deadline and conditions before submitting.",
       "checked_local_date": "2026-12-13",
       "url": "https://www.airbnb.com/rooms/1804821679941103283?check_in=2026-12-26&check_out=2027-01-01&adults=9&infants=1",
       "note": "$15,500 less $3,000 special offer, plus $1,250 tax. Full payment shown. No request sent."
+    },
+    {
+      "id": "the-verdant-design",
+      "channel": "Airbnb",
+      "checkin": "2026-12-26",
+      "checkout": "2027-01-01",
+      "nights": 6,
+      "adults": 9,
+      "infants": 1,
+      "usd_before_tax": 14445.0,
+      "usd_tax": 1877.85,
+      "usd_total": 16322.85,
+      "stage": "Airbnb checkout preview",
+      "refund": "Free cancellation before Dec 21, 2026.",
+      "cancellation": "Free cancellation before Dec 21, 2026.",
+      "checked_local_date": "2026-12-13",
+      "checked_at": "2026-12-13T21:14:00-05:00",
+      "url": "https://www.airbnb.com/rooms/1779014503072603613?adults=9&infants=1&check_in=2026-12-26&check_out=2027-01-01",
+      "note": "Exact Airbnb checkout preview ($14,445.00 + $1,877.85 tax = $16,322.85). Free cancellation before Dec 21, 2026. Vrbo twin 5546520 showed $15,801 pre-tax (~$1,356 higher before tax)."
+    },
+    {
+      "id": "the-verdant-design",
+      "channel": "Airbnb",
+      "checkin": "2026-12-26",
+      "checkout": "2027-01-02",
+      "nights": 7,
+      "adults": 9,
+      "infants": 1,
+      "usd_before_tax": 16166.45,
+      "usd_tax": 2101.64,
+      "usd_total": 18268.09,
+      "stage": "Airbnb checkout preview",
+      "refund": "Free cancellation before Dec 21, 2026.",
+      "cancellation": "Free cancellation before Dec 21, 2026.",
+      "checked_local_date": "2026-12-13",
+      "checked_at": "2026-12-13T21:14:30-05:00",
+      "url": "https://www.airbnb.com/rooms/1779014503072603613?adults=9&infants=1&check_in=2026-12-26&check_out=2027-01-02",
+      "note": "Exact 7-night Airbnb checkout preview ($17,340.00 - $1,173.55 discount = $16,166.45 + $2,101.64 tax = $18,268.09). Free cancellation before Dec 21, 2026. Vrbo twin 5546520 showed $17,735 pre-tax."
+    },
+    {
+      "id": "design-district-villa",
+      "channel": "Vrbo",
+      "checkin": "2026-12-26",
+      "checkout": "2027-01-02",
+      "nights": 7,
+      "adults": 9,
+      "infants": 1,
+      "usd_before_tax": 7524.8,
+      "usd_tax": 901.4,
+      "usd_total": 8426.2,
+      "stage": "Vrbo checkout preview",
+      "refund": "Nonrefundable",
+      "cancellation": "Nonrefundable. Owner-operated listing with 0% host cancellation rate across 75 verified reviews (10/10).",
+      "checked_local_date": "2026-12-13",
+      "checked_at": "2026-12-13T21:15:00-05:00",
+      "url": "https://www.vrbo.com/3638746?chkin=2026-12-26&chkout=2027-01-02&adults=9&children=1_1",
+      "note": "7 nights is $536.55 CHEAPER than 6 nights due to the -$1,596.20 weekly discount ($9,121.00 - $1,596.20 = $7,524.80 + $901.40 tax = $8,426.20). Saves $8,103.80 vs Mango Key direct."
+    },
+    {
+      "id": "design-district-villa",
+      "channel": "Vrbo",
+      "checkin": "2026-12-26",
+      "checkout": "2027-01-01",
+      "nights": 6,
+      "adults": 9,
+      "infants": 1,
+      "usd_before_tax": 8004.0,
+      "usd_tax": 958.75,
+      "usd_total": 8962.75,
+      "stage": "Vrbo checkout preview",
+      "refund": "Nonrefundable",
+      "cancellation": "Nonrefundable.",
+      "checked_local_date": "2026-12-13",
+      "checked_at": "2026-12-13T21:15:30-05:00",
+      "url": "https://www.vrbo.com/3638746?chkin=2026-12-26&chkout=2027-01-01&adults=9&children=1_1",
+      "note": "6-night Vrbo checkout preview ($8,004.00 + $958.75 tax = $8,962.75). Booking 7 nights through Jan 2 actually costs $536.55 less ($8,426.20)."
+    },
+    {
+      "id": "ivory-rook-house",
+      "channel": "Airbnb",
+      "checkin": "2026-12-27",
+      "checkout": "2027-01-02",
+      "nights": 6,
+      "adults": 9,
+      "infants": 1,
+      "usd_before_tax": 13469.54,
+      "usd_tax": 1751.04,
+      "usd_total": 15220.58,
+      "stage": "Airbnb checkout preview",
+      "refund": "Free cancellation for 24 hours; partial refund before Dec 20, 2026.",
+      "cancellation": "Free cancellation for 24 hours; partial refund before Dec 20, 2026.",
+      "checked_local_date": "2026-12-13",
+      "checked_at": "2026-12-13T21:16:00-05:00",
+      "url": "https://www.airbnb.com/rooms/1748800666509208676?adults=9&infants=1&check_in=2026-12-27&check_out=2027-01-02",
+      "note": "Shifted 1 day (Dec 27–Jan 2, still includes NYE). Exact Airbnb checkout preview ($14,448.00 - $978.46 discount = $13,469.54 + $1,751.04 tax = $15,220.58)."
+    },
+    {
+      "id": "mimosa-manor",
+      "channel": "Airbnb",
+      "checkin": "2026-12-26",
+      "checkout": "2027-01-01",
+      "nights": 6,
+      "adults": 9,
+      "infants": 1,
+      "usd_before_tax": 14325.0,
+      "usd_tax": 1862.25,
+      "usd_total": 16187.25,
+      "stage": "Airbnb checkout preview",
+      "refund": "Free cancellation for 24 hours; partial refund before Dec 19, 2026.",
+      "cancellation": "Free cancellation for 24 hours; partial refund before Dec 19, 2026.",
+      "checked_local_date": "2026-12-13",
+      "checked_at": "2026-12-13T21:16:30-05:00",
+      "url": "https://www.airbnb.com/rooms/1765560718869477790?adults=9&infants=1&check_in=2026-12-26&check_out=2027-01-01",
+      "note": "Exact 6-night Airbnb checkout preview ($14,325.00 + $1,862.25 tax = $16,187.25). Vrbo twin 5467115 showed $15,711 pre-tax (~$1,386 higher before tax)."
+    },
+    {
+      "id": "mimosa-manor",
+      "channel": "Airbnb",
+      "checkin": "2026-12-26",
+      "checkout": "2027-01-02",
+      "nights": 7,
+      "adults": 9,
+      "infants": 1,
+      "usd_before_tax": 15599.7,
+      "usd_tax": 2027.96,
+      "usd_total": 17627.66,
+      "stage": "Airbnb checkout preview",
+      "refund": "Free cancellation for 24 hours; partial refund before Dec 19, 2026.",
+      "cancellation": "Free cancellation for 24 hours; partial refund before Dec 19, 2026.",
+      "checked_local_date": "2026-12-13",
+      "checked_at": "2026-12-13T21:17:00-05:00",
+      "url": "https://www.airbnb.com/rooms/1765560718869477790?adults=9&infants=1&check_in=2026-12-26&check_out=2027-01-02",
+      "note": "Exact 7-night Airbnb checkout preview ($17,263.00 - $1,663.30 discount = $15,599.70 + $2,027.96 tax = $17,627.66). Vrbo twin 5467115 showed $17,131 pre-tax."
+    },
+    {
+      "id": "hollywood-young-circle-6br",
+      "channel": "Airbnb",
+      "checkin": "2026-12-26",
+      "checkout": "2027-01-01",
+      "nights": 6,
+      "adults": 9,
+      "infants": 1,
+      "usd_before_tax": 14091.0,
+      "usd_tax": 1831.83,
+      "usd_total": 15922.83,
+      "stage": "Airbnb checkout preview",
+      "refund": "Free cancellation for 24 hours; nonrefundable thereafter.",
+      "cancellation": "Free cancellation for 24 hours; nonrefundable thereafter. Separate refundable security deposit ($800 noted on Airbnb; Vrbo twin notes $1,000 for >5BR + $500 holiday deposit).",
+      "checked_local_date": "2026-12-13",
+      "checked_at": "2026-12-13T21:17:30-05:00",
+      "url": "https://www.airbnb.com/rooms/1647963894357517582?adults=9&infants=1&check_in=2026-12-26&check_out=2027-01-01",
+      "note": "Exact 6-night Airbnb checkout preview ($14,091.00 + $1,831.83 tax = $15,922.83). Vrbo twin 5172416 showed $15,412 pre-tax (~$1,321 higher before tax). Separate refundable security deposit ($800+) and pool heat fee apply."
     }
   ],
   "photos_villa_del_sol": {
@@ -1320,12 +1472,12 @@
       "units": [
         {
           "url": "https://www.vrbo.com/20181042ha?chkin=2026-12-26&chkout=2027-01-01&adults=5&children=1_1",
-          "layout": "3BR \u00b7 5 adults + infant",
+          "layout": "3BR · 5 adults + infant",
           "rate": 5066
         },
         {
           "url": "https://www.vrbo.com/20181037ha?chkin=2026-12-26&chkout=2027-01-01&adults=4",
-          "layout": "2BR \u00b7 4 adults",
+          "layout": "2BR · 4 adults",
           "rate": 4374
         }
       ],
@@ -1341,12 +1493,12 @@
       "resort_fee_high": 576,
       "units": [
         {
-          "layout": "1415 \u00b7 4 adults",
+          "layout": "1415 · 4 adults",
           "rate": 6756,
           "url": "https://www.vrbo.com/4022328?chkin=2026-12-26&chkout=2027-01-01&adults=4"
         },
         {
-          "layout": "1515 \u00b7 5 adults + infant",
+          "layout": "1515 · 5 adults + infant",
           "rate": 6720,
           "url": "https://www.vrbo.com/4002099?chkin=2026-12-26&chkout=2027-01-01&adults=5&children=1_1"
         }
