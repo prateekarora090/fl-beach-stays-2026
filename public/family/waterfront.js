@@ -217,7 +217,7 @@ export function waterfrontReview(screened){
     <div class="kicker">Research · Dec 26, 2026 – Jan 1 or 2, 2027 · 9 adults + 1 infant · $25,000 limit</div>
     <h1>Waterfront homes near Miami</h1>
     <p class="coast-lede"><b>For dinners on foot, look first at Tiki Hut. For one big house where everyone can eat together, start with Seven Isles.</b> Golden Isles shortens the Miami drive. If you can stay through Jan 2, compare SaltAire’s dockside table with the Glass House’s open living room.</p>
-    <div class="coast-nav"><a href="#research/hendrick">Hendrick Key alternatives · water access and fences →</a><a href="#research/vrbo">Beachfront comparisons →</a><a href="#research">All research →</a></div>
+    <div class="coast-nav"><a href="#research/views">Views from the sofa and terrace →</a><a href="#research/hendrick">Hendrick Key alternatives · water access and fences →</a><a href="#research/vrbo">Beachfront comparisons →</a><a href="#research">All research →</a></div>
     <div class="wf-tools"><label>Jump to a home <select id="wf-jump"><option value="">All 12 properties</option>
     <optgroup label="Seven nights">${weekly.map(jump).join('')}</optgroup>
     <optgroup label="Six nights">${main.map(jump).join('')}</optgroup></select></label>
