@@ -1,10 +1,10 @@
-import {outlook,outing} from './shore.js?v=family5'
-import {neighborhoods,locationLine,neighborhoodNote} from './neighborhoods.js?v=family5'
-import {delivery,menus,foodScore} from './food-check.js?v=family5'
-import {deliveryChipHtml} from './delivery.js?v=family5'
-import {poolChipHtml,poolInfo} from './pools.js?v=family5'
-import {dimensions} from './rankings.js?v=family5'
-import {pending,listed} from './shortlist.js?v=family5'
+import {outlook,outing} from './shore.js?v=picks6'
+import {neighborhoods,locationLine,neighborhoodNote} from './neighborhoods.js?v=picks6'
+import {delivery,menus,foodScore} from './food-check.js?v=picks6'
+import {deliveryChipHtml} from './delivery.js?v=picks6'
+import {poolChipHtml,poolInfo} from './pools.js?v=picks6'
+import {dimensions} from './rankings.js?v=picks6'
+import {pending,listed} from './shortlist.js?v=picks6'
 
 // Same scene order across homes. Each number refers to the credited photo ID.
 export const scenes=['Outside','Beach access','Living room','Beds','Dining']

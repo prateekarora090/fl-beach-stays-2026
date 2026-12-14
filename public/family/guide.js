@@ -1,19 +1,19 @@
-import {locationLine,neighborhoodNote} from './neighborhoods.js?v=family5'
-import {dining,delivery} from './food-check.js?v=family5'
-import {pricing,source,checked,warning,overage,approaches} from './evidence.js?v=family5'
-import {shortlist,filters,highlights,listed,pending,topPick,placement,together} from './shortlist.js?v=family5'
-import {showMap} from './explore.js?v=family5'
-import {welcome,ballot,invitation} from './welcome.js?v=family5'
-import {MAX_VOTES,getActiveVoter,toggleVote,stayVoteStripHtml,voterStatusBarHtml,syncVotesFromHash,openVoterDialog,shareVoteUrl,formatMemberVoteMessage,onVotesChange,showVoteToast} from './votes.js?v=family5'
+import {locationLine,neighborhoodNote} from './neighborhoods.js?v=picks6'
+import {dining,delivery} from './food-check.js?v=picks6'
+import {pricing,source,checked,warning,overage,approaches} from './evidence.js?v=picks6'
+import {shortlist,filters,highlights,listed,pending,topPick,placement,together} from './shortlist.js?v=picks6'
+import {showMap} from './explore.js?v=picks6'
+import {welcome,ballot,invitation} from './welcome.js?v=picks6'
+import {MAX_VOTES,getActiveVoter,toggleVote,stayVoteStripHtml,voterStatusBarHtml,syncVotesFromHash,openVoterDialog,shareVoteUrl,formatMemberVoteMessage,onVotesChange,showVoteToast} from './votes.js?v=picks6'
 import {mapRow,openLocator,metricHints,registerFoodHints} from './locator.js?v=deliv1'
-import {overview,showRankings,dimensions} from './rankings.js?v=family5'
-import {deliveryChipHtml,deliveryChipInfo,deliveryPlain,deliveryShort,deliveryTier,foodHoverHtml,deliverySectionHtml,deliveryCompareHtml} from './delivery.js?v=family5'
-import {poolChipHtml,poolInfo} from './pools.js?v=family5'
-import {stays, axes, weights} from './stays.js?v=family5'
-import {research} from './research.js?v=family5'
+import {overview,showRankings,dimensions} from './rankings.js?v=picks6'
+import {deliveryChipHtml,deliveryChipInfo,deliveryPlain,deliveryShort,deliveryTier,foodHoverHtml,deliverySectionHtml,deliveryCompareHtml} from './delivery.js?v=picks6'
+import {poolChipHtml,poolInfo} from './pools.js?v=picks6'
+import {stays, axes, weights} from './stays.js?v=picks6'
+import {research} from './research.js?v=picks6'
 
 import {stayId,stayIds} from './identity.js'
-import {waterfrontHomes,waterfrontCard} from './waterfront.js?v=family5'
+import {waterfrontHomes,waterfrontCard} from './waterfront.js?v=picks6'
 const hendrick=waterfrontHomes.find(home=>home.folder==='hendrick-canal')
 const page = document.querySelector('#page')
 const dialog = document.querySelector('#gallery')
@@ -33,7 +33,7 @@ const isPair=s=>placement(s)?.view==='pairs'
 const homeHref=s=>isPair(s)?'#stays/pairs/'+s.id:'#stay/'+s.id
 const categories = {'Beach and location':'Beach & area','Living and kitchen':'Living','Pool and outdoor':'Outdoors','Dining and amenities':'Meals'}
 async function start(){
-  ;[site,quotes,walks,photos,coverage,screened,uberDelivery]=await Promise.all(['../data/site_data.json','data/quotes.json?v=family5','data/walks.json?v=picks5','data/photos.json?v=picks5','data/coverage.json','data/screened-photos.json?v=cove1','data/delivery.json?v=picks5'].map(file))
+  ;[site,quotes,walks,photos,coverage,screened,uberDelivery]=await Promise.all(['../data/site_data.json','data/quotes.json?v=picks6','data/walks.json?v=picks5','data/photos.json?v=picks5','data/coverage.json','data/screened-photos.json?v=cove1','data/delivery.json?v=picks5'].map(file))
   for(const s of stays){
     s.pics = s.folder ? photos[s.folder].map(p=>{
       const path = 'photos/'+s.folder+'/'+String(p.id).padStart(2,'0')
