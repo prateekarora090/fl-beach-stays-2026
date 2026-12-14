@@ -1,9 +1,9 @@
-import {outlook,outing} from './shore.js?v=rail1'
-import {neighborhoods,locationLine,neighborhoodNote} from './neighborhoods.js?v=rail1'
+import {outlook,outing} from './shore.js?v=mrmk1'
+import {neighborhoods,locationLine,neighborhoodNote} from './neighborhoods.js?v=mrmk1'
 import {delivery,menus,foodScore} from './food-check.js?v=porch3'
 import {deliveryChipHtml} from './delivery.js?v=deliv1'
-import {poolChipHtml,poolInfo} from './pools.js?v=rail1'
-import {dimensions} from './rankings.js?v=rail1'
+import {poolChipHtml,poolInfo} from './pools.js?v=mrmk1'
+import {dimensions} from './rankings.js?v=mrmk1'
 import {pending,listed} from './shortlist.js?v=picks3'
 
 // Same scene order across homes. Each number refers to the credited photo ID.
@@ -165,14 +165,14 @@ const additions=[
     take:'Architectural all-glass indoor-outdoor Seven Isles waterfront villa with RARE Free Cancellation until Dec 25 — $20,746 (6 nts, 5BR) or $22,034 (7 nts, 6BR), waterfront pool + hot tub + 23 Indian UE.',
     beds:'5–6 en-suite bedrooms (confirm exact bed sizes per room in writing; photos show King and double-Queen glass-wrapped suites).',
     caveat:'Zero listing-specific reviews yet (host has 3–10 reviews on other homes), Request to book, bed grid unitemized in text, and unfenced glass-edge pool & canal seawall.'},
-  {id:'middle-river-estate',shots:[1,7,3,15,9,6],tag:'Glass-Railed Waterfront · 6 Kings · $15.3k (6n) / $17.7k (7n)',short:'Middle River (Glass Rail)',extra:'Loggia',route:'Gate & Fence',access:'Railed waterfront · 6m beach',
-    take:'THE standout railed-waterfront match to Hendrick Key (1.5 mi north!): visually verified clear-glass seawall barrier + latched gate + iron side fence along the wide Middle River, 6 King bedrooms / 7.5 baths, office, putting green, heated pool + spa and 23 Indian UE — $15,312 (6 nts) or $17,742 (7 nts) USD all-in!',
-    beds:'Six bedrooms = SIX KING BEDS and 7.5 bathrooms: every couple + adult 9 gets a private King suite with one spare.' ,
-    caveat:'0 Vrbo reviews yet; ask host for a continuous walkthrough video confirming the far-right end of the glass seawall closes flush AND confirm mesh pool fence/door alarms for the swimming pool inside the deck; 50% refund before Dec 19.'},
-  {id:'mango-key',shots:[0,2,1,3,19,5],tag:'Same host as Hendrick Key · No canal · $16.5k (7 nts)',short:'Mango Key (No Canal)',extra:'Pool Dusk',route:'Porch',access:'No canal · 10m beach',
-    take:'EXACT SAME luxury operator (Latitude Key) everyone loved on Hendrick Key, but ONE single house with ZERO open canal/lake and $7,794 cheaper ($16,530 all-in direct for 7 nights Dec 26–Jan 2, saving $1,065 over Airbnb!). Lush hedge-enclosed fenced yard, oversized heated pool + hot tub, huge covered indoor-outdoor dining porch, 10-min walk to FLL Beach & 23 Indian UE.',
-    beds:'Five bedrooms / 4.5 baths: 4 private King/Queen suites + BR5 with two Queens (zero bunks or sofa beds).',
-    caveat:'4.2★ across 5 Airbnb reviews: 4 are 5★ (including last week), 1 was 1★ in Oct 2026 for a broken pool/hot-tub heater & refund friction—get working pool/spa heat confirmed in writing; unfenced swimming pool inside fenced yard; 7-night minimum.',stops:[0]},
+  {id:'middle-river-estate',shots:[0,1,24,25,7,6],tag:'Glass-Railed Waterfront · 6 Kings · $15.3k (6n) / $17.7k (7n)',short:'Middle River (Glass Rail)',extra:'10-Seat Dining',route:'Office & Yard',access:'Railed waterfront · 4m beach',
+    take:'THE standout railed-waterfront match to Hendrick Key: clear-glass seawall panels between white concrete piers + wrought-iron side fence, 6 King suites / 7.5 baths, formal 10-seat marble dining room, dark-wood executive office, elliptical gym, putting green, heated pool + spa, 5m drive to Moksha Indian & 47m off-peak to Miami ($15,312 6n / $17,742 7n USD)!',
+    beds:'Six bedrooms = SIX KING BEDS (7.5 baths incl. jetted-tub spa bath): every couple + adult 9 gets a private King suite with one spare.',
+    caveat:'Quiet street (0 food inside 10m; Galleria/Starbucks 17–19m walk / 3m drive; Federal Hwy cafes sit across river). 0 Vrbo reviews yet; smoke/CO alarms not reported & no crib/high chair listed; ask host for video confirming far-right glass seawall closes flush + pool door alarms; 50% refund before Dec 19.'},
+  {id:'mango-key',shots:[0,2,18,24,35,38],tag:'Same host as Hendrick Key · No canal · $16.5k direct / $17.6k Airbnb (7n)',short:'Mango Key (No Canal)',extra:'10-Seat Indoor',route:'Harbor Beach Pin',access:'No canal · 13m walk (1–2m cart)',
+    take:'EXACT SAME luxury operator (Latitude Key) everyone loved on Hendrick Key, on a landlocked Harbor Beach lot (zero canal—see aerial #38!) with unbeatable San-Diego indoor-outdoor flow: wall-to-wall sliders from 10-seat indoor table onto 8-seat covered porch, huge heated pool + hot tub, primary home gym, Pack ’n Play + high chair, 9m walk to Sea Level, 13m walk to FLL Beach, 6m drive to Bombay DARBAR & 43m off-peak to Miami!',
+    beds:'Five bedrooms / 4.5 baths (verbatim Airbnb): 4 private King suites + BR5 with TWO Queen beds (6 beds total; bathtub in BR5). Zero extra-guest fee for 10.',
+    caveat:'4.2★ (5 Airbnb rev: 4 are 5★ incl. 2 last week; 1 Oct ’26 1★ for broken pool/spa heater & refund dispute). Direct ($16,530) saves $1,065 vs Airbnb ($17,595) BUT is 100% NON-REFUNDABLE within 60 days, while Airbnb gives 24-hr cancel, partial refund before Dec 19 & AirCover! Confirm working pool heater, mesh pool fence & boat-access boilerplate in writing.'},
   {id:'victoria-park-luxe',shots:[3,0,12,1,9,8],tag:'Airbnb Luxe · 0.28 mi from Hendrick Key · No canal',short:'Victoria Park Luxe',extra:'Loggia',route:'Dining Glass',access:'No canal · 15m Las Olas',
     take:'Closest zero-canal match to Hendrick Key (0.28 mi away in Victoria Park!): Airbnb Luxe new build (4.86★ / 22 rev) at $22,174 all-in for 6 nights with 20-ft retractable glass walls to a completely walled/hedged courtyard heated pool, 5 en-suite bedrooms (BR3 step-free!), 10-seat glass dining table & 23 Indian UE.',
     beds:'Five en-suite bedrooms / 5.5 baths: 3 Kings (incl. step-free downstairs BR3 with King + Double) + 2 Queens.',
