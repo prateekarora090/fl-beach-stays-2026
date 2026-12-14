@@ -1,5 +1,5 @@
 // Research only. Public listing pins are approximate. Dec 13, 2026, Eastern time.
-import {waterfrontHomes, dishes, ref, usd, coastGallery} from './waterfront.js?v=views1'
+import {waterfrontHomes, dishes, ref, usd, coastGallery} from './waterfront.js?v=family5'
 
 const reference=waterfrontHomes.find(x=>x.folder==='hendrick-canal')
 export const alternatives=[

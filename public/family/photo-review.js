@@ -1,10 +1,10 @@
-import {outlook,outing} from './shore.js?v=picks5'
-import {neighborhoods,locationLine,neighborhoodNote} from './neighborhoods.js?v=picks5'
-import {delivery,menus,foodScore} from './food-check.js?v=cove1'
-import {deliveryChipHtml} from './delivery.js?v=deliv1'
-import {poolChipHtml,poolInfo} from './pools.js?v=picks5'
-import {dimensions} from './rankings.js?v=picks5'
-import {pending,listed} from './shortlist.js?v=picks5'
+import {outlook,outing} from './shore.js?v=family5'
+import {neighborhoods,locationLine,neighborhoodNote} from './neighborhoods.js?v=family5'
+import {delivery,menus,foodScore} from './food-check.js?v=family5'
+import {deliveryChipHtml} from './delivery.js?v=family5'
+import {poolChipHtml,poolInfo} from './pools.js?v=family5'
+import {dimensions} from './rankings.js?v=family5'
+import {pending,listed} from './shortlist.js?v=family5'
 
 // Same scene order across homes. Each number refers to the credited photo ID.
 export const scenes=['Outside','Beach access','Living room','Beds','Dining']
@@ -45,7 +45,7 @@ const doorDashNotes=[
     stops:[0,1]}
 ]
 const benchmarks=[
-  {id:'bw6',shots:[17,0,3,10,6,21],tag:'Six bedrooms above budget',extra:'Street',access:'2 min to sand',short:'Broadwalk House'},
+  {id:'bw6',shots:[3,2,0,20,8,10],tag:'Five nights · includes NYE',extra:'Game room',access:'2 min to sand',short:'Broadwalk House'},
   {id:'surfside-house',shots:[9,34,3,4,10,2],tag:'Three bedrooms by the Broadwalk',extra:'Patio',access:'1 min to sand',short:'Surf Side House'},
   {id:'bungalow',shots:[0,10,3,2,20,47],tag:'Connected duplex',extra:'Yard',access:'3 min to sand'},
   {id:'southern-exposure',shots:[2,13,1,34,36,3],tag:'Village dining',extra:'Pool',access:'Check 2 min walk'},
@@ -125,10 +125,6 @@ const additions=[
     take:'Direct Treasure Island beachfront condo combining two side-by-side units via a pass-through door with a wide beachfront sun deck, pool and 5 local Indian Uber Eats spots.',
     beds:'Two kings and two queens across four bedrooms — verify sleeper sofa comfort for adult nine.',
     caveat:'Zero Vrbo reviews yet, nonrefundable Request to book, all shower-only bathrooms (no tub for infant), and confirm whether 1,902 or 3,804 ft² applies.'},
-  {id:'hollywood-broadwalk-pool',shots:[3,2,0,20,8,10],tag:'Warm 77°F · Broadwalk + heated pool',short:'Broadwalk Pool Villa',extra:'Game room',access:'1 min to sand',
-    take:'Just $317 over approved Broadwalk House while adding a private heated pool, hot tub, billiards room and 6 real bedrooms literally half a block off the Broadwalk (21 walkable stops, 20 Indian UE).',
-    beds:'Three kings and four queens across six real bedrooms under one roof — every couple and adult nine get a private room.',
-    caveat:'$1,520 over $25k (+$500 refundable deposit), nonrefundable, half a block behind the Broadwalk (no ocean-view dining porch), indoor table seats ~7 (split with poolside table), and check unfenced pool alarms.',stops:[0,1,2]},
   {id:'toast-to-the-coast',shots:[0,6,4,14,5,3],tag:'5,239 ft² direct Gulf + oceanfront pool',short:'Toast to the Coast',extra:'Pool',
     take:'Massive four-story direct Gulf-front home right next to Rosemary Beach with a covered beach-view porch swing & table, private oceanfront swimming pool, and direct wooden boardwalk onto white sand.',
     beds:'Five private King en-suites plus a 4-bunk room — all four couples and adult nine each get their own King suite.',
@@ -244,10 +240,10 @@ const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll
 const price=(n,precise=true)=>n.toLocaleString('en-US',{style:'currency',currency:'USD',maximumFractionDigits:precise?2:0})
 const notes=[...benchmarks,...additions,...doorDashNotes,...earlier]
 const referenceIds=new Set(benchmarks.map(r=>r.id))
-const newIds=new Set(additions.map(r=>r.id))
+const newIds=new Set(['bw6',...additions.map(r=>r.id)])
 const safewaterIds=new Set(['middle-river-estate','mango-key','victoria-park-luxe','rio-vista-5king','hollywood-modern-6br','hollywood-beach-villa','hollywood-lakes-8br','lbts-pickleball-6br','hollywood-playground-5br'])
 const walkableIds=new Set(['the-verdant-design','design-district-villa','ivory-rook-house','mimosa-manor','hollywood-young-circle-6br','mango-key'])
-const first=['the-verdant-design','design-district-villa','ivory-rook-house','mimosa-manor','hollywood-young-circle-6br','surfside-cove','middle-river-estate','mango-key','victoria-park-luxe','rio-vista-5king','hollywood-modern-6br','hollywood-beach-villa','hollywood-lakes-8br','lbts-pickleball-6br','hollywood-playground-5br','seven-isles-8br','hollywood-north-lake-7br','saltaire-key','luna-seven-isles','all-glass-las-olas','gritz-carlton','villa-del-sol','hollywood-broadwalk-pool','toast-to-the-coast','winston-at-rosemary','feeling-good-seaside','selah-seaside','white-haven-rosemary','le-fortune','the-brookie','perfect-view','great-expectations','winston-224','surfside-house','bw6','azure-201','rendon-house','quiet-tide','kokomo-30a','el-dorado-clearwater','modern-oceana','burnt-bottom','dunes-101']
+const first=['the-verdant-design','design-district-villa','ivory-rook-house','mimosa-manor','hollywood-young-circle-6br','surfside-cove','middle-river-estate','mango-key','victoria-park-luxe','rio-vista-5king','hollywood-modern-6br','hollywood-beach-villa','hollywood-lakes-8br','lbts-pickleball-6br','hollywood-playground-5br','seven-isles-8br','hollywood-north-lake-7br','saltaire-key','luna-seven-isles','all-glass-las-olas','gritz-carlton','villa-del-sol','toast-to-the-coast','winston-at-rosemary','feeling-good-seaside','selah-seaside','white-haven-rosemary','le-fortune','the-brookie','perfect-view','great-expectations','winston-224','surfside-house','bw6','azure-201','rendon-house','quiet-tide','kokomo-30a','el-dorado-clearwater','modern-oceana','burnt-bottom','dunes-101']
 const order=id=>first.includes(id)?first.indexOf(id):first.length
 const dateLabel=q=>[q.checkin,q.checkout].map(d=>new Date(d+'T12:00:00Z').toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'America/New_York'})).join('–')
 
@@ -341,14 +337,14 @@ const warnings={
   'summer-house':'The second photo shows the patio. It does not establish a beach path.'
 }
 const flags={
-  bw6:'$1,203 over $25k','surfside-house':'3 bedrooms · Dec 27','happy-ours':'Misses New Year’s Eve',
+  bw6:'5 nights · nonrefundable · $500 deposit','surfside-house':'3 bedrooms · Dec 27','happy-ours':'Misses New Year’s Eve',
   'sea-winds-9':'Check deck repairs',bungalow:'2 baths · sofa bed','summer-house':'Beach route unclear',
   'southern-exposure':'Dec 27 arrival',
   'perfect-view':'Detached fourth room','pugsys-paradise':'Check child policy','grand-pelican':'Second row',
   'turquoise-turtle':'Two villas off sand','villa-del-sol':'1 min to sand','astral-weeks':'30-day minimum listed',
   'winston-224':'Review concerns','blue-mountain':'Separate entrance','flagler-patio':'Only three bedrooms',
   'el-dorado-clearwater':'Across street · older home','modern-oceana':'0 reviews · 2 joined units',
-  'hollywood-broadwalk-pool':'$1,520 over $25k','toast-to-the-coast':'0 reviews · elevator check',
+  'toast-to-the-coast':'0 reviews · elevator check',
   'winston-at-rosemary':'2–5 min walk · carriage house','white-haven-rosemary':'Not beachfront · spiral stair',
   'feeling-good-seaside':'1 Indian (Holi) · 3 min walk','selah-seaside':'1 Indian (Holi) · 3 main BR + carriage',
   'seven-isles-8br':'Waterfront · 10m to beach','saltaire-key':'4 suites · 8m drive to beach',
@@ -398,7 +394,7 @@ function card(item,offline){
   const poolChip=poolChipHtml(s)
   return `<article class="porch-card" tabindex="-1" id="review-${s.id}" data-date="${dates}" data-tests="${tests.join(' ')}">
     <div class="porch-title"><div class="kicker">${stamp} · ${esc(r.tag)}</div>
-      <div><h2>${esc(s.name)}</h2><strong>${price(s.price)}</strong></div>
+      <div><h2>${offline||paired?esc(s.name):`<a href="#stay/${s.id}">${esc(s.name)}</a>`}</h2><strong>${price(s.price)}</strong></div>
       <small>${esc(s.town)} · ${esc(s.evidence.channel)} · <b>${dates} · ${s.nights} nights</b></small></div>
     ${strip(item)}
     <div class="porch-copy">

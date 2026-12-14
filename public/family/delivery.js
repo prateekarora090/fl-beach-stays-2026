@@ -1,5 +1,6 @@
 // Live delivery helpers (Uber Eats & DoorDash Indian & vegetarian coverage)
 // shared across Stays cards, Research comparison, Rankings tooltips, Stay detail, Compare and Map.
+import {delivery as doorDash,menus} from './food-check.js?v=family5'
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 const shortDate = day => day ? new Date(day + 'T12:00:00Z').toLocaleDateString('en-US', {month:'short', day:'numeric', timeZone:'America/New_York'}) : ''
 const fmtDate = day => day ? 'Checked ' + shortDate(day) : 'Check date unknown'
@@ -47,10 +48,10 @@ export function deliveryChipInfo(ub, dd) {
 }
 
 export function deliveryChipHtml(s, ub, dd, interactive = false) {
-  const info = deliveryChipInfo(ub, dd)
+  const info = deliveryChipInfo(ub, dd || doorDash[s?.id])
   if (!info) return ''
-  if (interactive && ub && s?.id) {
-    return `<button type="button" class="chip ${info.cls} chip-btn" data-food-hint="${esc(s.id)}" data-hint="${esc(deliveryPlain(ub))}" title="${esc(info.tip)}">${esc(info.label)}</button>`
+  if (interactive && (ub || doorDash[s?.id]) && s?.id) {
+    return `<button type="button" class="chip ${info.cls} chip-btn" data-food-hint="${esc(s.id)}" data-hint="${esc(deliveryPlain(ub)||info.tip)}" title="${esc(info.tip)}">${esc(info.label)}</button>`
   }
   return `<span class="chip ${info.cls}" title="${esc(info.tip)}">${esc(info.label)}</span>`
 }
@@ -94,6 +95,13 @@ export function foodHoverHtml(s, d, foodUnknown = false, foodNote = '') {
   const walkLine = foodUnknown
     ? `<p>${esc(foodNote || 'No named stops verified within a 10-minute walk.')}</p>`
     : `<p><b>${walk.length} ${s.id === 'alexander' ? 'on site' : 'mapped'}:</b> ${esc(walkSample)}${walk.length > 4 ? ` + ${walk.length - 4} more` : ''}</p>`
+  if (!d && doorDash[s.id]) {
+    const sample=doorDash[s.id]
+    const names=items=>items.map(([id,mi])=>esc(menus[id][0])+' ('+mi+' mi)').join(' · ')
+    return `<div class="hint-head"><b>DoorDash · Dec 13</b></div><div class="hint-sec">${walkLine}
+      <p><b>Indian</b> · ${names(sample.indian)}</p><p><b>More vegetarian options</b> · ${names(sample.other)}</p>
+      <small>Approximate map pin. Check exact delivery address and holiday hours.</small></div>`
+  }
   if (!d) {
     return `<div class="hint-head"><b>Food on foot</b></div><div class="hint-sec">${walkLine}</div>`
   }
@@ -172,6 +180,10 @@ export function deliverySectionHtml(s) {
 
 export function deliveryCompareHtml(s) {
   const d = s.delivery
+  const dd=doorDash[s.id]
+  if(!d&&dd)return `<div class="compare-deliv"><b>DoorDash · ${dd.indian.length} Indian kitchens</b>
+    <p>${dd.indian.map(([id])=>esc(menus[id][0])).join(', ')}</p>
+    <small>Other vegetarian options · ${dd.other.map(([id])=>esc(menus[id][0])).join(', ')}. Check holiday service at the exact address.</small></div>`
   if (!d) return ''
   const tier = deliveryTier(d)
   const indNames = (d.indian || []).slice(0, 4).map(r => `${r.name}${r.eta ? ' (' + r.eta + ')' : ''}`).join(', ')

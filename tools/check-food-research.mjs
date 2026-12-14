@@ -71,6 +71,7 @@ assert(out.includes('data-show="perfect-view"')&&!out.includes('#stay/perfect-vi
 console.log('Verified dated search records, six original homes and Surfside Cove, vegetarian menus and separate walking and delivery scores.')
 
 const site=JSON.parse(readFileSync('public/data/site_data.json'))
+import {stayId} from '../public/family/identity.js'
 const additions=data('delivery-statewide-additions').stays
 const uber=data('delivery').stays
 const reviewHomes=stays.filter(s=>!s.status).map(s=>({...s,...pricing(s,market),local:walks[s.id],delivery:uber[s.id]||null,
@@ -91,7 +92,7 @@ assert.equal(preview.match(/<img /g).length,items.length*6)
 assert.equal(preview.match(/data-focus-scene=/g).length,scenes.length)
 assert.equal(preview.match(/class="porch-tile"/g).length,items.length)
 assert.deepEqual(new Set(items.map(x=>x.s.id)),new Set(reviewHomes.filter(s=>s.units===1||s.joined||s.id==='perfect-view').map(s=>s.id)))
-assert.deepEqual(new Set(items.filter(x=>x.tests.includes('latest')).map(x=>x.s.id)),new Set(Object.keys(additions)))
+assert.deepEqual(new Set(items.filter(x=>x.tests.includes('latest')).map(x=>x.s.id)),new Set(Object.keys(additions).map(stayId)))
 for(const {s:home,dates,indian,walk,tests,r} of items){
   if(home.id==='surfside-cove'){
     assert.equal(walk,'Dining ~26–28 min')
@@ -144,7 +145,7 @@ for(const {s,tests} of items){
   assert.equal(tests.includes('lively'),neighborhoods[s.id].lively)
 }
 assert.match(preview,/option value="lively"/)
-assert.deepEqual(items.filter(x=>x.tests.includes('miami')).map(x=>x.s.id).sort(),['all-glass-las-olas','bw6','design-district-villa','hollywood-beach-villa','hollywood-broadwalk-pool','hollywood-lakes-8br','hollywood-modern-6br','hollywood-north-lake-7br','hollywood-playground-5br','hollywood-young-circle-6br','ivory-rook-house','lbts-pickleball-6br','luna-seven-isles','mango-key','middle-river-estate','mimosa-manor','rio-vista-5king','saltaire-key','seven-isles-8br','surfside-cove','surfside-house','the-verdant-design','victoria-park-luxe'])
+assert.deepEqual(items.filter(x=>x.tests.includes('miami')).map(x=>x.s.id).sort(),['all-glass-las-olas','bw6','design-district-villa','hollywood-beach-villa','hollywood-lakes-8br','hollywood-modern-6br','hollywood-north-lake-7br','hollywood-playground-5br','hollywood-young-circle-6br','ivory-rook-house','lbts-pickleball-6br','luna-seven-isles','mango-key','middle-river-estate','mimosa-manor','rio-vista-5king','saltaire-key','seven-isles-8br','surfside-cove','surfside-house','the-verdant-design','victoria-park-luxe'])
 assert(items.some(x=>x.s.id==='gritz-carlton'&&x.tests.includes('shore')))
 assert(preview.includes('Kids’ beach ball drop')&&preview.includes('Johnson Street stage'))
 const {outlook}=await import('../public/family/shore.js')

@@ -4,12 +4,14 @@ import {readFileSync} from 'node:fs'
 const data=k=>JSON.parse(readFileSync('public/family/data/'+k+'.json','utf8'))
 const gallery=data('screened-photos'),photos=data('photos'),walks=data('vrbo-coast-walks')
 const cents=x=>Math.round(100*x)
-const views=checks.filter(c=>c.stay).map(c=>({id:c.stay,pics:photos[c.stay].map(p=>({...p,thumb:'photos/'+c.stay+'/'+String(p.id).padStart(2,'0')+'_t.webp'}))}))
+import {stays} from '../public/family/stays.js'
+const folder=c=>stays.find(s=>s.id===c.stay).folder
+const views=checks.filter(c=>c.stay).map(c=>({id:c.stay,pics:photos[folder(c)].map(p=>({...p,thumb:'photos/'+folder(c)+'/'+String(p.id).padStart(2,'0')+'_t.webp'}))}))
 const html=vrboReview(views,gallery)
 assert(!html.includes('undefined'))
 assert.equal(new Set(checks.map(c=>c.id)).size,3)
 for(const c of checks){
-  const images=c.stay?photos[c.stay]:gallery.filter(p=>p.folder===c.folder)
+  const images=c.stay?photos[folder(c)]:gallery.filter(p=>p.folder===c.folder)
   assert.equal(new Set(c.shots).size,6)
   for(const id of c.shots)assert(images.find(p=>p.id===id&&p.creditUrl.startsWith('https://')))
   assert.equal(c.nights,32-c.day)

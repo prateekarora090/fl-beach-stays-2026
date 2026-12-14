@@ -125,16 +125,22 @@ assert.equal(place(rows,row('bw6'),2).rank,1)
 assert(place(rows,row('bungalow'),2).rank>1)
 assert.equal(place(rows,row('southern-exposure'),1),null)
 assert.equal(place(rows,row('bw6'),1).n,rows.filter(r=>r.values[1]!=null).length)
-assert.equal(place(rows,row('surfside-house'),3).rank,4)
+assert.equal(place(rows,row('surfside-house'),3).rank,3)
 assert.equal(place(rows,row('feeling-good-seaside'),3).rank,1)
 assert.equal(place(rows,row('selah-seaside'),3).rank,1)
-assert.equal(place(rows,row('hollywood-broadwalk-pool'),3).rank,3)
+assert(!row('hollywood-broadwalk-pool'))
+const broadwalk=populated.find(s=>s.id==='bw6')
+assert.equal(broadwalk.nights,5)
+assert.equal(broadwalk.price,21931.83)
+assert.deepEqual(broadwalk.quotes.filter(q=>q.checkin==='2026-12-26').map(q=>q.usd_total),[26203.12,26519.78])
+assert.equal(broadwalk.evidence.usd_deposit_refundable,500)
+assert.equal(place(rows,row('surfside-cove'),3),null)
 assert.equal(place(rows,row('happy-ours'),4).rank,1)
-assert.equal(place(rows,row('happy-ours'),0),null)
-assert.deepEqual(place(rows,row('bungalow'),0),{rank:2,tie:false,n:2})
-assert.deepEqual(place(rows,row('mango-key'),0),{rank:1,tie:false,n:2})
+assert.deepEqual(place(rows,row('happy-ours'),0),{rank:1,tie:false,n:2})
+assert.deepEqual(place(rows,row('bungalow'),0),{rank:3,tie:false,n:3})
+assert.deepEqual(place(rows,row('mango-key'),0),{rank:2,tie:false,n:3})
 const six=priceRows(rows,'6'),nightly=priceRows(rows,'nightly')
-assert.equal(six.filter(r=>r.values[0]!=null).length,17)
+assert.equal(six.filter(r=>r.values[0]!=null).length,15)
 assert(six.filter(r=>r.id==='happy-ours'||r.id==='bungalow').every(r=>r.values[0]==null))
 assert.deepEqual(six.map(r=>r.values.slice(1)),nightly.map(r=>r.values.slice(1)))
 assert.equal(nightly.find(r=>r.id===happy.id).values[0],happy.price/5)
@@ -230,6 +236,14 @@ for(const [id,good,bad] of [
   for(const pw of good)assert(verifyPassword(id,pw),id+' should accept '+pw)
   assert(!verifyPassword(id,bad),id+' should reject '+bad)
 }
+const legacy={prateek:{picks:['hollywood-broadwalk-pool','bw6','surfside-cove'],ts:1}}
+assert.deepEqual(decodeVoteState(encodeVoteState(legacy)).prateek.picks,['bw6','surfside-cove'])
+assert(toggleVote('hollywood-broadwalk-pool','prateek').ok)
+assert.deepEqual(getVoterPicks('prateek'),['bw6'])
+assert(toggleVote('bw6','prateek').ok)
+assert(toggleVote('surfside-cove','prateek').ok)
+assert.equal(getStayVoters('surfside-cove').length,1)
+clearVoterPicks('prateek')
 const sampleIds=['bw6','villa-del-sol','gritz-carlton','surfside-house','bungalow','happy-ours']
 for(const id of sampleIds.slice(0,5))assert(toggleVote(id,'prateek').ok)
 assert.equal(toggleVote(sampleIds[5],'prateek').reason,'max')
@@ -251,11 +265,12 @@ for(const m of ROSTER)clearVoterPicks(m.id)
 import {shortlist,listed,pending,highlights} from '../public/family/shortlist.js'
 import {spread} from '../public/family/explore.js'
 const picks=shortlist(stays,'picks'), pairs=shortlist(stays,'pairs')
-assert.deepEqual(picks.map(s=>s.id),['bw6','villa-del-sol','gritz-carlton','feeling-good-seaside','selah-seaside','toast-to-the-coast','winston-at-rosemary','hollywood-broadwalk-pool','mango-key','middle-river-estate'])
+assert.deepEqual(picks.map(s=>s.id),['bw6','villa-del-sol','mango-key','middle-river-estate','surfside-cove'])
+assert.deepEqual(shortlist(stays,'second').map(s=>s.id),['gritz-carlton','feeling-good-seaside','selah-seaside','toast-to-the-coast','winston-at-rosemary'])
 assert(picks.every(s=>highlights[s.id]&&s.hero.length))
 assert.deepEqual(pairs.map(s=>s.id),['lyfe4111','roami250','sole_pair','alexander'])
 assert(pairs.every(s=>s.units===2&&!s.joined))
-const mainIds=['bw6','villa-del-sol','surfside-house','bungalow','southern-exposure','summer-house','happy-ours','gritz-carlton','five-oclock','esmeralda','dunes-205','double-jack','sea-winds-9','feeling-good-seaside','selah-seaside','toast-to-the-coast','winston-at-rosemary','hollywood-broadwalk-pool','mango-key','middle-river-estate']
+const mainIds=[...picks.map(s=>s.id),'surfside-house','bungalow','southern-exposure','summer-house','happy-ours','gritz-carlton','five-oclock','esmeralda','dunes-205','double-jack','sea-winds-9','feeling-good-seaside','selah-seaside','toast-to-the-coast','winston-at-rosemary']
 const testLead={...stays[0],id:'future-candidate'}
 assert(pending(testLead))
 for(const tab of ['stays','home','map','rankings','compare','vote']){
@@ -272,7 +287,7 @@ for(const [width,height] of [[275,255],[357,329],[397,272],[745,423]]){
     for(const q of pins.slice(0,i))assert(Math.hypot(q.x-p.x,q.y-p.y)>=35)
   }
 }
-console.log('Verified ten approved picks, twenty main stays, four isolated pairs and map targets across four map sizes.')
+console.log('Verified five approved picks, twenty main stays, four isolated pairs and map targets across four map sizes.')
 
 // Keep the Dec 13 audit reproducible. Search cards are observations, not checkout totals.
 const statewide=data('vrbo-statewide'), seen=new Set()

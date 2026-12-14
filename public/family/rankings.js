@@ -1,7 +1,7 @@
-import {shortlist,topPick,pending} from './shortlist.js?v=picks3'
-import {label,source} from './evidence.js?v=walk1'
+import {shortlist,topPick,pending} from './shortlist.js?v=family5'
+import {label,source} from './evidence.js?v=family5'
 import {locator,mapRow} from './locator.js?v=deliv1'
-import {deliveryPlain,deliveryShort,deliveryTier} from './delivery.js?v=deliv1'
+import {deliveryPlain,deliveryShort,deliveryTier} from './delivery.js?v=family5'
 import {trace} from './trace.js'
 // Direct measurements for the reader. Keep these independent of editorial scores.
 // Area in square feet. Beach time in minutes, zero denotes direct frontage.
@@ -25,7 +25,6 @@ export const dimensions = {
   "le-fortune":{"beach":0,"beachNote":"Direct Miramar Beach sand access from beachfront row (~24 m from The Brookie), private elevator, splash pool, sunset dining porch and 4 mapped stops.","space":2500,"source":"Vrbo checkout preview specifies 2,500 ft²."},
   "el-dorado-clearwater":{"beach":1,"beachNote":"Across a quiet residential North Clearwater Beach street (1–2 min walk to sand) with private backyard heated pool.","space":3300,"source":"Vrbo listing and checkout preview specify 3,300 ft².","foodUnknown":true,"foodNote":"No OSM restaurants mapped within 800 m of the North Clearwater Beach residential pin; Mandalay Ave dining and Pier 60 are a ~3 min drive (~15–20 min walk) south."},
   "modern-oceana":{"beach":0,"beachNote":"Direct Treasure Island beachfront building with wide white sand and beachfront sun deck; two side-by-side units joined by an internal pass-through door.","space":3804,"source":"Vrbo checkout preview lists 3,804 ft² across both connected units (listing text quotes 1,902 ft²)."},
-  "hollywood-broadwalk-pool":{"beach":1,"beachNote":"Aerial confirms detached house half a block (~1 min flat walk) off the Hollywood Beach Broadwalk and Atlantic sand, with 21 mapped Broadwalk food stops.","space":2992,"source":"Vrbo checkout preview specifies 2,992 ft²."},
   "toast-to-the-coast":{"beach":0,"beachNote":"Direct Gulf-front estate at 323 Pompano St with private wooden boardwalk onto sand, covered oceanfront porch and private Gulf-view swimming pool.","space":5239,"source":"Vrbo listing and checkout preview specify 5,239 ft²."},
   "winston-at-rosemary":{"beach":4,"beachLabel":"2–5 min","beachNote":"Listing advertises 1–2 min walk to public beach access, though 32 Winston Ln sits ~380–410 m north of the Gulf shoreline (~4–5 min on foot).","space":3131,"source":"Vrbo listing and checkout preview specify 3,131 ft²."},
   "white-haven-rosemary":{"beach":5,"beachNote":"Aerial proves White Haven sits inland inside gated Pinecrest beside the shared pool (~325 m / ~5 min walk to beach boardwalk, not direct beachfront despite listing title).","space":3002,"source":"Vrbo checkout preview specifies 3,002 ft²."},
@@ -78,7 +77,7 @@ export const dimensions = {
   'happy-ours':{space:3800,estimated:true,source:'The manager estimates 3,800 ft² in the listing Q&A.',beach:0,beachNote:'Direct path across the dunes with steps.'},
   bungalow:{space:1249,estimated:true,source:'Likely 1,249 sq ft for the combined duplex, matching the manager’s property number and the local duplex record. Verify with the host.',beach:3},
   'surfside-house':{space:1440,source:'Travelocity lists 1,440 sq ft for this house.',beach:1},
-  bw6:{space:2814,estimated:true,source:'Property records show 2,814 sq ft. Google Travel advertises 3,000. The original planner used 2,901. Ranked using the lower estimate.',beach:2},
+  bw6:{space:2814,estimated:true,source:'Property records show 2,814 sq ft. Vrbo reports 2,992 and Google Travel advertises 3,000. The original planner used 2,901. Ranked using the lower estimate.',beach:2},
   'villa-del-sol':{space:2925,source:'SkyRun lists 2,925 sq ft.',beach:1},
   'southern-exposure':{beach:2,spaceNote:'Interior size is unconfirmed. Ask the manager for heated square footage.'},
   'summer-house':{spaceNote:'Interior size is unconfirmed. Request a verified floor plan.',beach:12,beachLabel:'2–12 min',beachNote:'Host 2 min, alternate listing 5 min, Vrbo results 12 min. Ranked at 12 until the route is confirmed.'},
@@ -164,6 +163,7 @@ export function meaning(r,i){
     const base=r.id==='alexander'&&r.local?v+' on-site food and coffee options. Off-site coverage is incomplete.':v+' restaurants, cafés and other food stops mapped within a 10-minute walk.'
     return base+(r.delivery?' '+deliveryPlain(r.delivery):'')
   }
+  if(i===4&&r.notes?.beachLabel&&r.notes?.beachNote)return r.notes.beachNote
   return v===0?'Direct beach access from the property.':v===Infinity?'A drive to the beach is required.':amount+' on foot to the sand, approximately.'
 }
 function rank(rows,row,i,compact=false){
@@ -176,8 +176,8 @@ function familyRanks(rows,id){
   if(!row)return ''
   return `<div class="rank-strip">${join(measures.map((m,i)=>{
     const p=place(rows,row,i)
-    const fh=i===3&&row.delivery?` data-food-hint="${row.id}"`:''
-    const sub=i===3&&row.delivery?`<i class="deliv-sub ${deliveryTier(row.delivery)}">${deliveryShort(row.delivery)}</i>`:''
+    const fh=i===3&&(row.delivery||row.foodCheck)?` data-food-hint="${row.id}"`:''
+    const sub=i===3&&row.delivery?`<i class="deliv-sub ${deliveryTier(row.delivery)}">${deliveryShort(row.delivery)}</i>`:i===3&&row.foodCheck?`<i class="deliv-sub">${row.foodCheck.indianMiles.length} Indian · DoorDash</i>`:''
     return `<button type="button" class="measured" data-hint="${text(meaning(row,i))}"${fh} aria-label="${text(m.name+' · '+meaning(row,i)+' · '+rank(rows,row,i))}"><span><small>${m.name}</small><b class="${p?.rank===1?'winner':''}">${p?rank(rows,row,i,true):'—'}</b><em>${value(row,i,true)}${i===1&&p?' ft²':''}</em>${sub}</span></button>`
   }))}</div>`
 }
@@ -194,10 +194,10 @@ export function overview(stays,id,detail=false){
           i===3&&r.foodCheck&&pending(stay)?`<i class="deliv-sub">${r.foodCheck.indianMiles.length} Indian · DoorDash</i>`:''
         return `<button class="measured" type="button" data-hint="${text(meaning(r,i))}"${fh} aria-label="${text(m.name+' · '+meaning(r,i))}"><span><small>${m.name}</small><em>${value(r,i,true)}${i===1&&r.values[i]!=null?' ft²':''}</em>${sub}</span></button>`
       }))}</div>
-      ${detail?`<p class="fine">${text(r.notes.source||r.notes.spaceNote||'')} ${text(r.notes.beachNote||'')} ${r.foodCheck&&pending(stay)?'Food counts cover ten minutes on foot. See the DoorDash menus below.':'Hover or tap Food &amp; deliv. for Uber Eats delivery lists.'} Excluded from the main rankings.</p>`:''}</section>`
+      ${detail?`<p class="fine">${text(r.notes.source||r.notes.spaceNote||'')} ${text(r.notes.beachNote||'')} ${r.foodCheck&&pending(stay)?'Food counts cover ten minutes on foot. See the DoorDash menus below.':'Hover or tap Food &amp; deliv. for delivery lists.'} Excluded from the main rankings.</p>`:''}</section>`
   }
   return `<section class="at-a-glance"><div><b>How it ranks</b><button type="button" class="map-jump" data-locate="${id}">Map ↗</button><a href="#rankings/${id}">See all ${rows.length} stays →</a></div>${familyRanks(rows,id)}
-  ${detail?`<p class="fine">${text(row.notes.source||row.notes.spaceNote||'Floor area is unconfirmed.')} ${text(row.notes.beachNote||'')} T denotes a tie. Price ranks use tax-inclusive totals for the same number of nights. Food ranks use 10-min walks; hover or tap Food &amp; deliv. for Uber Eats Indian &amp; vegetarian delivery.</p>`:''}</section>`
+  ${detail?`<p class="fine">${text(row.notes.source||row.notes.spaceNote||'Floor area is unconfirmed.')} ${text(row.notes.beachNote||'')} T denotes a tie. Price ranks use tax-inclusive totals for the same number of nights. Food ranks use 10-min walks; hover or tap Food &amp; deliv. for Indian and vegetarian delivery.</p>`:''}</section>`
 }
 function scale(rows,i,archive,narrow){
   const vals=rows.map(r=>r.values[i]).filter(Number.isFinite)
@@ -293,7 +293,7 @@ export function showRankings(page,stays,site,selected,scope='all'){
       const h=Math.max(narrow?44:compact?36:50,lanes*space+4)
       const missing=rows.length-marks.length
       const budget=i===0&&transform.band!=null?`<span class="target" style="left:${transform.pos(transform.band)*100}%"></span>`:''
-      const buttons=join(marks.map(({row,x,lane})=>`<button type="button" data-point="${row.id}"${i===3&&row.delivery?` data-food-hint="${row.id}"`:''} style="left:${100*x/width}%;top:${(h-(lanes-1)*space)/2+lane*space}px;--dot:${row.color}" aria-label="${text(row.name)} · ${m.name} · ${text(meaning(row,i))} · ${rank(rows,row,i)}">${symbol(row)}</button>`))
+      const buttons=join(marks.map(({row,x,lane})=>`<button type="button" data-point="${row.id}"${i===3&&(row.delivery||row.foodCheck)?` data-food-hint="${row.id}"`:''} style="left:${100*x/width}%;top:${(h-(lanes-1)*space)/2+lane*space}px;--dot:${row.color}" aria-label="${text(row.name)} · ${m.name} · ${text(meaning(row,i))} · ${rank(rows,row,i)}">${symbol(row)}</button>`))
       return `<div class="track"><div class="track-label"><div><b>${m.name}</b><small>${help}${missing?' · '+missing+(i===0&&!archive?' outside price group':' unknown'):''}</small></div><output></output></div>
         <div class="plot" style="height:${h}px">${budget}${buttons}${join(transform.ticks.map(([v,l])=>{
           const x=transform.pos(v)
@@ -310,12 +310,12 @@ export function showRankings(page,stays,site,selected,scope='all'){
       b.setAttribute('aria-pressed',b.dataset.point===pin)
     }
     tracks.querySelectorAll('output').forEach((o,i)=>{
-      o.innerHTML=`<strong>${value(r,i)}</strong><small>${rank(rows,r,i)}${i===3&&r.delivery?' · '+deliveryShort(r.delivery):''}</small>`
+      o.innerHTML=`<strong>${value(r,i)}</strong><small>${rank(rows,r,i)}${i===3&&r.delivery?' · '+deliveryShort(r.delivery):i===3&&r.foodCheck?' · '+r.foodCheck.indianMiles.length+' Indian (DoorDash)':''}</small>`
     })
     map.show(r)
     tracks.querySelectorAll('.track-label').forEach((node,i)=>{
       node.dataset.hint=meaning(r,i)
-      if(i===3&&r.delivery)node.dataset.foodHint=r.id
+      if(i===3&&(r.delivery||r.foodCheck))node.dataset.foodHint=r.id
       else delete node.dataset.foodHint
     })
     if(picked.dataset.id!==r.id||!picked.firstChild){

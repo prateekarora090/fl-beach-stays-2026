@@ -37,7 +37,7 @@ export const checks=[
     menus:[[24220366,'Persis Indian Grill',1.7],[2390207,'Victor’s Indian Palace',3.2],[22994420,'Bombay Grove',3.9],[2077618,'Aruns Indian Kitchen',4.1],[30737889,'Just Salad',1.1],[289711,'Whole Green Cafe',2.4]]
   },
   {
-    id:3003845,stay:'hollywood-broadwalk-pool',name:'Broadwalk House',label:'Lively walk · shorter stay',
+    id:3003845,stay:'bw6',name:'Broadwalk House',label:'Lively walk · shorter stay',
     drive:'~35 min',town:'Hollywood Beach',day:27,nights:5,base:19474.04,tax:2457.79,total:21931.83,deposit:500,
     full:{base:23560.52,tax:2959.26,total:26519.78},pin:[26.01372,-80.11627],
     shots:[2,3,0,5,8,10],

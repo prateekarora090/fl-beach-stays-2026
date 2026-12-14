@@ -4,7 +4,7 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt
 const p = (kind, cls, label, short, note) => ({kind, cls, label, short, note})
 
 export const pools = {
-  bw6: p('private', 'good', '🏊 Private pool', 'Private pool', 'Private backyard pool with raised spa section; confirm pool barrier.'),
+  bw6: p('private', 'warn', '🏊 Heated pool + hot tub', 'Heated pool', 'The private backyard pool appears unfenced. Check door alarms and heat below 65°F.'),
   'villa-del-sol': p('spa', 'warn', '🏊 Private swim spa', 'Swim spa', 'Raised private swim spa rather than a full swimming pool; verify cover and safety.'),
   'surfside-house': p('none', 'bad', '🏊 No pool', 'No pool', 'No pool on site; patio and grill with direct Broadwalk beach access.'),
   bungalow: p('shared', 'warn', '🏊 Shared pool + hot tubs', 'Shared pool', 'Community pool plus two private hot tubs near the doors.'),
@@ -54,7 +54,6 @@ export const pools = {
   'le-fortune': p('private', 'good', '🏊 Private splash pool', 'Splash pool', 'Private Gulf-front splash pool; confirm pool barrier and gate.'),
   'el-dorado-clearwater': p('private', 'good', '🏊 Private pool', 'Private pool', 'Private backyard heated pool; confirm pool fence and door alarms.'),
   'modern-oceana': p('shared', 'warn', '🏊 Shared pool', 'Shared pool', 'Shared beachfront condo pool and sun deck; verify pool gating.'),
-  'hollywood-broadwalk-pool': p('private', 'good', '🏊 Private heated pool + hot tub', 'Heated pool', 'Private heated backyard pool and hot tub (heater stops below 65°F ambient); confirm pool barrier and alarms.'),
   'toast-to-the-coast': p('private', 'good', '🏊 Private oceanfront pool', 'Oceanfront pool', 'Private Gulf-front pool under covered terrace overlooking the sand ($65/day heating option); verify barrier and alarms.'),
   'winston-at-rosemary': p('private', 'good', '🏊 Private pool', 'Private pool', 'Private walled courtyard pool ($65/day heating option) beside putting green and carriage house; confirm barrier.'),
   'white-haven-rosemary': p('shared', 'warn', '🏊 Shared pool (8 homes)', 'Shared pool', 'Neighborhood pool shared among 8 Pinecrest homes; no private pool.'),

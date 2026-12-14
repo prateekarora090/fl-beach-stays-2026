@@ -1,0 +1,102 @@
+/* A compact comparison up front, with the full photo cards below. */
+.favorite-grid {display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin:4px 0 16px}
+.favorite {display:flex;flex-direction:column;border:1px solid #cbdad4;background:#fff;border-radius:16px;overflow:hidden;color:var(--ink);font-weight:400;transition:box-shadow .15s,border-color .15s}
+.favorite:hover,.peek:hover,.canal-link:hover {text-decoration:none;box-shadow:0 6px 20px #132d3810;border-color:#538782}
+.favorite-photo {position:relative;aspect-ratio:1.74;background:var(--soft)}
+.favorite-photo img {position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.favorite-photo b {position:absolute;left:10px;top:10px;text-align:center;color:#fff;background:#123b3bec;border:1px solid #ffffffcf;width:30px;height:30px;border-radius:50%;font:600 16px/28px var(--serif)}
+.favorite-info {flex:1;display:flex;flex-direction:column;align-items:stretch;padding:13px;gap:3px;line-height:1.4}
+.favorite-info h3 {font-size:clamp(19px,1.65vw,24px);margin-bottom:4px}
+.favorite-info small {font-size:12px}
+.favorite-info small:first-child {color:var(--teal);font-weight:650}
+.favorite-info p {font-size:14px;line-height:1.38;text-wrap:pretty}
+.favorite-rate {font-size:13px;font-variant-numeric:tabular-nums}
+.favorite-rate strong {font-size:18px}
+.favorite-distance {border-block:1px solid #e3e9e6;margin:6px 0;padding:7px 0;font-size:13px;color:#20534f;line-height:1.6;font-weight:600}
+.favorite .trade {margin:3px 0 10px;color:#87411b;font-weight:550}
+.favorite .peek-chips {display:flex;flex-wrap:wrap;align-items:flex-start;gap:5px;margin-top:auto}
+.favorite .peek-chip {font:600 12px/1.3 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;border-radius:6px;padding:3px 5px;background:#e3f3ec;color:#185549}
+.favorite .peek-chip.warn,.favorite .peek-chip.bad {background:#fef2d7;color:#824617}
+.favorite .peek-chip.vote-peek {background:#fae6eb;color:#803748}
+.peek {color:var(--ink);font-weight:400}
+.card .inner {min-width:0}
+.card .inner>.split>div:first-child,.heading>div:first-child {min-width:0;overflow-wrap:anywhere}
+.card .price {max-width:45%}
+.card .ribbon {max-width:calc(100% - 30px);line-height:1.35}
+.chip {max-width:100%;white-space:normal;text-align:left}
+.top-cards .inner>p:not(.caution) {margin-top:14px}
+.top-cards .card:last-child {grid-column:1/-1}
+.top-cards .card:last-child .mosaic {aspect-ratio:3.2}
+.top-cards .card:last-child .inner {padding-bottom:16px}
+.card .mosaic a:hover img {transform:scale(1.035)}
+.card .mosaic a:focus-visible {outline-offset:-4px}
+.card-extras {margin:12px 0 0;font-size:14px}
+.card-extras summary {font-weight:650;color:var(--teal);cursor:pointer}
+.card-extras p {margin:8px 0}
+.canal-link {display:grid;align-items:stretch;grid-template-columns:minmax(220px,33%) 1fr;background:#fff;border:1px solid #cbdad4;color:var(--ink);font-weight:400;border-radius:16px;overflow:hidden;margin-bottom:28px}
+.canal-link>div {padding:18px;display:grid;gap:8px}
+.canal-link>div>b {color:var(--teal)}
+.canal-link img {width:100%;height:100%;object-fit:cover;min-height:0}
+.canal-warning {padding:15px 18px;background:#fff0e8;border-left:5px solid #b03c27;color:#812616;border-radius:8px;margin:12px 0 20px}
+.canal-warning strong {display:block;font-size:20px;margin-bottom:4px}
+.canal-link .canal-warning {margin:0 0 4px}
+.second-intro>p {margin:10px 0 20px}
+.second-shortcut {display:block;margin:22px 0;padding:18px;background:var(--soft);border-radius:12px}
+.coast-list.single-reference {display:block;max-width:940px;margin:auto}
+@media (max-width:1110px){
+  .favorite-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .favorite {display:grid;grid-template-columns:30% 1fr}
+  .favorite-photo {aspect-ratio:auto}
+  .favorite-grid .favorite:last-child {grid-column:1/-1}
+  .favorite-info h3 {font-size:22px}
+  .favorite-info {padding:12px}
+}
+@media (max-width:800px){
+  .favorite-grid {grid-template-columns:minmax(0,1fr)}
+  .favorite {grid-template-columns:28% minmax(0,1fr)}
+  .favorite-info {padding:11px;gap:2px}
+  .favorite-info p,.favorite-distance {font-size:13px}
+  .favorite-distance {padding:4px 0;margin:3px 0}
+  .favorite .trade {margin:1px 0 5px}
+  .favorite-photo b {left:7px;top:7px}
+  .canal-link {grid-template-columns:1fr}
+  .canal-link img {max-height:240px}
+  .canal-link>div {padding:12px}
+  .top-cards .card:last-child .mosaic {aspect-ratio:1.95}
+}
+@media (max-width:540px){
+  .card .inner>.split,.heading.split {display:grid;grid-template-columns:1fr;gap:5px}
+  .card .price,.heading .price {max-width:none;text-align:left;display:flex;flex-wrap:wrap;gap:2px 9px;align-items:center}
+  .card .price small.warn,.heading .price small.warn {max-width:none;width:100%}
+  .card .price strong,.heading .price strong {font-size:21px}
+  .card .mosaic .ribbon {font-size:11px;top:8px;left:8px}
+  .stay-head .primary {padding:7px 10px}
+  .stay-head p {font-size:14px}
+}
+
+.favorite .checked-on {margin-top:5px;font-size:11.5px}
+.vote-columns > *, .vote-choices, .vote-card, .vc-title, .vc-info > * {min-width:0}
+.vc-title {flex-wrap:wrap}
+.vc-title h3 {overflow-wrap:anywhere}
+@media (min-width:1111px){
+  .stay-filters {gap:5px}
+  .stay-filters button {padding:7px 10px;font-size:13px}
+}
+@media (max-width:800px){
+  .stay-filters {gap:6px;margin-bottom:10px}
+  .stay-filters button {padding:6px 9px;font-size:12px}
+  .voter-banner {margin:10px 0 14px;padding:10px 12px;gap:8px}
+  .voter-banner .vb-who strong {font-size:14px}
+  .voter-banner .vb-who small {font-size:12px}
+  .vb-btn {white-space:normal}
+  .favorite .checked-on {margin:1px 0 0}
+}
+
+/* Restaurant notes and voting controls must fit even on narrow phones. */
+.delivery-top>*,.delivery-badges,.deliv-badge,.myra-cta,.myra-cta>*{min-width:0;max-width:100%}
+.delivery-badges{flex-shrink:1}
+.deliv-badge,.myra-cta>*{white-space:normal;overflow-wrap:anywhere}
+.delivery-col li{flex-wrap:wrap;row-gap:4px}
+.delivery-col li>small{max-width:100%;white-space:normal;overflow-wrap:anywhere;flex-shrink:1}
+.vote-actions{flex-wrap:wrap}
+.vote-actions button{max-width:100%;white-space:normal}
