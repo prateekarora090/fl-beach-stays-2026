@@ -1,4 +1,4 @@
-import {placements,splitExceptions} from './approvals.js?v=family5'
+import {placements,splitExceptions} from './approvals.js?v=picks6'
 
 export const placement=s=>placements.find(p=>p.id===s?.id)
 export const together=s=>s.units===1||!!(s.units===2&&s.joined&&placement(s)?.connected)
