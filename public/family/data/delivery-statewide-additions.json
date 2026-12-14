@@ -2703,8 +2703,8 @@
     "mango-key": {
       "checked_local_date": "2026-12-13",
       "platform": "Uber Eats",
-      "test_address": "Harbor Beach, Fort Lauderdale, FL 33316 (near Mango Key)",
-      "address_note": "Live Uber Eats check at Seven Isles / Las Olas Fort Lauderdale (26.1227, -80.1117).",
+      "test_address": "1593 Seabreeze Blvd, Fort Lauderdale, FL 33316 (Harbor Beach)",
+      "address_note": "Fort Lauderdale central delivery zone (~1.4 mi south of live verified Seven Isles / Las Olas Uber Eats check; 6 min drive / 2.6 mi to Bombay DARBAR on Las Olas Blvd).",
       "breadth": "Abundant",
       "indian_total": 23,
       "indian_open": 23,
@@ -2905,7 +2905,7 @@
           "eta": "Delivery"
         }
       ],
-      "summary": "23 open Indian / South Asian restaurants (led by Bombay DARBAR right on Las Olas Blvd, The Indian Harbor, Moksha, Bombay Cafe, Golden Chariot & Arun's) plus 295 vegetarian-filter results deliver directly to Fort Lauderdale / Las Olas.",
+      "summary": "23 open Indian / South Asian restaurants (led by Bombay DARBAR 2.6 mi / 6m drive on Las Olas Blvd, plus Moksha, The Indian Harbor, Bombay Cafe, Golden Chariot & Arun's) and 295 vegetarian-filter results deliver directly to Harbor Beach.",
       "caveat": "Strongest Indian and vegetarian Uber Eats coverage in South Florida alongside Hollywood Beach."
     },
     "victoria-park-luxe": {
@@ -4307,8 +4307,8 @@
     "middle-river-estate": {
       "checked_local_date": "2026-12-13",
       "platform": "Uber Eats",
-      "test_address": "Coral Ridge / Middle River, Fort Lauderdale, FL 33304 (near The Galleria)",
-      "address_note": "Live Uber Eats check at Seven Isles / Las Olas Fort Lauderdale (26.1227, -80.1117).",
+      "test_address": "1568 Middle River Dr, Fort Lauderdale, FL 33304 (Bay Harbor / Coral Ridge)",
+      "address_note": "Fort Lauderdale central delivery zone (~1.4 mi north of live verified Seven Isles / Las Olas Uber Eats check; 5 min drive to Moksha Indian, 6 min to The Indian Harbor, 9 min to Bombay DARBAR).",
       "breadth": "Abundant",
       "indian_total": 23,
       "indian_open": 23,
@@ -4509,7 +4509,7 @@
           "eta": "Delivery"
         }
       ],
-      "summary": "23 open Indian / South Asian restaurants (led by Bombay DARBAR right on Las Olas Blvd, The Indian Harbor, Moksha, Bombay Cafe, Golden Chariot & Arun's) plus 295 vegetarian-filter results deliver directly to Fort Lauderdale / Las Olas.",
+      "summary": "23 open Indian / South Asian restaurants (Moksha Indian 1.7 mi / 5m drive, The Indian Harbor 1.8 mi / 6m drive, Bombay DARBAR 2.9 mi / 9m drive, plus Bombay Cafe, Golden Chariot & Arun's) and 295 vegetarian-filter results deliver to East Fort Lauderdale / Middle River.",
       "caveat": "Strongest Indian and vegetarian Uber Eats coverage in South Florida alongside Hollywood Beach."
     }
   }
