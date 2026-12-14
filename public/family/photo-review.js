@@ -1,9 +1,9 @@
-import {outlook,outing} from './shore.js?v=cove1'
-import {neighborhoods,locationLine,neighborhoodNote} from './neighborhoods.js?v=cove1'
+import {outlook,outing} from './shore.js?v=walk1'
+import {neighborhoods,locationLine,neighborhoodNote} from './neighborhoods.js?v=walk1'
 import {delivery,menus,foodScore} from './food-check.js?v=cove1'
 import {deliveryChipHtml} from './delivery.js?v=deliv1'
-import {poolChipHtml,poolInfo} from './pools.js?v=cove1'
-import {dimensions} from './rankings.js?v=cove1'
+import {poolChipHtml,poolInfo} from './pools.js?v=walk1'
+import {dimensions} from './rankings.js?v=walk1'
 import {pending,listed} from './shortlist.js?v=picks3'
 
 // Same scene order across homes. Each number refers to the credited photo ID.
@@ -204,7 +204,27 @@ const additions=[
   {id:'hollywood-playground-5br',shots:[0,1,5,4,2,3],tag:'$7.3k · Single-Story · 104 rev · Playground · No canal',short:'Hollywood Playground 5BR',extra:'Living',route:'Aerial',access:'No canal · 5m drive',
     take:'Lowest-priced verified single-story 5BR zero-canal pool home near Miami ($7,335 all-in, 4.69★ / 104 rev): solid white-fenced backyard, heated pool + kids playground, crib + high chair & 20 Indian UE.',
     beds:'Five single-story bedrooms / 3 baths: 2 Kings + 2-Queen room + Queen room + Double/Twin room.',
-    caveat:'$500–$1,500 layered holiday/last-minute refundable deposit + small pool heat fee; 3 shared baths; ~5-min drive to Broadwalk.'}
+    caveat:'$500–$1,500 layered holiday/last-minute refundable deposit + small pool heat fee; 3 shared baths; ~5-min drive to Broadwalk.'},
+  {id:'the-verdant-design',shots:[0,2,6,11,7,4],tag:'4,500 ft² · 23 Design District Walks · Free Cancel Dec 21',short:'The Verdant (Design Dist.)',extra:'Loggia',route:'Fenced Pool',access:'No canal · 15–20m drive beach',
+    take:'Closest architectural upgrade to Mango Key with 23× more walkability (23 OSM stops in 10m: Harry’s Pizzeria, ZZ’s, Swan, Michael’s Genuine, Pura Vida) + RARE Free Cancel before Dec 21! Pocket glass doors open straight onto a covered 10-seat loggia, summer kitchen, sun-shelf pool & fenced turf yard ($16,323 6n / $18,268 7n — $1,356 cheaper than Vrbo pre-tax).',
+    beds:'Six real bedrooms / 4.5 baths (2 en-suite Kings, 2 Queens, 2 Fulls — zero bunks/sofas) across 4,500 ft².',
+    caveat:'15–20m drive to South Beach; only 1 review so far; floating open-riser wood/glass stairs (photo 16 — toddler supervision needed); confirm pool heating & removable mesh pool barrier; 10 pm quiet hours.',stops:[0,1,9]},
+  {id:'design-district-villa',shots:[0,3,5,11,7,1],tag:'10/10 (75 rev) · 26 Walks · $8.4k for 7 Nights!',short:'Design District Villa (10/10)',extra:'Pergola',route:'Gated Street',access:'No canal · 15m drive beach',
+    take:'Best-value proven walkable pool villa in South Florida: 10.0/10 across 75 reviews (100% of families gave 10/10!) for just $8,426 all-in for 7 NIGHTS Dec 26–Jan 2 ($537 cheaper than 6 nights & $8,104 cheaper than Mango Key!). 26 OSM stops in 10m (4 in 5m: The District, L’Atelier, Le Jardinier, ZZ’s) + supermarket 1 min away, walled pool, pergola dining, sunlit loft office & bathtub.',
+    beds:'Five real bedrooms + sunlit loft office / 4 baths (1 King, 3 Queens, 1 Double + loft sofa bed).',
+    caveat:'Nonrefundable Vrbo quote; 15-min drive to South Beach; unfenced pool inside walled yard (confirm pool heat & mesh fence); indoor table seats ~6–8 (pair with pergola table for 10).',stops:[0,1,5]},
+  {id:'ivory-rook-house',shots:[0,1,4,8,3,6],tag:'5.0★ Top 10% · 4-ft Above-Ground Heated Pool · No canal',short:'Ivory Rook (Raised Pool)',extra:'Kitchen',route:'Raised Pool',access:'No canal · 12–15m drive beach',
+    take:'Best toddler-safe non-screened pool design (5.0★ / 14 rev · $15,221 Dec 27–Jan 2): walled historic Spanish villa in Upper Buena Vista with a 4-ft elevated black-concrete heated pool so a toddler cannot simply walk off the turf into water, plus covered 10-seat pergola dining + BBQ, enclosed tiled stairs, office & 6 walkable spots (incl. Michelin Boia De).',
+    beds:'Five real bedrooms / 3 full baths + outdoor shower (1 King, 3 Queens, 1 room w/ 2 Twins — zero bunks/sofas).',
+    caveat:'Dec 27 arrival (6 nts through Jan 2, includes NYE); 3 full baths shared across 5 rooms; 12–15 min drive to Miami Beach; confirm pool step access & stair gate.',stops:[0,1,4]},
+  {id:'mimosa-manor',shots:[0,2,5,8,6,1],tag:'7 En-Suite Baths · Raised-Deck Heated Pool · 10 Walks',short:'Mimosa Manor (7 En-Suites)',extra:'Courtyard',route:'Raised Pool',access:'No canal · 10m drive beach',
+    take:'Seven private en-suite bedrooms / 7 full baths in Edgewater right between Design District, Midtown & Wynwood ($16,187 6n / $17,628 7n — $1,386 less than Vrbo pre-tax!): heated pool sits on an elevated wood deck reached by one stair flight (easy baby-gate point!), Pack ’n Play + high chair included, 10 OSM stops (Old Greg’s, Lagniappe, COTE) & 10m drive to South Beach & Downtown NYE.',
+    beds:'Seven en-suite bedrooms / 7 full baths (4 Kings, 3 Queens across 6 adult suites + 7th twin-bunk suite; 3 suites downstairs).',
+    caveat:'Charming 1920s Old-Florida home with compact galley kitchen (photo 07) & gravel rear courtyard rather than ultra-modern finish; 3 reviews so far (5.0★ Superhost); 10m drive to beach.',stops:[4,5,7]},
+  {id:'hollywood-young-circle-6br',shots:[0,1,3,7,6,14],tag:'Single-Story · Screened Pool Cage · 5m Walk Young Circle',short:'Young Circle 6BR (Screened)',extra:'Game Room',route:'Screened Pool',access:'No canal · 5m drive (18m walk) beach',
+    take:'Best new walkable zero-canal villa in Fort Lauderdale / Hollywood ($15,923 6n — $1,321 less than Vrbo pre-tax): SINGLE-STORY (zero stairs!) 6BR/4BA with a full screened-in pool cage, jacuzzi, soaking tub & arcade game room just 5m walk from ArtsPark at Young Circle playground & Downtown Hollywood Blvd cafés (3 OSM stops inside 800 m; 20+ more just past the circle) + 20 Indian UE.',
+    beds:'Six single-story bedrooms / 4 baths (2 Kings, 2 Queens, 1 Full en-suite + 1 twin-over-full bunk room).',
+    caveat:'One detailed negative review flagged ice-maker/screen-repair maintenance alongside 5★ stays; separate $800+ refundable deposit (Vrbo notes up to $1,500 holiday); extra pool-heat fee; sliders open right into screened pool deck.',stops:[0,1,2]}
 ]
 
 const earlier=[
@@ -226,7 +246,8 @@ const notes=[...benchmarks,...additions,...doorDashNotes,...earlier]
 const referenceIds=new Set(benchmarks.map(r=>r.id))
 const newIds=new Set(additions.map(r=>r.id))
 const safewaterIds=new Set(['middle-river-estate','mango-key','victoria-park-luxe','rio-vista-5king','hollywood-modern-6br','hollywood-beach-villa','hollywood-lakes-8br','lbts-pickleball-6br','hollywood-playground-5br'])
-const first=['surfside-cove','middle-river-estate','mango-key','victoria-park-luxe','rio-vista-5king','hollywood-modern-6br','hollywood-beach-villa','hollywood-lakes-8br','lbts-pickleball-6br','hollywood-playground-5br','seven-isles-8br','hollywood-north-lake-7br','saltaire-key','luna-seven-isles','all-glass-las-olas','gritz-carlton','villa-del-sol','hollywood-broadwalk-pool','toast-to-the-coast','winston-at-rosemary','feeling-good-seaside','selah-seaside','white-haven-rosemary','le-fortune','the-brookie','perfect-view','great-expectations','winston-224','surfside-house','bw6','azure-201','rendon-house','quiet-tide','kokomo-30a','el-dorado-clearwater','modern-oceana','burnt-bottom','dunes-101']
+const walkableIds=new Set(['the-verdant-design','design-district-villa','ivory-rook-house','mimosa-manor','hollywood-young-circle-6br','mango-key'])
+const first=['the-verdant-design','design-district-villa','ivory-rook-house','mimosa-manor','hollywood-young-circle-6br','surfside-cove','middle-river-estate','mango-key','victoria-park-luxe','rio-vista-5king','hollywood-modern-6br','hollywood-beach-villa','hollywood-lakes-8br','lbts-pickleball-6br','hollywood-playground-5br','seven-isles-8br','hollywood-north-lake-7br','saltaire-key','luna-seven-isles','all-glass-las-olas','gritz-carlton','villa-del-sol','hollywood-broadwalk-pool','toast-to-the-coast','winston-at-rosemary','feeling-good-seaside','selah-seaside','white-haven-rosemary','le-fortune','the-brookie','perfect-view','great-expectations','winston-224','surfside-house','bw6','azure-201','rendon-house','quiet-tide','kokomo-30a','el-dorado-clearwater','modern-oceana','burnt-bottom','dunes-101']
 const order=id=>first.includes(id)?first.indexOf(id):first.length
 const dateLabel=q=>[q.checkin,q.checkout].map(d=>new Date(d+'T12:00:00Z').toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'America/New_York'})).join('–')
 
@@ -250,6 +271,7 @@ export function comparisons(stays,uber={}){
     const tests=['all']
     if(newIds.has(s.id))tests.push('latest')
     if(safewaterIds.has(s.id))tests.push('safewater')
+    if(walkableIds.has(s.id))tests.push('walkable')
     if(s.price>=12000&&s.price<=15000)tests.push('budget')
     const onSand=d.beach===0&&s.units===1&&s.evidence.checkout>='2027-01-01'
     if(onSand&&count>=4&&s.price<=15000)tests.push('upgrade')
@@ -307,6 +329,7 @@ function meals({u,dd,s,nearby}){
 }
 const refund=s=>{
   const terms=s.evidence.refund||''
+  if(/free cancellation before/i.test(terms))return terms.replace(/\.$/,'')
   if(/nonrefundable/i.test(terms))return 'Nonrefundable'
   if(/24 hours/i.test(terms))return '24-hour refund window'
   return 'Confirm cancellation terms'
@@ -340,7 +363,12 @@ const flags={
   'hollywood-beach-villa':'No canal · 7 nts · $11.4k',
   'hollywood-lakes-8br':'No canal · $423 over $25k',
   'lbts-pickleball-6br':'No canal · $1k–$2.5k deposit',
-  'hollywood-playground-5br':'No canal · 1-story · $7.3k'
+  'hollywood-playground-5br':'No canal · 1-story · $7.3k',
+  'the-verdant-design':'No canal · 23 walks · Free cancel Dec 21',
+  'design-district-villa':'No canal · 26 walks · $8.4k (7n) · 10/10',
+  'ivory-rook-house':'No canal · 4-ft raised pool · Dec 27',
+  'mimosa-manor':'No canal · 7 en-suites · Raised pool',
+  'hollywood-young-circle-6br':'No canal · 1-story screened pool · $800+ dep'
 }
 function tile({s,r,dates,walk,indian,tests,isRef}){
   const flag=flags[s.id]
@@ -400,14 +428,14 @@ function card(item,offline){
 export function photoReview(stays,uber={},offline=false){
   const items=comparisons(stays,uber)
   const dates=[...new Set(items.map(item=>item.dates))].sort()
-  const groups=[['all','All homes'],['safewater','Near Miami · Railed & No-Canal (9)'],['latest','New search'],['lively','Lively walks'],['shore','Lively + sand'],['budget','$12k–$15k'],['upgrade','Sand + food ≤$15k'],['close','5-min walks'],['miami','Near Miami'],['both','Beach + food'],['walk','5+ on foot'],['indian','4+ Indian']]
+  const groups=[['all','All homes'],['walkable','Walkable No-Canal vs Mango Key (6)'],['safewater','Near Miami · Railed & No-Canal (9)'],['latest','New search'],['lively','Lively walks'],['shore','Lively + sand'],['budget','$12k–$15k'],['upgrade','Sand + food ≤$15k'],['close','5-min walks'],['miami','Near Miami'],['both','Beach + food'],['walk','5+ on foot'],['indian','4+ Indian']]
   const get=id=>stays.find(s=>s.id===id)
   const mainBeach=items.filter(x=>x.s.units===1&&x.d.beach===0&&x.dates==='Dec 26–Jan 1')
   const livelyShare=homes=>homes.filter(x=>x.tests.includes('lively')).length+' of '+homes.length
   return `<section class="porch-review" aria-labelledby="porch-heading">
     <div class="porch-head">
       <div class="kicker">Research · 9 adults + 1 infant · $25,000 limit</div>
-      ${offline?'':'<a class="coast-entry" href="#research/views">Water views from the living room · full-week prices, terrace photos and floor plans →</a><br><a class="coast-entry" href="#research/safewater">Fort Lauderdale &amp; Hollywood · Glass-railed waterfront + 8 zero-canal pool homes (9) →</a><br><a class="coast-entry" href="#research/hendrick">Hendrick Key alternatives · seven homes with water access photos →</a><br><a class="coast-entry" href="#research/waterfront">Waterfront near Miami · full weeks and six-night homes with photos →</a><br><a class="coast-entry" href="#research/vrbo">New Vrbo checks · Miami coast, photos and a five-night Broadwalk price →</a>'}
+      ${offline?'':'<a class="coast-entry" href="#research/walkable">Walkable Mango Key alternatives · 5 zero-canal Miami &amp; Hollywood pool villas vs Mango Key (6) →</a><br><a class="coast-entry" href="#research/views">Water views from the living room · full-week prices, terrace photos and floor plans →</a><br><a class="coast-entry" href="#research/safewater">Fort Lauderdale &amp; Hollywood · Glass-railed waterfront + 8 zero-canal pool homes (9) →</a><br><a class="coast-entry" href="#research/hendrick">Hendrick Key alternatives · seven homes with water access photos →</a><br><a class="coast-entry" href="#research/waterfront">Waterfront near Miami · full weeks and six-night homes with photos →</a><br><a class="coast-entry" href="#research/vrbo">New Vrbo checks · Miami coast, photos and a five-night Broadwalk price →</a>'}
       <h1 id="porch-heading">Beach life at ${items.length} homes</h1>
       <p><strong>Within five minutes</strong> you can reach seven food stops at Villa Del Sol and one each at Gritz and The Brookie. The Hollywood houses are near Miami and the Broadwalk, both behind the beach row.</p>
       <p><strong>The Brookie</strong> saves ${price(get('gritz-carlton').price-get('the-brookie').price)} over Gritz for Dec 26–Jan 1, with four king rooms and four Indian delivery options in a nearby check. <strong>Gritz Carlton</strong> has the clearest photo of a covered table for nine facing the beach.</p>
@@ -467,6 +495,7 @@ export function wireReview(root){
   const key=panel.querySelector('[data-key]')
   const defaultKey=key.textContent
   const guidance={
+    walkable:'5 newly verified zero-canal walkable pool villas in Miami Design District / Edgewater & Downtown Hollywood compared side-by-side with Mango Key (10–35m to Miami NYE).',
     shore:'Direct beach · one unit · lively walk · includes New Year’s Eve · within $25k. Check beds and entrances.',
     budget:'Group totals from $12,000 through $15,000 · Includes homes set back from the beach',
     upgrade:'Direct beach · one unit · 4+ food stops in 10 min · includes New Year’s Eve · up to $15k. Check beds and child policies.',
