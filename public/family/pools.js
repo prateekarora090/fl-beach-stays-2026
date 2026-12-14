@@ -64,7 +64,15 @@ export const pools = {
   'saltaire-key': p('private', 'good', '🏊 Private heated pool', 'Heated pool', 'Curved heated waterfront backyard pool shared across the 4 private suites; unfenced by canal seawall.'),
   'hollywood-north-lake-7br': p('private', 'good', '🏊 Fenced heated pool', 'Fenced pool', 'Fenced heated waterfront backyard pool by North Lake dock (rare toddler-fenced pool in South Florida; heating fee extra).'),
   'luna-seven-isles': p('private', 'good', '🏊 Heated pool + hot tub', 'Pool + hot tub', 'Private heated waterfront pool and hot tub right beside the Intracoastal dock; unfenced.'),
-  'all-glass-las-olas': p('private', 'good', '🏊 Waterfront pool + hot tub', 'Pool + hot tub', 'All-glass pavilion opens directly onto an unfenced waterfront pool and hot tub; strict toddler watch.')
+  'all-glass-las-olas': p('private', 'good', '🏊 Waterfront pool + hot tub', 'Pool + hot tub', 'All-glass pavilion opens directly onto an unfenced waterfront pool and hot tub; strict toddler watch.'),
+  'mango-key': p('private', 'good', '🏊 Heated pool + hot tub (no canal)', 'Pool · no canal', 'No canal or lake. Hedge-enclosed fenced yard with oversized heated pool and hot tub; confirm working heater (Oct 2026 1★ review) and optional mesh pool fence.'),
+  'victoria-park-luxe': p('private', 'good', '🏊 Courtyard heated pool (no canal)', 'Pool · no canal', 'No canal or lake. Walled/hedged private courtyard heated pool directly outside 20-ft glass sliders; ask host about removable mesh pool fence and heat fee.'),
+  'rio-vista-5king': p('private', 'good', '🏊 Heated pool + spa (no canal)', 'Pool · no canal', 'No canal or lake. Tall cedar-fenced private backyard with 28×14 ft heated pool and spillover spa; verify pool barrier and door alarms.'),
+  'hollywood-modern-6br': p('private', 'good', '🏊 Free-heated pool (no canal)', 'Free heated pool', 'No canal or lake, single-story home. Fully fenced backyard with heated pool at no extra charge; verify pool barrier/door locks.'),
+  'hollywood-beach-villa': p('private', 'good', '🏊 Heated pool (no canal)', 'Pool · no canal', 'No canal or lake. Tall white privacy-fenced backyard with heated pool; confirm pool safety fence and heating terms.'),
+  'hollywood-lakes-8br': p('private', 'good', '🏊 Heated pool + mini golf (no canal)', 'Pool · no canal', 'No canal or lake. Continuous solid white privacy wall around curved heated pool and putting green; confirm pool barrier.'),
+  'lbts-pickleball-6br': p('private', 'good', '🏊 Heated pool + playground (no canal)', 'Pool · no canal', 'No canal or lake. Enclosed private backyard with heated pool (small fee), kids playground and pickleball court; confirm pool barrier.'),
+  'hollywood-playground-5br': p('private', 'good', '🏊 Heated pool + playground (no canal)', 'Pool · no canal', 'No canal or lake, single-story home. Solid white-fenced backyard with heated pool (small fee) and playground; confirm pool barrier.'),
 }
 
 export function poolInfo(s) {

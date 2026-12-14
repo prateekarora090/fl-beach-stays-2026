@@ -1,9 +1,9 @@
-import {outlook,outing} from './shore.js?v=fll5'
-import {neighborhoods,locationLine,neighborhoodNote} from './neighborhoods.js?v=fll5'
+import {outlook,outing} from './shore.js?v=fllsafe1'
+import {neighborhoods,locationLine,neighborhoodNote} from './neighborhoods.js?v=fllsafe1'
 import {delivery,menus,foodScore} from './food-check.js?v=porch3'
 import {deliveryChipHtml} from './delivery.js?v=deliv1'
-import {poolChipHtml,poolInfo} from './pools.js?v=fll5'
-import {dimensions} from './rankings.js?v=fll5'
+import {poolChipHtml,poolInfo} from './pools.js?v=fllsafe1'
+import {dimensions} from './rankings.js?v=fllsafe1'
 import {pending,listed} from './shortlist.js?v=picks3'
 
 // Same scene order across homes. Each number refers to the credited photo ID.
@@ -164,7 +164,39 @@ const additions=[
   {id:'all-glass-las-olas',shots:[3,5,0,4,2,26],tag:'All-Glass Las Olas · Free Cancel Dec 25',short:'All-Glass Las Olas',extra:'Dock',route:'Canal',access:'Waterfront · 12m beach',
     take:'Architectural all-glass indoor-outdoor Seven Isles waterfront villa with RARE Free Cancellation until Dec 25 — $20,746 (6 nts, 5BR) or $22,034 (7 nts, 6BR), waterfront pool + hot tub + 23 Indian UE.',
     beds:'5–6 en-suite bedrooms (confirm exact bed sizes per room in writing; photos show King and double-Queen glass-wrapped suites).',
-    caveat:'Zero listing-specific reviews yet (host has 3–10 reviews on other homes), Request to book, bed grid unitemized in text, and unfenced glass-edge pool & canal seawall.'}
+    caveat:'Zero listing-specific reviews yet (host has 3–10 reviews on other homes), Request to book, bed grid unitemized in text, and unfenced glass-edge pool & canal seawall.'},
+  {id:'mango-key',shots:[0,2,1,3,19,5],tag:'Same host as Hendrick Key · No canal · $16.5k (7 nts)',short:'Mango Key (No Canal)',extra:'Pool Dusk',route:'Porch',access:'No canal · 10m beach',
+    take:'EXACT SAME luxury operator (Latitude Key) everyone loved on Hendrick Key, but ONE single house with ZERO open canal/lake and $7,794 cheaper ($16,530 all-in direct for 7 nights Dec 26–Jan 2, saving $1,065 over Airbnb!). Lush hedge-enclosed fenced yard, oversized heated pool + hot tub, huge covered indoor-outdoor dining porch, 10-min walk to FLL Beach & 23 Indian UE.',
+    beds:'Five bedrooms / 4.5 baths: 4 private King/Queen suites + BR5 with two Queens (zero bunks or sofa beds).',
+    caveat:'4.2★ across 5 Airbnb reviews: 4 are 5★ (including last week), 1 was 1★ in Oct 2026 for a broken pool/hot-tub heater & refund friction—get working pool/spa heat confirmed in writing; unfenced swimming pool inside fenced yard; 7-night minimum.',stops:[0]},
+  {id:'victoria-park-luxe',shots:[3,0,12,1,9,8],tag:'Airbnb Luxe · 0.28 mi from Hendrick Key · No canal',short:'Victoria Park Luxe',extra:'Loggia',route:'Dining Glass',access:'No canal · 15m Las Olas',
+    take:'Closest zero-canal match to Hendrick Key (0.28 mi away in Victoria Park!): Airbnb Luxe new build (4.86★ / 22 rev) at $22,174 all-in for 6 nights with 20-ft retractable glass walls to a completely walled/hedged courtyard heated pool, 5 en-suite bedrooms (BR3 step-free!), 10-seat glass dining table & 23 Indian UE.',
+    beds:'Five en-suite bedrooms / 5.5 baths: 3 Kings (incl. step-free downstairs BR3 with King + Double) + 2 Queens.',
+    caveat:'Unfenced narrow courtyard pool directly off sliders plus floating open-riser stairs—ask host about removable mesh pool fence & stair gates; 7 nights is $25,342 ($342 over cap); pool heat extra.'},
+  {id:'rio-vista-5king',shots:[0,4,2,13,3,1],tag:'AvantStay · 4,676 ft² · 5 King BRs · No canal',short:'AvantStay 5-King',extra:'Outdoor Dining',route:'Skyline Aerial',access:'No canal · 1.1m Las Olas',
+    take:'Massive 4,676 ft² brand-new designer mansion at $17,743 all-in (6 nts) where EVERY bedroom is a King suite (5 Kings / 5 baths!). Tall cedar privacy fence encloses a 28×14 ft heated pool, spillover spa and summer kitchen—ZERO canal/lake, 1.1 mi to Las Olas Blvd & 23 Indian UE.',
+    beds:'Five King bedrooms / 5 full baths (4,676 ft²): every couple and adult 9 gets their own King suite.',
+    caveat:'Brand-new AvantStay listing (0 reviews yet); ~3 mi drive to FLL Beach; unfenced pool inside cedar-fenced yard + open-riser stairs; non-refundable after 24h.'},
+  {id:'hollywood-modern-6br',shots:[0,3,5,4,8,6],tag:'Single-Story · 6BR (4K) · Free Heated Pool · No canal',short:'Hollywood Modern 6BR',extra:'Kitchen',route:'Outdoor Bar',access:'No canal · 5m drive',
+    take:'Rare SINGLE-STORY (zero stairs for toddler!) designer 6BR villa at $14,905 all-in (6 nts): 4 Kings + 2 Queens, 10-seat indoor table, free-heated pool & covered outdoor bar in a fully black-fenced backyard—ZERO canal/lake, ~28 min to Miami & 20 Indian UE.',
+    beds:'Six single-story bedrooms / 4 baths: 4 private King rooms + 2 Queen rooms (zero stairs).',
+    caveat:'New listing (0 reviews yet, Superhost); Request to book; ~5-min drive to Hollywood Broadwalk; unfenced swimming pool inside fenced yard.'},
+  {id:'hollywood-beach-villa',shots:[12,1,2,3,15,13],tag:'$11.4k for 7 Nights · 0.53 mi Broadwalk · No canal',short:'Hollywood Beach Villa',extra:'Kitchen',route:'Living',access:'No canal · 10m Broadwalk',
+    take:'Best South Florida 7-night value ($11,423 all-in Dec 26–Jan 2, saving $1,014 vs duplicate listing 10223108; ~4.76★ across 202 combined reviews!): solid white-fenced pool yard, pool table, 5BR/4BA (3K+2Q+2D), 0.53 mi (~10m walk) to Hollywood Broadwalk & ZERO canal/lake.',
+    beds:'Five bedrooms / 4 baths + bonus room: 3 Kings + 2-Queen room + 2-Double room.',
+    caveat:'Request to book; non-refundable after 24h; older bright Florida finishes; stairs inside and unfenced pool inside the white-fenced yard.'},
+  {id:'hollywood-lakes-8br',shots:[0,1,4,3,7,13],tag:'4.95★ (113 rev) · 8BR Walled Yard & Mini Golf · No canal',short:'Hollywood Lakes 8BR',extra:'Lounge',route:'Living',access:'No canal · 12m Broadwalk',
+    take:'Highest-rated large zero-canal estate in South Florida (4.95★ Guest Favorite · 113 reviews!): huge continuous solid white wall around a curved heated pool, turf mini-golf & giant chess, 8BR/6BA, 10+ seat dining hall, 0.66 mi to Broadwalk & 20 Indian UE.',
+    beds:'Eight bedrooms / 6 baths (3 Kings + 5 Queens + 2 Twins): dedicated private room for every couple, adult 9 and baby.',
+    caveat:'$25,423 all-in ($423 over $25k limit for 6 nts); Request to book; unfenced curved pool inside the walled backyard.'},
+  {id:'lbts-pickleball-6br',shots:[0,3,4,1,5,2],tag:'4,000 ft² · 10 OSM Walks · Pool & Pickleball · No canal',short:'LBTS 6BR Pickleball',extra:'Street',route:'Living',access:'No canal · 4m drive',
+    take:'4,000 ft² renovated 6BR family home ($16,578 all-in, 6 nts) with ZERO canal/lake, 10 mapped OSM food stops inside 800 m, enclosed yard with heated pool, kids swing set, pickleball court & 23 Indian UE.',
+    beds:'Six bedrooms (9 beds) / 4 baths across 4,000 ft² (confirm exact King/Queen count per room).',
+    caveat:'0 listing reviews yet; host notes $1,000–$2,500 layered holiday/last-minute refundable security deposits + small pool heat fee; ~5 mi north of Las Olas.',stops:[0,1,2]},
+  {id:'hollywood-playground-5br',shots:[0,1,5,4,2,3],tag:'$7.3k · Single-Story · 104 rev · Playground · No canal',short:'Hollywood Playground 5BR',extra:'Living',route:'Aerial',access:'No canal · 5m drive',
+    take:'Lowest-priced verified single-story 5BR zero-canal pool home near Miami ($7,335 all-in, 4.69★ / 104 rev): solid white-fenced backyard, heated pool + kids playground, crib + high chair & 20 Indian UE.',
+    beds:'Five single-story bedrooms / 3 baths: 2 Kings + 2-Queen room + Queen room + Double/Twin room.',
+    caveat:'$500–$1,500 layered holiday/last-minute refundable deposit + small pool heat fee; 3 shared baths; ~5-min drive to Broadwalk.'}
 ]
 
 const earlier=[
@@ -185,7 +217,8 @@ const price=(n,precise=true)=>n.toLocaleString('en-US',{style:'currency',currenc
 const notes=[...benchmarks,...additions,...doorDashNotes,...earlier]
 const referenceIds=new Set(benchmarks.map(r=>r.id))
 const newIds=new Set(additions.map(r=>r.id))
-const first=['seven-isles-8br','hollywood-north-lake-7br','saltaire-key','luna-seven-isles','all-glass-las-olas','gritz-carlton','villa-del-sol','hollywood-broadwalk-pool','toast-to-the-coast','winston-at-rosemary','feeling-good-seaside','selah-seaside','white-haven-rosemary','le-fortune','the-brookie','perfect-view','great-expectations','winston-224','surfside-house','bw6','azure-201','rendon-house','quiet-tide','kokomo-30a','el-dorado-clearwater','modern-oceana','burnt-bottom','dunes-101']
+const safewaterIds=new Set(['mango-key','victoria-park-luxe','rio-vista-5king','hollywood-modern-6br','hollywood-beach-villa','hollywood-lakes-8br','lbts-pickleball-6br','hollywood-playground-5br'])
+const first=['mango-key','victoria-park-luxe','rio-vista-5king','hollywood-modern-6br','hollywood-beach-villa','hollywood-lakes-8br','lbts-pickleball-6br','hollywood-playground-5br','seven-isles-8br','hollywood-north-lake-7br','saltaire-key','luna-seven-isles','all-glass-las-olas','gritz-carlton','villa-del-sol','hollywood-broadwalk-pool','toast-to-the-coast','winston-at-rosemary','feeling-good-seaside','selah-seaside','white-haven-rosemary','le-fortune','the-brookie','perfect-view','great-expectations','winston-224','surfside-house','bw6','azure-201','rendon-house','quiet-tide','kokomo-30a','el-dorado-clearwater','modern-oceana','burnt-bottom','dunes-101']
 const order=id=>first.includes(id)?first.indexOf(id):first.length
 const dateLabel=q=>[q.checkin,q.checkout].map(d=>new Date(d+'T12:00:00Z').toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'America/New_York'})).join('–')
 
@@ -208,6 +241,7 @@ export function comparisons(stays,uber={}){
     const dates=s.evidence?.checkin?dateLabel(s.evidence):s.date
     const tests=['all']
     if(newIds.has(s.id))tests.push('latest')
+    if(safewaterIds.has(s.id))tests.push('safewater')
     if(s.price>=12000&&s.price<=15000)tests.push('budget')
     const onSand=d.beach===0&&s.units===1&&s.evidence.checkout>='2027-01-01'
     if(onSand&&count>=4&&s.price<=15000)tests.push('upgrade')
@@ -288,7 +322,15 @@ const flags={
   'feeling-good-seaside':'1 Indian (Holi) · 3 min walk','selah-seaside':'1 Indian (Holi) · 3 main BR + carriage',
   'seven-isles-8br':'Waterfront · 10m to beach','saltaire-key':'4 suites · 8m drive to beach',
   'hollywood-north-lake-7br':'Waterfront · $1k–$2k deposit','luna-seven-isles':'BR2–4 twin-XL convertibles',
-  'all-glass-las-olas':'0 reviews · Free cancel Dec 25'
+  'all-glass-las-olas':'0 reviews · Free cancel Dec 25',
+  'mango-key':'No canal · Check Oct ’26 heater fix',
+  'victoria-park-luxe':'No canal · 0.28 mi to Hendrick Key',
+  'rio-vista-5king':'No canal · 0 rev · 5 Kings',
+  'hollywood-modern-6br':'No canal · 1-story · 0 rev',
+  'hollywood-beach-villa':'No canal · 7 nts · $11.4k',
+  'hollywood-lakes-8br':'No canal · $423 over $25k',
+  'lbts-pickleball-6br':'No canal · $1k–$2.5k deposit',
+  'hollywood-playground-5br':'No canal · 1-story · $7.3k'
 }
 function tile({s,r,dates,walk,indian,tests,isRef}){
   const flag=flags[s.id]
@@ -348,14 +390,14 @@ function card(item,offline){
 export function photoReview(stays,uber={},offline=false){
   const items=comparisons(stays,uber)
   const dates=[...new Set(items.map(item=>item.dates))].sort()
-  const groups=[['all','All homes'],['latest','New search'],['lively','Lively walks'],['shore','Lively + sand'],['budget','$12k–$15k'],['upgrade','Sand + food ≤$15k'],['close','5-min walks'],['miami','Near Miami'],['both','Beach + food'],['walk','5+ on foot'],['indian','4+ Indian']]
+  const groups=[['all','All homes'],['safewater','Near Miami · No canal (8)'],['latest','New search'],['lively','Lively walks'],['shore','Lively + sand'],['budget','$12k–$15k'],['upgrade','Sand + food ≤$15k'],['close','5-min walks'],['miami','Near Miami'],['both','Beach + food'],['walk','5+ on foot'],['indian','4+ Indian']]
   const get=id=>stays.find(s=>s.id===id)
   const mainBeach=items.filter(x=>x.s.units===1&&x.d.beach===0&&x.dates==='Dec 26–Jan 1')
   const livelyShare=homes=>homes.filter(x=>x.tests.includes('lively')).length+' of '+homes.length
   return `<section class="porch-review" aria-labelledby="porch-heading">
     <div class="porch-head">
       <div class="kicker">Research · 9 adults + 1 infant · $25,000 limit</div>
-      ${offline?'':'<a class="coast-entry" href="#research/hendrick">Hendrick Key alternatives · seven homes with water access photos →</a><br><a class="coast-entry" href="#research/waterfront">Waterfront near Miami · full weeks and six-night homes with photos →</a><br><a class="coast-entry" href="#research/vrbo">New Vrbo checks · Miami coast, photos and a five-night Broadwalk price →</a>'}
+      ${offline?'':'<a class="coast-entry" href="#research/safewater">Fort Lauderdale &amp; Hollywood · 8 zero-canal fenced-yard pool homes near Las Olas &amp; Beach →</a><br><a class="coast-entry" href="#research/hendrick">Hendrick Key alternatives · seven homes with water access photos →</a><br><a class="coast-entry" href="#research/waterfront">Waterfront near Miami · full weeks and six-night homes with photos →</a><br><a class="coast-entry" href="#research/vrbo">New Vrbo checks · Miami coast, photos and a five-night Broadwalk price →</a>'}
       <h1 id="porch-heading">Beach life at ${items.length} homes</h1>
       <p><strong>Within five minutes</strong> you can reach seven food stops at Villa Del Sol and one each at Gritz and The Brookie. The Hollywood houses are near Miami and the Broadwalk, both behind the beach row.</p>
       <p><strong>The Brookie</strong> saves ${price(get('gritz-carlton').price-get('the-brookie').price)} over Gritz for Dec 26–Jan 1, with four king rooms and four Indian delivery options in a nearby check. <strong>Gritz Carlton</strong> has the clearest photo of a covered table for nine facing the beach.</p>
