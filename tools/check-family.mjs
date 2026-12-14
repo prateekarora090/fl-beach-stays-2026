@@ -43,7 +43,7 @@ for(const s of stays){
   for(const i of [...s.hero,...s.compare])assert(i==null||ids.has(i),id+' photo '+i)
   assert.equal(s.scores.length,axes.length)
   assert(s.scores.every(n=>Number.isFinite(n)&&n>=0&&n<=10))
-  assert((walks[id].food.length||dimensions[id]?.foodUnknown)&&walks[id].food.every(f=>f.m<=800&&f.path.length>0))
+  assert((walks[id].food.length||dimensions[id]?.foodUnknown)&&walks[id].food.every(f=>f.m<=800&&f.path.length>0&&Array.isArray(f.point)&&f.point.length===2),id+' invalid walk food entry')
   const deliv=delivery.stays?.[id]
   if(deliv){
     assert(deliv.checked_local_date&&deliv.test_address&&Number.isInteger(deliv.indian_total)&&deliv.indian_open+deliv.indian_later===deliv.indian_total&&Array.isArray(deliv.indian)&&Array.isArray(deliv.veg)&&deliv.veg.length>0,id+' invalid delivery record')

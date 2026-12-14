@@ -1,9 +1,9 @@
-import {outlook,outing} from './shore.js?v=walk1'
-import {neighborhoods,locationLine,neighborhoodNote} from './neighborhoods.js?v=walk1'
+import {outlook,outing} from './shore.js?v=mrmk3'
+import {neighborhoods,locationLine,neighborhoodNote} from './neighborhoods.js?v=mrmk3'
 import {delivery,menus,foodScore} from './food-check.js?v=cove1'
 import {deliveryChipHtml} from './delivery.js?v=deliv1'
-import {poolChipHtml,poolInfo} from './pools.js?v=walk1'
-import {dimensions} from './rankings.js?v=walk1'
+import {poolChipHtml,poolInfo} from './pools.js?v=mrmk3'
+import {dimensions} from './rankings.js?v=mrmk3'
 import {pending,listed} from './shortlist.js?v=picks3'
 
 // Same scene order across homes. Each number refers to the credited photo ID.
