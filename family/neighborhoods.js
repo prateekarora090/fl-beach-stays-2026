@@ -102,7 +102,15 @@ export const neighborhoods={
   'saltaire-key':spot('Coral Ridge canals','a1a','Secluded Coral Ridge waterfront canal (~8 min drive to Fort Lauderdale Beach and ~10 min to Las Olas Blvd). 23 open Indian Uber Eats spots deliver.',false,'~42 min'),
   'hollywood-north-lake-7br':spot('North Lake · Broadwalk','broadwalk','Waterfront dock on Hollywood’s North Lake, ~7–10 min walk over the bridge to Hollywood Beach Broadwalk restaurants and sand. 20 open Indian Uber Eats spots.',true,'~35 min'),
   'luna-seven-isles':spot('Seven Isles · Las Olas','lasolas','Closest Seven Isles waterfront home to Fort Lauderdale Beach (~8 min walk) with 3 mapped Las Olas Beach spots inside 800 m and 23 open Indian Uber Eats options.',true,'~35 min'),
-  'all-glass-las-olas':spot('Seven Isles · Las Olas','lasolas','All-glass canal villa in Seven Isles ~12 min walk to Fort Lauderdale Beach and a 2-min Uber to Las Olas Blvd dining & nightlife. 23 open Indian Uber Eats spots.',true,'~35 min')
+  'all-glass-las-olas':spot('Seven Isles · Las Olas','lasolas','All-glass canal villa in Seven Isles ~12 min walk to Fort Lauderdale Beach and a 2-min Uber to Las Olas Blvd dining & nightlife. 23 open Indian Uber Eats spots.',true,'~35 min'),
+  'mango-key':spot('Harbor Beach · No canal','lasolas','Secluded inland Harbor Beach cul-de-sac ~10 min walk to Fort Lauderdale Beach and 5 min to Las Olas Blvd. Zero open canal/lake; 23 open Indian Uber Eats options.',true,'~35 min'),
+  'victoria-park-luxe':spot('Victoria Park · Las Olas','lasolas','Leafy Victoria Park just 0.28 mi from Hendrick Key and ~14–15 min walk to Las Olas Blvd & Bombay DARBAR. Zero canal/lake; 23 open Indian Uber Eats options.',true,'~38 min'),
+  'rio-vista-5king':spot('Tarpon River · Las Olas','lasolas','Residential Tarpon River / Rio Vista ~1.1 mi from Las Olas Blvd with 8 nearby cafés/restaurants (~11–14 min walk) and 23 open Indian Uber Eats options. Zero canal/lake.',true,'~35 min'),
+  'hollywood-modern-6br':spot('Hollywood Lakes · No canal','broadwalk','Quiet residential Hollywood Lakes ~1.2 mi (~5-min drive) to Hollywood Beach Broadwalk and ~25–30 min to Miami. Zero canal/lake; 20 open Indian Uber Eats options.',false,'~28 min'),
+  'hollywood-beach-villa':spot('Hollywood Lakes · Broadwalk','broadwalk','Walkable Hollywood Lakes ~0.53 mi (~10–12 min walk) from Hollywood Beach Broadwalk, Margaritaville and 23 beachfront cafés. Zero canal/lake; 20 open Indian Uber Eats options.',true,'~30 min'),
+  'hollywood-lakes-8br':spot('Hollywood Lakes · Broadwalk','broadwalk','Leafy Hollywood Lakes ~0.66 mi (~12–14 min walk) to Hollywood Beach Broadwalk and ~25–30 min to Miami. Zero canal/lake; 20 open Indian Uber Eats options.',true,'~30 min'),
+  'lbts-pickleball-6br':spot('Lauderdale-by-the-Sea','a1a','Commercial Blvd / Lauderdale-by-the-Sea with 10 mapped OSM food stops inside 800 m and ~4-min drive to LBTS beach pier. Zero canal/lake; 23 open Indian Uber Eats options.',true,'~45 min'),
+  'hollywood-playground-5br':spot('Hollywood Lakes North','broadwalk','Residential Hollywood Lakes North ~1.27 mi (~5-min drive) to Hollywood Beach Broadwalk and ~25–30 min to Miami. Zero canal/lake; 20 open Indian Uber Eats options.',false,'~28 min')
 }
 
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;')

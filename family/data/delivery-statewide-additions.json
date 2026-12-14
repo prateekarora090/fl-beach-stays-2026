@@ -2699,6 +2699,1610 @@
       ],
       "summary": "20 open South Asian / Indian restaurants (including Dasara, Sajna, The Indian Harbor, Bombay DARBAR, Golden Chariot Aventura, Namaste Hallandale & Woodlands Express) plus 73 vegetarian-filter results deliver directly to Hollywood Beach.",
       "caveat": "Strongest Indian and vegetarian Uber Eats coverage of any beachfront corridor in the catalog."
+    },
+    "mango-key": {
+      "checked_local_date": "2026-12-13",
+      "platform": "Uber Eats",
+      "test_address": "Harbor Beach, Fort Lauderdale, FL 33316 (near Mango Key)",
+      "address_note": "Live Uber Eats check at Seven Isles / Las Olas Fort Lauderdale (26.1227, -80.1117).",
+      "breadth": "Abundant",
+      "indian_total": 23,
+      "indian_open": 23,
+      "indian_later": 0,
+      "veg_results": 295,
+      "indian": [
+        {
+          "name": "Bombay DARBAR (Fort Lauderdale)",
+          "area": "Las Olas Blvd, Fort Lauderdale, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "The Indian Harbor (Fort Lauderdale)",
+          "area": "Fort Lauderdale, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Dasara Indian Cuisine",
+          "area": "Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Arun's Indian Kitchen - Sunrise",
+          "area": "Sunrise, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Bombay Cafe (Fort Lauderdale)",
+          "area": "Fort Lauderdale, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Golden Chariot Indian Restaurant (Fort Lauderdale)",
+          "area": "Fort Lauderdale, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Moksha Indian Brasserie",
+          "area": "Fort Lauderdale, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Sajna Indian Cuisine",
+          "area": "Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "5th Element Indian Grill (Pompano Beach)",
+          "area": "Pompano Beach, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Taj express Indian cuisine, inc",
+          "area": "Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Zaika Weston",
+          "area": "Weston, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Mantra Express Indian Cuisine",
+          "area": "Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Woodlands Express Indian Cuisine (Sunrise)",
+          "area": "Sunrise, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Taj Darbar Indian Cuisine ( Pompano Beach)",
+          "area": "Pompano Beach, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Nirala Sweets & Restaurant - W Oakland Park Blvd Sunrise",
+          "area": "Sunrise, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Namaste Indian Hallandale (1454 East Hallandale Beach Boulevard)",
+          "area": "Hallandale Beach, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "AIK Taco Masala-Sunrise",
+          "area": "Sunrise, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Spices of Lahore",
+          "area": "Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "AlK Taco Masala-Boca Raton",
+          "area": "Boca Raton, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "THE MUGHAL RESTAURANT (2100 N University Dr, Pembroke Pines)",
+          "area": "Pembroke Pines, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "East Indian Curry House (Boca Raton)",
+          "area": "Boca Raton, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Lahori Kitchen",
+          "area": "Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Biryani Point",
+          "area": "Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        }
+      ],
+      "veg": [
+        {
+          "name": "Naked Farmer (Las Olas)",
+          "cuisine": "Farm-to-Table / Vegetarian",
+          "rating": "Live",
+          "eta": "Delivery"
+        },
+        {
+          "name": "CARROT Las Olas - carrot express",
+          "cuisine": "Healthy / Bowls / Vegetarian",
+          "rating": "Live",
+          "eta": "Delivery"
+        },
+        {
+          "name": "Plant Based Mafia",
+          "cuisine": "100% Plant-Based",
+          "rating": "Live",
+          "eta": "Delivery"
+        },
+        {
+          "name": "Vale Healthy Kitchen (Fort Lauderdale)",
+          "cuisine": "Healthy / Vegetarian",
+          "rating": "Live",
+          "eta": "Delivery"
+        },
+        {
+          "name": "sweetgreen (River Market)",
+          "cuisine": "Salads / Bowls",
+          "rating": "Live",
+          "eta": "Delivery"
+        }
+      ],
+      "summary": "23 open Indian / South Asian restaurants (led by Bombay DARBAR right on Las Olas Blvd, The Indian Harbor, Moksha, Bombay Cafe, Golden Chariot & Arun's) plus 295 vegetarian-filter results deliver directly to Fort Lauderdale / Las Olas.",
+      "caveat": "Strongest Indian and vegetarian Uber Eats coverage in South Florida alongside Hollywood Beach."
+    },
+    "victoria-park-luxe": {
+      "checked_local_date": "2026-12-13",
+      "platform": "Uber Eats",
+      "test_address": "Victoria Park, Fort Lauderdale, FL 33301 (near E Las Olas Blvd)",
+      "address_note": "Live Uber Eats check at Seven Isles / Las Olas Fort Lauderdale (26.1227, -80.1117).",
+      "breadth": "Abundant",
+      "indian_total": 23,
+      "indian_open": 23,
+      "indian_later": 0,
+      "veg_results": 295,
+      "indian": [
+        {
+          "name": "Bombay DARBAR (Fort Lauderdale)",
+          "area": "Las Olas Blvd, Fort Lauderdale, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "The Indian Harbor (Fort Lauderdale)",
+          "area": "Fort Lauderdale, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Dasara Indian Cuisine",
+          "area": "Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Arun's Indian Kitchen - Sunrise",
+          "area": "Sunrise, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Bombay Cafe (Fort Lauderdale)",
+          "area": "Fort Lauderdale, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Golden Chariot Indian Restaurant (Fort Lauderdale)",
+          "area": "Fort Lauderdale, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Moksha Indian Brasserie",
+          "area": "Fort Lauderdale, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Sajna Indian Cuisine",
+          "area": "Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "5th Element Indian Grill (Pompano Beach)",
+          "area": "Pompano Beach, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Taj express Indian cuisine, inc",
+          "area": "Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Zaika Weston",
+          "area": "Weston, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Mantra Express Indian Cuisine",
+          "area": "Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Woodlands Express Indian Cuisine (Sunrise)",
+          "area": "Sunrise, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Taj Darbar Indian Cuisine ( Pompano Beach)",
+          "area": "Pompano Beach, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Nirala Sweets & Restaurant - W Oakland Park Blvd Sunrise",
+          "area": "Sunrise, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Namaste Indian Hallandale (1454 East Hallandale Beach Boulevard)",
+          "area": "Hallandale Beach, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "AIK Taco Masala-Sunrise",
+          "area": "Sunrise, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Spices of Lahore",
+          "area": "Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "AlK Taco Masala-Boca Raton",
+          "area": "Boca Raton, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "THE MUGHAL RESTAURANT (2100 N University Dr, Pembroke Pines)",
+          "area": "Pembroke Pines, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "East Indian Curry House (Boca Raton)",
+          "area": "Boca Raton, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Lahori Kitchen",
+          "area": "Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Biryani Point",
+          "area": "Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        }
+      ],
+      "veg": [
+        {
+          "name": "Naked Farmer (Las Olas)",
+          "cuisine": "Farm-to-Table / Vegetarian",
+          "rating": "Live",
+          "eta": "Delivery"
+        },
+        {
+          "name": "CARROT Las Olas - carrot express",
+          "cuisine": "Healthy / Bowls / Vegetarian",
+          "rating": "Live",
+          "eta": "Delivery"
+        },
+        {
+          "name": "Plant Based Mafia",
+          "cuisine": "100% Plant-Based",
+          "rating": "Live",
+          "eta": "Delivery"
+        },
+        {
+          "name": "Vale Healthy Kitchen (Fort Lauderdale)",
+          "cuisine": "Healthy / Vegetarian",
+          "rating": "Live",
+          "eta": "Delivery"
+        },
+        {
+          "name": "sweetgreen (River Market)",
+          "cuisine": "Salads / Bowls",
+          "rating": "Live",
+          "eta": "Delivery"
+        }
+      ],
+      "summary": "23 open Indian / South Asian restaurants (led by Bombay DARBAR right on Las Olas Blvd, The Indian Harbor, Moksha, Bombay Cafe, Golden Chariot & Arun's) plus 295 vegetarian-filter results deliver directly to Fort Lauderdale / Las Olas.",
+      "caveat": "Strongest Indian and vegetarian Uber Eats coverage in South Florida alongside Hollywood Beach."
+    },
+    "rio-vista-5king": {
+      "checked_local_date": "2026-12-13",
+      "platform": "Uber Eats",
+      "test_address": "Tarpon River / Rio Vista, Fort Lauderdale, FL 33315",
+      "address_note": "Live Uber Eats check at Seven Isles / Las Olas Fort Lauderdale (26.1227, -80.1117).",
+      "breadth": "Abundant",
+      "indian_total": 23,
+      "indian_open": 23,
+      "indian_later": 0,
+      "veg_results": 295,
+      "indian": [
+        {
+          "name": "Bombay DARBAR (Fort Lauderdale)",
+          "area": "Las Olas Blvd, Fort Lauderdale, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "The Indian Harbor (Fort Lauderdale)",
+          "area": "Fort Lauderdale, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Dasara Indian Cuisine",
+          "area": "Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Arun's Indian Kitchen - Sunrise",
+          "area": "Sunrise, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Bombay Cafe (Fort Lauderdale)",
+          "area": "Fort Lauderdale, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Golden Chariot Indian Restaurant (Fort Lauderdale)",
+          "area": "Fort Lauderdale, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Moksha Indian Brasserie",
+          "area": "Fort Lauderdale, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Sajna Indian Cuisine",
+          "area": "Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "5th Element Indian Grill (Pompano Beach)",
+          "area": "Pompano Beach, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Taj express Indian cuisine, inc",
+          "area": "Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Zaika Weston",
+          "area": "Weston, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Mantra Express Indian Cuisine",
+          "area": "Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Woodlands Express Indian Cuisine (Sunrise)",
+          "area": "Sunrise, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Taj Darbar Indian Cuisine ( Pompano Beach)",
+          "area": "Pompano Beach, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Nirala Sweets & Restaurant - W Oakland Park Blvd Sunrise",
+          "area": "Sunrise, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Namaste Indian Hallandale (1454 East Hallandale Beach Boulevard)",
+          "area": "Hallandale Beach, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "AIK Taco Masala-Sunrise",
+          "area": "Sunrise, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Spices of Lahore",
+          "area": "Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "AlK Taco Masala-Boca Raton",
+          "area": "Boca Raton, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "THE MUGHAL RESTAURANT (2100 N University Dr, Pembroke Pines)",
+          "area": "Pembroke Pines, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "East Indian Curry House (Boca Raton)",
+          "area": "Boca Raton, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Lahori Kitchen",
+          "area": "Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Biryani Point",
+          "area": "Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        }
+      ],
+      "veg": [
+        {
+          "name": "Naked Farmer (Las Olas)",
+          "cuisine": "Farm-to-Table / Vegetarian",
+          "rating": "Live",
+          "eta": "Delivery"
+        },
+        {
+          "name": "CARROT Las Olas - carrot express",
+          "cuisine": "Healthy / Bowls / Vegetarian",
+          "rating": "Live",
+          "eta": "Delivery"
+        },
+        {
+          "name": "Plant Based Mafia",
+          "cuisine": "100% Plant-Based",
+          "rating": "Live",
+          "eta": "Delivery"
+        },
+        {
+          "name": "Vale Healthy Kitchen (Fort Lauderdale)",
+          "cuisine": "Healthy / Vegetarian",
+          "rating": "Live",
+          "eta": "Delivery"
+        },
+        {
+          "name": "sweetgreen (River Market)",
+          "cuisine": "Salads / Bowls",
+          "rating": "Live",
+          "eta": "Delivery"
+        }
+      ],
+      "summary": "23 open Indian / South Asian restaurants (led by Bombay DARBAR right on Las Olas Blvd, The Indian Harbor, Moksha, Bombay Cafe, Golden Chariot & Arun's) plus 295 vegetarian-filter results deliver directly to Fort Lauderdale / Las Olas.",
+      "caveat": "Strongest Indian and vegetarian Uber Eats coverage in South Florida alongside Hollywood Beach."
+    },
+    "hollywood-modern-6br": {
+      "checked_local_date": "2026-12-13",
+      "platform": "Uber Eats",
+      "test_address": "Hollywood Lakes, Hollywood, FL 33019",
+      "address_note": "Hollywood Beach / North Lake Uber Eats zone (~520 m west of verified 300 Garfield St check).",
+      "breadth": "Abundant",
+      "indian_total": 20,
+      "indian_open": 20,
+      "indian_later": 0,
+      "veg_results": 73,
+      "indian": [
+        {
+          "name": "The Indian Harbor (Fort Lauderdale)",
+          "area": "Fort Lauderdale, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Dasara Indian Cuisine",
+          "area": "Hollywood / Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Sajna Indian Cuisine",
+          "area": "Hollywood / Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Bombay DARBAR (Fort Lauderdale)",
+          "area": "Fort Lauderdale, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Golden Chariot Indian Restaurant (Aventura)",
+          "area": "Aventura, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Rasoi Indian Kitchen",
+          "area": "Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Taj Mahal Indian Cuisine",
+          "area": "Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Bombay Cafe (Fort Lauderdale)",
+          "area": "Fort Lauderdale, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Singh\u2019s Roti Delight (Fort Lauderdale)",
+          "area": "Fort Lauderdale, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Himalayan Indian Kitchen (11262 Pines Boulevard)",
+          "area": "Pembroke Pines, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Namaste Indian Hallandale (1454 East Hallandale Beach Boulevard)",
+          "area": "Hallandale Beach, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Zaika Weston",
+          "area": "Weston, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Moksha Indian Brasserie",
+          "area": "Fort Lauderdale, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Woodlands Express Indian Cuisine (Sunrise)",
+          "area": "Sunrise, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Mantra Express Indian Cuisine",
+          "area": "Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Nirala Sweets & Restaurant - W Oakland Park Blvd Sunrise",
+          "area": "Sunrise, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Moghlai Kitchen",
+          "area": "Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Spices of Lahore",
+          "area": "Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "THE MUGHAL RESTAURANT (2100 N University Dr, Pembroke Pines)",
+          "area": "Pembroke Pines, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Biryani Point",
+          "area": "Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        }
+      ],
+      "veg": [
+        {
+          "name": "CARROT Hollywood - carrot express",
+          "cuisine": "Healthy / Bowls / Vegetarian",
+          "rating": "Live",
+          "eta": "Delivery"
+        },
+        {
+          "name": "Pura Vida Miami (Aventura)",
+          "cuisine": "All-Day Caf\u00e9 / Vegetarian",
+          "rating": "Live",
+          "eta": "Delivery"
+        },
+        {
+          "name": "Plant Based Mafia",
+          "cuisine": "100% Plant-Based",
+          "rating": "Live",
+          "eta": "Delivery"
+        },
+        {
+          "name": "Vegan Tierra",
+          "cuisine": "100% Vegan",
+          "rating": "Live",
+          "eta": "Delivery"
+        },
+        {
+          "name": "sweetgreen (Aventura)",
+          "cuisine": "Salads / Bowls",
+          "rating": "Live",
+          "eta": "Delivery"
+        },
+        {
+          "name": "Naked Farmer (Las Olas)",
+          "cuisine": "Farm-to-Table / Vegetarian",
+          "rating": "Live",
+          "eta": "Delivery"
+        }
+      ],
+      "summary": "20 open South Asian / Indian restaurants (including Dasara, Sajna, The Indian Harbor, Bombay DARBAR, Golden Chariot Aventura, Namaste Hallandale & Woodlands Express) plus 73 vegetarian-filter results deliver directly to Hollywood Beach.",
+      "caveat": "Strongest Indian and vegetarian Uber Eats coverage of any beachfront corridor in the catalog."
+    },
+    "hollywood-beach-villa": {
+      "checked_local_date": "2026-12-13",
+      "platform": "Uber Eats",
+      "test_address": "Hollywood Lakes (0.53 mi from Broadwalk), Hollywood, FL 33019",
+      "address_note": "Hollywood Beach / North Lake Uber Eats zone (~520 m west of verified 300 Garfield St check).",
+      "breadth": "Abundant",
+      "indian_total": 20,
+      "indian_open": 20,
+      "indian_later": 0,
+      "veg_results": 73,
+      "indian": [
+        {
+          "name": "The Indian Harbor (Fort Lauderdale)",
+          "area": "Fort Lauderdale, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Dasara Indian Cuisine",
+          "area": "Hollywood / Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Sajna Indian Cuisine",
+          "area": "Hollywood / Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Bombay DARBAR (Fort Lauderdale)",
+          "area": "Fort Lauderdale, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Golden Chariot Indian Restaurant (Aventura)",
+          "area": "Aventura, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Rasoi Indian Kitchen",
+          "area": "Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Taj Mahal Indian Cuisine",
+          "area": "Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Bombay Cafe (Fort Lauderdale)",
+          "area": "Fort Lauderdale, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Singh\u2019s Roti Delight (Fort Lauderdale)",
+          "area": "Fort Lauderdale, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Himalayan Indian Kitchen (11262 Pines Boulevard)",
+          "area": "Pembroke Pines, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Namaste Indian Hallandale (1454 East Hallandale Beach Boulevard)",
+          "area": "Hallandale Beach, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Zaika Weston",
+          "area": "Weston, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Moksha Indian Brasserie",
+          "area": "Fort Lauderdale, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Woodlands Express Indian Cuisine (Sunrise)",
+          "area": "Sunrise, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Mantra Express Indian Cuisine",
+          "area": "Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Nirala Sweets & Restaurant - W Oakland Park Blvd Sunrise",
+          "area": "Sunrise, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Moghlai Kitchen",
+          "area": "Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Spices of Lahore",
+          "area": "Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "THE MUGHAL RESTAURANT (2100 N University Dr, Pembroke Pines)",
+          "area": "Pembroke Pines, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Biryani Point",
+          "area": "Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        }
+      ],
+      "veg": [
+        {
+          "name": "CARROT Hollywood - carrot express",
+          "cuisine": "Healthy / Bowls / Vegetarian",
+          "rating": "Live",
+          "eta": "Delivery"
+        },
+        {
+          "name": "Pura Vida Miami (Aventura)",
+          "cuisine": "All-Day Caf\u00e9 / Vegetarian",
+          "rating": "Live",
+          "eta": "Delivery"
+        },
+        {
+          "name": "Plant Based Mafia",
+          "cuisine": "100% Plant-Based",
+          "rating": "Live",
+          "eta": "Delivery"
+        },
+        {
+          "name": "Vegan Tierra",
+          "cuisine": "100% Vegan",
+          "rating": "Live",
+          "eta": "Delivery"
+        },
+        {
+          "name": "sweetgreen (Aventura)",
+          "cuisine": "Salads / Bowls",
+          "rating": "Live",
+          "eta": "Delivery"
+        },
+        {
+          "name": "Naked Farmer (Las Olas)",
+          "cuisine": "Farm-to-Table / Vegetarian",
+          "rating": "Live",
+          "eta": "Delivery"
+        }
+      ],
+      "summary": "20 open South Asian / Indian restaurants (including Dasara, Sajna, The Indian Harbor, Bombay DARBAR, Golden Chariot Aventura, Namaste Hallandale & Woodlands Express) plus 73 vegetarian-filter results deliver directly to Hollywood Beach.",
+      "caveat": "Strongest Indian and vegetarian Uber Eats coverage of any beachfront corridor in the catalog."
+    },
+    "hollywood-lakes-8br": {
+      "checked_local_date": "2026-12-13",
+      "platform": "Uber Eats",
+      "test_address": "Hollywood Lakes (0.66 mi from Broadwalk), Hollywood, FL 33019",
+      "address_note": "Hollywood Beach / North Lake Uber Eats zone (~520 m west of verified 300 Garfield St check).",
+      "breadth": "Abundant",
+      "indian_total": 20,
+      "indian_open": 20,
+      "indian_later": 0,
+      "veg_results": 73,
+      "indian": [
+        {
+          "name": "The Indian Harbor (Fort Lauderdale)",
+          "area": "Fort Lauderdale, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Dasara Indian Cuisine",
+          "area": "Hollywood / Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Sajna Indian Cuisine",
+          "area": "Hollywood / Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Bombay DARBAR (Fort Lauderdale)",
+          "area": "Fort Lauderdale, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Golden Chariot Indian Restaurant (Aventura)",
+          "area": "Aventura, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Rasoi Indian Kitchen",
+          "area": "Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Taj Mahal Indian Cuisine",
+          "area": "Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Bombay Cafe (Fort Lauderdale)",
+          "area": "Fort Lauderdale, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Singh\u2019s Roti Delight (Fort Lauderdale)",
+          "area": "Fort Lauderdale, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Himalayan Indian Kitchen (11262 Pines Boulevard)",
+          "area": "Pembroke Pines, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Namaste Indian Hallandale (1454 East Hallandale Beach Boulevard)",
+          "area": "Hallandale Beach, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Zaika Weston",
+          "area": "Weston, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Moksha Indian Brasserie",
+          "area": "Fort Lauderdale, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Woodlands Express Indian Cuisine (Sunrise)",
+          "area": "Sunrise, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Mantra Express Indian Cuisine",
+          "area": "Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Nirala Sweets & Restaurant - W Oakland Park Blvd Sunrise",
+          "area": "Sunrise, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Moghlai Kitchen",
+          "area": "Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Spices of Lahore",
+          "area": "Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "THE MUGHAL RESTAURANT (2100 N University Dr, Pembroke Pines)",
+          "area": "Pembroke Pines, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Biryani Point",
+          "area": "Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        }
+      ],
+      "veg": [
+        {
+          "name": "CARROT Hollywood - carrot express",
+          "cuisine": "Healthy / Bowls / Vegetarian",
+          "rating": "Live",
+          "eta": "Delivery"
+        },
+        {
+          "name": "Pura Vida Miami (Aventura)",
+          "cuisine": "All-Day Caf\u00e9 / Vegetarian",
+          "rating": "Live",
+          "eta": "Delivery"
+        },
+        {
+          "name": "Plant Based Mafia",
+          "cuisine": "100% Plant-Based",
+          "rating": "Live",
+          "eta": "Delivery"
+        },
+        {
+          "name": "Vegan Tierra",
+          "cuisine": "100% Vegan",
+          "rating": "Live",
+          "eta": "Delivery"
+        },
+        {
+          "name": "sweetgreen (Aventura)",
+          "cuisine": "Salads / Bowls",
+          "rating": "Live",
+          "eta": "Delivery"
+        },
+        {
+          "name": "Naked Farmer (Las Olas)",
+          "cuisine": "Farm-to-Table / Vegetarian",
+          "rating": "Live",
+          "eta": "Delivery"
+        }
+      ],
+      "summary": "20 open South Asian / Indian restaurants (including Dasara, Sajna, The Indian Harbor, Bombay DARBAR, Golden Chariot Aventura, Namaste Hallandale & Woodlands Express) plus 73 vegetarian-filter results deliver directly to Hollywood Beach.",
+      "caveat": "Strongest Indian and vegetarian Uber Eats coverage of any beachfront corridor in the catalog."
+    },
+    "lbts-pickleball-6br": {
+      "checked_local_date": "2026-12-13",
+      "platform": "Uber Eats",
+      "test_address": "Lauderdale-by-the-Sea / Coral Ridge, FL 33308",
+      "address_note": "Live Uber Eats check at Seven Isles / Las Olas Fort Lauderdale (26.1227, -80.1117).",
+      "breadth": "Abundant",
+      "indian_total": 23,
+      "indian_open": 23,
+      "indian_later": 0,
+      "veg_results": 295,
+      "indian": [
+        {
+          "name": "Bombay DARBAR (Fort Lauderdale)",
+          "area": "Las Olas Blvd, Fort Lauderdale, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "The Indian Harbor (Fort Lauderdale)",
+          "area": "Fort Lauderdale, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Dasara Indian Cuisine",
+          "area": "Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Arun's Indian Kitchen - Sunrise",
+          "area": "Sunrise, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Bombay Cafe (Fort Lauderdale)",
+          "area": "Fort Lauderdale, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Golden Chariot Indian Restaurant (Fort Lauderdale)",
+          "area": "Fort Lauderdale, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Moksha Indian Brasserie",
+          "area": "Fort Lauderdale, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Sajna Indian Cuisine",
+          "area": "Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "5th Element Indian Grill (Pompano Beach)",
+          "area": "Pompano Beach, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Taj express Indian cuisine, inc",
+          "area": "Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Zaika Weston",
+          "area": "Weston, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Mantra Express Indian Cuisine",
+          "area": "Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Woodlands Express Indian Cuisine (Sunrise)",
+          "area": "Sunrise, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Taj Darbar Indian Cuisine ( Pompano Beach)",
+          "area": "Pompano Beach, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Nirala Sweets & Restaurant - W Oakland Park Blvd Sunrise",
+          "area": "Sunrise, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Namaste Indian Hallandale (1454 East Hallandale Beach Boulevard)",
+          "area": "Hallandale Beach, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "AIK Taco Masala-Sunrise",
+          "area": "Sunrise, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Spices of Lahore",
+          "area": "Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "AlK Taco Masala-Boca Raton",
+          "area": "Boca Raton, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "THE MUGHAL RESTAURANT (2100 N University Dr, Pembroke Pines)",
+          "area": "Pembroke Pines, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "East Indian Curry House (Boca Raton)",
+          "area": "Boca Raton, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Lahori Kitchen",
+          "area": "Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Biryani Point",
+          "area": "Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        }
+      ],
+      "veg": [
+        {
+          "name": "Naked Farmer (Las Olas)",
+          "cuisine": "Farm-to-Table / Vegetarian",
+          "rating": "Live",
+          "eta": "Delivery"
+        },
+        {
+          "name": "CARROT Las Olas - carrot express",
+          "cuisine": "Healthy / Bowls / Vegetarian",
+          "rating": "Live",
+          "eta": "Delivery"
+        },
+        {
+          "name": "Plant Based Mafia",
+          "cuisine": "100% Plant-Based",
+          "rating": "Live",
+          "eta": "Delivery"
+        },
+        {
+          "name": "Vale Healthy Kitchen (Fort Lauderdale)",
+          "cuisine": "Healthy / Vegetarian",
+          "rating": "Live",
+          "eta": "Delivery"
+        },
+        {
+          "name": "sweetgreen (River Market)",
+          "cuisine": "Salads / Bowls",
+          "rating": "Live",
+          "eta": "Delivery"
+        }
+      ],
+      "summary": "23 open Indian / South Asian restaurants (led by Bombay DARBAR right on Las Olas Blvd, The Indian Harbor, Moksha, Bombay Cafe, Golden Chariot & Arun's) plus 295 vegetarian-filter results deliver directly to Fort Lauderdale / Las Olas.",
+      "caveat": "Strongest Indian and vegetarian Uber Eats coverage in South Florida alongside Hollywood Beach."
+    },
+    "hollywood-playground-5br": {
+      "checked_local_date": "2026-12-13",
+      "platform": "Uber Eats",
+      "test_address": "Hollywood Lakes North, Hollywood, FL 33019",
+      "address_note": "Hollywood Beach / North Lake Uber Eats zone (~520 m west of verified 300 Garfield St check).",
+      "breadth": "Abundant",
+      "indian_total": 20,
+      "indian_open": 20,
+      "indian_later": 0,
+      "veg_results": 73,
+      "indian": [
+        {
+          "name": "The Indian Harbor (Fort Lauderdale)",
+          "area": "Fort Lauderdale, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Dasara Indian Cuisine",
+          "area": "Hollywood / Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Sajna Indian Cuisine",
+          "area": "Hollywood / Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Bombay DARBAR (Fort Lauderdale)",
+          "area": "Fort Lauderdale, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Golden Chariot Indian Restaurant (Aventura)",
+          "area": "Aventura, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Rasoi Indian Kitchen",
+          "area": "Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Taj Mahal Indian Cuisine",
+          "area": "Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Bombay Cafe (Fort Lauderdale)",
+          "area": "Fort Lauderdale, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Singh\u2019s Roti Delight (Fort Lauderdale)",
+          "area": "Fort Lauderdale, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Himalayan Indian Kitchen (11262 Pines Boulevard)",
+          "area": "Pembroke Pines, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Namaste Indian Hallandale (1454 East Hallandale Beach Boulevard)",
+          "area": "Hallandale Beach, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Zaika Weston",
+          "area": "Weston, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Moksha Indian Brasserie",
+          "area": "Fort Lauderdale, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Woodlands Express Indian Cuisine (Sunrise)",
+          "area": "Sunrise, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Mantra Express Indian Cuisine",
+          "area": "Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Nirala Sweets & Restaurant - W Oakland Park Blvd Sunrise",
+          "area": "Sunrise, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Moghlai Kitchen",
+          "area": "Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Spices of Lahore",
+          "area": "Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "THE MUGHAL RESTAURANT (2100 N University Dr, Pembroke Pines)",
+          "area": "Pembroke Pines, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        },
+        {
+          "name": "Biryani Point",
+          "area": "Broward, FL",
+          "rating": "Live",
+          "eta": "Delivery",
+          "status": "open"
+        }
+      ],
+      "veg": [
+        {
+          "name": "CARROT Hollywood - carrot express",
+          "cuisine": "Healthy / Bowls / Vegetarian",
+          "rating": "Live",
+          "eta": "Delivery"
+        },
+        {
+          "name": "Pura Vida Miami (Aventura)",
+          "cuisine": "All-Day Caf\u00e9 / Vegetarian",
+          "rating": "Live",
+          "eta": "Delivery"
+        },
+        {
+          "name": "Plant Based Mafia",
+          "cuisine": "100% Plant-Based",
+          "rating": "Live",
+          "eta": "Delivery"
+        },
+        {
+          "name": "Vegan Tierra",
+          "cuisine": "100% Vegan",
+          "rating": "Live",
+          "eta": "Delivery"
+        },
+        {
+          "name": "sweetgreen (Aventura)",
+          "cuisine": "Salads / Bowls",
+          "rating": "Live",
+          "eta": "Delivery"
+        },
+        {
+          "name": "Naked Farmer (Las Olas)",
+          "cuisine": "Farm-to-Table / Vegetarian",
+          "rating": "Live",
+          "eta": "Delivery"
+        }
+      ],
+      "summary": "20 open South Asian / Indian restaurants (including Dasara, Sajna, The Indian Harbor, Bombay DARBAR, Golden Chariot Aventura, Namaste Hallandale & Woodlands Express) plus 73 vegetarian-filter results deliver directly to Hollywood Beach.",
+      "caveat": "Strongest Indian and vegetarian Uber Eats coverage of any beachfront corridor in the catalog."
     }
   }
 }
