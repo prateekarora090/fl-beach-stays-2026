@@ -1193,6 +1193,38 @@
       "checked_at": "2026-12-13T19:03:00-05:00",
       "url": "https://www.airbnb.com/rooms/51688868?adults=9&infants=1&check_in=2026-12-26&check_out=2027-01-01",
       "note": "Single-story 5BR home with heated pool and playground ($500\u2013$1,500 holiday/last-minute deposit + pool heat fee). Cross-listed on Vrbo 3883624."
+    },
+    {
+      "id": "middle-river-estate",
+      "channel": "Vrbo",
+      "checkin": "2026-12-26",
+      "checkout": "2027-01-01",
+      "nights": 6,
+      "usd_before_tax": 13674.0,
+      "usd_tax": 1638.0,
+      "usd_total": 15312.0,
+      "stage": "Vrbo checkout preview",
+      "cancellation": "50% refund before Dec 19, 2026 11:59 pm; non-refundable after.",
+      "checked_local_date": "2026-12-13",
+      "checked_at": "2026-12-13T20:07:00-05:00",
+      "url": "https://www.vrbo.com/2762266?chkin=2026-12-26&chkout=2027-01-01&adults=9&children=1_1",
+      "note": "Exact US Vrbo checkout ($13,674.00 + $1,638.00 tax = $15,312.00 for 6 nights). Saves $9,012 vs Hendrick Key."
+    },
+    {
+      "id": "middle-river-estate",
+      "channel": "Vrbo",
+      "checkin": "2026-12-26",
+      "checkout": "2027-01-02",
+      "nights": 7,
+      "usd_before_tax": 15844.0,
+      "usd_tax": 1898.0,
+      "usd_total": 17742.0,
+      "stage": "Vrbo checkout preview",
+      "cancellation": "50% refund before Dec 19, 2026 11:59 pm; non-refundable after.",
+      "checked_local_date": "2026-12-13",
+      "checked_at": "2026-12-13T20:07:30-05:00",
+      "url": "https://www.vrbo.com/2762266?chkin=2026-12-26&chkout=2027-01-02&adults=9&children=1_1",
+      "note": "Exact US Vrbo checkout for full 7-night week ($15,844.00 + $1,898.00 tax = $17,742.00). Saves $6,582 vs Hendrick Key."
     }
   ],
   "photos_villa_del_sol": {

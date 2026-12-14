@@ -1,9 +1,9 @@
-import {outlook,outing} from './shore.js?v=fllsafe1'
-import {neighborhoods,locationLine,neighborhoodNote} from './neighborhoods.js?v=fllsafe1'
+import {outlook,outing} from './shore.js?v=rail1'
+import {neighborhoods,locationLine,neighborhoodNote} from './neighborhoods.js?v=rail1'
 import {delivery,menus,foodScore} from './food-check.js?v=porch3'
 import {deliveryChipHtml} from './delivery.js?v=deliv1'
-import {poolChipHtml,poolInfo} from './pools.js?v=fllsafe1'
-import {dimensions} from './rankings.js?v=fllsafe1'
+import {poolChipHtml,poolInfo} from './pools.js?v=rail1'
+import {dimensions} from './rankings.js?v=rail1'
 import {pending,listed} from './shortlist.js?v=picks3'
 
 // Same scene order across homes. Each number refers to the credited photo ID.
@@ -165,6 +165,10 @@ const additions=[
     take:'Architectural all-glass indoor-outdoor Seven Isles waterfront villa with RARE Free Cancellation until Dec 25 — $20,746 (6 nts, 5BR) or $22,034 (7 nts, 6BR), waterfront pool + hot tub + 23 Indian UE.',
     beds:'5–6 en-suite bedrooms (confirm exact bed sizes per room in writing; photos show King and double-Queen glass-wrapped suites).',
     caveat:'Zero listing-specific reviews yet (host has 3–10 reviews on other homes), Request to book, bed grid unitemized in text, and unfenced glass-edge pool & canal seawall.'},
+  {id:'middle-river-estate',shots:[1,7,3,15,9,6],tag:'Glass-Railed Waterfront · 6 Kings · $15.3k (6n) / $17.7k (7n)',short:'Middle River (Glass Rail)',extra:'Loggia',route:'Gate & Fence',access:'Railed waterfront · 6m beach',
+    take:'THE standout railed-waterfront match to Hendrick Key (1.5 mi north!): visually verified clear-glass seawall barrier + latched gate + iron side fence along the wide Middle River, 6 King bedrooms / 7.5 baths, office, putting green, heated pool + spa and 23 Indian UE — $15,312 (6 nts) or $17,742 (7 nts) USD all-in!',
+    beds:'Six bedrooms = SIX KING BEDS and 7.5 bathrooms: every couple + adult 9 gets a private King suite with one spare.' ,
+    caveat:'0 Vrbo reviews yet; ask host for a continuous walkthrough video confirming the far-right end of the glass seawall closes flush AND confirm mesh pool fence/door alarms for the swimming pool inside the deck; 50% refund before Dec 19.'},
   {id:'mango-key',shots:[0,2,1,3,19,5],tag:'Same host as Hendrick Key · No canal · $16.5k (7 nts)',short:'Mango Key (No Canal)',extra:'Pool Dusk',route:'Porch',access:'No canal · 10m beach',
     take:'EXACT SAME luxury operator (Latitude Key) everyone loved on Hendrick Key, but ONE single house with ZERO open canal/lake and $7,794 cheaper ($16,530 all-in direct for 7 nights Dec 26–Jan 2, saving $1,065 over Airbnb!). Lush hedge-enclosed fenced yard, oversized heated pool + hot tub, huge covered indoor-outdoor dining porch, 10-min walk to FLL Beach & 23 Indian UE.',
     beds:'Five bedrooms / 4.5 baths: 4 private King/Queen suites + BR5 with two Queens (zero bunks or sofa beds).',
@@ -217,8 +221,8 @@ const price=(n,precise=true)=>n.toLocaleString('en-US',{style:'currency',currenc
 const notes=[...benchmarks,...additions,...doorDashNotes,...earlier]
 const referenceIds=new Set(benchmarks.map(r=>r.id))
 const newIds=new Set(additions.map(r=>r.id))
-const safewaterIds=new Set(['mango-key','victoria-park-luxe','rio-vista-5king','hollywood-modern-6br','hollywood-beach-villa','hollywood-lakes-8br','lbts-pickleball-6br','hollywood-playground-5br'])
-const first=['mango-key','victoria-park-luxe','rio-vista-5king','hollywood-modern-6br','hollywood-beach-villa','hollywood-lakes-8br','lbts-pickleball-6br','hollywood-playground-5br','seven-isles-8br','hollywood-north-lake-7br','saltaire-key','luna-seven-isles','all-glass-las-olas','gritz-carlton','villa-del-sol','hollywood-broadwalk-pool','toast-to-the-coast','winston-at-rosemary','feeling-good-seaside','selah-seaside','white-haven-rosemary','le-fortune','the-brookie','perfect-view','great-expectations','winston-224','surfside-house','bw6','azure-201','rendon-house','quiet-tide','kokomo-30a','el-dorado-clearwater','modern-oceana','burnt-bottom','dunes-101']
+const safewaterIds=new Set(['middle-river-estate','mango-key','victoria-park-luxe','rio-vista-5king','hollywood-modern-6br','hollywood-beach-villa','hollywood-lakes-8br','lbts-pickleball-6br','hollywood-playground-5br'])
+const first=['middle-river-estate','mango-key','victoria-park-luxe','rio-vista-5king','hollywood-modern-6br','hollywood-beach-villa','hollywood-lakes-8br','lbts-pickleball-6br','hollywood-playground-5br','seven-isles-8br','hollywood-north-lake-7br','saltaire-key','luna-seven-isles','all-glass-las-olas','gritz-carlton','villa-del-sol','hollywood-broadwalk-pool','toast-to-the-coast','winston-at-rosemary','feeling-good-seaside','selah-seaside','white-haven-rosemary','le-fortune','the-brookie','perfect-view','great-expectations','winston-224','surfside-house','bw6','azure-201','rendon-house','quiet-tide','kokomo-30a','el-dorado-clearwater','modern-oceana','burnt-bottom','dunes-101']
 const order=id=>first.includes(id)?first.indexOf(id):first.length
 const dateLabel=q=>[q.checkin,q.checkout].map(d=>new Date(d+'T12:00:00Z').toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'America/New_York'})).join('–')
 
@@ -323,6 +327,7 @@ const flags={
   'seven-isles-8br':'Waterfront · 10m to beach','saltaire-key':'4 suites · 8m drive to beach',
   'hollywood-north-lake-7br':'Waterfront · $1k–$2k deposit','luna-seven-isles':'BR2–4 twin-XL convertibles',
   'all-glass-las-olas':'0 reviews · Free cancel Dec 25',
+  'middle-river-estate':'Glass seawall rail · 0 rev · Verify right end',
   'mango-key':'No canal · Check Oct ’26 heater fix',
   'victoria-park-luxe':'No canal · 0.28 mi to Hendrick Key',
   'rio-vista-5king':'No canal · 0 rev · 5 Kings',
@@ -390,14 +395,14 @@ function card(item,offline){
 export function photoReview(stays,uber={},offline=false){
   const items=comparisons(stays,uber)
   const dates=[...new Set(items.map(item=>item.dates))].sort()
-  const groups=[['all','All homes'],['safewater','Near Miami · No canal (8)'],['latest','New search'],['lively','Lively walks'],['shore','Lively + sand'],['budget','$12k–$15k'],['upgrade','Sand + food ≤$15k'],['close','5-min walks'],['miami','Near Miami'],['both','Beach + food'],['walk','5+ on foot'],['indian','4+ Indian']]
+  const groups=[['all','All homes'],['safewater','Near Miami · Railed & No-Canal (9)'],['latest','New search'],['lively','Lively walks'],['shore','Lively + sand'],['budget','$12k–$15k'],['upgrade','Sand + food ≤$15k'],['close','5-min walks'],['miami','Near Miami'],['both','Beach + food'],['walk','5+ on foot'],['indian','4+ Indian']]
   const get=id=>stays.find(s=>s.id===id)
   const mainBeach=items.filter(x=>x.s.units===1&&x.d.beach===0&&x.dates==='Dec 26–Jan 1')
   const livelyShare=homes=>homes.filter(x=>x.tests.includes('lively')).length+' of '+homes.length
   return `<section class="porch-review" aria-labelledby="porch-heading">
     <div class="porch-head">
       <div class="kicker">Research · 9 adults + 1 infant · $25,000 limit</div>
-      ${offline?'':'<a class="coast-entry" href="#research/views">Water views from the living room · full-week prices, terrace photos and floor plans →</a><br><a class="coast-entry" href="#research/safewater">Fort Lauderdale &amp; Hollywood · 8 zero-canal fenced-yard pool homes near Las Olas &amp; Beach →</a><br><a class="coast-entry" href="#research/hendrick">Hendrick Key alternatives · seven homes with water access photos →</a><br><a class="coast-entry" href="#research/waterfront">Waterfront near Miami · full weeks and six-night homes with photos →</a><br><a class="coast-entry" href="#research/vrbo">New Vrbo checks · Miami coast, photos and a five-night Broadwalk price →</a>'}
+      ${offline?'':'<a class="coast-entry" href="#research/views">Water views from the living room · full-week prices, terrace photos and floor plans →</a><br><a class="coast-entry" href="#research/safewater">Fort Lauderdale &amp; Hollywood · Glass-railed waterfront + 8 zero-canal pool homes (9) →</a><br><a class="coast-entry" href="#research/hendrick">Hendrick Key alternatives · seven homes with water access photos →</a><br><a class="coast-entry" href="#research/waterfront">Waterfront near Miami · full weeks and six-night homes with photos →</a><br><a class="coast-entry" href="#research/vrbo">New Vrbo checks · Miami coast, photos and a five-night Broadwalk price →</a>'}
       <h1 id="porch-heading">Beach life at ${items.length} homes</h1>
       <p><strong>Within five minutes</strong> you can reach seven food stops at Villa Del Sol and one each at Gritz and The Brookie. The Hollywood houses are near Miami and the Broadwalk, both behind the beach row.</p>
       <p><strong>The Brookie</strong> saves ${price(get('gritz-carlton').price-get('the-brookie').price)} over Gritz for Dec 26–Jan 1, with four king rooms and four Indian delivery options in a nearby check. <strong>Gritz Carlton</strong> has the clearest photo of a covered table for nine facing the beach.</p>
