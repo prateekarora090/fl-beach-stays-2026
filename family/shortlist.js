@@ -1,4 +1,4 @@
-import {placements,splitExceptions} from './approvals.js?v=picks4'
+import {placements,splitExceptions} from './approvals.js?v=picks5'
 
 export const placement=s=>placements.find(p=>p.id===s?.id)
 export const together=s=>s.units===1||!!(s.units===2&&s.joined&&placement(s)?.connected)
@@ -47,5 +47,5 @@ export const highlights={
   'winston-at-rosemary':['Pool compound by Rosemary Square','Walled private compound with six King suites (four in main house + two in carriage house), private pool, putting green and ten walkable Rosemary Beach cafés and restaurants.','2–5 min to sand · 2 BR in carriage house · nonrefundable'],
   'hollywood-broadwalk-pool':['Broadwalk villa with heated pool','Half a block from the Hollywood Beach Broadwalk and 35 min from Miami, with six real bedrooms, private heated pool, hot tub, game room, 21 walkable stops and 20 Indian delivery options.','$1,520 over $25k · $500 refundable deposit · nonrefundable'],
   'mango-key':['Harbor Beach indoor-outdoor resort','Same luxury host as Hendrick Key on a landlocked Harbor Beach lot (zero canal), with wall-to-wall sliders to a covered dining porch, heated pool + hot tub, 4 Kings + 2 Queens, Pack ’n Play & high chair, 8 mapped Pier Sixty-Six & Marriott spots within 9–10 min and 23 Indian Uber Eats options.','Direct $16,530 (non-ref) vs Airbnb $17,595 (AirCover) · confirm pool heat'],
-  'middle-river-estate':['Glass-railed Middle River estate','Six private King suites, 7.5 baths, formal 10-seat marble dining room, dark-wood executive office, putting green, basketball hoop and clear-glass seawall panels + iron side fence along the wide Middle River ($15,312 6n / $17,742 7n USD).','0 Vrbo reviews · verify far-right glass end, CO/smoke alarms & pool barrier']
+  'middle-river-estate':['Glass-railed Middle River estate','Six private King suites, 7.5 baths, formal 10-seat marble dining room, dark-wood executive office, putting green, basketball hoop and clear-glass seawall panels + iron side fence along Middle River ($15,312 6n / $17,742 7n USD; ~9–19 min walk or 3m drive to Galleria & 23 Indian UE).','0 Vrbo reviews · confirm exact cross-streets, right glass end, CO/smoke & pool barrier']
 }
