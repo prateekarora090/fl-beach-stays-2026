@@ -9,7 +9,7 @@ import {mapRow,openLocator,metricHints,registerFoodHints} from './locator.js?v=d
 import {overview,showRankings,dimensions} from './rankings.js?v=cove1'
 import {deliveryChipHtml,deliveryChipInfo,deliveryPlain,deliveryShort,deliveryTier,foodHoverHtml,deliverySectionHtml,deliveryCompareHtml} from './delivery.js?v=deliv1'
 import {poolChipHtml,poolInfo} from './pools.js?v=cove1'
-import {stays, axes, weights} from './stays.js?v=cove2'
+import {stays, axes, weights} from './stays.js?v=mrmk2'
 import {research} from './research.js?v=cove1'
 
 const page = document.querySelector('#page')
