@@ -1,16 +1,16 @@
-import {locationLine,neighborhoodNote} from './neighborhoods.js?v=walk1'
+import {locationLine,neighborhoodNote} from './neighborhoods.js?v=mrmk3'
 import {dining,delivery} from './food-check.js?v=cove1'
-import {pricing,source,checked,warning,overage,approaches} from './evidence.js?v=walk1'
+import {pricing,source,checked,warning,overage,approaches} from './evidence.js?v=mrmk3'
 import {shortlist,filters,highlights,listed,pending,topPick,placement,together} from './shortlist.js?v=picks3'
-import {showMap} from './explore.js?v=walk1'
+import {showMap} from './explore.js?v=mrmk3'
 import {welcome,ballot,invitation} from './welcome.js?v=picks3'
 import {MAX_VOTES,getActiveVoter,toggleVote,stayVoteStripHtml,voterStatusBarHtml,syncVotesFromHash,openVoterDialog,shareVoteUrl,formatMemberVoteMessage,onVotesChange,showVoteToast} from './votes.js?v=vote2'
 import {mapRow,openLocator,metricHints,registerFoodHints} from './locator.js?v=deliv1'
-import {overview,showRankings,dimensions} from './rankings.js?v=walk1'
+import {overview,showRankings,dimensions} from './rankings.js?v=mrmk3'
 import {deliveryChipHtml,deliveryChipInfo,deliveryPlain,deliveryShort,deliveryTier,foodHoverHtml,deliverySectionHtml,deliveryCompareHtml} from './delivery.js?v=deliv1'
-import {poolChipHtml,poolInfo} from './pools.js?v=walk1'
-import {stays, axes, weights} from './stays.js?v=walk1'
-import {research} from './research.js?v=walk1'
+import {poolChipHtml,poolInfo} from './pools.js?v=mrmk3'
+import {stays, axes, weights} from './stays.js?v=mrmk3'
+import {research} from './research.js?v=mrmk3'
 
 const page = document.querySelector('#page')
 const dialog = document.querySelector('#gallery')
@@ -30,7 +30,7 @@ const isPair=s=>placement(s)?.view==='pairs'
 const homeHref=s=>isPair(s)?'#stays/pairs/'+s.id:'#stay/'+s.id
 const categories = {'Beach and location':'Beach & area','Living and kitchen':'Living','Pool and outdoor':'Outdoors','Dining and amenities':'Meals'}
 async function start(){
-  ;[site,quotes,walks,photos,coverage,screened,uberDelivery]=await Promise.all(['../data/site_data.json','data/quotes.json?v=walk1','data/walks.json?v=walk1','data/photos.json?v=walk1','data/coverage.json','data/screened-photos.json?v=cove1','data/delivery.json?v=walk1'].map(file))
+  ;[site,quotes,walks,photos,coverage,screened,uberDelivery]=await Promise.all(['../data/site_data.json','data/quotes.json?v=mrmk3','data/walks.json?v=mrmk3','data/photos.json?v=mrmk3','data/coverage.json','data/screened-photos.json?v=cove1','data/delivery.json?v=mrmk3'].map(file))
   for(const s of stays){
     s.pics = s.folder ? photos[s.folder].map(p=>{
       const path = 'photos/'+s.folder+'/'+String(p.id).padStart(2,'0')
@@ -262,7 +262,7 @@ function route(i){
   const {food,roads,coast,origin}=current.local, item=food[i]
   if(!item)return
   document.querySelectorAll('[data-walk]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.walk===i))
-  const [x,y]=item.point
+  const ptItem=item.point||item.at;if(!ptItem)return;const [x,y]=ptItem
   const width=Math.max(610,Math.abs(x)*1.6,Math.abs(y)*2.1)
   const u=width/580, pt=a=>a.map(n=>n.join(',')).join(' ')
   const end=item.path[item.path.length-1]
@@ -273,8 +273,8 @@ function route(i){
   document.querySelector('#map').innerHTML=`<svg viewBox="${bounds}" role="img" aria-label="Street sketch from home to ${escape(item.name)}">
   <path d="${path(roads)}" fill="none" stroke="white" stroke-width="${6*u}"/>
   <path d="${path(coast)}" fill="none" stroke="#6bb3b6" stroke-width="${6*u}"/>
-  ${join(food.map(p=>`<circle cx="${p.point[0]}" cy="${p.point[1]}" r="${4*u}" fill="#c78548"/>`))}
-  <g fill="none" stroke="#07655e" stroke-width="${5*u}" stroke-linejoin="round"><polyline points="${pt(item.path)}"/><path d="M0,0 L${item.path[0]} M${end} L${item.point}" stroke-dasharray="${6*u},${5*u}"/></g>${pin(0,0,'H','#143d49')}${item.m?pin(x,y,'●','#ab532d'):''}</svg>
+  ${join(food.map(p=>{const q=p.point||p.at;return q?`<circle cx="${q[0]}" cy="${q[1]}" r="${4*u}" fill="#c78548"/>`:''}))}
+  <g fill="none" stroke="#07655e" stroke-width="${5*u}" stroke-linejoin="round"><polyline points="${pt(item.path)}"/><path d="M0,0 L${item.path[0]} M${end} L${ptItem}" stroke-dasharray="${6*u},${5*u}"/></g>${pin(0,0,'H','#143d49')}${item.m?pin(x,y,'●','#ab532d'):''}</svg>
   <div><b>H &nbsp; Home → ${escape(item.name)}</b>${link(url,'Directions')}</div>`
 }
 function waterAccess(s){
