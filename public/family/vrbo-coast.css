@@ -45,3 +45,8 @@
   .waterfront .coast-list article{display:grid;grid-template-rows:subgrid;grid-row:span 4;grid-template-columns:minmax(0,1fr)}
   .waterfront .coast-gallery{align-self:start}
 }}
+
+.hk-jumps{display:flex;gap:6px;flex-wrap:wrap}
+.hk-jumps button{font-size:13px;border:1px solid var(--line);padding:7px 11px;color:var(--teal);background:white;border-radius:24px}
+.hk-jumps button:hover,.hk-jumps button:focus-visible{background:#e6f2ed}
+@media(min-width:951px){.hk-pair .coast-list{grid-template-columns:repeat(2,minmax(0,1fr));max-width:960px}}
