@@ -1225,6 +1225,43 @@
       "checked_at": "2026-12-13T20:07:30-05:00",
       "url": "https://www.vrbo.com/2762266?chkin=2026-12-26&chkout=2027-01-02&adults=9&children=1_1",
       "note": "Exact US Vrbo checkout for full 7-night week ($15,844.00 + $1,898.00 tax = $17,742.00). Saves $6,582 vs Hendrick Key."
+    },
+    {
+      "id": "surfside-cove",
+      "channel": "Airbnb",
+      "checkin": "2026-12-26",
+      "checkout": "2027-01-02",
+      "nights": 7,
+      "adults": 9,
+      "infants": 1,
+      "usd_before_tax": 14500,
+      "usd_tax": 1450,
+      "usd_total": 15950,
+      "usd_due_at_booking": 15950,
+      "stage": "Request to book preview · 9 adults and 1 infant · host acceptance required",
+      "cancellation": "Full refund within 24 hours of booking. Check the Dec 19 partial refund deadline and conditions before submitting.",
+      "checked_local_date": "2026-12-13",
+      "url": "https://www.airbnb.com/rooms/1804821679941103283?check_in=2026-12-26&check_out=2027-01-02&adults=9&infants=1",
+      "note": "$18,000 less $3,500 special offer, plus $1,450 tax. Full payment shown. No request sent.",
+      "rechecked_local_date": "2026-12-13"
+    },
+    {
+      "id": "surfside-cove",
+      "channel": "Airbnb",
+      "checkin": "2026-12-26",
+      "checkout": "2027-01-01",
+      "nights": 6,
+      "adults": 9,
+      "infants": 1,
+      "usd_before_tax": 12500,
+      "usd_tax": 1250,
+      "usd_total": 13750,
+      "usd_due_at_booking": 13750,
+      "stage": "Request to book preview · 9 adults and 1 infant · host acceptance required",
+      "cancellation": "Full refund within 24 hours of booking. Check the Dec 19 partial refund deadline and conditions before submitting.",
+      "checked_local_date": "2026-12-13",
+      "url": "https://www.airbnb.com/rooms/1804821679941103283?check_in=2026-12-26&check_out=2027-01-01&adults=9&infants=1",
+      "note": "$15,500 less $3,000 special offer, plus $1,250 tax. Full payment shown. No request sent."
     }
   ],
   "photos_villa_del_sol": {
