@@ -1665,5 +1665,22 @@ stays.push(
     risk:'Live Airbnb checkout verified Dec 13, 2026 ET ($6,491.00 + $843.83 tax = $7,334.83; 24h free cancel + partial refund Dec 19; cross-listed Vrbo 3883624). Confirm total deposit and pool heating cost.',
     scores:[7.0,8.2,8.8,8.6,10.0,8.2,9.5],hero:[0,1,5],compare:[1,5,4,3,2],
     links:[['Airbnb 51688868 ($7,335 · 104 rev)','https://www.airbnb.com/rooms/51688868?adults=9&infants=1&check_in=2026-12-26&check_out=2027-01-01'],['Vrbo 3883624','https://www.vrbo.com/3883624?chkin=2026-12-26&chkout=2027-01-01&adults=9&children=1_1']]
+  },
+  {
+    id:'middle-river-estate',folder:'middle-river-estate',name:'Middle River Estate · Glass-Railed Waterfront',town:'East Fort Lauderdale · Middle River',region:'Atlantic Coast · South Florida',tag:'Waterfront w/ Glass Seawall Railing · 6 Kings',units:1,
+    rooms:'6 King bedrooms · 7½ baths',price:15312.00,kind:'Vrbo checkout',date:'Dec 26 – Jan 1',review:'Vrbo private host · 0 reviews yet',photoCredit:'Vrbo',
+    warning:'Glass seawall railing · Verify far-right end & pool fence',
+    sand:'Waterfront (railed) · 6m beach drive',coffee:'The Galleria cafés (~12 min walk)',meal:'Galleria & Las Olas dining',
+    walk:'East Fort Lauderdale waterfront estate on the wide Middle River just 1.5 miles north of Hendrick Key: Vrbo estimates a 12-min walk to The Galleria at Fort Lauderdale (dining & shopping), 17-min walk to Birch State Park and 6-min drive to Fort Lauderdale Beach (0 OSM food stops inside 800 m). Live Uber Eats: 23 open Indian restaurants (Bombay DARBAR, The Indian Harbor, Moksha) + 295 veg results.',
+    note:'THE standout railed-waterfront match to Hendrick Key at $15,312 all-in for 6 nights ($17,742 for 7 nights Dec 26–Jan 2 — $6,582 cheaper than Hendrick Key!): 6 private King bedrooms / 7.5 baths, dedicated home office, heated pool + spillover spa, turf putting green, basketball hoop, covered waterfront dining loggia and a VISUALLY CONFIRMED clear-glass seawall barrier between concrete pillars + latched glass gate + wrought-iron side fence along the river.',
+    catch:'0 Vrbo reviews yet; before booking, ask the host for a 15-second continuous video confirming the far-right end of the glass seawall barrier closes flush with zero gap AND check removable mesh fence/door alarms for the swimming pool inside the travertine patio; 50% refund before Dec 19, non-refundable after.',
+    beds:'Six bedrooms = SIX KING BEDS and 7.5 bathrooms (sleeps 10): all four couples and adult 9 each get a private King suite with one spare King bedroom.',
+    table:'Indoor formal dining area plus marble kitchen island seating and a covered waterfront loggia looking straight across the pool to the wide Middle River.',
+    baby:'RARE WATERFRONT BARRIER: photos 00, 01 and 07 show full tempered-glass seawall panels between columns meeting a latched glass gate and wrought-iron side fence so a toddler cannot wander onto the river seawall; still verify the opposite right-hand end of the glass fence and pool/stair safety.',
+    work:'Dedicated professional home office plus 6 private King suites and multiple living areas.',
+    travel:'Fort Lauderdale (FLL) ~18 min drive; Miami (MIA) ~45 min. Warm ~77°F late-Dec highs.',
+    risk:'Live US Vrbo checkouts verified Dec 13, 2026 ET: 6 nts = $15,312.00 ($13,674 + $1,638 tax) and 7 nts = $17,742.00 ($15,844 + $1,898 tax). 50% refund before Dec 19, 0% after. Not submitted. Confirm continuous seawall barrier video and child policy.',
+    scores:[8.4,9.6,8.8,10.0,9.4,7.4,9.5],hero:[1,0,7],compare:[1,3,9,15,6],
+    links:[['Vrbo 6 nts ($15,312 all-in)','https://www.vrbo.com/2762266?chkin=2026-12-26&chkout=2027-01-01&adults=9&children=1_1'],['Vrbo 7 nts ($17,742 all-in)','https://www.vrbo.com/2762266?chkin=2026-12-26&chkout=2027-01-02&adults=9&children=1_1']]
   }
 )
