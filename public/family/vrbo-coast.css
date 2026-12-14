@@ -50,3 +50,11 @@
 .hk-jumps button{font-size:13px;border:1px solid var(--line);padding:7px 11px;color:var(--teal);background:white;border-radius:24px}
 .hk-jumps button:hover,.hk-jumps button:focus-visible{background:#e6f2ed}
 @media(min-width:951px){.hk-pair .coast-list{grid-template-columns:repeat(2,minmax(0,1fr));max-width:960px}}
+
+@media(min-width:951px){
+  .waterfront .scenic-split .coast-list{display:block}
+  .waterfront .scenic-split article{display:grid;grid-template-columns:44% minmax(0,1fr);grid-template-rows:auto auto auto 1fr;align-items:start}
+  .scenic-split .coast-text{grid-column:2;grid-row:1/5;padding:20px}
+  .scenic-split .coast-price{margin-bottom:6px}
+}
+.scenic-split .coast-shot img[alt$="BR plan"]{object-fit:contain}

@@ -1,5 +1,5 @@
 // Research only. Public listing pins are approximate. Dec 13, 2026, Eastern time.
-import {waterfrontHomes, dishes, ref, usd, coastGallery} from './waterfront.js?v=hk1'
+import {waterfrontHomes, dishes, ref, usd, coastGallery} from './waterfront.js?v=views1'
 
 const reference=waterfrontHomes.find(x=>x.folder==='hendrick-canal')
 export const alternatives=[
@@ -132,7 +132,7 @@ export function hendrickReview(screened){
     <div class="kicker">Research · Dec 26, 2026 – Jan 2, 2027 · 9 adults + 1 infant · $25,000 limit</div>
     <h1>Homes like Hendrick Key</h1>
     <p class="coast-lede"><b>Start with Freedom House for a courtyard near restaurants, or Chic Miami Luxe for a house with a pool fence available.</b> Middle River keeps the waterfront view. No host has confirmed barriers around every water hazard for these dates.</p>
-    <div class="coast-nav"><a href="#research/waterfront">All waterfront homes →</a><a href="#research">All research →</a></div>
+    <div class="coast-nav"><a href="#research/views">Views from the sofa and terrace →</a><a href="#research/waterfront">All waterfront homes →</a><a href="#research">All research →</a></div>
     <div class="hk-jumps">${[...alternatives,original].map(jump).join('')}</div>
     <details class="paper wf-nye"><summary>Before booking · what to ask the host</summary>
       <p>Could you send a current continuous video from each living area and outside door to the dining space and yard? Please show every route to the canal, dock, pool or spa, including both ends of each fence, gates closing and latching on their own, and any locked spa cover. Can you confirm in writing which barriers will be in place before check-in and throughout Dec 26–Jan 2, including any fee?</p>

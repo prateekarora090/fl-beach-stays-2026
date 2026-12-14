@@ -1,8 +1,9 @@
 import {mealResearch} from './food-check.js?v=porch3'
-import {photoReview,wireReview} from './photo-review.js?v=fllsafe1'
+import {photoReview,wireReview} from './photo-review.js?v=views1'
 import {vrboReview} from './vrbo-coast.js?v=wf1'
-import {waterfrontReview} from './waterfront.js?v=hk1'
-import {hendrickReview} from './hendrick.js?v=hk1'
+import {waterfrontReview} from './waterfront.js?v=views1'
+import {scenicReview} from './scenic.js?v=views1'
+import {hendrickReview} from './hendrick.js?v=views1'
 import {showSweep} from './food-sweep.js?v=coast1'
 import {statewide} from './statewide.js?v=tide3'
 import {shortlist,listed} from './shortlist.js?v=picks3'
@@ -58,6 +59,10 @@ function coast(groups,focus){
   }catch{el.textContent='Map unavailable. The same search areas are listed alongside.'}
 }
 export function research({site,coverage,screened,uberDelivery,stays,axes,weights,page,escape:e,join,link,fit,tile,dollars,researchLink}){
+  if(location.hash==='#research/views'){
+    page.innerHTML=scenicReview(screened)
+    return
+  }
   if(location.hash==='#research/hendrick'){
     page.innerHTML=hendrickReview(screened)
     return
