@@ -10,7 +10,7 @@ import {overview,showRankings,dimensions} from './rankings.js?v=fllsafe1'
 import {deliveryChipHtml,deliveryChipInfo,deliveryPlain,deliveryShort,deliveryTier,foodHoverHtml,deliverySectionHtml,deliveryCompareHtml} from './delivery.js?v=deliv1'
 import {poolChipHtml,poolInfo} from './pools.js?v=fllsafe1'
 import {stays, axes, weights} from './stays.js?v=fllsafe1'
-import {research} from './research.js?v=fllsafe1'
+import {research} from './research.js?v=views1'
 
 const page = document.querySelector('#page')
 const dialog = document.querySelector('#gallery')
@@ -30,7 +30,7 @@ const isPair=s=>placement(s)?.view==='pairs'
 const homeHref=s=>isPair(s)?'#stays/pairs/'+s.id:'#stay/'+s.id
 const categories = {'Beach and location':'Beach & area','Living and kitchen':'Living','Pool and outdoor':'Outdoors','Dining and amenities':'Meals'}
 async function start(){
-  ;[site,quotes,walks,photos,coverage,screened,uberDelivery]=await Promise.all(['../data/site_data.json','data/quotes.json?v=fllsafe1','data/walks.json?v=fllsafe1','data/photos.json?v=fllsafe1','data/coverage.json','data/screened-photos.json?v=fllsafe1','data/delivery.json?v=fllsafe1'].map(file))
+  ;[site,quotes,walks,photos,coverage,screened,uberDelivery]=await Promise.all(['../data/site_data.json','data/quotes.json?v=fllsafe1','data/walks.json?v=fllsafe1','data/photos.json?v=fllsafe1','data/coverage.json','data/screened-photos.json?v=views1','data/delivery.json?v=fllsafe1'].map(file))
   for(const s of stays){
     s.pics = s.folder ? photos[s.folder].map(p=>{
       const path = 'photos/'+s.folder+'/'+String(p.id).padStart(2,'0')
