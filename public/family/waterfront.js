@@ -1,6 +1,6 @@
 // Research only. One row per physical property, including room-count variants.
 // Airbnb checkout previews on Dec 13, 2026 ET. Amounts are USD for the group.
-const dishes = {
+export const dishes = {
   738759:['Sajna','aloo chole'],25122452:['Golden Chariot','chana masala'],
   1378538:['C4eats','veggie wrap'],663952:['Bombay Darbar','saag paneer'],
   1595951:['The Indian Harbor','palak tofu'],88836:['Bombay Cafe','vegetable pakora'],
@@ -170,22 +170,25 @@ export const waterfrontHomes = [
   }
 ]
 
-const usd=n=>n.toLocaleString('en-US',{style:'currency',currency:'USD'})
-const ref=(label,url)=>`<a href="${url.replaceAll('&','&amp;')}" target="_blank" rel="noreferrer">${label} ↗</a>`
+export const usd=n=>n.toLocaleString('en-US',{style:'currency',currency:'USD'})
+export const ref=(label,url)=>`<a href="${url.replaceAll('&','&amp;')}" target="_blank" rel="noreferrer">${label} ↗</a>`
 const source=c=>ref('Airbnb',`https://www.airbnb.com/rooms/${c.id}?check_in=2026-12-26&check_out=2027-01-0${c.week?2:1}&adults=9&infants=1`)
 const terms=c=>`${source(c)} · Dec 13 ET · ${usd(c.base)} + ${usd(c.tax)} tax = ${usd(c.total)}`
-function card(c,screened){
+export function coastGallery(c,screened){
   const photos=screened.filter(p=>p.folder===c.folder)
   const shots=photos.slice(0,6).map((p,i)=>`<button class="coast-shot" data-screen="${p.folder}" data-index="${p.id}" aria-label="${c.name} · ${p.cap}">
     <img ${i?'loading="lazy"':''} src="photos/${p.folder}/${String(p.id).padStart(2,'0')}_t.webp" alt="${p.cap}"><span>${p.cap}</span></button>`).join('')
+  return `<div class="coast-gallery">${shots}</div>
+    <button class="coast-album" data-screen="${c.folder}" data-index="0">View all ${photos.length} photos${c.folder==='utopia-canal'?' and floor plan':''} ↗</button>`
+}
+function card(c,screened){
   const nearby=[c.nearby,c.extra].filter(Boolean).map(x=>ref(...x))
   const directions=ref('Drive to Bayfront',`https://www.google.com/maps/dir/?api=1&origin=${c.pin.join(',')}&destination=Bayfront+Park+Miami+FL&travelmode=driving`)
   const menus=c.food.map(([id,mi])=>`${ref(dishes[id][0],'https://www.doordash.com/store/'+id)} · ${mi} mi · ${dishes[id][1]}`)
   return `<article id="wf-${c.folder}" tabindex="-1">
     <div class="coast-title"><span class="kicker">${c.label}</span><h2>${c.name}</h2>
       <div>${c.area} · ~${c.drive} min to Miami off-peak</div></div>
-    <div class="coast-gallery">${shots}</div>
-    <button class="coast-album" data-screen="${c.folder}" data-index="0">View all ${photos.length} photos${c.folder==='utopia-canal'?' and floor plan':''} ↗</button>
+    ${coastGallery(c,screened)}
     <div class="coast-text"><div class="coast-price"><strong>${usd(c.total)}</strong><b>Dec 26 – Jan ${c.week?'2 · 7':'1 · 6'} nights</b></div>
       <small>${source(c)} · Dec 13, 2026 ET · includes tax and shown fees</small>
       <p><b>${c.profile}</b></p>
@@ -214,7 +217,7 @@ export function waterfrontReview(screened){
     <div class="kicker">Research · Dec 26, 2026 – Jan 1 or 2, 2027 · 9 adults + 1 infant · $25,000 limit</div>
     <h1>Waterfront homes near Miami</h1>
     <p class="coast-lede"><b>For dinners on foot, look first at Tiki Hut. For one big house where everyone can eat together, start with Seven Isles.</b> Golden Isles shortens the Miami drive. If you can stay through Jan 2, compare SaltAire’s dockside table with the Glass House’s open living room.</p>
-    <div class="coast-nav"><a href="#research/vrbo">Beachfront comparisons →</a><a href="#research">All research →</a></div>
+    <div class="coast-nav"><a href="#research/hendrick">Hendrick Key alternatives · water access and fences →</a><a href="#research/vrbo">Beachfront comparisons →</a><a href="#research">All research →</a></div>
     <div class="wf-tools"><label>Jump to a home <select id="wf-jump"><option value="">All 12 properties</option>
     <optgroup label="Seven nights">${weekly.map(jump).join('')}</optgroup>
     <optgroup label="Six nights">${main.map(jump).join('')}</optgroup></select></label>
