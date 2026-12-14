@@ -37,7 +37,8 @@ for(const row of log.rows){
   assert(!row.walk||row.walk.every(([name,m])=>name&&m>=0&&m<=800))
 }
 const sample=stays.filter(s=>s.id in delivery).map(s=>({...s,...pricing(s,market),local:walks[s.id],pics:images[s.id].map(p=>({...p,thumb:p.creditUrl}))}))
-assert.equal(sample.length,6)
+assert.equal(sample.length,7)
+assert.equal(sample.filter(home=>cards.has(home.evidence.url.split('?')[0].split('/').at(-1))).length,6)
 for(const home of sample){
   const d=delivery[home.id],full=foodScore(home)
   assert.equal(full.total,home.scores[2])
@@ -45,9 +46,20 @@ for(const home of sample){
   assert.deepEqual(d.indian.map(([,miles])=>miles),home.foodCheck.indianMiles)
   assert.equal(new Set([...d.indian,...d.other].map(([k])=>k)).size,d.indian.length+d.other.length)
   const id=home.evidence.url.split('?')[0].split('/').at(-1)
-  assert.equal(cards.get(id).stay,home.id)
-  assert.equal(cards.get(id).walk.length,home.local.food.length)
-  assert.deepEqual([home.evidence.checkin,home.evidence.checkout],log.dates[2])
+  if(home.id==='surfside-cove'){
+    // The later waterfront search used both checkouts, outside the original six-home audit.
+    assert.equal(id,'1804821679941103283')
+    assert.equal(home.local.food.length,0)
+    assert.deepEqual(home.local.origin,[25.87256,-80.13236])
+    assert.deepEqual(home.quotes.map(q=>[q.checkin,q.checkout,q.usd_total]),[
+      ['2026-12-26','2027-01-02',15950],['2026-12-26','2027-01-01',13750]])
+    assert.deepEqual([d.indian.length,d.other.length,full.order],[4,4,4])
+    assert.equal(new Set(home.pics.map(p=>p.creditUrl.split('?')[0])).size,32)
+  }else{
+    assert.equal(cards.get(id).stay,home.id)
+    assert.equal(cards.get(id).walk.length,home.local.food.length)
+    assert.deepEqual([home.evidence.checkin,home.evidence.checkout],log.dates[2])
+  }
   assert(home.taxIncluded&&home.price<=25000&&d.indian.length>=2&&d.other.length>=3)
   const html=dining(home,u=>u)
   for(const [k] of [...d.indian,...d.other])assert(html.includes('https://www.doordash.com/store/'+k))
@@ -56,7 +68,7 @@ for(const home of sample){
 const out=mealResearch(sample,u=>u,n=>String(n))
 assert(!out.includes('undefined'))
 assert(out.includes('data-show="perfect-view"')&&!out.includes('#stay/perfect-view'))
-console.log('Verified dated search records, six checkout previews, vegetarian menus and separate walking and delivery scores.')
+console.log('Verified dated search records, six original homes and Surfside Cove, vegetarian menus and separate walking and delivery scores.')
 
 const site=JSON.parse(readFileSync('public/data/site_data.json'))
 const additions=data('delivery-statewide-additions').stays
@@ -81,7 +93,11 @@ assert.equal(preview.match(/class="porch-tile"/g).length,items.length)
 assert.deepEqual(new Set(items.map(x=>x.s.id)),new Set(reviewHomes.filter(s=>s.units===1||s.joined||s.id==='perfect-view').map(s=>s.id)))
 assert.deepEqual(new Set(items.filter(x=>x.tests.includes('latest')).map(x=>x.s.id)),new Set(Object.keys(additions)))
 for(const {s:home,dates,indian,walk,tests,r} of items){
-  assert(walk.includes('unclear')||walk===home.local.food.filter(f=>f.m<=400).length+' in 5 min · '+home.local.food.length+' in 10 min')
+  if(home.id==='surfside-cove'){
+    assert.equal(walk,'Dining ~26–28 min')
+    assert(tests.includes('indian')&&!tests.includes('safewater')&&!tests.includes('lively'))
+    assert.deepEqual(home.waterAccess.map(([id])=>id),[1,2,7])
+  }else assert(walk.includes('unclear')||walk===home.local.food.filter(f=>f.m<=400).length+' in 5 min · '+home.local.food.length+' in 10 min')
   assert.equal(tests.includes('close'),home.local.food.filter(f=>f.m<=400).length>=3)
   if(tests.includes('shore'))assert(home.units===1&&home.sand==='Direct beach'&&tests.includes('lively')&&home.evidence.checkout>='2027-01-01'&&home.price<=25000)
   assert.equal(tests.includes('upgrade'),home.units===1&&home.sand==='Direct beach'&&home.local.food.length>=4&&home.evidence.checkout>='2027-01-01'&&home.price<=15000,home.id)
@@ -126,7 +142,7 @@ for(const {s,tests} of items){
   assert.equal(tests.includes('lively'),neighborhoods[s.id].lively)
 }
 assert.match(preview,/option value="lively"/)
-assert.deepEqual(items.filter(x=>x.tests.includes('miami')).map(x=>x.s.id).sort(),['all-glass-las-olas','bw6','hollywood-beach-villa','hollywood-broadwalk-pool','hollywood-lakes-8br','hollywood-modern-6br','hollywood-north-lake-7br','hollywood-playground-5br','lbts-pickleball-6br','luna-seven-isles','mango-key','middle-river-estate','rio-vista-5king','saltaire-key','seven-isles-8br','surfside-house','victoria-park-luxe'])
+assert.deepEqual(items.filter(x=>x.tests.includes('miami')).map(x=>x.s.id).sort(),['all-glass-las-olas','bw6','hollywood-beach-villa','hollywood-broadwalk-pool','hollywood-lakes-8br','hollywood-modern-6br','hollywood-north-lake-7br','hollywood-playground-5br','lbts-pickleball-6br','luna-seven-isles','mango-key','middle-river-estate','rio-vista-5king','saltaire-key','seven-isles-8br','surfside-cove','surfside-house','victoria-park-luxe'])
 assert(items.some(x=>x.s.id==='gritz-carlton'&&x.tests.includes('shore')))
 assert(preview.includes('Kids’ beach ball drop')&&preview.includes('Johnson Street stage'))
 const {outlook}=await import('../public/family/shore.js')

@@ -1,14 +1,18 @@
-import {outlook,outing} from './shore.js?v=mrmk1'
-import {neighborhoods,locationLine,neighborhoodNote} from './neighborhoods.js?v=mrmk1'
-import {delivery,menus,foodScore} from './food-check.js?v=porch3'
+import {outlook,outing} from './shore.js?v=cove1'
+import {neighborhoods,locationLine,neighborhoodNote} from './neighborhoods.js?v=cove1'
+import {delivery,menus,foodScore} from './food-check.js?v=cove1'
 import {deliveryChipHtml} from './delivery.js?v=deliv1'
-import {poolChipHtml,poolInfo} from './pools.js?v=mrmk1'
-import {dimensions} from './rankings.js?v=mrmk1'
+import {poolChipHtml,poolInfo} from './pools.js?v=cove1'
+import {dimensions} from './rankings.js?v=cove1'
 import {pending,listed} from './shortlist.js?v=picks3'
 
 // Same scene order across homes. Each number refers to the credited photo ID.
 export const scenes=['Outside','Beach access','Living room','Beds','Dining']
 const doorDashNotes=[
+  {id:'surfside-cove',shots:[3,2,0,16,1,7],tag:'Candidate · one bayfront villa',short:'Surfside Cove',route:'Open steps',extra:'Bay edge',access:'Bayfront · ~18 min walk to sand',
+    take:'Glass doors connect the living room to a table above the pool, with a wide view of the cove. The white railing stops at open steps. See the pool and seawall together in the last photo. Airbnb on Dec 13 showed $15,950 through Jan 2 or $13,750 through Jan 1 including tax.',
+    beds:'Five bedrooms. One king and two queens confirmed. Check the last two rooms for the fourth couple and ninth adult.',
+    caveat:'Airbnb discloses an ungated pool. Ask for a current video of both ends of the railing and any barriers between the doors, pool and bay.'},
   {id:'burnt-bottom',shots:[6,1,3,12,14,16],extra:'Counter',tag:'Kitchen opens to pool',
     take:'The kitchen opens onto a covered counter beside the pool. The private boardwalk starts right there. For nine, plan to split between the counter and indoor table.',
     beds:'Four couples get separate rooms. Adult nine gets a lower queen in a fifth room. Airbnb’s bed icons and captions disagree.',
@@ -222,7 +226,7 @@ const notes=[...benchmarks,...additions,...doorDashNotes,...earlier]
 const referenceIds=new Set(benchmarks.map(r=>r.id))
 const newIds=new Set(additions.map(r=>r.id))
 const safewaterIds=new Set(['middle-river-estate','mango-key','victoria-park-luxe','rio-vista-5king','hollywood-modern-6br','hollywood-beach-villa','hollywood-lakes-8br','lbts-pickleball-6br','hollywood-playground-5br'])
-const first=['middle-river-estate','mango-key','victoria-park-luxe','rio-vista-5king','hollywood-modern-6br','hollywood-beach-villa','hollywood-lakes-8br','lbts-pickleball-6br','hollywood-playground-5br','seven-isles-8br','hollywood-north-lake-7br','saltaire-key','luna-seven-isles','all-glass-las-olas','gritz-carlton','villa-del-sol','hollywood-broadwalk-pool','toast-to-the-coast','winston-at-rosemary','feeling-good-seaside','selah-seaside','white-haven-rosemary','le-fortune','the-brookie','perfect-view','great-expectations','winston-224','surfside-house','bw6','azure-201','rendon-house','quiet-tide','kokomo-30a','el-dorado-clearwater','modern-oceana','burnt-bottom','dunes-101']
+const first=['surfside-cove','middle-river-estate','mango-key','victoria-park-luxe','rio-vista-5king','hollywood-modern-6br','hollywood-beach-villa','hollywood-lakes-8br','lbts-pickleball-6br','hollywood-playground-5br','seven-isles-8br','hollywood-north-lake-7br','saltaire-key','luna-seven-isles','all-glass-las-olas','gritz-carlton','villa-del-sol','hollywood-broadwalk-pool','toast-to-the-coast','winston-at-rosemary','feeling-good-seaside','selah-seaside','white-haven-rosemary','le-fortune','the-brookie','perfect-view','great-expectations','winston-224','surfside-house','bw6','azure-201','rendon-house','quiet-tide','kokomo-30a','el-dorado-clearwater','modern-oceana','burnt-bottom','dunes-101']
 const order=id=>first.includes(id)?first.indexOf(id):first.length
 const dateLabel=q=>[q.checkin,q.checkout].map(d=>new Date(d+'T12:00:00Z').toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'America/New_York'})).join('–')
 
@@ -239,7 +243,7 @@ export function comparisons(stays,uber={}){
     const count=s.local.food.length
     const indian=u?.indian_total??u?.indian_open??dd?.indian.length??null
     const close=s.local.food.filter(f=>f.m<=400).length
-    const walk=d.foodUnknown&&!count?'Food walk unclear':close+' in 5 min · '+count+' in 10 min'
+    const walk=d.foodUnknown&&!count?((d.foodLabel&&d.walkShort)||'Food walk unclear'):close+' in 5 min · '+count+' in 10 min'
     const access=r.access||s.sand
     const isRef=referenceIds.has(s.id)||listed(s)
     const dates=s.evidence?.checkin?dateLabel(s.evidence):s.date
@@ -327,6 +331,7 @@ const flags={
   'seven-isles-8br':'Waterfront · 10m to beach','saltaire-key':'4 suites · 8m drive to beach',
   'hollywood-north-lake-7br':'Waterfront · $1k–$2k deposit','luna-seven-isles':'BR2–4 twin-XL convertibles',
   'all-glass-las-olas':'0 reviews · Free cancel Dec 25',
+  'surfside-cove':'Partial rail · open bay edge',
   'middle-river-estate':'Glass seawall rail · 0 rev · Verify right end',
   'mango-key':'No canal · Check Oct ’26 heater fix',
   'victoria-park-luxe':'No canal · 0.28 mi to Hendrick Key',
@@ -466,7 +471,7 @@ export function wireReview(root){
     budget:'Group totals from $12,000 through $15,000 · Includes homes set back from the beach',
     upgrade:'Direct beach · one unit · 4+ food stops in 10 min · includes New Year’s Eve · up to $15k. Check beds and child policies.',
     close:'At least 3 mapped food stops within about 5 minutes (400 m). Counts include cafés and snacks.',
-    miami:'Fort Lauderdale & Hollywood Beach · ~35–42 min to downtown Miami in light traffic. Includes Broadwalk houses and Intracoastal waterfront estates.',
+    miami:'Surfside, Hollywood and the Fort Lauderdale area · about 28–45 minutes to downtown Miami in light traffic. Allow extra time on New Year’s Eve.',
     lively:'About 10 min to a village, music or a busy dining strip · Check crossings and holiday hours',
     both:'One unit on the beach · 4+ food stops in 10 min · 2+ Indian delivery options',
     indian:'4+ Indian delivery options at the time of the check',

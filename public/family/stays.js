@@ -1684,3 +1684,24 @@ stays.push(
     links:[['Vrbo 2762266 ($15,312 · 6 nts USD)','https://www.vrbo.com/2762266?chkin=2026-12-26&chkout=2027-01-01&adults=9&children=1_1'],['Vrbo 2762266 ($17,742 · 7 nts USD)','https://www.vrbo.com/2762266?chkin=2026-12-26&chkout=2027-01-02&adults=9&children=1_1']]
   }
 )
+
+stays.push({
+  id:'surfside-cove',folder:'surfside-cove',name:'Surfside Cove',town:'Surfside · near Bal Harbour',region:'Atlantic Coast · South Florida',
+  tag:'Bayfront villa · dining terrace',units:1,rooms:'5 bedrooms · 6 beds · 4½ baths · sleeps 10',
+  price:15950,kind:'Airbnb checkout',date:'Dec 26 – Jan 2',review:'New Airbnb listing · 0 reviews for this home',photoCredit:'Airbnb',
+  warning:'Partial terrace railing · ungated pool · open bay edge',
+  sand:'Bayfront · ~18 min walk to sand',coffee:'Café Vert (~27 min)',meal:'Street Kitchen (~26 min)',
+  walk:'No food stops mapped within 800 m of the approximate Airbnb pin. Allow about 26 minutes to Street Kitchen (9460 Harding), 27 to Café Vert or Neya and 28 to The Carrot. The beach path at 88th Street is about 1.44 km via Biscaya Drive, crossing Harding and Collins. These are adult walking estimates at 80 m/min. Allow extra time with a stroller and check crossings and beach access.',
+  note:'One house with 100 feet of bay frontage. You can see the cove from the sofa and eat on the terrace above the pool. The host describes a 6,900+ ft² residence on a quiet dead end. Plan a ride for a lively dinner or order in. Four Indian kitchens with vegetarian mains appeared near the pin.',
+  catch:'Airbnb discloses “Pool/hot tub without a gate or lock” and nearby open water. The photos do not show a continuous barrier between the house and either body of water.',
+  beds:'Airbnb lists six beds and shows one king and two queens in three rooms. Ask for bed sizes and doors in bedrooms four and five so the fourth couple and ninth adult each have a private room.',
+  table:'Kitchen with island, indoor dining and an outdoor table overlooking the cove. Check that nine adults and a high chair fit at one table. Gas grill and pergola. Confirm any pool heating, chef or cleaning fees.',
+  baby:'Ask for a current video from every patio door past both ends of the railing, steps, pool and seawall. Confirm whether locking gates and a continuous barrier can be in place for the full stay. Crib on request, paid travel crib available, room-darkening shades. Verify crib space, entry steps and any need for an elevator. Smoke alarm listed, CO alarm unreported.',
+  work:'Dedicated workspace, Wi-Fi and Ethernet. Confirm speed and privacy for calls. Air conditioning, washer and dryer.',
+  travel:'Off-peak estimates from the public pin to MIA ~31 min, FLL ~40 min, downtown Miami (Bayfront Park) ~28 min / 13.5 miles. Allow much longer for NYE. Free on-site and street parking, garage excluded.',
+  risk:'Airbnb request to book, checked Dec 13 for nine adults and one infant. Seven nights $15,950 or six $13,750 including tax. Full payment shown. Full refund within 24 hours of booking. Confirm partial refund terms before Dec 19, deposit and pool heat. Host Pedro has reviews on other homes only. Exterior cameras and quiet hours 9 pm–8 am.',
+  scores:[5,9,4,8.4,7,3,8],foodCheck:{foot:0,indianMiles:[1.7,1.8,2.1,2.4]},
+  waterAccess:[[1,'The white railing runs along the dining terrace.'],[2,'Open steps lead to the pool beside the end of the rail.'],[7,'The pool path continues across the lawn to the exposed seawall.']],
+  hero:[3,1,2],compare:[3,0,1,16,7],
+  links:[['Airbnb · 7 nights','https://www.airbnb.com/rooms/1804821679941103283?check_in=2026-12-26&check_out=2027-01-02&adults=9&infants=1'],['Airbnb · 6 nights','https://www.airbnb.com/rooms/1804821679941103283?check_in=2026-12-26&check_out=2027-01-01&adults=9&infants=1'],['Town · beach access','https://www.townofsurfsidefl.gov/departments-services/parks-and-recreation/beach-information'],['Café Vert','https://cafevertsurfside.com/'],['Street Kitchen','https://streetkitchen.miami/']]
+})

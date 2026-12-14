@@ -32,6 +32,7 @@ export const outlook={
   'hollywood-north-lake-7br':'Fenced pool and lake dock',
   'luna-seven-isles':'Intracoastal pool and dock',
   'all-glass-las-olas':'All-glass pool and canal',
+  'surfside-cove':'Dining terrace above the bay',
   'middle-river-estate':'Glass-railed waterfront patio and pool',
   'mango-key':'Fenced Harbor Beach yard and pool (no canal)',
   'victoria-park-luxe':'Walled courtyard pool (no canal)',
@@ -43,6 +44,8 @@ export const outlook={
   'hollywood-playground-5br':'Single-story fenced pool (no canal)'
 }
 const events=[
+  [['surfside-cove'],'Bayfront Park · Miami NYE','https://www.bayfrontparkmiami.com/events/the-countdown-miami-2027',
+    'About 28 minutes in light traffic. Allow extra time for Dec 31 road closures and a ride home. Quiet hours at the house start at 9 pm.'],
   [['kokomo-30a'],'Local Catch','https://www.localcatch30afl.com/',
     'A restaurant with live music about 8 minutes away across 30A. Check the holiday schedule.'],
   [['el-dorado-clearwater'],'Sunsets at Pier 60','https://www.visitstpeteclearwater.com/profile/sunsets-at-pier-60/138382',

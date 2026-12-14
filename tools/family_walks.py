@@ -62,6 +62,8 @@ supplement={'whale-rested':miramar,'stargazer':miramar,'little-house':miramar,'t
             'rendon-house':{('way',911139046):[('The Shores Marketplace','cafe'),('Azure Oceanfront Dining','restaurant')]},
             'ocean-vistas-502':{('node',8641434097):[('Venn Bar','restaurant')],
                                 ('node',8641403317):[('Daytona Diner','restaurant')]}}
+# Airbnb approximate public pin in Surfside.
+statewide['surfside-cove']=('1804821679941103283',25.87256,-80.13236)
 for key,(source,y,x) in statewide.items():
     sources[key]=source
     areas[key]=(y,x)

@@ -282,3 +282,10 @@ input[type=search]{border:1px solid #b2c1bf;padding:10px 15px;border-radius:9px;
  .delivery-grid{grid-template-columns:minmax(0,1fr);gap:18px}
  .delivery-col li{gap:8px;font-size:13.5px}
 }
+
+.water-access > div {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:16px}
+.water-access figure {margin:0}
+.water-access .photo {height:auto;aspect-ratio:3/2;border-radius:10px}
+.water-access .photo img {object-fit:contain;background:#f3f3ef}
+.water-access .ph-cap {display:none}
+.water-access figcaption {margin-top:6px;font-size:.96rem;line-height:1.4}
