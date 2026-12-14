@@ -1,17 +1,20 @@
-import {locationLine,neighborhoodNote} from './neighborhoods.js?v=picks5'
-import {dining,delivery} from './food-check.js?v=cove1'
-import {pricing,source,checked,warning,overage,approaches} from './evidence.js?v=picks5'
-import {shortlist,filters,highlights,listed,pending,topPick,placement,together} from './shortlist.js?v=picks5'
-import {showMap} from './explore.js?v=picks5'
-import {welcome,ballot,invitation} from './welcome.js?v=picks5'
-import {MAX_VOTES,getActiveVoter,toggleVote,stayVoteStripHtml,voterStatusBarHtml,syncVotesFromHash,openVoterDialog,shareVoteUrl,formatMemberVoteMessage,onVotesChange,showVoteToast} from './votes.js?v=vote2'
+import {locationLine,neighborhoodNote} from './neighborhoods.js?v=family5'
+import {dining,delivery} from './food-check.js?v=family5'
+import {pricing,source,checked,warning,overage,approaches} from './evidence.js?v=family5'
+import {shortlist,filters,highlights,listed,pending,topPick,placement,together} from './shortlist.js?v=family5'
+import {showMap} from './explore.js?v=family5'
+import {welcome,ballot,invitation} from './welcome.js?v=family5'
+import {MAX_VOTES,getActiveVoter,toggleVote,stayVoteStripHtml,voterStatusBarHtml,syncVotesFromHash,openVoterDialog,shareVoteUrl,formatMemberVoteMessage,onVotesChange,showVoteToast} from './votes.js?v=family5'
 import {mapRow,openLocator,metricHints,registerFoodHints} from './locator.js?v=deliv1'
-import {overview,showRankings,dimensions} from './rankings.js?v=picks5'
-import {deliveryChipHtml,deliveryChipInfo,deliveryPlain,deliveryShort,deliveryTier,foodHoverHtml,deliverySectionHtml,deliveryCompareHtml} from './delivery.js?v=deliv1'
-import {poolChipHtml,poolInfo} from './pools.js?v=picks5'
-import {stays, axes, weights} from './stays.js?v=picks5'
-import {research} from './research.js?v=picks5'
+import {overview,showRankings,dimensions} from './rankings.js?v=family5'
+import {deliveryChipHtml,deliveryChipInfo,deliveryPlain,deliveryShort,deliveryTier,foodHoverHtml,deliverySectionHtml,deliveryCompareHtml} from './delivery.js?v=family5'
+import {poolChipHtml,poolInfo} from './pools.js?v=family5'
+import {stays, axes, weights} from './stays.js?v=family5'
+import {research} from './research.js?v=family5'
 
+import {stayId,stayIds} from './identity.js'
+import {waterfrontHomes,waterfrontCard} from './waterfront.js?v=family5'
+const hendrick=waterfrontHomes.find(home=>home.folder==='hendrick-canal')
 const page = document.querySelector('#page')
 const dialog = document.querySelector('#gallery')
 const get = id => stays.find(x => x.id === id)
@@ -22,7 +25,7 @@ const join = list => list.join('')
 const fit = s => Math.round(s.scores.reduce((n,v,i)=>n + v * weights[i],0) / 10)
 const file = async u => {const r=await fetch(u); if(!r.ok)throw new Error(u); return r.json()}
 let site,quotes,walks,photos,coverage,screened,uberDelivery
-let segment='all', current, activeSet, activePic, touch, fromButton, rendering=false
+let segment='picks', current, activeSet, activePic, touch, fromButton, rendering=false
 let comparing = shortlist(stays,'picks').map(s=>s.id).slice(0,3)
 if(comparing.length<2)comparing=shortlist(stays).slice(0,2).map(s=>s.id)
 const canCompare=s=>listed(s,'compare')
@@ -30,12 +33,17 @@ const isPair=s=>placement(s)?.view==='pairs'
 const homeHref=s=>isPair(s)?'#stays/pairs/'+s.id:'#stay/'+s.id
 const categories = {'Beach and location':'Beach & area','Living and kitchen':'Living','Pool and outdoor':'Outdoors','Dining and amenities':'Meals'}
 async function start(){
-  ;[site,quotes,walks,photos,coverage,screened,uberDelivery]=await Promise.all(['../data/site_data.json','data/quotes.json?v=picks5','data/walks.json?v=picks5','data/photos.json?v=picks5','data/coverage.json','data/screened-photos.json?v=cove1','data/delivery.json?v=picks5'].map(file))
+  ;[site,quotes,walks,photos,coverage,screened,uberDelivery]=await Promise.all(['../data/site_data.json','data/quotes.json?v=family5','data/walks.json?v=picks5','data/photos.json?v=picks5','data/coverage.json','data/screened-photos.json?v=cove1','data/delivery.json?v=picks5'].map(file))
   for(const s of stays){
     s.pics = s.folder ? photos[s.folder].map(p=>{
       const path = 'photos/'+s.folder+'/'+String(p.id).padStart(2,'0')
       return {...p,src:path+'.webp',thumb:path+'_t.webp'}
     }) : site.options.find(o=>o.id===s.id).photos.map((p,id)=>({...p,id,cat:categories[p.cat]||p.cat,src:'../'+p.src,thumb:'../'+p.thumb}))
+    if(s.includeOriginal){
+      const original=site.options.find(o=>o.id===s.id).photos
+      const start=Math.max(...s.pics.map(p=>p.id))+1
+      s.pics.push(...original.map((p,i)=>({...p,id:start+i,cat:categories[p.cat]||p.cat,src:'../'+p.src,thumb:'../'+p.thumb})))
+    }
     s.local=walks[s.id]
     s.delivery=uberDelivery.stays?.[s.id]||null
     Object.assign(s,pricing(s,quotes))
@@ -43,7 +51,11 @@ async function start(){
   registerFoodHints(stays.map(s=>[s.id,foodHoverHtml(s,s.delivery,!!dimensions[s.id]?.foodUnknown,dimensions[s.id]?.foodNote||'')]))
   try{
     const stored=JSON.parse(localStorage.getItem('beach-comparison-v1'))
-    if(Array.isArray(stored)&&stored.length>=2&&stored.length<=3&&stored.every(id=>canCompare(get(id))))comparing=stored
+    if(Array.isArray(stored)){
+      const unique=stayIds(stored).filter(id=>canCompare(get(id)))
+      if(unique.length===1)unique.push(shortlist(stays,'picks').find(s=>s.id!==unique[0]).id)
+      if(unique.length>=2&&unique.length<=3)comparing=unique
+    }
   }catch{}
   onVotesChange(()=>{if(site&&!rendering)render(true)})
   window.addEventListener('hashchange',()=>render())
@@ -99,19 +111,24 @@ function chips(s){
   const m10=rev.match(/(\d+(?:\.\d+)?)\s*\/\s*10/), m5=rev.match(/(\d+(?:\.\d+)?)\s*\/\s*5/), mCnt=rev.match(/(\d+)\s+(?:vrbo|airbnb|review)/i)
   const score10=m10?+m10[1]:m5?+m5[1]*2:null, revCnt=mCnt?+mCnt[1]:0
   const dangerRev=/falling down|holes in flooring|30-day|koi pond|2023 or earlier|don’t believe|4\/10/.test(meta)
-  if(dangerRev)add('bad','🚨 Review / safety flag')
+  if(s.id==='bw6')add('good','⭐ 4.71/5 Airbnb (56) · 9.2/10 Vrbo (24)')
+  else if(dangerRev)add('bad','🚨 Review / safety flag')
   else if(score10!=null&&score10>=9.4&&revCnt>=10)add('good',`⭐ ${m10?m10[1]+'/10':m5[1]+'/5'} (${revCnt})`)
   else if(score10!=null&&score10<8.5)add('bad',`⭐ ${m10?m10[1]+'/10':m5[1]+'/5'} (${revCnt||'low'})`)
   else if(score10!=null)add('warn',`⭐ ${m10?m10[1]+'/10':m5[1]+'/5'}${revCnt?' ('+revCnt+')':''}`)
   else if(/0\s+review|no\s+review|new\s+listing/i.test(rev+' '+meta))add('warn','⭐ 0 reviews yet')
-  if(d.space>=2500&&s.units===1)add('good',`🏠 ${d.estimated&&pending(s)?'~':''}${d.space.toLocaleString('en-US')} ft²`)
+  else if(/review count unverified/i.test(rev))add('warn','⭐ Review count unverified')
+  if(d.space>=2500&&s.units===1)add('good',`🏠 ${d.estimated?'~':''}${d.space.toLocaleString('en-US')} ft²`)
   else if(d.space&&d.space<2000)add('warn',`🏠 Compact ${d.space.toLocaleString('en-US')} ft²`)
   if(/elevator/.test(bedsTxt)&&!/no elevator|without elevator|elevator.*extra|extra fee.*elevator/.test(bedsTxt+' '+meta))add('good','🛗 Elevator')
   if(/spiral stair/.test(bedsTxt+' '+meta))add('bad','⚠️ Spiral stairs')
   if(/2-car|two-car/.test(bedsTxt+' '+meta))add('warn','🚗 2-car cap')
+  if(s.railing)add('warn',`🛟 Terrace rail ${s.railing}/10 · family rating`)
   if(s.price>25000)add('bad','💸 Over $25k')
+  else if(s.evidence?.channel==='Vrbo'&&/non-?refundable/i.test(s.evidence?.refund||'')&&s.quotes?.some(q=>q.channel==='Airbnb'))add('warn','🔒 Vrbo · nonrefundable')
   else if(s.evidence?.channel!=='Airbnb'&&/non-?refundable/i.test(s.evidence?.cancellation||'')&&s.quotes?.some(q=>q.channel==='Airbnb'))add('warn','⚠️ Non-ref direct · 24h on Airbnb')
-  else if(s.quotes?.some(q=>q.channel==='Airbnb'))add('good','✅ 24h free cancel')
+  else if(s.evidence?.channel==='Airbnb')add('good','✅ 24h free cancel')
+  else if(s.evidence?.channel==='SkyRun')add('warn','⚠️ Confirm SkyRun refund terms')
   else if(s.taxIncluded&&s.price<=10000)add('good','💰 Under $10k')
   if(/nonrefundable/i.test(meta)&&!s.quotes?.some(q=>q.channel==='Airbnb'))add('warn','🔒 Nonrefundable')
   else if(/request to book/i.test(meta))add('warn','📩 Request to book')
@@ -139,19 +156,31 @@ function facts(s){
 }
 const metrics=s=>{
   const d=s.delivery
-  const deliv=d?` <i class="deliv-inline ${deliveryTier(d)}">${deliveryShort(d)}</i>`:''
+  const deliv=d?` <i class="deliv-inline ${deliveryTier(d)}">${deliveryShort(d)}</i>`:s.foodCheck?`<i class="deliv-inline">${s.foodCheck.indianMiles.length} Indian · DoorDash</i>`:''
   const walkLabel=dimensions[s.id]?.walkShort||(dimensions[s.id]?.foodUnknown?'Walk unconfirmed':`${s.local.food.length} ${s.id==='alexander'?'on site':'walk'}`)
-  return `<div class="metrics"><div><small>Beach</small><strong>${s.sand}</strong></div><div><small>Coffee</small><strong>${s.coffee}</strong></div><button type="button" class="metric-food" data-food-hint="${s.id}" data-hint="${escape(deliveryPlain(d))}" aria-label="${escape('Walk and delivery · '+walkLabel+(d?' · '+deliveryPlain(d):''))}"><small>Walk &amp; delivery*</small><strong><span>${walkLabel}</span>${deliv}</strong></button></div>`
+  return `<div class="metrics"><div><small>Beach</small><strong>${s.sand}</strong></div><div><small>Coffee</small><strong>${s.coffee}</strong></div><button type="button" class="metric-food" data-food-hint="${s.id}" data-hint="${escape(deliveryPlain(d)||dimensions[s.id]?.foodNote||'')}" aria-label="${escape('Walk and delivery · '+walkLabel+(d?' · '+deliveryPlain(d):''))}"><small>Walk &amp; delivery*</small><strong><span>${walkLabel}</span>${deliv}</strong></button></div>`
 }
 function mosaic(s,more=false){
   const order=[...new Set([...s.hero,...s.compare.filter(n=>n!=null),...s.pics.map(p=>p.id)])].slice(0,more?5:3)
-  return `<div class="mosaic ${more?'large':''}">${join(order.map((n,i)=>photosButton(s,n,i?'mini':'lead',i===order.length-1?'▦ &nbsp;'+s.pics.length+' photos':'',true)))}
+  const lead=(n,i)=>!more&&!i?`<a class="photo lead" href="${homeHref(s)}" aria-label="Explore ${escape(s.name)}"><img src="${pic(s,n).src}" alt="${escape(pic(s,n).cap)}"><i class="ph-cap">${escape(shortCap(pic(s,n)))}</i></a>`:photosButton(s,n,i?'mini':'lead',i===order.length-1?'▦ &nbsp;'+s.pics.length+' photos':'',true)
+  return `<div class="mosaic ${more?'large':''}">${join(order.map(lead))}
     <span class="ribbon">${s.status||s.restriction||(isPair(s)?'Separate units':approaches[s.id]?.label||s.tag)}</span></div>`
+}
+function cardNotes(s){
+  const notes={
+    'mango-key':['The ten-seat dining room opens onto a covered table for eight. The yard has a heated pool and spa, with no canal behind it.',
+      'The $16,530 direct rate is nonrefundable. Airbnb is $17,595.12. Ask for written confirmation that the heater works after an October complaint.'],
+    'middle-river-estate':['Six king suites, a table for ten and a home office. The wide river view comes with glass panels along the seawall. Seven nights cost $17,742.',
+      'No property reviews. Check the far end of the rail, pool barrier, alarms and exact block. The walk to the Galleria varies from 9 to 19 minutes.']
+  }[s.id]
+  if(!notes)return `<p>${s.note}</p><p class="caution">${s.catch}</p>`
+  return `<p>${notes[0]}</p><p class="caution">${notes[1]}</p>
+    <details class="card-extras"><summary>Full review and booking details</summary><p>${s.note}</p><p>${s.catch}</p></details>`
 }
 function card(s){
   return `<article class="card" id="card-${s.id}" tabindex="-1">${mosaic(s)}
     <div class="inner"><div class="split"><div>${title(s)}</div>${price(s)}</div>${facts(s)}
-    ${chips(s)}${orientation(s)}${metrics(s)}${neighborhoodNote(s)}${overview(stays,s.id)}<p>${s.note}</p><p class="caution">${s.catch}</p></div>
+    ${chips(s)}${orientation(s)}${metrics(s)}${neighborhoodNote(s)}${overview(stays,s.id)}${cardNotes(s)}</div>
     ${listed(s,'vote')?stayVoteStripHtml(s.id):''}
     <div class="actions">${score(s)}<button class="text" data-pair="${s.id}">Compare</button><a class="primary" href="${homeHref(s)}">Explore stay <span>→</span></a></div></article>`
 }
@@ -181,22 +210,67 @@ function researchLink(s){
     </div></article>`
 }
 const footnote='* Walk counts sample named places within ~800 m from approximate pins. Delivery counts reflect live Uber Eats & DoorDash checks (Dec 13 ET) — hover or tap any Indian delivery chip or Walk & delivery box to see exact restaurants. Miami times are rough drives from the area.'
+// Short, matched fields for the five family favorites. Prices, dates, chips and votes come from the full records.
+const atAGlance={
+  bw6:['Hollywood Beach','35 min','2 min to sand','Coffee, live music and 16 spots on foot.','Priciest stay. Six nights cost $26,203+.'],
+  'villa-del-sol':['Anna Maria','4½ hr','1 min to sand','Lowest total. Nine food stops nearby.','A long trip to Miami for NYE.'],
+  'mango-key':['Harbor Beach','43 min','11 min to sand','A covered porch, no canal and eight stops on foot.','Direct is nonrefundable. Check pool heat.'],
+  'middle-river-estate':['Fort Lauderdale','47 min','4 min drive to sand','Six kings and a glass rail along the river.','Dining is 9–19 min on foot. Check the rail ends.'],
+  'surfside-cove':['Surfside','28 min','18 min to sand','Bayfront dining and the shortest Miami drive.','Dining is 26–28 min on foot. Open pool steps.']
+}
+function quickBadges(s,compact=false){
+  const ind=deliveryChipInfo(s.delivery,delivery[s.id]),pool=poolInfo(s)
+  return `<em class="peek-chips">
+    ${ind?`<em class="peek-chip ${ind.cls}" title="${escape(ind.tip)}">${compact?'🍛 '+ind.count+' Indian':escape(ind.label)}</em>`:''}
+    ${pool?`<em class="peek-chip ${pool.cls}" title="${escape(pool.note)}">${compact?'🏊 '+escape(pool.short):escape(pool.label)}</em>`:''}
+    ${listed(s,'vote')?stayVoteStripHtml(s.id,{compact:true}):''}</em>`
+}
+function topTile(s){
+  const [town,drive,beach,why,trade]=atAGlance[s.id]
+  const n=placement(s).priority
+  return `<a class="favorite" href="${homeHref(s)}">
+    <div class="favorite-photo"><img src="${pic(s,s.hero[0]).thumb}" alt=""><b>${n}</b></div>
+    <div class="favorite-info">
+      <small>${town} · ${s.rooms.split(' ')[0]} BR</small><h3>${s.name}</h3>
+      <div class="favorite-rate"><strong>${dollars(s.price,!!s.restriction)}</strong> · ${s.nights} nights</div>
+      <small>${s.date}</small>
+      <div class="favorite-distance">🚗 ${drive} to Miami<br>🏖️ ${beach}</div>
+      <p>${why}</p><p class="trade">${trade}</p>
+      ${quickBadges(s,true)}
+      <small class="checked-on">${source(s).replace('Latitude Key Direct','Direct')}</small>
+    </div></a>`
+}
 function quickPick(s){
   const [,,trade]=highlights[s.id]||[s.tag,s.note,s.catch]
-  const ind=deliveryChipInfo(s.delivery,delivery[s.id])
-  const pool=poolInfo(s)
-  const badges=[
-    ind?`<em class="peek-chip ${ind.cls}">${escape(ind.label)}</em>`:'',
-    pool?`<em class="peek-chip ${pool.cls}">${escape(pool.label)}</em>`:'',
-    listed(s,'vote')?stayVoteStripHtml(s.id,{compact:true}):''
-  ].filter(Boolean).join('')
-  return `<button class="peek" data-scroll="card-${s.id}" type="button">
+  return `<a class="peek" href="${homeHref(s)}">
     <img src="${pic(s,s.hero[0]).thumb}" alt="">
     <span><small>${topPick(s)?'★ Top pick · ':''}${s.town} · ${s.joined?'Joined duplex':s.rooms.split(' ')[0]+' BR'}</small>
       <strong>${s.name}</strong>
-      <b>${dollars(s.price)} <i>· ${s.sand}</i></b>
-      ${badges?`<em class="peek-chips">${badges}</em>`:''}
-      <small>${source(s)}</small><small class="nearby-line">${locationLine(s)}</small><small class="trade">${warning(s)||trade}</small></span></button>`
+      <b>${dollars(s.price)} · ${s.nights} nights <i>· ${s.sand}</i></b>
+      ${quickBadges(s)}
+      <small>${s.date} · ${source(s)}</small><small class="nearby-line">${locationLine(s)}</small><small class="trade">${warning(s)||trade}</small></span></a>`
+}
+// Hendrick is a two-suite reference for the second tier only. It never enters the single-home ballot.
+function canalWarning(){
+  return `<div class="canal-warning"><strong>⚠️ Hendrick Key · Open canal edge</strong>
+    <p>No continuous railing is visible between the outdoor table and the canal. The pool is on the other side of the table. Verify barriers on both routes from both suites before considering it with a baby.</p></div>`
+}
+function hendrickPage(){
+  page.innerHTML=`<div class="line"><a href="#stays/second">← Second tier</a></div>
+    <h1>Hendrick Key</h1>${canalWarning()}
+    <section class="coast-review waterfront"><div class="coast-list single-reference">${waterfrontCard(hendrick,screened)}</div></section>`
+}
+function secondTier(){
+  return `<section class="second-intro">
+    <a class="canal-link" href="#stay/hendrick-key">
+      <img src="photos/hendrick-canal/00.webp" alt="Dining table beside the canal and pool">
+      <div>${canalWarning()}<p><b>${dollars(hendrick.total,true)} · 7 nights</b> · Dec 26 – Jan 2 · Airbnb · Checked Dec 13</p>
+      <p>🚗 ~44 min to Miami · 🚶 17–18 min to dinner · 🍛 2 Indian options · 🏊 Heated pool</p>
+      <small>Two suites with separate entrances · One booking · Outside the whole-home ballot</small>
+      <b>See Hendrick Key and all ${screened.filter(p=>p.folder===hendrick.folder).length} photos →</b></div>
+    </a><h2>Farther from Miami</h2>
+    <p>These five are near Gulf beaches and about ten hours from Miami by car. Pick one if the family is happy to spend New Year’s Eve locally.</p>
+  </section>`
 }
 function home(){
   const list=shortlist(stays,segment), pairs=shortlist(stays,'pairs')
@@ -204,7 +278,8 @@ function home(){
   const main=segment==='all', split=segment==='pairs', picks=segment==='picks'
   const summary={
     all:`${shortlist(stays,'house').length} whole homes and ${list.filter(s=>s.joined).length} connected duplex. Choose a photo to see the stay.`,
-    picks:'Our family’s approved picks. Check the dates and the group total for each home.',
+    picks:'Group totals include tax. Compare the dates first. Drives to downtown Miami assume light traffic.',
+    second:'Five Gulf Coast favorites plus Hendrick Key, where the canal railing is the concern.',
     new:'Properties with a saved Vrbo checkout for all ten guests. The card shows the selected quote across booking sites.',
     near:'Holiday traffic can push the drive to Miami past an hour.',
     gulf:'Allow extra time for the drive to Miami from the Gulf Coast.',
@@ -214,13 +289,15 @@ function home(){
   }
   page.innerHTML=`<section class="intro stay-head"><div><div class="kicker">Dec 26 – Jan 1 &nbsp;·&nbsp; ±1 day &nbsp; / &nbsp; 9 adults + 1 infant</div><h1>${filters[segment][0]}</h1>
     <p class="${split?'caution':''}">${summary[segment]}</p></div>
-    ${split?'<a class="primary" href="#stays">Stay together →</a>':`<a href="#map" class="primary">Map all ${total} stays ↗</a>`}</section>
-    <div class="filters stay-filters" aria-label="Filter stays">${join(Object.entries(filters).map(([key,[label]])=>`<button data-filter="${key}" aria-pressed="${segment===key}">${label} <b>${shortlist(stays,key).length}</b></button>`))}</div>
+    ${split?'<a class="primary" href="#stays/all">Stay together →</a>':`<a href="#map" class="primary">Map all ${total} stays ↗</a>`}</section>
+    <div class="filters stay-filters" aria-label="Filter stays">${join(Object.entries(filters).map(([key,[label]])=>`<button data-filter="${key}" aria-pressed="${segment===key}">${label} <b>${shortlist(stays,key).length+Number(key==='second')}</b></button>`))}</div>
     ${split?'':voterStatusBarHtml()}
-    ${main||picks?`<div class="pick-grid">${join(list.map(quickPick))}</div>
-    <div class="picks-more"><a href="#stays/pairs">${pairs.length} separate-unit alternatives →</a><a href="#rankings/bw6/original">Original ${site.options.length} options ↗</a></div>
+    ${segment==='second'?secondTier():''}
+    ${main||picks?`${picks?`<div class="favorite-grid">${join(list.map(topTile))}</div>`:`<div class="pick-grid">${join(list.map(quickPick))}</div>`}
+    <div class="picks-more">${picks?'<a href="#stays/second">Second tier · Hendrick Key and five Gulf Coast homes →</a>':''}<a href="#stays/pairs">${pairs.length} separate-unit alternatives →</a><a href="#rankings/bw6/original">Original ${site.options.length} options ↗</a></div>
     <div class="line"><h2>Inside the ${list.length} ${picks?'top picks':'stays'}</h2><a href="#rankings/${list[0]?.id||''}/${picks?'picks':'all'}">Rank these stays →</a></div>`:''}
-    <div class="cards">${join(list.map(card))}</div>
+    <div class="cards${picks?' top-cards':''}">${join(list.map(card))}</div>
+    ${picks?'<a class="second-shortcut" href="#stays/second">Second tier · Hendrick Key and five Gulf Coast homes →</a>':''}
     <p class="fine">${footnote}</p>
     <div class="picks-more"><a href="#research">See the search and pricing evidence →</a><a href="#rankings/bw6/original">Rank the original ${site.options.length} options →</a></div>
     ${split?`<section class="reference"><div><div class="kicker">The original favorite</div><h2>What happened to the W?</h2><p>602 and 709 both block Dec 27–29. All five windows overlap those dates. Ten Vrbo searches around the W yielded no confirmed pair. Lyfe and The Alexander offer direct beach access, with two kitchens per pair.</p><button data-pair="w" class="text">Compare W, Lyfe &amp; The Alexander →</button></div>${photosButton(get('w'),1,'','W · 709 balcony')}</section>`:''}`
@@ -246,7 +323,7 @@ function costs(s){
     ${s.extraQuote?`<div class="quote"><b>${link(s.extraQuote.url,s.extraQuote.channel)} · ${dollars(s.extraQuote.usd_total)} shown</b><small>${checked(s.extraQuote)} · ${s.extraQuote.note}</small><small class="warn">${overage(s.extraQuote.usd_total)}</small></div>`:''}
     <p>${s.risk}</p>
     ${s.travel?`<p>${s.travel}</p>`:''}
-    ${s.quotes.some(q=>q.channel==='Airbnb')?'<small>Airbnb showed full payment now and a 24-hour full-refund window. Recheck the deadline.</small>':''}
+    ${s.quotes.some(q=>q.channel==='Airbnb')?'<small>Airbnb quotes only · Airbnb showed full payment now and a 24-hour full-refund window. Recheck the deadline.</small>':''}
     <div class="links">${join(s.links.map(([name,url])=>link(url,name)))}</div></section>`
 }
 function area(s){
@@ -280,7 +357,7 @@ function route(i){
 }
 function waterAccess(s){
   if(!s.waterAccess)return ''
-  return `<section class="paper water-access"><h3>Where does the railing end?</h3>
+  return `<section class="paper water-access"><p class="kicker">Family rating · dining terrace railing ${s.railing}/10</p><h3>Where does the railing end?</h3>
     <div>${join(s.waterAccess.map(([id,caption])=>`<figure>${photosButton(s,id)}<figcaption>${escape(caption)}</figcaption></figure>`))}</div>
     <p>${escape(s.catch)}</p></section>`
 }
@@ -289,7 +366,7 @@ function detail(s){
   const alternatives=shortlist(stays).filter(a=>a.compareWith===s.id)
   const home=listed(s)&&get(s.compareWith)
   const split=isPair(s)||s.id==='w'
-  const back=split?'#stays/pairs':listed(s)?'#stays':'#research'
+  const back=split?'#stays/pairs':!listed(s)?'#research':topPick(s)?'#stays':placement(s)?.secondTier?'#stays/second':'#stays/all'
   page.innerHTML=`<div class="line"><a href="${back}">← ${split?'Two units':listed(s)?'Stays':'Research'}</a>${listed(s,'map')?`<a href="#map/${s.id}">On the map ↗</a>`:`<button class="map-jump" data-locate="${s.id}">Map ↗</button>`}${home?`<a class="text" href="#compare/${home.id},${s.id}">Compare with ${home.name} →</a>`:pending(s)?'<a href="#page-costs" data-anchor="page-costs">Quote ↓</a>':`<button class="text" data-pair="${s.id}">Compare stays →</button>`}</div>
     ${split?'<p class="short-stay">Separate units · The family would be split across different doors.</p>':''}
     ${pending(s)?'<p class="short-stay research-only">Research only · Awaiting approval for Stays.</p>':''}
@@ -337,7 +414,7 @@ function compare(){
   page.innerHTML=`${splitComparison()?'<p class="caution"><a href="#stays/pairs">← Two units</a> · Separate apartments may be on different floors. Check both bookings.</p>':''}<section class="intro"><div><div class="kicker">Side by side</div><h1>Picture the week</h1><p>Choose two or three stays. Tap any photo to see the full gallery.${group.length===3?'<span class="swipe-tip"> Swipe across to see the third stay.</span>':''}</p></div>
     <button class="text" id="count">${group.length===3?'Compare two':'Add a third'} →</button></section>
     <div class="comparison" style="--n:${group.length}"><div class="columns selectors">${join(group.map((s,i)=>`<select aria-label="Stay ${i+1}" data-choose="${i}">${join(optionsForComparison().map(v=>`<option value="${v.id}" ${v.id===s.id?'selected':''}>${v.name}${v.status||v.restriction?' · '+(v.status||v.restriction):''}</option>`))}</select>`))}</div>
-    <div class="columns comparephotos">${join(group.map(s=>photosButton(s,s.hero[0])))}</div>
+    <div class="columns comparephotos">${join(group.map(s=>`<a class="photo" href="${homeHref(s)}"><img src="${pic(s,s.hero[0]).src}" alt="${escape(s.name)}"><i class="ph-cap">${escape(s.name)} ↗</i></a>`))}</div>
     ${row('The essentials',s=>`${price(s)}<p>${s.date} · ${s.town}</p><b>${s.rooms} · ${s.joined?'adjoining units':s.units===1?'one home':'two units'}</b>${chips(s)}<p>${s.catch}</p>`)}
     ${splitComparison()?'':row('Family votes',s=>listed(s,'vote')?stayVoteStripHtml(s.id):'<small>Not on family ballot</small>')}
     ${row('On foot & by car · Miami times are estimates before holiday traffic',neighborhoodNote)}
@@ -350,7 +427,7 @@ function compare(){
 function openGallery(button){
   fromButton=button
   const s=button.dataset.screen?{
-    name:screened.find(v=>v.folder===button.dataset.screen)?.name||{surf:'Surf Side Beach House',coastal:'Coastal Sunset',delray:'Highland Beach Estate','surf-song':'Surf Song'}[button.dataset.screen],
+    name:screened.find(v=>v.folder===button.dataset.screen)?.name||{'hendrick-canal':'Hendrick Key',surf:'Surf Side Beach House',coastal:'Coastal Sunset',delray:'Highland Beach Estate','surf-song':'Surf Song'}[button.dataset.screen],
     pics:screened.filter(v=>v.folder===button.dataset.screen).map(p=>{
       const base='photos/'+p.folder+'/'+String(p.id).padStart(2,'0')
       return {...p,src:base+'.webp',thumb:base+'_t.webp'}
@@ -456,6 +533,14 @@ function render(preserveScroll=false){
     }
     invitation(location.hash)
     let [section,id,scope,group]=location.hash.slice(1).split('?')[0].split('/')
+    if(['stay','map','rankings','vote','compare'].includes(section)&&id&&scope!=='original'){
+      const canonical=stayIds(id.split(',')).join(',')
+      if(id!==canonical){
+        const prefix='#'+section+'/'
+        history.replaceState(null,'',prefix+canonical+location.hash.slice(prefix.length+id.length))
+        id=canonical
+      }
+    }
     // Old mixed comparisons and individual bookmarks stay readable inside Two units.
     if(section==='stays'&&id==='pairs'&&scope){
       if(scope==='compare'){section='compare';id=group}
@@ -466,17 +551,24 @@ function render(preserveScroll=false){
       history.replaceState(null,'',homeHref(get(id)))
     }
     if(section==='stay'&&get(id)?.units>1&&pending(get(id)))section='research'
-    if(section==='stays')segment=Object.hasOwn(filters,id)?id:'all'
+    if(section==='stays')segment=Object.hasOwn(filters,id)?id:'picks'
     if(section==='compare'){
       if(id){
         const ids=[...new Set(id.split(',').filter(x=>get(x)&&!pending(get(x))))]
+        if(ids.length===1&&canCompare(get(ids[0]))){
+          ids.push(shortlist(stays,'picks').find(s=>s.id!==ids[0]).id)
+          history.replaceState(null,'','#compare/'+ids.join(','))
+        }
         if(ids.length===2||ids.length===3){comparing=ids;save()}
       }else if(!comparing.every(x=>canCompare(get(x))))comparing=shortlist(stays,'picks').map(s=>s.id).slice(0,3)
       if(splitComparison())history.replaceState(null,'',compareHref())
     }
     const view=section==='stay'&&get(id)&&pending(get(id))?'detail':section==='compare'&&splitComparison()?'stays':!section?'home':['home','map','vote','compare','research','rankings'].includes(section)?section:'stays'
     document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+(view==='detail'?'research':view)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'))
-    if(view==='home')welcome(page,stays)
+    const special=section==='stay'&&id==='hendrick-key'
+    document.title=section==='stay'?(special?hendrick.name:get(id)?.name||'Beach week · Florida 2026'):'Beach week · Florida 2026'
+    if(special)hendrickPage()
+    else if(view==='home')welcome(page,stays)
     else if(view==='map')showMap(page,stays,id)
     else if(view==='vote')ballot(page,stays,id)
     else if(view==='rankings')showRankings(page,stays,site,id,scope)

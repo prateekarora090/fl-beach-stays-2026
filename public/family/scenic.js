@@ -1,6 +1,6 @@
 // Research only, Dec 13, 2026 ET. Quotes use USD unless labelled GBP.
-import {waterfrontHomes,ref,usd,coastGallery} from './waterfront.js?v=views1'
-import {alternatives} from './hendrick.js?v=views1'
+import {waterfrontHomes,ref,usd,coastGallery} from './waterfront.js?v=family5'
+import {alternatives} from './hendrick.js?v=family5'
 
 const previous=folder=>waterfrontHomes.find(c=>c.folder===folder)
 const food={

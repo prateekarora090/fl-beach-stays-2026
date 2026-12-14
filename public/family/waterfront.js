@@ -164,7 +164,7 @@ export const waterfrontHomes = [
     walk:'About 17–18 minutes down Hendricks Isle to Bombay Darbar and 19–20 minutes to Rocco’s Tacos. A decent walk for adults, longer with a stroller.',
     food:[[663952,0.6],[1595951,1.8],[35884737,1.8]],
     beds:'Two three-bedroom suites. Put two couples and adult nine downstairs, two couples upstairs. The first three beds show two kings and a single. Verify upstairs sizes and access.',
-    risk:'Separate entrances and no property reviews. No confirmed indoor connection. Check the upstairs route, pool fencing and whether the dock table seats everyone.',
+    risk:'Open canal edge. No continuous railing between the dining table, dock and pool is confirmed. Separate entrances and no property reviews. No confirmed indoor connection. Check the upstairs route, pool fencing and whether the dock table seats everyone.',
     refund:'Full refund before Dec 25 per preview.',
     note:'The host lists an adult maximum of six downstairs and four upstairs and requires a full holiday week. Price includes a $5,229.40 offer. Treat the beach as a drive.'
   }
@@ -181,7 +181,7 @@ export function coastGallery(c,screened){
   return `<div class="coast-gallery">${shots}</div>
     <button class="coast-album" data-screen="${c.folder}" data-index="0">View all ${photos.length} photos${c.folder==='utopia-canal'?' and floor plan':''} ↗</button>`
 }
-function card(c,screened){
+export function waterfrontCard(c,screened){
   const nearby=[c.nearby,c.extra].filter(Boolean).map(x=>ref(...x))
   const directions=ref('Drive to Bayfront',`https://www.google.com/maps/dir/?api=1&origin=${c.pin.join(',')}&destination=Bayfront+Park+Miami+FL&travelmode=driving`)
   const menus=c.food.map(([id,mi])=>`${ref(dishes[id][0],'https://www.doordash.com/store/'+id)} · ${mi} mi · ${dishes[id][1]}`)
@@ -212,7 +212,7 @@ export function waterfrontReview(screened){
   const weekly=waterfrontHomes.filter(c=>c.week)
   const main=['tiki-canal','seven-canal','hallandale-canal','south-lake','loft-canal','sunset-canal','utopia-canal','kayak-canal','dania-canal'].map(k=>homes.find(c=>c.folder===k))
   const jump=c=>`<option value="wf-${c.folder}">${c.name} · ${c.drive} min to Miami</option>`
-  const group=rows=>`<div class="coast-list">${rows.map(c=>card(c,screened)).join('')}</div>`
+  const group=rows=>`<div class="coast-list">${rows.map(c=>waterfrontCard(c,screened)).join('')}</div>`
   return `<section class="coast-review waterfront">
     <div class="kicker">Research · Dec 26, 2026 – Jan 1 or 2, 2027 · 9 adults + 1 infant · $25,000 limit</div>
     <h1>Waterfront homes near Miami</h1>
