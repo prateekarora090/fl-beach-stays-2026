@@ -1,9 +1,9 @@
-import {outlook,outing} from './shore.js?v=mrmk3'
-import {neighborhoods,locationLine,neighborhoodNote} from './neighborhoods.js?v=mrmk3'
+import {outlook,outing} from './shore.js?v=mrmk4'
+import {neighborhoods,locationLine,neighborhoodNote} from './neighborhoods.js?v=mrmk4'
 import {delivery,menus,foodScore} from './food-check.js?v=cove1'
 import {deliveryChipHtml} from './delivery.js?v=deliv1'
-import {poolChipHtml,poolInfo} from './pools.js?v=mrmk3'
-import {dimensions} from './rankings.js?v=mrmk3'
+import {poolChipHtml,poolInfo} from './pools.js?v=mrmk4'
+import {dimensions} from './rankings.js?v=mrmk4'
 import {pending,listed} from './shortlist.js?v=picks3'
 
 // Same scene order across homes. Each number refers to the credited photo ID.
@@ -173,8 +173,8 @@ const additions=[
     take:'THE standout railed-waterfront match to Hendrick Key: clear-glass seawall panels between white concrete piers + wrought-iron side fence, 6 King suites / 7.5 baths, formal 10-seat marble dining room, dark-wood executive office, elliptical gym, putting green, heated pool + spa, 5m drive to Moksha Indian & 47m off-peak to Miami ($15,312 6n / $17,742 7n USD)!',
     beds:'Six bedrooms = SIX KING BEDS (7.5 baths incl. jetted-tub spa bath): every couple + adult 9 gets a private King suite with one spare.',
     caveat:'Quiet street (0 food inside 10m; Galleria/Starbucks 17–19m walk / 3m drive; Federal Hwy cafes sit across river). 0 Vrbo reviews yet; smoke/CO alarms not reported & no crib/high chair listed; ask host for video confirming far-right glass seawall closes flush + pool door alarms; 50% refund before Dec 19.'},
-  {id:'mango-key',shots:[0,2,18,24,35,38],tag:'Same host as Hendrick Key · No canal · $16.5k direct / $17.6k Airbnb (7n)',short:'Mango Key (No Canal)',extra:'10-Seat Indoor',route:'Harbor Beach Pin',access:'No canal · 13m walk (1–2m cart)',
-    take:'EXACT SAME luxury operator (Latitude Key) everyone loved on Hendrick Key, on a landlocked Harbor Beach lot (zero canal—see aerial #38!) with unbeatable San-Diego indoor-outdoor flow: wall-to-wall sliders from 10-seat indoor table onto 8-seat covered porch, huge heated pool + hot tub, primary home gym, Pack ’n Play + high chair, 9m walk to Sea Level, 13m walk to FLL Beach, 6m drive to Bombay DARBAR & 43m off-peak to Miami!',
+  {id:'mango-key',shots:[0,2,18,24,35,38],tag:'Same host as Hendrick Key · No canal · $16.5k direct / $17.6k Airbnb (7n)',short:'Mango Key (No Canal)',extra:'10-Seat Indoor',route:'Harbor Beach Pin',access:'No canal · 11m beach (1–2m cart)',
+    take:'EXACT SAME luxury operator (Latitude Key) everyone loved on Hendrick Key, on a landlocked Harbor Beach lot (zero canal—see aerial #38!) with unbeatable San-Diego indoor-outdoor flow: wall-to-wall sliders from 10-seat indoor table onto 8-seat covered porch, huge heated pool + hot tub, primary home gym, Pack ’n Play + high chair, 8 mapped restaurants/cafés within 9–10m (Pier Sixty-Six & Marriott) + 3 more at B Ocean (12m), 6m drive to Bombay DARBAR & 43m off-peak to Miami!',
     beds:'Five bedrooms / 4.5 baths (verbatim Airbnb): 4 private King suites + BR5 with TWO Queen beds (6 beds total; bathtub in BR5). Zero extra-guest fee for 10.',
     caveat:'4.2★ (5 Airbnb rev: 4 are 5★ incl. 2 last week; 1 Oct ’26 1★ for broken pool/spa heater & refund dispute). Direct ($16,530) saves $1,065 vs Airbnb ($17,595) BUT is 100% NON-REFUNDABLE within 60 days, while Airbnb gives 24-hr cancel, partial refund before Dec 19 & AirCover! Confirm working pool heater, mesh pool fence & boat-access boilerplate in writing.'},
   {id:'victoria-park-luxe',shots:[3,0,12,1,9,8],tag:'Airbnb Luxe · 0.28 mi from Hendrick Key · No canal',short:'Victoria Park Luxe',extra:'Loggia',route:'Dining Glass',access:'No canal · 15m Las Olas',
