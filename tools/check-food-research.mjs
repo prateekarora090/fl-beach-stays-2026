@@ -97,6 +97,8 @@ for(const {s:home,dates,indian,walk,tests,r} of items){
     assert.equal(walk,'Dining ~26–28 min')
     assert(tests.includes('indian')&&!tests.includes('safewater')&&!tests.includes('lively'))
     assert.deepEqual(home.waterAccess.map(([id])=>id),[1,2,7])
+  }else if(home.id==='middle-river-estate'){
+    assert.equal(walk,'0 in 10m · Galleria 17–19m')
   }else assert(walk.includes('unclear')||walk===home.local.food.filter(f=>f.m<=400).length+' in 5 min · '+home.local.food.length+' in 10 min')
   assert.equal(tests.includes('close'),home.local.food.filter(f=>f.m<=400).length>=3)
   if(tests.includes('shore'))assert(home.units===1&&home.sand==='Direct beach'&&tests.includes('lively')&&home.evidence.checkout>='2027-01-01'&&home.price<=25000)
