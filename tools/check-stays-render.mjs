@@ -2,7 +2,7 @@
 // No browser packages, remote requests, personal votes or user storage required.
 import {readFileSync} from 'node:fs'
 import assert from 'node:assert/strict'
-const page={innerHTML:'',addEventListener(){},querySelector:sel=>sel==='#map'?{innerHTML:''}:null}
+const page={innerHTML:'',addEventListener(){},querySelector:sel=>sel==='#map'||sel==='[data-anchor="page-costs"]'?{innerHTML:''}:null}
 const stub=()=>({innerHTML:'',addEventListener(){},querySelector(){return null},querySelectorAll(){return []}})
 globalThis.document={querySelector:sel=>sel==='#page'?page:stub(),querySelectorAll:()=>[],addEventListener(){},body:{append(){}},createElement:()=>({})}
 globalThis.location={hash:'#stays'}
@@ -43,6 +43,12 @@ assert.match(open('#compare/bw6,villa-del-sol,alexander'),/Separate apartments/)
 assert.match(location.hash,/^#stays\/pairs\/compare\//)
 assert(!open('#compare').includes('The Alexander'))
 assert.match(open('#compare/villa-del-sol,happy-ours'),/5 nights only/)
+const cove=open('#stay/surfside-cove')
+assert.doesNotMatch(cove,/🛗 Elevator/)
+assert.match(cove,/step-free access unverified/)
+assert.match(cove,/Where does the railing end/)
+assert.match(cove,/4 Indian · DoorDash/)
+assert.match(cove,/All 32 photos/)
 console.log('Verified Stays rendering, eight filters, price labels and old comparison links.')
 
 const {neighborhoods,locationLine,neighborhoodNote}=await import('../public/family/neighborhoods.js')
