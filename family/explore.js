@@ -1,8 +1,8 @@
-import {locationLine} from './neighborhoods.js?v=fll5'
-import {label} from './evidence.js?v=fll5'
+import {locationLine} from './neighborhoods.js?v=walk1'
+import {label} from './evidence.js?v=walk1'
 import {locator,mapRow} from './locator.js?v=deliv1'
 import {shortlist,together} from './shortlist.js?v=picks3'
-import {poolInfo} from './pools.js?v=fll5'
+import {poolInfo} from './pools.js?v=walk1'
 
 // Separate overlapping map labels at state scale. Leader lines end on the
 // unmodified stay coordinates. Recompute screen offsets after pan or zoom.
