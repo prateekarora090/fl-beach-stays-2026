@@ -72,6 +72,24 @@
     },
     {
       "id": "bw6",
+      "channel": "Vrbo",
+      "checkin": "2026-12-27",
+      "checkout": "2027-01-01",
+      "nights": 5,
+      "short_stay": true,
+      "adults": 9,
+      "children": "1 (age 1)",
+      "usd_before_tax": 19474.04,
+      "usd_tax": 2457.79,
+      "usd_total": 21931.83,
+      "usd_deposit_refundable": 500,
+      "refund": "Nonrefundable. A separate $500 refundable deposit at the property brings the cash total to $22,431.83.",
+      "stage": "Vrbo checkout preview for nine adults and one infant. Includes displayed fees and tax. No request sent.",
+      "checked_local_date": "2026-12-13",
+      "url": "https://www.vrbo.com/3003845?chkin=2026-12-27&chkout=2027-01-01&adults=9&children=1_1"
+    },
+    {
+      "id": "bw6",
       "channel": "Airbnb",
       "checkin": "2026-12-25",
       "checkout": "2026-12-31",
@@ -776,7 +794,7 @@
       "refund": "Confirm cancellation terms on Vrbo twin; Airbnb offers 24-hour full refund."
     },
     {
-      "id": "hollywood-broadwalk-pool",
+      "id": "bw6",
       "channel": "Vrbo",
       "checkin": "2026-12-26",
       "checkout": "2027-01-01",

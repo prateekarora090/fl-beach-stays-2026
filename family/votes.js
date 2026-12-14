@@ -1,6 +1,7 @@
 // Per-person family voting store (5 votes max per person), self-identification
 // dialog with iam<name> unlock, Myra's tiny traveler badges, and timestamped
 // URL-fragment + family-chat vote merging across devices.
+import {stayId as canonicalId,stayIds,stayName} from './identity.js'
 const STORE_KEY = 'beach-family-votes-v2'
 const ACTIVE_KEY = 'beach-family-voter-v2'
 export const MAX_VOTES = 5
@@ -62,7 +63,7 @@ function sanitizeState(raw) {
   for (const m of ROSTER) {
     const entry = raw[m.id]
     if (!entry) continue
-    const picks = [...new Set((Array.isArray(entry.picks) ? entry.picks : []).filter(x => typeof x === 'string' && x))].slice(0, MAX_VOTES)
+    const picks = stayIds((Array.isArray(entry.picks) ? entry.picks : []).filter(x => typeof x === 'string' && x)).slice(0, MAX_VOTES)
     const ts = Number.isFinite(entry.ts) ? Math.floor(entry.ts) : 0
     if (picks.length || ts > 0) out[m.id] = {picks, ts}
   }
@@ -111,11 +112,13 @@ export function getVoterPicks(memberId) {
 }
 
 export function getStayVoters(stayId) {
+  stayId = canonicalId(stayId)
   const all = getAllVotes()
   return ROSTER.filter(m => (all[m.id]?.picks || []).includes(stayId))
 }
 
 export function toggleVote(stayId, memberId = getActiveVoter()?.id) {
+  stayId = canonicalId(stayId)
   const m = memberById(memberId)
   if (!m) return {ok:false, reason:'auth', picks:[], remaining:MAX_VOTES}
   const all = getAllVotes()
@@ -184,7 +187,7 @@ export function decodeVoteState(token) {
       if (!member) continue
       const rest = part.slice(colon + 1)
       const [idsStr, tsStr] = rest.split('@')
-      const picks = [...new Set((idsStr || '').split(',').filter(Boolean))].slice(0, MAX_VOTES)
+      const picks = stayIds((idsStr || '').split(',').filter(Boolean)).slice(0, MAX_VOTES)
       const ts = Number(tsStr) || 1
       out[member.id] = {picks, ts}
     }
@@ -280,7 +283,7 @@ export function importVotesFromText(text, homes) {
     if (!member) continue
     const names = m[2].split(/[,;·]/).map(s => s.trim()).filter(Boolean)
     for (const stayText of names) {
-      const home = homes.find(h => norm(h.name) === norm(stayText) || norm(h.id) === norm(stayText))
+      const home = homes.find(h => norm(h.name) === norm(stayName(stayText)) || norm(h.id) === norm(canonicalId(stayText)))
       if (!home) continue
       if (!perMember.has(member.id)) perMember.set(member.id, new Set())
       const set = perMember.get(member.id)

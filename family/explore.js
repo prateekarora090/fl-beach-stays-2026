@@ -1,8 +1,9 @@
-import {locationLine} from './neighborhoods.js?v=walk1'
-import {label} from './evidence.js?v=walk1'
+import {delivery} from './food-check.js?v=family5'
+import {locationLine} from './neighborhoods.js?v=family5'
+import {label} from './evidence.js?v=family5'
 import {locator,mapRow} from './locator.js?v=deliv1'
-import {shortlist,together} from './shortlist.js?v=picks3'
-import {poolInfo} from './pools.js?v=walk1'
+import {shortlist,together} from './shortlist.js?v=family5'
+import {poolInfo} from './pools.js?v=family5'
 
 // Separate overlapping map labels at state scale. Leader lines end on the
 // unmodified stay coordinates. Recompute screen offsets after pan or zoom.
@@ -54,7 +55,7 @@ export function showMap(page,stays,id){
     history.replaceState(null,'',mode==='all'?'#map':'#map/'+s.id+(mode==='region'?'/region':''))
     const pool=poolInfo(s)
     note.innerHTML=`<div><a href="#stay/${s.id}">${s.name} →</a><b>${price(s)}</b></div>
-      <p>${s.town} · ${s.rooms.split(' · ')[0]} · ${s.sand} · ${s.local.food.length?s.local.food.length+' food stops nearby':'food walk unconfirmed'}${s.delivery?` · 🍛 ${s.delivery.indian_total} Indian delivery`:''}${pool?` · ${pool.label}`:''}</p>
+      <p>${s.town} · ${s.rooms.split(' · ')[0]} · ${s.sand} · ${s.local.food.length?s.local.food.length+' food stops nearby':s.foodCheck?'no stops mapped in 10 min':'food walk unconfirmed'}${s.delivery?` · 🍛 ${s.delivery.indian_total} Indian delivery`:delivery[s.id]?` · 🍛 ${delivery[s.id].indian.length} Indian (DoorDash)`:''}${pool?` · ${pool.label}`:''}</p>
       <small class="nearby-line">${locationLine(s)}</small><small>${s.date} · ${label(s)}</small>`
     for(const b of places)b.setAttribute('aria-pressed',b.dataset.place===s.id)
     for(const b of el.querySelectorAll('.atlas-pin'))b.setAttribute('aria-pressed',b.dataset.stay===s.id)

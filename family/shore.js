@@ -21,7 +21,6 @@ export const outlook={
   'french-kiss':'Gulf and pool','burnt-bottom':'Poolside counter',
   'perfect-view':'Deck facing pier','azure-201':'Resort balcony',
   'pugsys-paradise':'Raised beach table',
-  'hollywood-broadwalk-pool':'Heated backyard pool',
   'toast-to-the-coast':'Gulf porch and ocean pool',
   'winston-at-rosemary':'Private pool and putting green',
   'white-haven-rosemary':'Small porch and shared pool',
@@ -59,7 +58,7 @@ const events=[
     'Plan a ride south for the nightly family celebration. Allow extra time for parking.'],
   [['modern-oceana'],'Treasure Island Beach Trail','https://treasureislandbeachtrail.com/',
     'The paved mile along the shore is a separate outing to the north. Check access with a stroller.'],
-  [['bw6','surfside-house','hollywood-broadwalk-pool','hollywood-north-lake-7br','hollywood-modern-6br','hollywood-beach-villa','hollywood-lakes-8br','hollywood-playground-5br','hollywood-young-circle-6br'],'Hollywood Beach Theatre','https://www.hollywoodfl.org/calendar.aspx?CID=27%2C28%2C37&month=12&view=list&year=2026',
+  [['bw6','surfside-house','hollywood-north-lake-7br','hollywood-modern-6br','hollywood-beach-villa','hollywood-lakes-8br','hollywood-playground-5br','hollywood-young-circle-6br'],'Hollywood Beach Theatre','https://www.hollywoodfl.org/calendar.aspx?CID=27%2C28%2C37&month=12&view=list&year=2026',
     'Walk along the Broadwalk to the Johnson Street stage. Music runs 7–9 pm Dec 27, 30 and 31.'],
   [['seven-isles-8br','saltaire-key','luna-seven-isles','all-glass-las-olas','middle-river-estate','mango-key','victoria-park-luxe','rio-vista-5king','lbts-pickleball-6br'],'Las Olas & FLL Orange Bowl Downtown NYE','https://www.fortlauderdale.gov/government/departments-i-z/parks-and-recreation/special-events/downtown-countdown',
     'Free family street festival, kids’ zone and midnight Anchor Drop in Downtown Fort Lauderdale on Dec 31, plus daily dining along Las Olas Blvd.'],
@@ -89,6 +88,5 @@ export function outing(s){
   let route=''
   if(name==='Pier Park')route=s.id==='perfect-view'?' Check crossing closures and bedroom noise. Visibility from the deck is uncertain.':' Plan a separate trip to the pier.'
   if(name==='Flagler Avenue')route=s.id==='flagler-patio'?' Allow more than 10 minutes on foot to the avenue.':' Plan a ride north.'
-  if(s.id==='bw6')route=' Also Dec 26.'
   return `<p class="porch-outing"><strong>Trip week</strong> · <a href="${url.replaceAll('&','&amp;')}" target="_blank" rel="noreferrer">${name} ↗</a> · ${description}${route}</p>`
 }

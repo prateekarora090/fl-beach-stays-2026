@@ -1,8 +1,9 @@
-import {source,warning,label} from './evidence.js?v=lively6'
-import {shortlist,highlights,topPick} from './shortlist.js?v=picks3'
-import {deliveryChipHtml} from './delivery.js?v=deliv1'
-import {poolChipHtml} from './pools.js?v=lively6'
-import {ROSTER,MAX_VOTES,getActiveVoter,getAllVotes,getVoterPicks,getStayVoters,clearVoterPicks,tallyByStay,voterPillsHtml,voterStatusBarHtml,myraArtwork,shareVoteUrl,formatMemberVoteMessage,importVotesFromText,showVoteToast} from './votes.js?v=vote2'
+import {stayName} from './identity.js'
+import {source,warning,label} from './evidence.js?v=family5'
+import {shortlist,highlights,topPick} from './shortlist.js?v=family5'
+import {deliveryChipHtml} from './delivery.js?v=family5'
+import {poolChipHtml} from './pools.js?v=family5'
+import {ROSTER,MAX_VOTES,getActiveVoter,getAllVotes,getVoterPicks,getStayVoters,clearVoterPicks,tallyByStay,voterPillsHtml,voterStatusBarHtml,myraArtwork,shareVoteUrl,formatMemberVoteMessage,importVotesFromText,showVoteToast} from './votes.js?v=family5'
 // Family landing page, optional invitation fragment, and per-person family voting.
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 const usd=n=>'$'+Math.round(n).toLocaleString('en-US')
@@ -41,7 +42,7 @@ export function welcome(page,stays){
         <div class="kicker">Florida &nbsp; / &nbsp; Dec 26, 2026 – Jan 1, 2027</div>
         <h1>Beach week,<br><i>together.</i></h1>
         <p>Welcome, family! Let’s find a place where we can walk to coffee, wander down to the sand and all come home for dinner.</p>
-        <div class="hello-actions"><a class="primary" href="#stays/picks">See ${shortlist(stays,'picks').length} top picks <span>→</span></a><a href="#stays">Browse all ${homes.length}</a><a href="#map">View map</a></div>
+        <div class="hello-actions"><a class="primary" href="#stays/picks">See ${shortlist(stays,'picks').length} top picks <span>→</span></a><a href="#stays/all">Browse all ${homes.length}</a><a href="#map">View map</a></div>
       </div>
       <div class="feature-frame"><div id="featured" aria-live="polite"></div>
         <div class="feature-nav"><button type="button" aria-label="Previous featured stay" data-step="-1">←</button>
@@ -49,7 +50,7 @@ export function welcome(page,stays){
         <button type="button" aria-label="Next featured stay" data-step="1">→</button></div>
       </div>
     </section>
-    <div class="trip-stats"><span><b>9 adults</b> + 1 little explorer</span><span><b>6 nights</b> with a day of flexibility</span><span><b>~$25k</b> for everyone</span><span><b>${homes.length} stays</b> across two coasts</span></div>
+    <div class="trip-stats"><span><b>9 adults</b> + 1 little explorer</span><span><b>5–7 nights</b> over New Year’s</span><span><b>~$25k</b> for everyone</span><span><b>${homes.length} stays</b> across two coasts</span></div>
     <section class="tour">
       <div class="kicker">A quick tour</div><h2>Where would you like to start?</h2>
       <div class="tour-tabs">${tabs.map(([href,name,line])=>`<a href="#${href}"><div>${icons(href)}<span>↗</span></div><h3>${name}</h3><p>${line}</p></a>`).join('')}</div>
@@ -117,7 +118,7 @@ export function countVotes(text,homes){
   for(const line of text.split(/\r?\n/)){
     const m=line.match(/[🌊🌸]\s*([^→]+?)\s*→\s*(.+?)\s*$/u)
     if(!m)continue
-    const home=homes.find(h=>h.name===m[2])
+    const home=homes.find(h=>h.name===stayName(m[2]))
     const name=clean(m[1]).toLowerCase()
     if(name&&home)latest.set(name,home.id)
   }
@@ -209,7 +210,7 @@ export function ballot(page,stays,preferred){
       <div class="vote-choices">
         <div class="vc-section-head">
           <h2>All ${homes.length} main stays</h2>
-          <small>${active?`Tap ❤️ to toggle ${active.isKid?'Myra’s':'your'} picks (${activePicks.length}/${MAX_VOTES} used)`:'Tap any stay to sign in & vote'}</small>
+          <small>${active?`Tap ❤️ to toggle ${active.isKid?'Myra’s':'your'} picks (${activePicks.length}/${MAX_VOTES} used)`:'Use ❤️ Vote to sign in'}</small>
         </div>
         ${homes.map(s=>{
           const voters=getStayVoters(s.id)
@@ -282,7 +283,7 @@ export function ballot(page,stays,preferred){
           <p id="vote-status" role="status">Every person gets up to ${MAX_VOTES} votes.</p>
         `}
         <div class="vp-nav-links">
-          <a href="#stays">← Browse all ${homes.length} stays</a>
+          <a href="#stays/all">← Browse all ${homes.length} stays</a>
           <a href="#stays/picks">${shortlist(stays,'picks').length} top picks →</a>
         </div>
       </aside>
