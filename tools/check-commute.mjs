@@ -1,0 +1,86 @@
+// Automated integrity, rendered-DOM, voting & 42-photo parity verifier for public/commute/
+import assert from 'node:assert/strict'
+import { execFileSync } from 'node:child_process'
+import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs'
+import path from 'node:path'
+
+// 1. JS syntax checks
+for (const f of ['public/commute/commute.js', 'public/commute/votes.js', 'public/commute/data/commute-data.js']) {
+  execFileSync(process.execPath, ['--check', f], { stdio: 'inherit' })
+}
+
+// 2. Structured data & 42-photo disk parity
+const mod = await import(path.resolve('public/commute/data/commute-data.js'))
+const {
+  MAPS, OPTIONS, FLOATING_PORTS_INFO, PWC_VENDOR_LEDGER,
+  DOCK_PLATFORM_LEDGER, SCENARIO_SHOWDOWN, HOUSE_COMPARISON, ALL_PHOTOS
+} = mod
+
+const diskPhotos = readdirSync('public/commute/photos').filter(f => !f.startsWith('.')).sort()
+assert.equal(diskPhotos.length, 42, `Expected 42 photos on disk, found ${diskPhotos.length}`)
+assert.equal(ALL_PHOTOS.length, 42, `Expected 42 entries in ALL_PHOTOS, found ${ALL_PHOTOS.length}`)
+
+for (const file of diskPhotos) {
+  const full = path.join('public/commute/photos', file)
+  assert.ok(existsSync(full) && statSync(full).size > 5000, `Missing or corrupt image: ${file}`)
+}
+
+// 3. Execute ACTUAL public/commute/commute.js render in Node DOM harness
+const appEl = { innerHTML: '', addEventListener() {}, querySelector() { return null }, querySelectorAll() { return [] } }
+const stub = () => ({ innerHTML: '', value: '', style: {}, open: false, showModal() {}, close() {}, focus() {}, addEventListener() {}, querySelector() { return null }, querySelectorAll() { return [] }, setAttribute() {}, classList: { toggle() {} } })
+const storage = new Map()
+globalThis.window = {
+  addEventListener() {},
+  localStorage: {
+    getItem: k => storage.has(k) ? storage.get(k) : null,
+    setItem: (k, v) => storage.set(k, String(v)),
+    removeItem: k => storage.delete(k)
+  }
+}
+globalThis.location = { hash: '', search: '', pathname: '/commute/', href: 'https://prateekarora090.github.io/fl-beach-stays-2026/commute/' }
+globalThis.history = { replaceState() {} }
+globalThis.document = {
+  getElementById: id => id === 'app' ? appEl : stub(),
+  querySelector: () => stub(),
+  querySelectorAll: () => [],
+  addEventListener() {}
+}
+
+await import(path.resolve('public/commute/commute.js'))
+const html = appEl.innerHTML
+assert.ok(html.length > 40000, `Rendered HTML suspiciously short: ${html.length} bytes`)
+assert.ok(!html.includes('undefined'), 'Rendered HTML contains literal "undefined"')
+assert.ok(!html.includes('NaN'), 'Rendered HTML contains literal "NaN"')
+
+// 4. Verify EVERY SINGLE ONE of the 42 photos is rendered as an <img src="photos/..."> in the live DOM!
+const renderedImgs = new Set(Array.from(html.matchAll(/<img\s+src="photos\/([^"]+)"/g), m => m[1]))
+const missingInDom = diskPhotos.filter(f => !renderedImgs.has(f))
+assert.deepEqual(missingInDom, [], `Photos missing from rendered <img> DOM: ${missingInDom.join(', ')}`)
+
+// 5. Verify all cards, sections, tables & 10 family members rendered
+const cardMatches = Array.from(html.matchAll(/<article class="opt-card"/g))
+assert.equal(cardMatches.length, OPTIONS.length, `Expected ${OPTIONS.length} rendered option cards, got ${cardMatches.length}`)
+for (const member of ['Prateek', 'Shreya', 'UT (Utkarsh)', 'VB (Vaishali)', 'Myra', 'Pankaj', 'Seema', 'Simran', 'SP Singh', 'Tanuja Singh']) {
+  assert.ok(html.includes(member), `Missing family roster member in rendered DOM: ${member}`)
+}
+
+// 6. Verify voting module round-trip + isolated localStorage key
+const votes = await import(path.resolve('public/commute/votes.js'))
+assert.equal(votes.verifyPassword('prateek', 'iamprateek'), true)
+assert.equal(votes.verifyPassword('prateek', 'wrong'), false)
+votes.setActiveVoter('prateek')
+const v1 = votes.toggleVote('seadoo-switch', 'prateek')
+assert.equal(v1.ok, true)
+assert.equal(v1.voted, true)
+const token = votes.encodeVoteState()
+assert.ok(token.length > 5, 'Vote share token empty')
+const decoded = votes.decodeVoteState(token)
+assert.deepEqual(decoded.prateek.picks, ['seadoo-switch'])
+assert.ok(storage.has('beach-commute-votes-v1'), 'Must save under isolated beach-commute-votes-v1 key')
+assert.ok(!storage.has('beach-family-votes-v2'), 'Must never touch family house votes key')
+
+// 7. Verify HTML shell references exact CSS/JS files
+const indexHtml = readFileSync('public/commute/index.html', 'utf8')
+assert.ok(indexHtml.includes('commute.css') && indexHtml.includes('commute.js'))
+
+console.log(`check-commute.mjs PASSED: rendered ${html.length} chars, ${cardMatches.length} option cards, ${renderedImgs.size}/42 rendered <img> tags, 10/10 family voters, voting round-trip verified.`)
