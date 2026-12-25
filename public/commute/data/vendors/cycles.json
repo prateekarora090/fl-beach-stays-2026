@@ -58,6 +58,20 @@
         "checkedAt": "2026-12-25T16:20:10Z",
         "url": "https://www.bikeduderentals.com/delivery/",
         "note": "Both legs are included on 3+ days within ten miles of downtown. Delivery time agreed by text that morning. No walk-ins."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:25:24Z",
+        "url": "https://www.bikeduderentals.com/pricing/",
+        "note": "Independent review · Six-day cruiser and city bases are $120 and $150. The $270 sum excludes the original $35.10 in checkout charges. No simultaneous stock recheck.",
+        "review": "repeat"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:20:22Z",
+        "url": "https://www.bikeduderentals.com/faq/",
+        "note": "Independent review · Within 48 hours full charges apply. For Dec 27 morning, the cutoff has passed as of Dec 25 late morning. Collection requires advance coordination.",
+        "review": "repeat"
       }
     ]
   },
@@ -173,6 +187,20 @@
         "checkedAt": "2026-12-25T16:20:10Z",
         "url": "https://ezebike.us/electric-bike-rental-fort-lauderdale",
         "note": "Advertises pedal-assist Aventon bikes and discounts for 2–6 days. This check confirms equipment only. The earlier calendar subtotal still needs a live refresh."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:20:45Z",
+        "url": "https://ezebike.us/rentals/ebike-rental-fort-lauderdale",
+        "note": "Independent review · A four-hour outing for two starts at $130. Free delivery extends three miles north and south of Las Olas Blvd. Verify address, rider ID and final total. No new six-day checkout.",
+        "review": "repeat"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:20:45Z",
+        "url": "https://www.flsenate.gov/Laws/Statutes/2026/316.20655",
+        "note": "Independent review · Florida §316.20655 exempts qualifying e-bikes from driver licensing but allows local restrictions. Check the actual class label and vendor contract.",
+        "review": "repeat"
       }
     ]
   },
@@ -249,6 +277,13 @@
         "checkedAt": "2026-12-25T16:20:10Z",
         "url": "https://funeride.com/",
         "note": "Operator site still advertises delivery. It does not resolve the promotional price mismatch or confirm a pair for Dec 27."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:20:22Z",
+        "url": "https://funeride.com/",
+        "note": "Independent review · Operator lists Pier Sixty-Six and a mailing-list promotion. No proof the promotion applies to both riders or the holiday window. Keep the booking-form conflict.",
+        "review": "repeat"
       }
     ]
   },
@@ -311,6 +346,13 @@
         "checkedAt": "2026-12-25T16:20:10Z",
         "url": "https://fortlauderdalebeachgolfcart.com/wp/ebike-rental/",
         "note": "Additional rate page shows Step Thru at $59 for 4 hours, $119 for 24 hours, $159 for 3 days and $249 for a week. Two weekly bases are $498. Fat Tire is priced separately."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:20:45Z",
+        "url": "https://fortlauderdalebeachgolfcart.com/wp/ebike-rental/",
+        "note": "Independent review · A second page from the same operator lists $249 per step-through for a week. $498 for a pair is a base calculation only. No stock or transport costs rechecked.",
+        "review": "repeat"
       }
     ]
   },
@@ -342,6 +384,20 @@
         "checkedAt": "2026-12-25T16:20:10Z",
         "url": "https://www.flwowrentals.com/faqs",
         "note": "FAQ also requires a license at age 18+. On weekends the office closes and the service arranges a meeting point. Check terms for this specific product."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:20:22Z",
+        "url": "https://www.flwowrentals.com/shop/p/electric-kick-scooter-rentals-50day",
+        "note": "Independent review · Operator still lists $50 a day and requires a car driver license. No evidence of an exception for an unlicensed rider.",
+        "review": "repeat"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:20:45Z",
+        "url": "https://www.flsenate.gov/Laws/Statutes/2026/316.2128",
+        "note": "Independent review · Florida §316.2128(3) exempts qualifying motorized scooters from a driver license. Local ordinances and private rental rules remain distinct.",
+        "review": "repeat"
       }
     ]
   },
@@ -958,6 +1014,58 @@
         "checkedAt": "2026-12-25T16:20:28Z",
         "url": "https://hollywoodbikeshack.com/",
         "note": "Adult trikes listed separately at $25/hour. Standard electric-bike rates belong to different products."
+      }
+    ]
+  },
+  {
+    "id": "friend-buzz-week",
+    "vendor": "FriendWithA",
+    "modes": [
+      "stepthrough-ebike"
+    ],
+    "product": "Buzz Cerana 2 · local peer listing",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 200,
+      "unit": "1 e-bike · advertised week · fees and delivery extra"
+    },
+    "pro": "Listing also offers $40 for 24 hours. Delivery starts at $10. A potentially cheaper single-rider option.",
+    "con": "One listing cannot establish paired supply. Exact pickup follows acceptance. Identity check, fees, gear and security hold unresolved.",
+    "next": "Reprice the Dec 27–Jan 1 window, confirm a second matching bike, frame fit, throttle class, helmets, lights, locks, charger and ID for non-drivers.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:20:45Z",
+        "url": "https://friendwitha.com/rentals/all/fort-lauderdale-fl/ft-lauderdale-e-bike-rental-beach-park-picnic-ready-fort-lauderdale/",
+        "note": "Independent review · Local listing displays $200/week and $40/day. Its $29 daily figure for a week appears rounded. Confirm exact dates before relying on either figure.",
+        "review": "challenger"
+      }
+    ]
+  },
+  {
+    "id": "beach-step-four",
+    "vendor": "Fort Lauderdale Beach Golf Cart",
+    "modes": [
+      "stepthrough-ebike"
+    ],
+    "product": "Step-through e-bikes · four-hour pair",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 118,
+      "unit": "2 e-bikes · 4 hours · posted base"
+    },
+    "pro": "At $59 each this can beat the $65 each EzeBike starting rate for a short outing.",
+    "con": "The $12 difference disappears if extra fees or transport cost more. Availability, actual operator and license terms are unclear.",
+    "next": "Check two units together for Dec 27, delivery and pickup, lock, lights, helmet and the required ID for each rider.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:20:45Z",
+        "url": "https://fortlauderdalebeachgolfcart.com/wp/ebike-rental/",
+        "note": "Independent review · Step-through rate $59 for four hours or $249 for a week, per bike. Two weekly bases total $498. No dated inventory.",
+        "review": "challenger"
       }
     ]
   }

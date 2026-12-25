@@ -68,6 +68,20 @@
         "checkedAt": "2026-12-25T16:19:54Z",
         "url": "https://watertaxi.com/tickets/",
         "note": "The group contact threshold is ten or more. Confirm how the under-five rider counts and whether the nine paid tickets qualify."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:20:46Z",
+        "url": "https://watertaxi.com/how-it-works/",
+        "note": "Independent review · The public rate is $38 per adult all day versus $25 from 5 pm. Nine bases cost $342 or $225 respectively. Do not assume daytime access from the ambiguous $268.20 checkout.",
+        "review": "repeat"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:20:46Z",
+        "url": "https://watertaxi.com/frequently-asked-questions/",
+        "note": "Independent review · First-come boarding and variable arrival intervals. A ticket does not guarantee ten guests can board together.",
+        "review": "repeat"
       }
     ]
   },
@@ -123,6 +137,13 @@
         "checkedAt": "2026-12-25T05:11:23Z",
         "url": "https://watertaxi.com/frequently-asked-questions/",
         "note": "Strollers must fold. Stop 4 only for motorized or non-foldable wheelchairs. Captain has boarding discretion."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:20:46Z",
+        "url": "https://watertaxi.com/how-it-works/",
+        "note": "Independent review · Two adults cost $76 all day or $50 from 5 pm, before fees. The $140 individual multi-day pass first beats four full day passes at $152. Holiday notice indicates Dec 26 resumption.",
+        "review": "repeat"
       }
     ]
   },
@@ -212,6 +233,13 @@
         "checkedAt": "2026-12-25T05:09:09Z",
         "url": "https://harborbeachsurfclub.com/become-a-member/",
         "note": "Membership agreement limits rental guest access."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:25:36Z",
+        "url": "https://harborbeachsurfclub.com/become-a-member/",
+        "note": "Independent review · The club restricts unrelated renters to visits with a member in good standing. A vacation rental or keycard alone does not confer entry.",
+        "review": "repeat"
       }
     ]
   },
@@ -273,6 +301,20 @@
         "checkedAt": "2026-12-25T16:21:25Z",
         "url": "https://www.publix.com/locations/1097-the-harbor-shops",
         "note": "The Harbor Shops store at 1940 Cordova Rd lists Instacart and curbside. It closes at 9 pm Dec 31, with adjusted hours Jan 1. Check pharmacy hours separately."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:21:27Z",
+        "url": "https://www.broward.org/BCT/Fares",
+        "note": "Independent review · Two adults pay $8 for four ordinary $2 boardings. Two $20 seven-day passes tie at five round trips, then beat singles. Extra transfers change this.",
+        "review": "repeat"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:24:14Z",
+        "url": "https://www.browardcdn.org/api/public/content/5813c48c805a4851a24a52a26f6f487c",
+        "note": "Independent review · Current BCT schedule and earlier ArcGIS feed agree on all 176 grocery and 176 Sebastian stop pairs. Jan 1 runs Sunday service. Times are estimates at intermediate stops.",
+        "review": "repeat"
       }
     ]
   },
@@ -316,6 +358,13 @@
         "checkedAt": "2026-12-25T16:23:28Z",
         "url": "https://www.fortlauderdale.gov/files/assets/public/v/1/transportation-and-mobility/images/transportation-division/micromover2.jpg",
         "note": "City map narrows along the beach and leaves Harbor Shops outside the shaded service corridor. The southern edge is too coarse for a house pin."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:25:24Z",
+        "url": "https://www.ridecircuit.com/fortlauderdale",
+        "note": "Independent review · Pooled rides may require a walk. Parent or guardian supplies the child restraint. The web page lacks a clear passenger limit, so check app eligibility, fare and both pins.",
+        "review": "repeat"
       }
     ]
   },
@@ -746,6 +795,38 @@
         "checkedAt": "2026-12-25T16:21:07Z",
         "url": "https://www.fortlauderdale.gov/Government/Departments/Human-Resources/Risk-Management/Accessibility/ADA-Accessibility-in-City-Parks",
         "note": "City lists accessible restrooms, showers and parking at South Beach Picnic Area, 600 South A1A. The wheelchair station is on Sebastian Street."
+      }
+    ]
+  },
+  {
+    "id": "eta-wheelchair",
+    "vendor": "Essential Transport Assistance",
+    "modes": [
+      "uber-baby-delivery"
+    ],
+    "product": "Wheelchair van · door-through-door errands with one companion",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 110,
+      "unit": "1 local wheelchair trip · one way from, plus surcharges"
+    },
+    "pro": "Provider offers lift-equipped vehicles, one companion and grocery errands. An alternative if both bus wheelchair spaces are occupied.",
+    "con": "Holiday, weekend, stairs, mileage and waiting can raise the price. A chair is different from a scooter, and this service has no confirmed holiday slot.",
+    "next": "Confirm mobility device, safe securement, time window, companion and both directions. Get a full local quote including wait time.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:25:42Z",
+        "url": "https://www.essentialtransportassistance.com/wheelchair-transportation",
+        "note": "Independent review · Starts at $110 locally, quoted by distance. Includes one companion and first 15 minutes of pickup waiting.",
+        "review": "challenger"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:25:42Z",
+        "url": "https://www.essentialtransportassistance.com/services",
+        "note": "Independent review · Advertises groceries, pharmacy and personal errands. No live capacity check."
       }
     ]
   }

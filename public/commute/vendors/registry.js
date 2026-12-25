@@ -69,11 +69,12 @@ export function priceLabel(price) {
 export function evidenceCount(row) {
   return row.checks.filter(check => check.checkedAt).length
 }
-export function filterRows(rows, {mode, status, kind, q, depth}) {
+export function filterRows(rows, {mode, status, kind, q, depth, review}) {
   const term = fold(q || '').trim()
   return rows.filter(r =>
     (!mode || r.modes.includes(mode)) && (!status || r.status === status) &&
     (!kind || r.checks[0].kind === kind) &&
+    (!review || (review==='pending' ? !r.checks.some(c=>c.review) : r.checks.some(c=>c.review===review))) &&
     (!depth || (depth === 'multiple' ? evidenceCount(r) > 1 : evidenceCount(r) === Number(depth))) &&
     (!term || fold([r.vendor, r.product, r.pro, r.con, r.next, r.price?.unit, ...r.modes.map(m => modes[m]), ...r.checks.map(c => c.note)].join(' ')).includes(term)))
 }

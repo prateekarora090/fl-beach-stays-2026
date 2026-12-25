@@ -2,7 +2,7 @@ import { modes, statuses, kinds, related, loadRows, filterRows } from './registr
 import { card, comparison } from './render.js'
 
 const el = id => document.getElementById(id)
-const fields = ['mode', 'q', 'status', 'kind', 'depth']
+const fields = ['mode', 'q', 'status', 'kind', 'depth', 'review']
 const initial = new URLSearchParams(location.search)
 const appendChoices = (id, choices) => {
   for (const [key, label] of Object.entries(choices)) el(id).add(new Option(label,key))

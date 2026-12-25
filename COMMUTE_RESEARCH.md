@@ -2,22 +2,40 @@
 
 Start with [the trip handoff](COMMUTE_HANDOFF.md) and the [mode guide](https://prateekarora090.github.io/fl-beach-stays-2026/commute/). Check the [route map](https://prateekarora090.github.io/fl-beach-stays-2026/commute-map/) and [offer registry](https://prateekarora090.github.io/fl-beach-stays-2026/commute/vendors/) together. The stay is Dec 26, 2026 at 4 pm to Jan 2, 2027 at 10 am Eastern. Price the actual usable period, including handoff at both ends.
 
-## Coverage on Dec 25
+## P0 review • Dec 25, 2026
 
-The first import contains 105 offers, leads and access records across 84 distinct provider or access labels. One provider can have multiple products, times or quantities. The 22 guide IDs also serve as vote IDs. Pedal bikes, airport transfers, captained group boats and docks have separate research filters without changing the ballot.
+[Open the live trip report](https://prateekarora090.github.io/fl-beach-stays-2026/commute/report/). Compare 20 destinations for two non-drivers, a stroller, a mobility aid or ten people together. Five priority destinations have extra round-trip research. Other destinations use the existing map and corridor notes. Choose a date for the timetables. Vendor dates stay attached to each quote.
 
-| Primary evidence | Records | What it establishes |
+| Question | Current working choice | What could change it |
+| --- | --- | --- |
+| [Coffee](https://prateekarora090.github.io/fl-beach-stays-2026/commute/report/?to=pier66_dining) or public beach | Walk to Pier Sixty-Six dining or Beach Park South. Plan 18–24 or 24 minutes of walking respectively for the round trip. | Holiday access, return crossings, stamina and weather. Keep the park entrance distinct from the playground and Sebastian Street. |
+| [Groceries on Jan 1](https://prateekarora090.github.io/fl-beach-stays-2026/commute/report/?to=publix&date=2027-01-01) | Route 40 costs two full-fare adults $8 round trip. Use the 7:34 pm return or earlier to leave another bus. | Heavy bags, access at either stop or a missed return favor delivery or a ride. [Route evidence](research/p0/routes.md) |
+| [Two riders](https://prateekarora090.github.io/fl-beach-stays-2026/commute/report/?lane=electric) | Start with a short ride before a multi-day rental. Easy Bikes lists $480 for a six-day electric pair against EzeBike’s earlier $698 subtotal. WOW requires a car license. | The $218 difference only matters if delivery, pickup, stock and models match. [Duration comparisons](research/p0/ride.md) |
+| [Mobility](https://prateekarora090.github.io/fl-beach-stays-2026/commute/report/?profile=mobility) | Get a comparable delivered amount for Scootaround against MobiMed’s earlier $474 checkout for two. | $372 base plus optional $84 equipment and $20 cancellation protection reaches $476 before delivery. Coverage, device type and return conditions differ. [Independent review](research/p0/review.md) |
+| [Group](https://prateekarora090.github.io/fl-beach-stays-2026/commute/report/?to=publix&profile=group) | Check a chauffeured van for a single outing. Compare a self-drive van for repeated use if a qualified driver is available. | Nation’s FLL scenario reached $1,580 before tax. The $120–180 residential shuttle tier is one way, route unconfirmed. Verify restraints and bags. The bridge is 35 mph in the inventory. Prime’s contract excludes state roads. [Road evidence](research/p0/road.md) |
+
+### Coverage after reconciliation
+
+The first registry at [a951d31](https://github.com/prateekarora090/fl-beach-stays-2026/tree/a951d31) contained 105 records. The combined registry has 136 records, 101 distinct provider or access labels and 27 filter categories. Only the original 22 options are voting targets. Of 98 records in cycles, mobility, transit and road, all have a dated primary observation. At this checkpoint, 59 include a number, 66 need quotes, 11 warrant a fresh check, 10 have conflicts and 11 fail the stated use. The remaining 38 watercraft and dock records retain their earlier status.
+
+| Primary evidence, all categories | Records | Meaning |
 | --- | ---: | --- |
-| [Checkout](https://prateekarora090.github.io/fl-beach-stays-2026/commute/vendors/?kind=checkout) | 10 | A selected configuration reached a quoted amount on Dec 24. Some totals exclude extras. |
-| [Booking form](https://prateekarora090.github.io/fl-beach-stays-2026/commute/vendors/?kind=calendar) | 7 | A calendar, selection or restriction was observed. Final charges may differ. |
-| [Published source](https://prateekarora090.github.io/fl-beach-stays-2026/commute/vendors/?kind=source) | 37 | A rate, policy, route or other statement on a linked page. |
-| [Unverified lead](https://prateekarora090.github.io/fl-beach-stays-2026/commute/vendors/?status=lead) | 51 | A candidate for investigation. No dated primary check. |
+| [Checkout](https://prateekarora090.github.io/fl-beach-stays-2026/commute/vendors/?kind=checkout) | 10 | Selected configurations reached a price Dec 24. Some exclude extras. |
+| [Booking form](https://prateekarora090.github.io/fl-beach-stays-2026/commute/vendors/?kind=calendar) | 8 | A date, estimate or restriction was observed. |
+| [Published source](https://prateekarora090.github.io/fl-beach-stays-2026/commute/vendors/?kind=source) | 100 | A published fact within the scope of the note. |
+| [Undated](https://prateekarora090.github.io/fl-beach-stays-2026/commute/vendors/?status=lead) | 18 | A lead for later watercraft and dock work. |
 
-39 rows have numeric prices, including partial, disabled or disputed rates. 26 have multiple dated checks. Two other records group several undated listing links. A vendor page and its booking form can corroborate a feature or reveal a disagreement. They do not count as two independent reviewers. **No offer is held or independently cleared here.** Rates and availability expire. Specific Dec 25 source checks leave the Dec 24 price dates intact. For example, see [Jet Ski FL fuel and hold](https://prateekarora090.github.io/fl-beach-stays-2026/commute/vendors/?offer=jetskifl-pair) and [MobiMed handoff and cancellation](https://prateekarora090.github.io/fl-beach-stays-2026/commute/vendors/?offer=mobimed-portable).
+There are 326 evidence entries and 72 priced records, including partial or blocked offers. The independent pass added [seven challengers](https://prateekarora090.github.io/fl-beach-stays-2026/commute/vendors/?review=challenger) and [30 rechecks on 22 existing records](https://prateekarora090.github.io/fl-beach-stays-2026/commute/vendors/?review=repeat). The scope may be a single rule, not the entire offer. The two feeds reproduced all 352 selected stop pairs including Sunday service on Jan 1. They describe scheduled trips, not live arrivals or guaranteed accessible paths. No inventory was held.
 
-## Priority queue
+### Implementation and repeatability
 
-All work below is open. Pick one scope and list its IDs in a draft PR before starting overlapping edits. One reviewer should independently try to beat each finalist, including a low-cost option that avoids a rental. Preserve exclusions and failed searches. No ranking or booking follows automatically.
+- [Offer files](public/commute/data/vendors/) are canonical. The [challenger](research/p0/challengers.json) and [recheck](research/p0/rechecks.json) files are frozen reviewer inputs from [68c54a7](https://github.com/prateekarora090/fl-beach-stays-2026/tree/68c54a7). Preserve their provenance. New checks can carry `review` of `repeat` for an independent scoped recheck or `challenger` for a newly found rival. Include scope, outcome and timestamp. A repeat by the same researcher is an ordinary check.
+- The report reads [the same endpoints and routes as the map](public/commute-map/places.js), the registry and the two Route 40 slices. [Model](public/commute/report/model.js) defines recommendations and 16 sets of example offers. [View](public/commute/report/report.js) reads the current prices, status and fare, and computes gaps, effective cost per outing and return options. Keep conclusions, source notes and dates aligned when changing inputs.
+- [Timetable method](research/p0/review.md#reproducible-schedule-check) covers the eight stay dates. Change the schedule files together. The return times are requested times at the stop, with no inferred walk, shopping duration, curb access or real-time delay. Use `node tools/check-commute-report.mjs` and the full release check.
+
+## Remaining work
+
+The initial P0 passes are complete. The table below is the checklist for unresolved confirmations, repeat searches and future work. For parallel work, name the affected IDs and branch up front. Keep the original configuration and evidence. A missing quote is not a failed vendor.
 
 | Priority and scope | Start here | Evidence needed to close |
 | --- | --- | --- |
@@ -41,7 +59,7 @@ Use [one of six plain JSON files](public/commute/data/vendors/) and match [the m
 - For an independent repeat, log the method, exact inputs, original commit, outcome (matched, changed or unresolved) and scope in the PR. Append the new dated check to the record and reference the PR in its note. Another review of the same source can reproduce a price. A separate source is needed for independent corroboration of a claim.
 - Use public product or booking entry links. Never include personal details, checkout sessions, private correspondence, confirmation numbers, payment data or vote links. Follow [the project rules](AGENTS.md). Run `node tools/check-commute-vendors.mjs` and `node tools/check-release.mjs` under Node 22. CI checks structure, arithmetic, links between pages and rendering. It cannot guarantee live stock, vendor honesty or route safety.
 
-## Proposed report
+## Further report improvements
 
 1. **Choose the trip.** Start with coffee or public beach for one or two non-drivers, an errand with groceries, a stroller or mobility trip, a group outing, or a water activity. Use the same endpoints, departure, return and party for every alternative in that comparison.
 2. **Check feasibility first.** For each mode, show passenger, operator and renter requirements separately. Distinguish law, local route rules, vendor policy and personal comfort. Mark a missing condition unresolved. Show the reason and fallback if a mode fails.

@@ -61,6 +61,13 @@
         "checkedAt": "2026-12-25T16:23:07Z",
         "url": "https://www.mobimedrentals.com/policies-procedures-2/",
         "note": "Someone must receive equipment at the home. Refund deadline is 48 hours before 8 am on start day with 3.5% processing withheld. No unattended return without authorization."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:20:45Z",
+        "url": "https://www.mobimedrentals.com/policies-procedures-2/",
+        "note": "Independent review · Someone must be present for vacation-home delivery. Provider prohibits standard equipment on beaches or in standing water. No new inventory or total.",
+        "review": "repeat"
       }
     ]
   },
@@ -100,6 +107,13 @@
         "checkedAt": "2026-12-25T16:23:56Z",
         "url": "https://www.cloudofgoods.com/ft-lauderdale-fl/mobility-rentals/lightweight-mobility-scooter-63",
         "note": "Generic table gives $140 for six days and $150 for seven. Narrative average $25/day for seven implies $175. No holiday or address-specific quote."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:20:45Z",
+        "url": "https://www.cloudofgoods.com/ft-lauderdale-fl/mobility-rentals/lightweight-mobility-scooter-63",
+        "note": "Independent review · Product-specific instructions still say up to 200 lb and height below 5 ft 8 in. Do not apply the separate #341 limit.",
+        "review": "repeat"
       }
     ]
   },
@@ -195,6 +209,13 @@
         "checkedAt": null,
         "url": "https://www.cloudofgoods.com/ft-lauderdale-fl/mobility-rentals/ultra-light-mobility-scooter-341",
         "note": "Earlier research lead. Current service, price and dates need direct verification."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:20:45Z",
+        "url": "https://www.cloudofgoods.com/ft-lauderdale-fl/mobility-rentals/ultra-light-mobility-scooter-341",
+        "note": "Independent review · Ultra Light page lists a 250 lb capacity. Check delivered model, fit and stock. The #63 limit differs.",
+        "review": "repeat"
       }
     ]
   },
@@ -238,6 +259,20 @@
         "checkedAt": null,
         "url": "https://scootaround.com/en/fort-lauderdale/",
         "note": "Earlier research lead. Current service, price and dates need direct verification."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:22:47Z",
+        "url": "https://scootaround.com/en/our-rental-process",
+        "note": "Independent review · A person must receive and return equipment at a residence. No delivery amount confirmed for the address.",
+        "review": "repeat"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:22:33Z",
+        "url": "https://scootaround.com/en/rental-cancellation-equipment-protection",
+        "note": "Independent review · Protection is extra. Motorized equipment protection alone adds $6 or $11 per unit daily. Cancellation protection costs an additional $10 or $30 per item.",
+        "review": "repeat"
       }
     ]
   },
@@ -370,6 +405,20 @@
         "checkedAt": null,
         "url": "https://github.com/prateekarora090/fl-beach-stays-2026/blob/714b7b9/public/commute/data/commute-data.js",
         "note": "Earlier research lead. Current service, price and dates need direct verification."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:24:32Z",
+        "url": "https://www.fortlauderdale.gov/Government/Departments/Human-Resources/Risk-Management/Accessibility/ADA-Accessibility-in-City-Parks",
+        "note": "Independent review · City lists Sebastian Street lifeguard station 10 am–4:30 pm, assistance at 954-828-4595. Independent access from Beach Park South and guaranteed stock are unproven.",
+        "review": "repeat"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:24:32Z",
+        "url": "https://www.visitlauderdale.com/accessibility/resources/",
+        "note": "Independent review · Visit Lauderdale corroborates the Sebastian Street location, hours and assistance number. Confirm fee and chair availability.",
+        "review": "repeat"
       }
     ]
   },
@@ -561,6 +610,44 @@
         "checkedAt": "2026-12-25T16:23:21Z",
         "url": "https://mybest-pharmacy.com/equipment",
         "note": "Four wheels $125 bi-weekly and $175 monthly plus $500 deposit per scooter. No one-week quote."
+      }
+    ]
+  },
+  {
+    "id": "scootaround-pair",
+    "vendor": "Scootaround",
+    "modes": [
+      "ada-mobility-scooter"
+    ],
+    "product": "Transportable mobility scooters · residential pair",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 372,
+      "unit": "2 scooters · seven days · residential base only"
+    },
+    "pro": "Saves $102 against the earlier $474 MobiMed checkout if fees stay below the difference and both vehicles fit. Published limit 325 lb each.",
+    "con": "A person must meet both handoffs. No delivery fee confirmed. Equipment protection and cancellation protection cost extra. No cash refund without cancellation protection.",
+    "next": "Get the Dec 26 pm to Jan 2 before 10 am price for two four-wheel units. Verify footprint, loaded range, delivery, collection and actual days billed.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:20:22Z",
+        "url": "https://scootaround.com/en/fort-lauderdale/",
+        "note": "Independent review · Two times $186. The Fort Lauderdale residential table covers seven days. Three days or less cost $114 per device. Wheel count and holiday inventory unresolved.",
+        "review": "challenger"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:22:47Z",
+        "url": "https://scootaround.com/en/our-rental-process",
+        "note": "Independent review · Home delivery and collection require someone present. Recharge after daily use. No address-specific fee shown."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:22:33Z",
+        "url": "https://scootaround.com/en/rental-cancellation-equipment-protection",
+        "note": "Independent review · Optional motorized equipment protection costs $6 or $11 per device daily. For two over seven days, add $84 or $154. Cancellation protection costs $10 or $30 per item. Refund outcomes differ by plan and timing."
       }
     ]
   }

@@ -15,6 +15,7 @@ run(['tools/check-stays-render.mjs'])
 run(['tools/check-commute.mjs'])
 run(['tools/check-commute-vendors.mjs'])
 run(['tools/check-commute-map.mjs'])
+run(['tools/check-commute-report.mjs'])
 const dir=process.argv[2]
 if(dir){
   const git=(...args)=>execFileSync('git',args,{encoding:'utf8'}).trim()
