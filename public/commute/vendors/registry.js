@@ -1,4 +1,4 @@
-// Keep the mode IDs stable. Four research categories supplement the existing vote targets.
+// Keep the mode IDs stable. Research categories supplement the existing vote targets.
 export const files = ['cycles', 'mobility', 'road', 'watercraft', 'transit', 'docks']
 export const modes = {
   'pedal-bike': 'Pedal bikes',
@@ -14,6 +14,7 @@ export const modes = {
   'golf-cart-6seat': 'Six-seat golf carts',
   'blue-moke-4seat': 'Four-seat Moke',
   'minivan-7seat': 'Minivans',
+  'group-van': 'Self-drive passenger vans',
   'vip-sprinter-13seat': 'Chauffeured vans',
   'airport-van': 'Airport transfers',
   'water-taxi-f5': 'Water Taxi',
@@ -32,6 +33,7 @@ export const related = {
   'pedal-bike': 'stepthrough-ebike',
   'group-charter': 'self-drive-pontoon',
   'airport-van': 'vip-sprinter-13seat',
+  'group-van': 'minivan-7seat',
   dock: 'standard-jetski'
 }
 export const statuses = {

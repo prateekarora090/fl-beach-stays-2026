@@ -19,6 +19,12 @@
     "checks": [
       {
         "kind": "source",
+        "checkedAt": "2026-12-25T16:19:48Z",
+        "url": "https://latitudekey.com/amenities/street-legal-golf-cart/",
+        "note": "Weekly calculation uses seven full-stay days at $150. Taxes and fees additional. $250 refundable security."
+      },
+      {
+        "kind": "source",
         "checkedAt": "2026-12-25T05:08:58Z",
         "url": "https://latitudekey.com/amenities/street-legal-golf-cart/",
         "note": "The full-stay rates are daily. Four pm delivery and 10 am collection are advertised. Paid rentals are nonrefundable."
@@ -28,6 +34,12 @@
         "checkedAt": "2026-12-25T05:08:58Z",
         "url": "https://www.flsenate.gov/Laws/Statutes/2026/316.2122",
         "note": "Florida’s LSV statute requires a licensed driver and limits travel along roads to posted speeds of 35 mph or less. Local and rental restrictions may be tighter."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:20:18Z",
+        "url": "https://d4fdot.com/projects/state-road-s-r-a1a-advanced-transportation-management-system-atms-implementation-project/",
+        "note": "FDOT identifies SE 17th and Seabreeze as state road A1A. Check posted signs and rental terms even at or below 35 mph."
       }
     ]
   },
@@ -49,6 +61,12 @@
     "con": "Higher base price and two fewer seats than the host cart. Nonrefundable once paid.",
     "next": "Confirm dates, restraints, route restrictions and total including fees.",
     "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:19:48Z",
+        "url": "https://latitudekey.com/amenities/street-legal-golf-cart/",
+        "note": "Seven days at the $200 full-stay daily rate plus fees and taxes. $250 refundable security."
+      },
       {
         "kind": "source",
         "checkedAt": "2026-12-25T05:08:58Z",
@@ -273,13 +291,19 @@
     "modes": [
       "golf-cart-6seat"
     ],
-    "product": "Local LSV lead",
-    "status": "lead",
+    "product": "Star electric six-seater",
+    "status": "quote",
     "price": null,
-    "pro": "Potential six-seat backup.",
-    "con": "No verified dates, route terms or insurance requirements.",
-    "next": "Match six seats and the exact stay. Obtain written use restrictions.",
+    "pro": "Weekly terms and delivery with collection advertised.",
+    "con": "No route agreement, final rate or stock for these dates established.",
+    "next": "Check state-road permission, charging, delivery and holiday collection.",
     "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:20:58Z",
+        "url": "https://streetlegalgolfcars.com/",
+        "note": "Local fleet includes four and six seats. The rental page describes weekly rentals and delivery."
+      },
       {
         "kind": "lead",
         "checkedAt": null,
@@ -308,6 +332,12 @@
     "checks": [
       {
         "kind": "source",
+        "checkedAt": "2026-12-25T16:19:48Z",
+        "url": "https://latitudekey.com/amenities/mini-van/",
+        "note": "Rechecked weekly $1,000 before taxes and fees, $250 security."
+      },
+      {
+        "kind": "source",
         "checkedAt": "2026-12-25T05:09:29Z",
         "url": "https://latitudekey.com/amenities/mini-van/",
         "note": "Seven-day rate and minimum age listed."
@@ -330,13 +360,25 @@
     },
     "pro": "A single vehicle can accommodate ten passengers.",
     "con": "Each extra hour adds $250. Miami airport has a two-hour minimum. Waiting charges can apply.",
-    "next": "Verify a suitable rear-facing seat, luggage space, terminal and waiting time.",
+    "next": "Request both legs with waiting, taxes, tip, seat configuration, bags and car seat compatibility.",
     "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:19:48Z",
+        "url": "https://latitudekey.com/amenities/13-passenger-vip-mercedes/",
+        "note": "Operator lists a chauffeur and up to 13 passengers, $295 first hour plus $250 for each additional hour before taxes and fees."
+      },
       {
         "kind": "source",
         "checkedAt": "2026-12-25T05:09:29Z",
         "url": "https://latitudekey.com/amenities/13-passenger-vip-mercedes/",
         "note": "Rate, Miami airport minimum and 20-minute airport wait allowance published."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:21:21Z",
+        "url": "https://www.flsenate.gov/Laws/Statutes/2026/316.613",
+        "note": "For hired transport read subsection 6 including the parent or guardian responsibility. Reserve a suitable restraint and confirm installation."
       }
     ]
   },
@@ -346,7 +388,7 @@
     "modes": [
       "airport-van"
     ],
-    "product": "Private airport transfer",
+    "product": "Private one-way shuttle · residences listed",
     "status": "quote",
     "price": {
       "currency": "USD",
@@ -356,13 +398,25 @@
     },
     "pro": "Published rates include luggage, child seats, tax and tolls.",
     "con": "Airport, arrival groupings and seat model unresolved. No exact route quote.",
-    "next": "Verify flight times privately, rear-facing equipment, luggage, delays and price.",
+    "next": "Confirm pickup/drop-off, ten people plus bags, rear-facing seat size and installation, holiday surcharge, tip, return and refund terms.",
     "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:19:48Z",
+        "url": "https://www.floridashuttlevan.com/pricing/",
+        "note": "Residences listed. Published $120–180 one way for 7–10, baggage, tax, tolls and child seats included. Confirm exact endpoints, timing and restraint."
+      },
       {
         "kind": "source",
         "checkedAt": "2026-12-25T05:09:09Z",
         "url": "https://www.floridashuttlevan.com/pricing/",
         "note": "FLL and Miami, including residences. Range is for a group, not per passenger."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:21:21Z",
+        "url": "https://www.flsenate.gov/Laws/Statutes/2026/316.613",
+        "note": "For hired transport read subsection 6 including the parent or guardian responsibility. Reserve a suitable restraint and confirm installation."
       }
     ]
   },
@@ -510,6 +564,158 @@
         "checkedAt": null,
         "url": "https://github.com/prateekarora090/fl-beach-stays-2026/blob/714b7b9/public/commute/data/commute-data.js",
         "note": "Earlier research lead. Current service, price and dates need direct verification."
+      }
+    ]
+  },
+  {
+    "id": "fort-shuttle-ten",
+    "vendor": "Fort Lauderdale Shuttle",
+    "modes": [
+      "airport-van"
+    ],
+    "product": "FLL to Fort Lauderdale Beach hotels",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 135,
+      "unit": "up to 10 · one way to a hotel"
+    },
+    "pro": "A second priced benchmark for a whole-party arrival.",
+    "con": "Hotel rate. Residential service, restraint and baggage allowance are unconfirmed.",
+    "next": "Price the private address and confirm fees, pickup, seats and luggage.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:20:18Z",
+        "url": "https://fortlauderdaleshuttle.com/",
+        "note": "FLL beach hotel table lists $135 for up to ten and $155 for up to fourteen."
+      }
+    ]
+  },
+  {
+    "id": "nation-week",
+    "vendor": "Nation Van Rentals",
+    "modes": [
+      "group-van"
+    ],
+    "product": "12-seat configuration · Fort Lauderdale",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 1335,
+      "unit": "7 days · standard FLL pickup before tax or peak uplift",
+      "parts": {
+        "7 × $175": 1225,
+        "Cleaning": 45,
+        "Airport location": 65
+      }
+    },
+    "pro": "One vehicle can carry ten with spare seats. Includes 700 miles across seven days.",
+    "con": "Peak days add 20% to base. Taxes and insurance extra. The driver is part of the seat count.",
+    "next": "Check exact dates, child restraint, bag count, liability cover, security and cancellation.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:21:21Z",
+        "url": "https://nationvanrentals.com/pricing/",
+        "note": "Standard 5–7 day tier is $175/day, mandatory cleaning $45 and airport fee $65. If all seven days are peak, this becomes $1,580 before tax or extras."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:20:18Z",
+        "url": "https://nationvanrentals.com/locations/fort-lauderdale-fl/",
+        "note": "Local service for 12 and 15 seats. The 12 configuration allows more luggage."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:21:21Z",
+        "url": "https://nationvanrentals.com/rental-requirements/",
+        "note": "Drivers normally 21+, licensed and individually approved. Liability coverage must be accepted before release."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:20:59Z",
+        "url": "https://www.nhtsa.gov/road-safety/15-passenger-vans",
+        "note": "NHTSA recommends drivers experienced with 15-seat vans and checking tires, seat belts and load distribution."
+      }
+    ]
+  },
+  {
+    "id": "tigertail-week",
+    "vendor": "Tigertail Rentals",
+    "modes": [
+      "group-van"
+    ],
+    "product": "Ford Transit 350 XLT · 15 seats",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 1250,
+      "unit": "1 week · standard model before delivery and extras"
+    },
+    "pro": "Delivery and collection available. A single vehicle can seat the party.",
+    "con": "Experienced van driver needed. Delivery is distance-based. Insurance must be verified.",
+    "next": "Check Dec 26 to Jan 2 availability, taxes, collection cost, driver experience, seat and luggage capacity.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:20:18Z",
+        "url": "https://www.tigertailrentals.com/pricing",
+        "note": "Weekly XLT $1,250 or premium $1,395. Delivery formula $15 plus $2 per one-way mile from dispatch near FLL."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:20:59Z",
+        "url": "https://www.tigertailrentals.com/faq",
+        "note": "Subject to approval, insurance verification and signed terms."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:20:59Z",
+        "url": "https://www.nhtsa.gov/road-safety/15-passenger-vans",
+        "note": "NHTSA recommends drivers experienced with 15-seat vans and checking tires, seat belts and load distribution."
+      }
+    ]
+  },
+  {
+    "id": "enterprise-twelve",
+    "vendor": "Enterprise",
+    "modes": [
+      "group-van"
+    ],
+    "product": "12-passenger self-drive rental",
+    "status": "quote",
+    "price": null,
+    "pro": "Local 12-seat class with a seven-bag example.",
+    "con": "Vehicle class only. No holiday stock, price or child seat guaranteed.",
+    "next": "Check pickup branch and times, authorized drivers, insurance, restraint and baggage.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:20:59Z",
+        "url": "https://www.enterprise.com/en/car-rental-locations/us/fl/fort-lauderdale/van.html",
+        "note": "Fort Lauderdale category page shows 12 seats and seven bags. Verify model and actual space."
+      }
+    ]
+  },
+  {
+    "id": "avis-twelve",
+    "vendor": "Avis",
+    "modes": [
+      "group-van"
+    ],
+    "product": "12-passenger self-drive rental",
+    "status": "quote",
+    "price": null,
+    "pro": "Larger option than the seven-seat minivan.",
+    "con": "Vehicle class only. No holiday stock, price or child seat guaranteed.",
+    "next": "Check pickup branch and times, authorized drivers, insurance, restraint and baggage.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:20:19Z",
+        "url": "https://www.avis.com/en/locations/nam/us/fl/fort-lauderdale/van-rental-fort-lauderdale",
+        "note": "Local van page lists a 12-passenger category."
       }
     ]
   }

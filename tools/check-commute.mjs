@@ -66,7 +66,7 @@ for (const id of optionIds) {
   assert.ok(id && html.includes(`id="opt-${id}"`), `Missing option link target: ${id}`)
   assert.ok(html.includes(`href="vendors/?mode=${id}"`), `Missing vendor link for ${id}`)
 }
-for (const id of ['pedal-bike','group-charter','airport-van','dock']) {
+for (const id of ['pedal-bike','group-charter','airport-van','group-van','dock']) {
   assert.ok(html.includes(`href="vendors/?mode=${id}"`), `Missing extra category ${id}`)
 }
 assert.ok(!/250–300 lb|8 verified spots in 10 min|Seabreeze Tram fixed-route|walk 9 min to P1|Marriott 9m walk/i.test(html), 'Stale fit, beach, launch or shuttle claim')
