@@ -395,7 +395,7 @@
     "price": null,
     "pro": "Possible lead for a separate local rental business.",
     "con": "Linked site describes a Tampa retailer. It does not establish Fort Lauderdale rental stock.",
-    "next": "Resolve the business identity, model, motor rating, allowed routes and ID requirements.",
+    "next": "Verify the local business and rental inventory before relying on any model, ID or service claim.",
     "checks": [
       {
         "kind": "source",
@@ -408,6 +408,12 @@
         "checkedAt": "2026-12-24",
         "url": "https://www.visitlauderdale.com/listing/emoto-electric-vehicle-rental/10927/",
         "note": "Earlier local directory lead. Relationship to retailer unresolved."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:20:28Z",
+        "url": "https://www.visitlauderdale.com/listing/emoto-electric-vehicle-rental/10927/",
+        "note": "The local directory page returned a title without usable rental terms or current equipment."
       }
     ]
   },
@@ -473,12 +479,18 @@
       "electric-trike"
     ],
     "product": "Peer rentals",
-    "status": "lead",
+    "status": "quote",
     "price": null,
     "pro": "Owner inventory may include specialty frames.",
-    "con": "Listings and insurance vary by owner.",
+    "con": "A two-person electric trike in the statewide search was in Saint Johns. Fort Lauderdale listings for two-wheel models do not establish a local trike.",
     "next": "Find dated local listings with proof of model and delivery.",
     "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:25:42Z",
+        "url": "https://friendwitha.com/rentals/electric-bikes/florida/",
+        "note": "State search found an ADDMOTOR two-person trike in Saint Johns. No verified Broward delivery for that listing."
+      },
       {
         "kind": "lead",
         "checkedAt": null,
@@ -493,12 +505,12 @@
     "modes": [
       "electric-trike"
     ],
-    "product": "Three-wheel cycle request",
-    "status": "quote",
+    "product": "Two-seat trike #169 · propulsion category unresolved",
+    "status": "conflict",
     "price": null,
-    "pro": "Local delivery network.",
-    "con": "The platform separates e-bikes from motorcycles and trikes. Neither category confirms a local pedal-equipped electric trike.",
-    "next": "Identify a pedal-equipped model in stock.",
+    "pro": "General catalog names the Pushpak 4000 recreational scooter.",
+    "con": "No proof of working pedals, exact local model, legal category or dated inventory. Do not carry over bicycle assumptions.",
+    "next": "Check exact motor, pedals, speed capability, local partner, route and renter eligibility before considering it.",
     "checks": [
       {
         "kind": "source",
@@ -511,6 +523,18 @@
         "checkedAt": null,
         "url": "https://www.cloudofgoods.com/ft-lauderdale-fl",
         "note": "Earlier research lead. Current service, price and dates need direct verification."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:25:36Z",
+        "url": "https://www.cloudofgoods.com/en-gb/mobility-sports_%26_recreation-rentals/2-seater-trike-169",
+        "note": "General #169 catalog identifies a Pushpak 4000 example. Local supplier may substitute equipment."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:25:53Z",
+        "url": "https://mobilitymasters.com/pushpak-4000-2-person-electric-trike-recreational-scooter/",
+        "note": "The equipment retailer describes a two-seat recreational scooter with a 650 W motor. Working bicycle pedals remain unconfirmed."
       }
     ]
   },
@@ -520,13 +544,31 @@
     "modes": [
       "electric-trike"
     ],
-    "product": "Dealer rental",
-    "status": "lead",
+    "product": "Pedego Trike · Boca Raton rental inquiry",
+    "status": "quote",
     "price": null,
-    "pro": "Dealer may offer a test ride.",
-    "con": "Local rental fleet unverified.",
-    "next": "Locate an active Broward dealer and exact model.",
+    "pro": "A specific 500 W pedal trike with throttle, disc brakes and a parking brake. Boca shop advertises rentals.",
+    "con": "No verified trike inventory, rate or delivery to Harbor Beach. The current Florida directory omits Fort Lauderdale.",
+    "next": "Ask whether the exact model is in the rental fleet. Check 250 lb limit, overall width, charger, actual class, delivery and collection.",
     "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:26:43Z",
+        "url": "https://dealers.pedegoelectricbikes.com/pages/dealers/boca",
+        "note": "Boca Raton dealer lists general rentals and shows a Trike in its product lineup. This does not confirm a rental unit."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:26:43Z",
+        "url": "https://pedegoelectricbikes.com/products/trike",
+        "note": "Manufacturer lists 500 W nominal, 250 lb limit, mechanical disc brakes and throttle. Up to 33 miles under unspecified conditions."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:26:43Z",
+        "url": "https://dealers.pedegoelectricbikes.com/pages/dealers/fl",
+        "note": "Florida dealer list includes Boca Raton, without a Fort Lauderdale location."
+      },
       {
         "kind": "lead",
         "checkedAt": null,
@@ -542,12 +584,18 @@
       "kick-scooter"
     ],
     "product": "Dockless scooter app",
-    "status": "lead",
+    "status": "quote",
     "price": null,
     "pro": "Potential short trips.",
-    "con": "Service area and return zones around Harbor Beach unknown.",
+    "con": "The public map link redirects to general product information. No Harbor Beach return area or stock was established.",
     "next": "Check the current service map, parking zones and age rules.",
     "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:25:42Z",
+        "url": "https://www.bird.co/map/",
+        "note": "Public map redirected to the generic Bird site. This search could not verify local service."
+      },
       {
         "kind": "lead",
         "checkedAt": null,
@@ -563,12 +611,18 @@
       "kick-scooter"
     ],
     "product": "Dockless scooter app",
-    "status": "lead",
+    "status": "blocked",
     "price": null,
     "pro": "Potential short trips.",
-    "con": "Service area and return zones around Harbor Beach unknown.",
-    "next": "Check the current service map, parking zones and age rules.",
+    "con": "Fort Lauderdale was absent from the public operating-city directory. No Harbor Beach pickup or legal return zone established.",
+    "next": "Reopen for trip planning only with current app coverage and a verified return zone at both endpoints.",
     "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:25:52Z",
+        "url": "https://www.li.me/locations",
+        "note": "Location directory review found no Lauderdale entry. App-only launches may differ."
+      },
       {
         "kind": "lead",
         "checkedAt": null,
@@ -614,13 +668,23 @@
     "modes": [
       "surrey-3rider"
     ],
-    "product": "Canopy surrey lead",
-    "status": "lead",
-    "price": null,
-    "pro": "Potential shared ride for several adults.",
-    "con": "This is an off-site sightseeing lead. Service near the house is unverified.",
-    "next": "Verify location, operating area, capacity, restraint policy and holiday stock.",
+    "product": "Two-person surrey · Sanibel",
+    "status": "blocked",
+    "price": {
+      "currency": "USD",
+      "amount": 25,
+      "unit": "1 surrey · 1 hour in Sanibel only"
+    },
+    "pro": "Canopy, hand brake and hourly rentals.",
+    "con": "Supplier lists Sanibel Island on Florida’s Gulf Coast. The Hollywood lead is a geographic mismatch.",
+    "next": "Use Sun & Fun or Hollywood Beach Trikke for a Hollywood outing. Reopen only with a proven local branch.",
     "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:25:53Z",
+        "url": "https://www.billysrentals.com/rentals/2-person-surrey/",
+        "note": "Product lists 1470 Periwinkle Way in Sanibel. Published walk-in rates include $25 for one hour, $45 for two."
+      },
       {
         "kind": "lead",
         "checkedAt": null,
