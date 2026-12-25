@@ -1,0 +1,516 @@
+[
+  {
+    "id": "latitude-six",
+    "vendor": "Latitude Key",
+    "modes": [
+      "golf-cart-6seat"
+    ],
+    "product": "Six-seat street-legal golf cart",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 1050,
+      "unit": "1 cart · 7 days at $150 · before tax and fees",
+      "hold": 250
+    },
+    "pro": "Delivery aligns with house hours. The operator advertises A1A rides.",
+    "con": "Only six seats. Nonrefundable after payment. A general marketing claim cannot settle individual roads.",
+    "next": "Confirm dates, permitted route in both directions, bridge limits, charging, authorized drivers and insurance.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:08:58Z",
+        "url": "https://latitudekey.com/amenities/street-legal-golf-cart/",
+        "note": "The full-stay rates are daily. Four pm delivery and 10 am collection are advertised. Paid rentals are nonrefundable."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:08:58Z",
+        "url": "https://www.flsenate.gov/Laws/Statutes/2026/316.2122",
+        "note": "Florida’s LSV statute requires a licensed driver and limits travel along roads to posted speeds of 35 mph or less. Local and rental restrictions may be tighter."
+      }
+    ]
+  },
+  {
+    "id": "latitude-moke",
+    "vendor": "Latitude Key",
+    "modes": [
+      "blue-moke-4seat"
+    ],
+    "product": "Four-seat Moke",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 1400,
+      "unit": "1 Moke · 7 days at $200 · before tax and fees",
+      "hold": 250
+    },
+    "pro": "Home handoff with a smaller group.",
+    "con": "Higher base price and two fewer seats than the host cart. Nonrefundable once paid.",
+    "next": "Confirm dates, restraints, route restrictions and total including fees.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:08:58Z",
+        "url": "https://latitudekey.com/amenities/street-legal-golf-cart/",
+        "note": "The full-stay rates are daily. Four pm delivery and 10 am collection are advertised. Paid rentals are nonrefundable."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:08:58Z",
+        "url": "https://www.flsenate.gov/Laws/Statutes/2026/316.2122",
+        "note": "Florida’s LSV statute requires a licensed driver and limits travel along roads to posted speeds of 35 mph or less. Local and rental restrictions may be tighter."
+      }
+    ]
+  },
+  {
+    "id": "prime-sirius",
+    "vendor": "Prime Golf Cart Rentals",
+    "modes": [
+      "golf-cart-6seat"
+    ],
+    "product": "Journee · Star EV Sirius 4+2",
+    "status": "blocked",
+    "price": {
+      "currency": "USD",
+      "amount": 720,
+      "unit": "1 cart · Dec 26 4 pm – Jan 2 9 am · pickup base",
+      "hold": 200
+    },
+    "pro": "Six seats and a $100 delivery option.",
+    "con": "Rental terms prohibit state roads regardless of posted speed. Seabreeze and SE 17th are SR A1A. No cash refund.",
+    "next": "Exclude for this corridor unless the operator provides applicable written terms and a viable route.",
+    "checks": [
+      {
+        "kind": "calendar",
+        "checkedAt": "2026-12-24",
+        "url": "https://journeerentals.com/location/prime-golf-carts/fort-lauderdale",
+        "note": "Dates and 4+2 selected. Driver name, license and insurance acknowledgment requested before final total."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-24",
+        "url": "https://journeerentals.com/rental-agreement.pdf",
+        "note": "Pages 1–2 require outdoor charging, $200 hold and licensed drivers 21+. $100 recharge fee if returned below full. State roads prohibited."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:08:58Z",
+        "url": "https://d4fdot.com/bcfdot/pdf/News_Releases/08-03-24/A1A%20ATMS%20Implementation%20Project%20Information%20Flyer.pdf",
+        "note": "FDOT independently identifies both corridor segments as SR A1A."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:08:58Z",
+        "url": "https://www.flsenate.gov/Laws/Statutes/2026/316.2122",
+        "note": "Florida’s LSV statute requires a licensed driver and limits travel along roads to posted speeds of 35 mph or less. Local and rental restrictions may be tighter."
+      }
+    ]
+  },
+  {
+    "id": "ocean-six",
+    "vendor": "Ocean Golf Car Rental",
+    "modes": [
+      "golf-cart-6seat"
+    ],
+    "product": "Six-seat electric cart",
+    "status": "review",
+    "price": {
+      "currency": "USD",
+      "amount": 1588.5,
+      "unit": "1 cart · week from Dec 26 4 pm · delivery extra",
+      "parts": {
+        "Base": 1393,
+        "Required damage coverage": 19,
+        "Taxes and fees": 176.5
+      }
+    },
+    "pro": "A full week could be selected online.",
+    "con": "License and insurance details required. Inside 48-hour cutoff. Pickup and street restrictions unresolved.",
+    "next": "Confirm early collection, A1A use, driver eligibility, delivery and damage exposure.",
+    "checks": [
+      {
+        "kind": "checkout",
+        "checkedAt": "2026-12-24",
+        "url": "https://fareharbor.com/embeds/book/oceangolfcarrental/items/435482/availability/1422871298/book/?flow=887242&full-items=yes",
+        "note": "Six-seat weekly option with mandatory protection and fees."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:09:29Z",
+        "url": "https://oceangolfcarrental.com/golf-car-rentals/fort-lauderdale/",
+        "note": "Local rental page confirms six-seat category, driver and road conditions."
+      }
+    ]
+  },
+  {
+    "id": "beach-six",
+    "vendor": "Fort Lauderdale Beach Golf Cart",
+    "modes": [
+      "golf-cart-6seat"
+    ],
+    "product": "Six-passenger street-legal cart",
+    "status": "blocked",
+    "price": {
+      "currency": "USD",
+      "amount": 700,
+      "unit": "1 cart · published weekly discount"
+    },
+    "pro": "Lower listed base and potential bike bundle.",
+    "con": "Reservation form requires processing seven days in advance. Too late for Dec 26.",
+    "next": "Only reconsider if the provider expressly grants a late request and confirms the full price.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-24",
+        "url": "https://fortlauderdalebeachgolfcart.com/golf-cart-rental-rates/",
+        "note": "Standard six-seat row shows $700/week and $550/five days. Form specifies lead time."
+      }
+    ]
+  },
+  {
+    "id": "pro-six",
+    "vendor": "100 Pro Boats",
+    "modes": [
+      "golf-cart-6seat"
+    ],
+    "product": "Six-seat electric cart",
+    "status": "blocked",
+    "price": {
+      "currency": "USD",
+      "amount": 749,
+      "unit": "1 cart · disabled weekly price"
+    },
+    "pro": "Shorter periods listed.",
+    "con": "Weekly option disabled for Dec 26 at 4 pm and Dec 27 at 9 am. Later times required a call.",
+    "next": "Recheck live inventory for a shorter rental with route permission.",
+    "checks": [
+      {
+        "kind": "calendar",
+        "checkedAt": "2026-12-24",
+        "url": "https://fareharbor.com/embeds/book/100proboats/items/418284/?full-items=yes&ref=100proboats",
+        "note": "Available start times did not enable seven days."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:09:29Z",
+        "url": "https://100proboats.com/fort-lauderdale-golf-cart-rentals/",
+        "note": "Six-seat offer advertised, 21+ to book."
+      }
+    ]
+  },
+  {
+    "id": "ocean-drive-six",
+    "vendor": "Ocean Drive Jeeps",
+    "modes": [
+      "golf-cart-6seat"
+    ],
+    "product": "Six-seat gas cart",
+    "status": "conflict",
+    "price": {
+      "currency": "USD",
+      "amount": 179,
+      "unit": "1 cart · day",
+      "hold": 300
+    },
+    "pro": "Unlimited miles advertised.",
+    "con": "Cart section says over 25. General conditions mention over 21. Hotel delivery may exclude houses.",
+    "next": "Confirm operator age, insurance, A1A permission, delivery and holiday total.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:09:29Z",
+        "url": "https://www.oceandrivejeeps.com/golf-cart-rentals/",
+        "note": "Different age wording appears on the same page."
+      }
+    ]
+  },
+  {
+    "id": "luxe-kart",
+    "vendor": "Luxe Kart",
+    "modes": [
+      "golf-cart-6seat"
+    ],
+    "product": "Local cart service",
+    "status": "blocked",
+    "price": null,
+    "pro": "Local landing page gives service status.",
+    "con": "Fort Lauderdale rentals listed as unavailable.",
+    "next": "Recheck only if the location resumes service.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:08:58Z",
+        "url": "https://www.luxekarts.com/ftlauderdale",
+        "note": "Location page marks service unavailable."
+      }
+    ]
+  },
+  {
+    "id": "ftl-cart",
+    "vendor": "Fort Lauderdale Golf Cart Rentals",
+    "modes": [
+      "golf-cart-6seat"
+    ],
+    "product": "Local LSV lead",
+    "status": "lead",
+    "price": null,
+    "pro": "Potential six-seat backup.",
+    "con": "No verified dates, route terms or insurance requirements.",
+    "next": "Match six seats and the exact stay. Obtain written use restrictions.",
+    "checks": [
+      {
+        "kind": "lead",
+        "checkedAt": null,
+        "url": "https://fortlauderdalegolfcartrentals.com/",
+        "note": "Earlier research lead. Current service, price and dates need direct verification."
+      }
+    ]
+  },
+  {
+    "id": "street-legal",
+    "vendor": "Street Legal Golf Cars",
+    "modes": [
+      "golf-cart-6seat"
+    ],
+    "product": "Local LSV lead",
+    "status": "lead",
+    "price": null,
+    "pro": "Potential six-seat backup.",
+    "con": "No verified dates, route terms or insurance requirements.",
+    "next": "Match six seats and the exact stay. Obtain written use restrictions.",
+    "checks": [
+      {
+        "kind": "lead",
+        "checkedAt": null,
+        "url": "https://streetlegalgolfcars.com/",
+        "note": "Earlier research lead. Current service, price and dates need direct verification."
+      }
+    ]
+  },
+  {
+    "id": "latitude-van",
+    "vendor": "Latitude Key",
+    "modes": [
+      "minivan-7seat"
+    ],
+    "product": "Seven-seat minivan",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 1000,
+      "unit": "1 van · week before taxes and fees",
+      "hold": 250
+    },
+    "pro": "Room for gear and a possible split group.",
+    "con": "Seven seats cannot carry ten at once. Renter must be at least 25.",
+    "next": "Confirm cargo space, child restraint fit, mileage, insurance and permitted drivers.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:09:29Z",
+        "url": "https://latitudekey.com/amenities/mini-van/",
+        "note": "Seven-day rate and minimum age listed."
+      }
+    ]
+  },
+  {
+    "id": "latitude-sprinter",
+    "vendor": "Latitude Key",
+    "modes": [
+      "vip-sprinter-13seat",
+      "airport-van"
+    ],
+    "product": "Chauffeured Mercedes Sprinter",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 295,
+      "unit": "up to 13 passengers · first hour before fees"
+    },
+    "pro": "A single vehicle can accommodate ten passengers.",
+    "con": "Each extra hour adds $250. Miami airport has a two-hour minimum. Waiting charges can apply.",
+    "next": "Verify a suitable rear-facing seat, luggage space, terminal and waiting time.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:09:29Z",
+        "url": "https://latitudekey.com/amenities/13-passenger-vip-mercedes/",
+        "note": "Rate, Miami airport minimum and 20-minute airport wait allowance published."
+      }
+    ]
+  },
+  {
+    "id": "florida-shuttle",
+    "vendor": "Florida Shuttle Van",
+    "modes": [
+      "airport-van"
+    ],
+    "product": "Private airport transfer",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 120,
+      "unit": "7–10 passengers · one way",
+      "max": 180
+    },
+    "pro": "Published rates include luggage, child seats, tax and tolls.",
+    "con": "Airport, arrival groupings and seat model unresolved. No exact route quote.",
+    "next": "Verify flight times privately, rear-facing equipment, luggage, delays and price.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:09:09Z",
+        "url": "https://www.floridashuttlevan.com/pricing/",
+        "note": "FLL and Miami, including residences. Range is for a group, not per passenger."
+      }
+    ]
+  },
+  {
+    "id": "sixt-seven",
+    "vendor": "Sixt",
+    "modes": [
+      "minivan-7seat"
+    ],
+    "product": "Seven-seat class",
+    "status": "quote",
+    "price": null,
+    "pro": "Airport pickup possible for a split group.",
+    "con": "Quoted category seats seven. No reliable final rate or exact model.",
+    "next": "Match the actual airport and hours, coverage, luggage, driver and restraint fit.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-24",
+        "url": "https://www.booking.com/cars/",
+        "note": "Earlier Booking.com search used provisional Dec 26 3 pm to Jan 2 11 am times. Recreate search before relying on stock."
+      }
+    ]
+  },
+  {
+    "id": "economy-seven",
+    "vendor": "Economy",
+    "modes": [
+      "minivan-7seat"
+    ],
+    "product": "Grand Caravan or similar",
+    "status": "quote",
+    "price": null,
+    "pro": "Airport pickup possible for a split group.",
+    "con": "Quoted category seats seven. No reliable final rate or exact model.",
+    "next": "Match the actual airport and hours, coverage, luggage, driver and restraint fit.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-24",
+        "url": "https://www.booking.com/cars/",
+        "note": "Earlier Booking.com search used provisional Dec 26 3 pm to Jan 2 11 am times. Recreate search before relying on stock."
+      }
+    ]
+  },
+  {
+    "id": "routes-seven",
+    "vendor": "Routes",
+    "modes": [
+      "minivan-7seat"
+    ],
+    "product": "Kia Carnival or similar",
+    "status": "quote",
+    "price": null,
+    "pro": "Airport pickup possible for a split group.",
+    "con": "Quoted category seats seven. No reliable final rate or exact model.",
+    "next": "Match the actual airport and hours, coverage, luggage, driver and restraint fit.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-24",
+        "url": "https://www.booking.com/cars/",
+        "note": "Earlier Booking.com search used provisional Dec 26 3 pm to Jan 2 11 am times. Recreate search before relying on stock."
+      }
+    ]
+  },
+  {
+    "id": "hertz-van",
+    "vendor": "Hertz",
+    "modes": [
+      "minivan-7seat"
+    ],
+    "product": "Alternative minivan",
+    "status": "lead",
+    "price": null,
+    "pro": "Possible airport or local inventory.",
+    "con": "No comparable offer recorded.",
+    "next": "Compare seven-seat total, fees, mileage and second-driver policy.",
+    "checks": [
+      {
+        "kind": "lead",
+        "checkedAt": null,
+        "url": "https://github.com/prateekarora090/fl-beach-stays-2026/blob/714b7b9/public/commute/data/commute-data.js",
+        "note": "Earlier research lead. Current service, price and dates need direct verification."
+      }
+    ]
+  },
+  {
+    "id": "enterprise-van",
+    "vendor": "Enterprise",
+    "modes": [
+      "minivan-7seat"
+    ],
+    "product": "Alternative minivan",
+    "status": "lead",
+    "price": null,
+    "pro": "Possible airport or local inventory.",
+    "con": "No comparable offer recorded.",
+    "next": "Compare seven-seat total, fees, mileage and second-driver policy.",
+    "checks": [
+      {
+        "kind": "lead",
+        "checkedAt": null,
+        "url": "https://github.com/prateekarora090/fl-beach-stays-2026/blob/714b7b9/public/commute/data/commute-data.js",
+        "note": "Earlier research lead. Current service, price and dates need direct verification."
+      }
+    ]
+  },
+  {
+    "id": "avis-van",
+    "vendor": "Avis",
+    "modes": [
+      "minivan-7seat"
+    ],
+    "product": "Alternative minivan",
+    "status": "lead",
+    "price": null,
+    "pro": "Possible airport or local inventory.",
+    "con": "No comparable offer recorded.",
+    "next": "Compare seven-seat total, fees, mileage and second-driver policy.",
+    "checks": [
+      {
+        "kind": "lead",
+        "checkedAt": null,
+        "url": "https://github.com/prateekarora090/fl-beach-stays-2026/blob/714b7b9/public/commute/data/commute-data.js",
+        "note": "Earlier research lead. Current service, price and dates need direct verification."
+      }
+    ]
+  },
+  {
+    "id": "turo-van",
+    "vendor": "Turo",
+    "modes": [
+      "minivan-7seat"
+    ],
+    "product": "Alternative minivan",
+    "status": "lead",
+    "price": null,
+    "pro": "Possible airport or local inventory.",
+    "con": "No comparable offer recorded.",
+    "next": "Compare seven-seat total, fees, mileage and second-driver policy.",
+    "checks": [
+      {
+        "kind": "lead",
+        "checkedAt": null,
+        "url": "https://github.com/prateekarora090/fl-beach-stays-2026/blob/714b7b9/public/commute/data/commute-data.js",
+        "note": "Earlier research lead. Current service, price and dates need direct verification."
+      }
+    ]
+  }
+]

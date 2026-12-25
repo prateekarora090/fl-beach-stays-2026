@@ -13,6 +13,7 @@ run(['tools/check-hendrick.mjs'])
 run(['tools/check-scenic.mjs'])
 run(['tools/check-stays-render.mjs'])
 run(['tools/check-commute.mjs'])
+run(['tools/check-commute-vendors.mjs'])
 run(['tools/check-commute-map.mjs'])
 const dir=process.argv[2]
 if(dir){

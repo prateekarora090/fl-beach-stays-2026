@@ -1,0 +1,338 @@
+[
+  {
+    "id": "foxstays",
+    "vendor": "FoxStays Docks",
+    "modes": [
+      "dock"
+    ],
+    "product": "Private dock broker",
+    "status": "quote",
+    "price": null,
+    "pro": "Private dock inventory across Fort Lauderdale.",
+    "con": "Boat berths do not establish Jet Ski lift permission or short-term gate access.",
+    "next": "Verify seven nights, distance, registered rental acceptance, lift, insurance and access hours.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:09:29Z",
+        "url": "https://www.fortlauderdaledockrental.com/",
+        "note": "Search accepts length, dates and location."
+      }
+    ]
+  },
+  {
+    "id": "piershare-lift",
+    "vendor": "PierShare",
+    "modes": [
+      "dock"
+    ],
+    "product": "Residential Jet Ski lift listing",
+    "status": "conflict",
+    "price": null,
+    "pro": "A dedicated lift lead warrants a direct check.",
+    "con": "Older guide reported no matching ports. Search snippet showed $612 per ski with no reliable duration.",
+    "next": "Verify current listing, location, minimum period and permission for rented craft.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-24",
+        "url": "https://piershare.com/docks/1717937837346x540173717126250500",
+        "note": "Search lead for a specific lift. Full weekly rate not established."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:09:29Z",
+        "url": "https://piershare.com/docks/1717937837346x540173717126250500",
+        "note": "Public listing title still identifies a lift. Page body did not expose rates."
+      }
+    ]
+  },
+  {
+    "id": "latitude-dock",
+    "vendor": "Latitude Key",
+    "modes": [
+      "dock"
+    ],
+    "product": "Nearby property inquiry",
+    "status": "lead",
+    "price": null,
+    "pro": "Local manager could coordinate access.",
+    "con": "No house dock and no permission for another property.",
+    "next": "Confirm seven nights, gate access, rented craft, lift, insurance and independent daylight use in writing.",
+    "checks": [
+      {
+        "kind": "lead",
+        "checkedAt": null,
+        "url": "https://latitudekey.com/contact/",
+        "note": "Earlier research lead. Current service, price and dates need direct verification."
+      }
+    ]
+  },
+  {
+    "id": "seabreeze-key",
+    "vendor": "Seabreeze Key",
+    "modes": [
+      "dock"
+    ],
+    "product": "Private property lead",
+    "status": "lead",
+    "price": null,
+    "pro": "Potential nearby dock.",
+    "con": "Listing alone grants no dock access.",
+    "next": "Confirm seven nights, gate access, rented craft, lift, insurance and independent daylight use in writing.",
+    "checks": [
+      {
+        "kind": "lead",
+        "checkedAt": null,
+        "url": "https://www.airbnb.com/rooms/1097976296731851293",
+        "note": "Earlier research lead. Current service, price and dates need direct verification."
+      }
+    ]
+  },
+  {
+    "id": "lago-key",
+    "vendor": "Lago Key",
+    "modes": [
+      "dock"
+    ],
+    "product": "Private property lead",
+    "status": "lead",
+    "price": null,
+    "pro": "Potential nearby dock.",
+    "con": "Guest-only rules may exclude outside riders.",
+    "next": "Confirm seven nights, gate access, rented craft, lift, insurance and independent daylight use in writing.",
+    "checks": [
+      {
+        "kind": "lead",
+        "checkedAt": null,
+        "url": "https://www.airbnb.com/rooms/888281013678453081",
+        "note": "Earlier research lead. Current service, price and dates need direct verification."
+      }
+    ]
+  },
+  {
+    "id": "pier66-marina",
+    "vendor": "Pier Sixty-Six Marina",
+    "modes": [
+      "dock"
+    ],
+    "product": "Commercial marina",
+    "status": "lead",
+    "price": null,
+    "pro": "Close to the house.",
+    "con": "Yacht-size berths do not imply PWC acceptance.",
+    "next": "Confirm seven nights, gate access, rented craft, lift, insurance and independent daylight use in writing.",
+    "checks": [
+      {
+        "kind": "lead",
+        "checkedAt": null,
+        "url": "https://www.piersixtysixmarina.com/",
+        "note": "Earlier research lead. Current service, price and dates need direct verification."
+      }
+    ]
+  },
+  {
+    "id": "dockskipper",
+    "vendor": "DockSkipper",
+    "modes": [
+      "dock"
+    ],
+    "product": "Residential slip search",
+    "status": "lead",
+    "price": null,
+    "pro": "Earlier research located lift language.",
+    "con": "Minimum stay differs across platforms.",
+    "next": "Confirm seven nights, gate access, rented craft, lift, insurance and independent daylight use in writing.",
+    "checks": [
+      {
+        "kind": "lead",
+        "checkedAt": null,
+        "url": "https://www.dockskipper.com/",
+        "note": "Earlier research lead. Current service, price and dates need direct verification."
+      },
+      {
+        "kind": "lead",
+        "checkedAt": null,
+        "url": "https://www.dockskipper.com/listings/prime-deep-water-dockage-right-across-from-pier-66/",
+        "note": "Mercedes Dr, Harbor Beach · earlier listing, verify terms and access."
+      },
+      {
+        "kind": "lead",
+        "checkedAt": null,
+        "url": "https://www.dockskipper.com/listings/prime-deep-water-dockage-very-close-to-pier-66/",
+        "note": "2500 Lucille Dr, Harbor Beach (Dock) · earlier listing, verify terms and access."
+      },
+      {
+        "kind": "lead",
+        "checkedAt": null,
+        "url": "https://www.dockskipper.com/listings/private-boat-lift-very-close-to-pier-66/",
+        "note": "2500 Lucille Dr (Private Boat Lift listing) · earlier listing, verify terms and access."
+      },
+      {
+        "kind": "lead",
+        "checkedAt": null,
+        "url": "https://www.dockskipper.com/listings/100-feet-dock-deep-canal-4-houses-from-intercostal-fort-lauderdale/",
+        "note": "Harbor Beach Isles (100-ft deep canal) · earlier listing, verify terms and access."
+      }
+    ]
+  },
+  {
+    "id": "dockshare",
+    "vendor": "Dockshare",
+    "modes": [
+      "dock"
+    ],
+    "product": "Short-term slips",
+    "status": "lead",
+    "price": null,
+    "pro": "Daily and weekly filters.",
+    "con": "Earlier listings lacked a confirmed PWC lift.",
+    "next": "Confirm seven nights, gate access, rented craft, lift, insurance and independent daylight use in writing.",
+    "checks": [
+      {
+        "kind": "lead",
+        "checkedAt": null,
+        "url": "https://dockshare.app/",
+        "note": "Earlier research lead. Current service, price and dates need direct verification."
+      },
+      {
+        "kind": "lead",
+        "checkedAt": null,
+        "url": "https://m.dockshare.app/Dock/Details/1225",
+        "note": "2471 Del Lago Dr, Harbor Beach (Dockshare #1225) · earlier listing, verify terms and access."
+      },
+      {
+        "kind": "lead",
+        "checkedAt": null,
+        "url": "https://m.dockshare.app/Dock/Details/389",
+        "note": "Las Olas 40' Dock (Dockshare #389) · earlier listing, verify terms and access."
+      }
+    ]
+  },
+  {
+    "id": "yachtnslip",
+    "vendor": "YachtNSlip",
+    "modes": [
+      "dock"
+    ],
+    "product": "Lift listing cross-check",
+    "status": "lead",
+    "price": null,
+    "pro": "Potential way to cross-check a mirrored listing.",
+    "con": "Minimums may exceed the stay.",
+    "next": "Confirm seven nights, gate access, rented craft, lift, insurance and independent daylight use in writing.",
+    "checks": [
+      {
+        "kind": "lead",
+        "checkedAt": null,
+        "url": "https://yachtnslip.com/",
+        "note": "Earlier research lead. Current service, price and dates need direct verification."
+      }
+    ]
+  },
+  {
+    "id": "dockwa",
+    "vendor": "Dockwa",
+    "modes": [
+      "dock"
+    ],
+    "product": "Transient marina bookings",
+    "status": "lead",
+    "price": null,
+    "pro": "Potential commercial berths.",
+    "con": "A small-boat price does not prove a compatible lift.",
+    "next": "Confirm seven nights, gate access, rented craft, lift, insurance and independent daylight use in writing.",
+    "checks": [
+      {
+        "kind": "lead",
+        "checkedAt": null,
+        "url": "https://dockwa.com/",
+        "note": "Earlier research lead. Current service, price and dates need direct verification."
+      }
+    ]
+  },
+  {
+    "id": "dockwa-bahia-mar",
+    "vendor": "Bahia Mar Yachting Center",
+    "modes": [
+      "dock"
+    ],
+    "product": "Dockwa · transient berth for a 12 ft craft",
+    "status": "lead",
+    "price": null,
+    "pro": "Potential walkable option near F6.",
+    "con": "Prior search used a 30 ft billing minimum. No confirmed PWC lift.",
+    "next": "Check Dec 26 to Jan 2 for a rented PWC, lift, insurance, access hours and all-in charge.",
+    "checks": [
+      {
+        "kind": "lead",
+        "checkedAt": null,
+        "url": "https://dockwa.com/explore/destination/2gcl53-bahia-mar-yachting-center",
+        "note": "Earlier guide recorded $1,674.12 for seven nights. Check time unknown. No current quote or assurance a rental PWC is accepted."
+      }
+    ]
+  },
+  {
+    "id": "dockwa-seventeenth",
+    "vendor": "17th Street Yacht Basin",
+    "modes": [
+      "dock"
+    ],
+    "product": "Dockwa · transient berth for a 12 ft craft",
+    "status": "lead",
+    "price": null,
+    "pro": "Near the F4 Water Taxi transfer.",
+    "con": "Earlier winter minimum may make a small craft uneconomic. No confirmed PWC lift.",
+    "next": "Check Dec 26 to Jan 2 for a rented PWC, lift, insurance, access hours and all-in charge.",
+    "checks": [
+      {
+        "kind": "lead",
+        "checkedAt": null,
+        "url": "https://dockwa.com/explore/destination/d9cqjg-17th-street-yacht-basin",
+        "note": "Earlier guide recorded $1,617.84 for seven nights. Check time unknown. No current quote or assurance a rental PWC is accepted."
+      }
+    ]
+  },
+  {
+    "id": "dockwa-las-olas",
+    "vendor": "Las Olas Marina",
+    "modes": [
+      "dock"
+    ],
+    "product": "Dockwa · transient berth for a 12 ft craft",
+    "status": "lead",
+    "price": null,
+    "pro": "Another option north along the beach.",
+    "con": "Earlier quote was the highest of three commercial berths. No confirmed PWC lift.",
+    "next": "Check Dec 26 to Jan 2 for a rented PWC, lift, insurance, access hours and all-in charge.",
+    "checks": [
+      {
+        "kind": "lead",
+        "checkedAt": null,
+        "url": "https://dockwa.com/explore/destination/55cpe37-las-olas-marina",
+        "note": "Earlier guide recorded $3,159.66 for seven nights. Check time unknown. No current quote or assurance a rental PWC is accepted."
+      }
+    ]
+  },
+  {
+    "id": "dockwa-lauderdale",
+    "vendor": "Lauderdale Marina",
+    "modes": [
+      "dock"
+    ],
+    "product": "Dockwa · transient berth for a 12 ft craft",
+    "status": "lead",
+    "price": null,
+    "pro": "Possible fuel and marina stop.",
+    "con": "Earlier search required a phone quote. No confirmed PWC lift.",
+    "next": "Check Dec 26 to Jan 2 for a rented PWC, lift, insurance, access hours and all-in charge.",
+    "checks": [
+      {
+        "kind": "lead",
+        "checkedAt": null,
+        "url": "https://dockwa.com/explore/destination/55clvg-lauderdale-marina",
+        "note": "Earlier listing only. No confirmed price or access."
+      }
+    ]
+  }
+]

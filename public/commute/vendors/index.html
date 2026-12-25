@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Compare transport vendors · Mango Key</title>
+  <link rel="stylesheet" href="vendors.css">
+  <script type="module" src="vendors.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="brand" href="../">Mango Key <span> / Commute</span></a>
+  <nav aria-label="Trip research"><a href="../">Modes</a><a href="../../commute-map/">Route map</a><a aria-current="page" href="./">Vendors</a></nav>
+</div></header>
+<main class="wrap">
+  <div class="intro">
+    <div><div class="label">Fort Lauderdale &nbsp; / &nbsp; Dec 26, 2026 – Jan 2, 2027</div>
+    <h1>Compare transport vendors</h1>
+    <p>Match the riders, dates and return trip first. Compare up to three offers, including fees and unresolved questions.</p></div>
+    <aside><strong>Research snapshots · USD</strong>
+      <p>Prices can change. No inventory is held. Each check covers only the fact shown. Independent review is pending unless noted.</p>
+      <a href="https://github.com/prateekarora090/fl-beach-stays-2026/blob/main/COMMUTE_RESEARCH.md">Review process and open work ↗</a>
+    </aside>
+  </div>
+  <form id="filters" role="search">
+    <label>Transport mode<select id="mode"><option value="">All modes</option></select></label>
+    <label>Search<input type="search" id="q" placeholder="Vendor, model or condition"></label>
+    <label>Review status<select id="status"><option value="">All statuses</option></select></label>
+    <label>Primary evidence<select id="kind"><option value="">All evidence</option></select></label>
+    <label>Dated checks<select id="depth"><option value="">Any number</option><option value="multiple">Two or more</option><option value="1">One check</option><option value="0">None</option></select></label>
+    <button type="reset">Reset</button>
+  </form>
+  <div class="actions">
+    <div><strong id="count" role="status">Loading vendor records…</strong><span id="modeLink"></span></div>
+    <button type="button" id="compare" disabled>Compare (0/3)</button>
+  </div>
+  <section id="selection" aria-label="Selected comparisons" hidden></section>
+  <p class="hint" id="hint">Ordered by review status, then provider. A missing price or security hold is unknown. A restriction may apply only to a particular use, such as carrying ten guests.</p>
+  <section id="results" aria-label="Offer records"></section>
+  <noscript>Enable JavaScript or read the registry files using the link below.</noscript>
+</main>
+<footer class="wrap"><a href="../">Transport guide</a><a href="../../commute-map/">Route map</a><a href="https://github.com/prateekarora090/fl-beach-stays-2026/tree/main/public/commute/data/vendors">Source data ↗</a><a href="#">Back to top ↑</a></footer>
+</body></html>
