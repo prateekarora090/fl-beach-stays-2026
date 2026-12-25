@@ -16,9 +16,9 @@
         "Scooter two": 237
       }
     },
-    "pro": "The two units fit the handoff windows. Up to 300 lb and 12 miles per charge per the supplier.",
-    "con": "Inside cancellation cutoff. In-person handoff required. Optional $50 waiver for two excludes loss and theft.",
-    "next": "Check both riders’ fit, address surcharge, storage, chargers and delivery times before payment.",
+    "pro": "Previous pair selection fits check-in and checkout windows. Portable four-wheel category advertised at 300 lb and up to 12 miles.",
+    "con": "Refund cutoff Dec 24 at 8 am has passed. In-person delivery. No standard equipment on beaches or in standing water. Prior $50 pair waiver excludes theft and loss.",
+    "next": "Verify exact models and lift weights, home fee, dry charging space and early collection. Allow a buffer before checkout.",
     "checks": [
       {
         "kind": "checkout",
@@ -37,6 +37,37 @@
         "checkedAt": "2026-12-25T05:09:08Z",
         "url": "https://www.mobimedrentals.com/policies-procedures-2/",
         "note": "Vacation rental requires someone present. Prior checkout review found a deadline 48 hours before 8 am on start day."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:23:22Z",
+        "url": "https://www.mobimedrentals.com/product/portable-4-wheel-scooter-rental-fort-lauderdale/",
+        "note": "Product lists 300 lb and free pickup and delivery for eligible locations. Equipment may vary. This does not confirm a final home rate."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:23:07Z",
+        "url": "https://www.mobimedrentals.com/fort-lauderdale-scooter-rentals/",
+        "note": "Published seven-day floor $27.14 per day per unit. The dated Dec 24 checkout was higher. Confirm which billing period and extras apply."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:23:07Z",
+        "url": "https://www.mobimedrentals.com/policies-procedures-2/",
+        "note": "Standard equipment excluded on beaches and in standing water. Charge nightly using the supplied charger in a safe dry ventilated location. Optional waiver covers up to $200 of eligible accidental damage."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:23:07Z",
+        "url": "https://www.mobimedrentals.com/policies-procedures-2/",
+        "note": "Someone must receive equipment at the home. Refund deadline is 48 hours before 8 am on start day with 3.5% processing withheld. No unattended return without authorization."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:20:45Z",
+        "url": "https://www.mobimedrentals.com/policies-procedures-2/",
+        "note": "Independent review · Someone must be present for vacation-home delivery. Provider prohibits standard equipment on beaches or in standing water. No new inventory or total.",
+        "review": "repeat"
       }
     ]
   },
@@ -49,8 +80,8 @@
     "product": "Lightweight mobility scooter #63",
     "status": "conflict",
     "price": null,
-    "pro": "Portable and disassembles for a car.",
-    "con": "The model page says up to 200 lb and under 5 ft 8 in. Older guide advice could overstate fit.",
+    "pro": "Delivered charged with charger. Disassembles without tools, heaviest piece 30–40 lb.",
+    "con": "Limit 200 lb and under 5 ft 8 in, 6–8 mile range. Its seven-day estimates disagree, and checkout required contact information.",
     "next": "Confirm two matching units, individual sizing, fee and handoff windows.",
     "checks": [
       {
@@ -64,6 +95,25 @@
         "checkedAt": "2026-12-25T05:09:08Z",
         "url": "https://www.cloudofgoods.com/ft-lauderdale-fl/mobility-rentals/lightweight-mobility-scooter-63",
         "note": "Current sizing text also gives a 6–8 mile range."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:23:38Z",
+        "url": "https://www.cloudofgoods.com/ft-lauderdale-fl/mobility-rentals/lightweight-mobility-scooter-63",
+        "note": "Rechecked fit, charger and lifting weight. Consider only if both riders meet both stated size limits."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:23:56Z",
+        "url": "https://www.cloudofgoods.com/ft-lauderdale-fl/mobility-rentals/lightweight-mobility-scooter-63",
+        "note": "Generic table gives $140 for six days and $150 for seven. Narrative average $25/day for seven implies $175. No holiday or address-specific quote."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:20:45Z",
+        "url": "https://www.cloudofgoods.com/ft-lauderdale-fl/mobility-rentals/lightweight-mobility-scooter-63",
+        "note": "Independent review · Product-specific instructions still say up to 200 lb and height below 5 ft 8 in. Do not apply the separate #341 limit.",
+        "review": "repeat"
       }
     ]
   },
@@ -74,14 +124,14 @@
       "ada-mobility-scooter"
     ],
     "product": "Lightweight portable scooter",
-    "status": "quote",
+    "status": "conflict",
     "price": {
       "currency": "USD",
       "amount": 80,
       "unit": "starting price · duration unknown"
     },
     "pro": "300 lb capacity advertised.",
-    "con": "Wheel count depends on availability. The starting amount has no verified weekly basis.",
+    "con": "Page shows a sold-out label alongside booking controls. Three or four wheels depends on allocation. $80 has no stated duration.",
     "next": "Request two four-wheel units, matching batteries, full fee and dated pickup.",
     "checks": [
       {
@@ -89,6 +139,12 @@
         "checkedAt": "2026-12-25T05:09:29Z",
         "url": "https://www.antillesspecialtymedical.com/products/compact-small-mobility-scooter",
         "note": "Catalog lists $80 and advertises delivery and pickup within 40 miles."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:23:21Z",
+        "url": "https://www.antillesspecialtymedical.com/products/compact-small-mobility-scooter",
+        "note": "Product lists 10.4–13.8-mile maximum range, 300 lb capacity and a variable wheel count. No stock or duration-specific total established."
       }
     ]
   },
@@ -116,6 +172,12 @@
         "checkedAt": "2026-12-24",
         "url": "https://headwayrentals.com/mobility-scooter-rental-delray-beach",
         "note": "Delray Beach advertised from $125 a week. Excluded from local cost comparisons."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:23:21Z",
+        "url": "https://headwayrentals.com/mobility-scooter-rental-fort-lauderdale",
+        "note": "Dec 25 recheck supplied no readable local quote. Service remains unknown."
       }
     ]
   },
@@ -126,17 +188,34 @@
       "ada-mobility-scooter"
     ],
     "product": "Ultra Light #341",
-    "status": "lead",
-    "price": null,
-    "pro": "Folding model could simplify car transfers.",
-    "con": "Payload, folded weight and local inventory need a fresh check.",
-    "next": "Verify fit, two units, home delivery Dec 26, early Jan 2 collection and final price.",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 190,
+      "unit": "1 scooter · 5 days · advertised floor, shorter than stay"
+    },
+    "pro": "250 lb capacity, 12 inches high folded without seat and up to 15 miles. Lights and standard 15 Ah lithium pack.",
+    "con": "Heaviest piece 47.5 lb without seat and batteries. The five-day rate cannot establish a six-day or weekly total.",
+    "next": "Check actual unit weight, dimensions, two units, full six-day quote, charging rules and home pickup.",
     "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:23:09Z",
+        "url": "https://www.cloudofgoods.com/ft-lauderdale-fl/mobility-rentals/ultra-light-mobility-scooter-341",
+        "note": "Product page shows from $38 per day on a five-day rental. Folded height excludes seat. Confirm model substitutions."
+      },
       {
         "kind": "lead",
         "checkedAt": null,
         "url": "https://www.cloudofgoods.com/ft-lauderdale-fl/mobility-rentals/ultra-light-mobility-scooter-341",
         "note": "Earlier research lead. Current service, price and dates need direct verification."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:20:45Z",
+        "url": "https://www.cloudofgoods.com/ft-lauderdale-fl/mobility-rentals/ultra-light-mobility-scooter-341",
+        "note": "Independent review · Ultra Light page lists a 250 lb capacity. Check delivered model, fit and stock. The #63 limit differs.",
+        "review": "repeat"
       }
     ]
   },
@@ -146,18 +225,54 @@
     "modes": [
       "ada-mobility-scooter"
     ],
-    "product": "Fort Lauderdale rentals",
-    "status": "lead",
-    "price": null,
-    "pro": "Regional rental location.",
-    "con": "Cruise delivery terms may differ from residential pickup.",
-    "next": "Verify fit, two units, home delivery Dec 26, early Jan 2 collection and final price.",
+    "product": "Standard scooter · residential delivery",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 186,
+      "unit": "1 standard scooter · 7 days · residential base"
+    },
+    "pro": "Local table lists up to 400 lb for the standard category. Same seven-day base as the transportable option.",
+    "con": "Standard model does not fully disassemble. No cash refund without optional protection. Delivery, fees and holiday timing unknown.",
+    "next": "Verify exact rated capacity, four-wheel allocation, actual size, lift vehicle if necessary and home handoff cost and times.",
     "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:23:09Z",
+        "url": "https://scootaround.com/en/fort-lauderdale/",
+        "note": "Standard $114 one to three days, $150 five days, $186 seven days in the Fort Lauderdale residential table. Cruise rates are separate."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:23:38Z",
+        "url": "https://scootaround.com/en/mobility-scooter-rentals",
+        "note": "The standard example is 45.25 × 22.25 inches, 133 lb, with a 42-inch turning radius. It cannot be fully disassembled. Actual model varies."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:24:03Z",
+        "url": "https://scootaround.com/en/rental-cancellation-equipment-protection",
+        "note": "No cash refund without cancellation protection. Limited pre-delivery credit after charges may apply. Optional basic $10 or plus $30 per item. Neither covers cancellation on or after delivery day."
+      },
       {
         "kind": "lead",
         "checkedAt": null,
         "url": "https://scootaround.com/en/fort-lauderdale/",
         "note": "Earlier research lead. Current service, price and dates need direct verification."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:22:47Z",
+        "url": "https://scootaround.com/en/our-rental-process",
+        "note": "Independent review · A person must receive and return equipment at a residence. No delivery amount confirmed for the address.",
+        "review": "repeat"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:22:33Z",
+        "url": "https://scootaround.com/en/rental-cancellation-equipment-protection",
+        "note": "Independent review · Protection is extra. Motorized equipment protection alone adds $6 or $11 per unit daily. Cancellation protection costs an additional $10 or $30 per item.",
+        "review": "repeat"
       }
     ]
   },
@@ -167,13 +282,31 @@
     "modes": [
       "ada-mobility-scooter"
     ],
-    "product": "Broward delivery lead",
-    "status": "lead",
+    "product": "Go-Go Elite Traveller four-wheel",
+    "status": "quote",
     "price": null,
-    "pro": "Regional service alternative.",
-    "con": "Exact model and holiday fees unknown.",
-    "next": "Verify fit, two units, home delivery Dec 26, early Jan 2 collection and final price.",
+    "pro": "300 lb capacity. 39.5 × 19.5 inches and 34 lb heaviest section. Broward delivery advertised around the clock.",
+    "con": "Up to six miles on 12 Ah battery. Tight clearance, 44-inch turning radius. Published per-day teaser is a monthly rate.",
+    "next": "Verify two units, fresh batteries, slope and threshold suitability, exact home timing and all-in charge. Test advertised price-beat terms.",
     "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:23:48Z",
+        "url": "https://cjmobilityscooters.com/products/go-go-elite-traveller%C2%AE-4-wheel",
+        "note": "Unit 99 lb with batteries, up to 4 mph. Anti-tip clearance just 0.75 inch. Confirm model and battery size."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:23:48Z",
+        "url": "https://cjmobilityscooters.com/pages/scooter-rentals",
+        "note": "Broward door delivery and after-hours service advertised. Daily teaser prices assume a monthly rental. Ask for a shorter delivered quote."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:23:21Z",
+        "url": "https://cjmobilityscooters.com/",
+        "note": "Advertises a price-beat policy. No guaranteed discount or specific quote."
+      },
       {
         "kind": "lead",
         "checkedAt": null,
@@ -188,13 +321,19 @@
     "modes": [
       "ada-mobility-scooter"
     ],
-    "product": "Residential delivery",
-    "status": "lead",
+    "product": "Boca Raton branch · short-term scooter",
+    "status": "quote",
     "price": null,
-    "pro": "Potential setup support.",
-    "con": "Nearest branch and service radius unconfirmed.",
+    "pro": "Boca Raton branch specifically lists Fort Lauderdale service.",
+    "con": "No verified holiday availability, rate or exact handoff window.",
     "next": "Verify fit, two units, home delivery Dec 26, early Jan 2 collection and final price.",
     "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:23:38Z",
+        "url": "https://mobilitycity.com/boca-raton-fl/rentals/mobility-scooters/",
+        "note": "Local branch includes Fort Lauderdale among customer areas for short-term rentals. Check address eligibility and holiday delivery."
+      },
       {
         "kind": "lead",
         "checkedAt": null,
@@ -209,13 +348,25 @@
     "modes": [
       "ada-mobility-scooter"
     ],
-    "product": "Port-area rentals",
-    "status": "lead",
+    "product": "Home-delivered mobility scooter",
+    "status": "quote",
     "price": null,
-    "pro": "Near the cruise terminal.",
-    "con": "May require cruise booking.",
+    "pro": "Fort Lauderdale destination page explicitly offers home delivery.",
+    "con": "Exact equipment, holiday delivery slots and pricing remain open.",
     "next": "Verify fit, two units, home delivery Dec 26, early Jan 2 collection and final price.",
     "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:23:56Z",
+        "url": "https://www.specialneedsatsea.com/about-us/our-cities/fort-lauderdale-florida/",
+        "note": "Land-based Fort Lauderdale listings include scooter delivery to homes, hotels or port."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:23:21Z",
+        "url": "https://www.visitlauderdale.com/accessibility/resources/",
+        "note": "Local tourism office also lists this supplier for non-cruise equipment delivery. Confirm the residential booking directly."
+      },
       {
         "kind": "lead",
         "checkedAt": null,
@@ -230,18 +381,273 @@
     "modes": [
       "ada-mobility-scooter"
     ],
-    "product": "Beach wheelchair loan",
-    "status": "lead",
+    "product": "Beach wheelchair · Sebastian Street at A1A",
+    "status": "quote",
     "price": null,
-    "pro": "Potential way to reach sand.",
-    "con": "Pickup location, hours and stock need confirmation. This is a beach-only aid.",
-    "next": "Verify the Sebastian Street program and how to reserve or borrow a chair.",
+    "pro": "Lifeguard station hours for beach wheelchair service 10 am–4:30 pm. Accessible showers and nearby parking.",
+    "con": "Separate from Beach Park South. Fee, reservation, transfer assistance, holidays and simultaneous availability are unconfirmed.",
+    "next": "Verify chair availability, any fee, assistance and return with Ocean Rescue at 954-828-4595. Plan transport to Sebastian and secure storage for the road device.",
     "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:23:07Z",
+        "url": "https://www.fortlauderdale.gov/Government/Departments/Human-Resources/Risk-Management/Accessibility/ADA-Accessibility-in-City-Parks",
+        "note": "City lists wheelchair assistance at Sebastian Street at A1A. The South Beach Picnic Area lists accessible restrooms, shower and parking separately."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:23:21Z",
+        "url": "https://www.visitlauderdale.com/accessibility/resources/",
+        "note": "Visit Lauderdale corroborates Sebastian Street tower hours. Parking at 3031 Sebastian St. Fort Lauderdale Beach Park lists accessible facilities separately."
+      },
       {
         "kind": "lead",
         "checkedAt": null,
         "url": "https://github.com/prateekarora090/fl-beach-stays-2026/blob/714b7b9/public/commute/data/commute-data.js",
         "note": "Earlier research lead. Current service, price and dates need direct verification."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:24:32Z",
+        "url": "https://www.fortlauderdale.gov/Government/Departments/Human-Resources/Risk-Management/Accessibility/ADA-Accessibility-in-City-Parks",
+        "note": "Independent review · City lists Sebastian Street lifeguard station 10 am–4:30 pm, assistance at 954-828-4595. Independent access from Beach Park South and guaranteed stock are unproven.",
+        "review": "repeat"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:24:32Z",
+        "url": "https://www.visitlauderdale.com/accessibility/resources/",
+        "note": "Independent review · Visit Lauderdale corroborates the Sebastian Street location, hours and assistance number. Confirm fee and chair availability.",
+        "review": "repeat"
+      }
+    ]
+  },
+  {
+    "id": "scootaround-short",
+    "vendor": "Scootaround",
+    "modes": [
+      "ada-mobility-scooter"
+    ],
+    "product": "Transportable scooter pair · short outing",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 228,
+      "unit": "2 scooters · 1–3 days · residential base",
+      "parts": {
+        "Unit one": 114,
+        "Unit two": 114
+      }
+    },
+    "pro": "Same base for one day and three. A short block avoids a full-week commitment.",
+    "con": "No promise of four wheels, lift weights or timed delivery. No cash refund without cancellation protection.",
+    "next": "Confirm two units, range, actual model, delivery fee, handoffs and return time for the chosen block.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:23:09Z",
+        "url": "https://scootaround.com/en/fort-lauderdale/",
+        "note": "Fort Lauderdale hotel and residential table prices transportable scooters at $114 each for one, two or three days."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:23:38Z",
+        "url": "https://scootaround.com/en/mobility-scooter-rentals",
+        "note": "Transportable line may be 3 or 4 wheels, up to 325 lb depending on model. Generic example 42 × 21 inches, 36-inch turning radius, unit 93 lb. Confirm exact equipment."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:24:03Z",
+        "url": "https://scootaround.com/en/rental-cancellation-equipment-protection",
+        "note": "No cash refund without cancellation protection. Limited pre-delivery credit after charges may apply. Optional basic $10 or plus $30 per item. Neither covers cancellation on or after delivery day."
+      }
+    ]
+  },
+  {
+    "id": "scootaround-five",
+    "vendor": "Scootaround",
+    "modes": [
+      "ada-mobility-scooter"
+    ],
+    "product": "Transportable scooter pair · five days",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 300,
+      "unit": "2 scooters · 5 days · residential base",
+      "parts": {
+        "Unit one": 150,
+        "Unit two": 150
+      }
+    },
+    "pro": "Saves $72 in base charges versus a full week if one day can be skipped.",
+    "con": "Falls short of six usable days. No six-day rate in the table. Exact model, fees and stock unknown.",
+    "next": "Request the actual Dec 27 morning to Jan 1 evening total. Check door width, charging and lifts.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:23:09Z",
+        "url": "https://scootaround.com/en/fort-lauderdale/",
+        "note": "The local residential table publishes $150 for five days and $186 for seven, with no six-day row."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:23:38Z",
+        "url": "https://scootaround.com/en/mobility-scooter-rentals",
+        "note": "Transportable line may be 3 or 4 wheels, up to 325 lb depending on model. Generic example 42 × 21 inches, 36-inch turning radius, unit 93 lb. Confirm exact equipment."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:24:03Z",
+        "url": "https://scootaround.com/en/rental-cancellation-equipment-protection",
+        "note": "No cash refund without cancellation protection. Limited pre-delivery credit after charges may apply. Optional basic $10 or plus $30 per item. Neither covers cancellation on or after delivery day."
+      }
+    ]
+  },
+  {
+    "id": "mobimed-beach",
+    "vendor": "MobiMed Rentals",
+    "modes": [
+      "ada-mobility-scooter"
+    ],
+    "product": "Beach wheelchair · 250 lb",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 217.35,
+      "unit": "1 beach chair · 3 days · advertised starting total"
+    },
+    "pro": "A dedicated sand chair as a fallback if the public beach wheelchair is unavailable.",
+    "con": "No verified independent propulsion, on-sand drop-off or day rate. A standard scooter is excluded on beaches.",
+    "next": "Confirm helper requirement, transfer and storage logistics, approved terrain, residential delivery, total fees and return.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:23:07Z",
+        "url": "https://www.mobimedrentals.com/fort-lauderdale-scooter-rentals/",
+        "note": "The Fort Lauderdale beach wheelchair lists a 250 lb rating and starting $72.45 per day based on three days."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:23:07Z",
+        "url": "https://www.mobimedrentals.com/policies-procedures-2/",
+        "note": "Someone must receive equipment at the home. Refund deadline is 48 hours before 8 am on start day with 3.5% processing withheld. No unattended return without authorization."
+      }
+    ]
+  },
+  {
+    "id": "sand-helper",
+    "vendor": "Sand Helper",
+    "modes": [
+      "ada-mobility-scooter"
+    ],
+    "product": "Powered beach wheelchair · Miami hub",
+    "status": "blocked",
+    "price": null,
+    "pro": "Powered sand option if local service resumes.",
+    "con": "The Miami hub explicitly marks itself temporarily unavailable despite listing Fort Lauderdale delivery.",
+    "next": "Require an active local service and dated confirmation. Normal final-day pickup after 10 pm would miss morning checkout.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:23:56Z",
+        "url": "https://sandhelper.com/locations/miami-fl",
+        "note": "Hub page lists Fort Lauderdale but flags the service unavailable at the top. Do not rely on promotional text or the booking link."
+      }
+    ]
+  },
+  {
+    "id": "mobility-plus",
+    "vendor": "Mobility Plus Pembroke Pines",
+    "modes": [
+      "ada-mobility-scooter"
+    ],
+    "product": "Lightweight four-wheel travel scooter",
+    "status": "quote",
+    "price": null,
+    "pro": "300 lb four-wheel model listed. County-wide delivery and pickup seven days a week.",
+    "con": "Holiday service requires confirmation. Listed starting price has no useful six-day scope.",
+    "next": "Check two matching 4-wheel units for Dec 27–Jan 1, battery range, dimensions, all fees and firm handoffs.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:24:13Z",
+        "url": "https://www.mobilityplus.com/florida/pembroke-pines/rentals/mobility-scooters/",
+        "note": "Catalog lists a lightweight four-wheel 300 lb scooter from $70. A selected period is needed to price it."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:23:21Z",
+        "url": "https://www.mobilityplus.com/florida/pembroke-pines/rentals/",
+        "note": "Broward drop-off and pickup seven days a week. Store specifically flags weekend and holiday hours for confirmation."
+      }
+    ]
+  },
+  {
+    "id": "best-pharmacy",
+    "vendor": "My Best Pharmacy",
+    "modes": [
+      "ada-mobility-scooter"
+    ],
+    "product": "Boynton Beach four-wheel pair · longer tariff",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 250,
+      "unit": "2 scooters · bi-weekly tariff only, before transport",
+      "hold": 1000,
+      "parts": {
+        "Unit one": 125,
+        "Unit two": 125
+      }
+    },
+    "pro": "Lower published base if early return and affordable transportation are available.",
+    "con": "Boynton Beach provider. $500 refundable deposit per unit if returned in good condition. Fort Lauderdale service unverified.",
+    "next": "Verify what the bi-weekly period covers, early return, lifting requirements and two-way transport for two units.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:23:21Z",
+        "url": "https://mybest-pharmacy.com/equipment",
+        "note": "Four wheels $125 bi-weekly and $175 monthly plus $500 deposit per scooter. No one-week quote."
+      }
+    ]
+  },
+  {
+    "id": "scootaround-pair",
+    "vendor": "Scootaround",
+    "modes": [
+      "ada-mobility-scooter"
+    ],
+    "product": "Transportable mobility scooters · residential pair",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 372,
+      "unit": "2 scooters · seven days · residential base only"
+    },
+    "pro": "Saves $102 against the earlier $474 MobiMed checkout if fees stay below the difference and both vehicles fit. Published limit 325 lb each.",
+    "con": "A person must meet both handoffs. No delivery fee confirmed. Equipment protection and cancellation protection cost extra. No cash refund without cancellation protection.",
+    "next": "Get the Dec 26 pm to Jan 2 before 10 am price for two four-wheel units. Verify footprint, loaded range, delivery, collection and actual days billed.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:20:22Z",
+        "url": "https://scootaround.com/en/fort-lauderdale/",
+        "note": "Independent review · Two times $186. The Fort Lauderdale residential table covers seven days. Three days or less cost $114 per device. Wheel count and holiday inventory unresolved.",
+        "review": "challenger"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:22:47Z",
+        "url": "https://scootaround.com/en/our-rental-process",
+        "note": "Independent review · Home delivery and collection require someone present. Recharge after daily use. No address-specific fee shown."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:22:33Z",
+        "url": "https://scootaround.com/en/rental-cancellation-equipment-protection",
+        "note": "Independent review · Optional motorized equipment protection costs $6 or $11 per device daily. For two over seven days, add $84 or $154. Cancellation protection costs $10 or $30 per item. Refund outcomes differ by plan and timing."
       }
     ]
   }

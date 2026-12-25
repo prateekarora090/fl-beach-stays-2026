@@ -1,0 +1,198 @@
+[
+  {
+    "id": "scootaround-pair",
+    "vendor": "Scootaround",
+    "modes": [
+      "ada-mobility-scooter"
+    ],
+    "product": "Transportable mobility scooters · residential pair",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 372,
+      "unit": "2 scooters · seven days · residential base only"
+    },
+    "pro": "Saves $102 against the earlier $474 MobiMed checkout if fees stay below the difference and both vehicles fit. Published limit 325 lb each.",
+    "con": "A person must meet both handoffs. No delivery fee confirmed. Equipment protection and cancellation protection cost extra. No cash refund without cancellation protection.",
+    "next": "Get the Dec 26 pm to Jan 2 before 10 am price for two four-wheel units. Verify footprint, loaded range, delivery, collection and actual days billed.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:20:22Z",
+        "url": "https://scootaround.com/en/fort-lauderdale/",
+        "note": "Independent review · Two times $186. The Fort Lauderdale residential table covers seven days. Three days or less cost $114 per device. Wheel count and holiday inventory unresolved."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:22:47Z",
+        "url": "https://scootaround.com/en/our-rental-process",
+        "note": "Independent review · Home delivery and collection require someone present. Recharge after daily use. No address-specific fee shown."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:22:33Z",
+        "url": "https://scootaround.com/en/rental-cancellation-equipment-protection",
+        "note": "Independent review · Optional motorized equipment protection costs $6 or $11 per device daily. For two over seven days, add $84 or $154. Cancellation protection costs $10 or $30 per item. Refund outcomes differ by plan and timing."
+      }
+    ]
+  },
+  {
+    "id": "friend-buzz-week",
+    "vendor": "FriendWithA",
+    "modes": [
+      "stepthrough-ebike"
+    ],
+    "product": "Buzz Cerana 2 · local peer listing",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 200,
+      "unit": "1 e-bike · advertised week · fees and delivery extra"
+    },
+    "pro": "Listing also offers $40 for 24 hours. Delivery starts at $10. A potentially cheaper single-rider option.",
+    "con": "One listing cannot establish paired supply. Exact pickup follows acceptance. Identity check, fees, gear and security hold unresolved.",
+    "next": "Reprice the Dec 27–Jan 1 window, confirm a second matching bike, frame fit, throttle class, helmets, lights, locks, charger and ID for non-drivers.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:20:45Z",
+        "url": "https://friendwitha.com/rentals/all/fort-lauderdale-fl/ft-lauderdale-e-bike-rental-beach-park-picnic-ready-fort-lauderdale/",
+        "note": "Independent review · Local listing displays $200/week and $40/day. Its $29 daily figure for a week appears rounded. Confirm exact dates before relying on either figure."
+      }
+    ]
+  },
+  {
+    "id": "beach-step-four",
+    "vendor": "Fort Lauderdale Beach Golf Cart",
+    "modes": [
+      "stepthrough-ebike"
+    ],
+    "product": "Step-through e-bikes · four-hour pair",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 118,
+      "unit": "2 e-bikes · 4 hours · posted base"
+    },
+    "pro": "At $59 each this can beat the $65 each EzeBike starting rate for a short outing.",
+    "con": "The $12 difference disappears if extra fees or transport cost more. Availability, actual operator and license terms are unclear.",
+    "next": "Check two units together for Dec 27, delivery and pickup, lock, lights, helmet and the required ID for each rider.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:20:45Z",
+        "url": "https://fortlauderdalebeachgolfcart.com/wp/ebike-rental/",
+        "note": "Independent review · Step-through rate $59 for four hours or $249 for a week, per bike. Two weekly bases total $498. No dated inventory."
+      }
+    ]
+  },
+  {
+    "id": "ridebooker-ten",
+    "vendor": "Ridebooker",
+    "modes": [
+      "airport-van"
+    ],
+    "product": "FLL to Fort Lauderdale · private charter van",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 517.5,
+      "unit": "one vehicle · one way · published rate"
+    },
+    "pro": "Explicit support for ten passengers with ten bags and local address drop-off.",
+    "con": "Cost exceeds the Florida Shuttle Van range. A booking request can still await confirmation. Gratuity and child restraint arrangements need clarification.",
+    "next": "Only if the origin is FLL, check holiday timing, rear-facing seat, stroller space and final charges before any request.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:21:28Z",
+        "url": "https://www.ridebooker.com/transfers/fll/fort-lauderdale-fl/van",
+        "note": "Independent review · The FLL to Fort Lauderdale route lists a vehicle rate of $517.50 one way. A stop of 30 minutes adds $100. The receipt and confirmation are distinct."
+      }
+    ]
+  },
+  {
+    "id": "diamond-fll-vip",
+    "vendor": "Diamond Drive CR VIP",
+    "modes": [
+      "airport-van"
+    ],
+    "product": "FLL to Fort Lauderdale Beach · Ford Transit XL VIP",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 335,
+      "unit": "one vehicle · one way · from, off-peak"
+    },
+    "pro": "Up to 14 passengers, 15 mixed bags with at most ten large, 60 minutes airport wait and first child seat included.",
+    "con": "Holiday availability and exact-address pricing unconfirmed. The lower advertised Sienna rate is limited to six passengers.",
+    "next": "If FLL applies, verify route, date premium, seat type, wait start time, stroller or equipment space and final quote.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:21:28Z",
+        "url": "https://www.diamonddrivecrvip.com/routes/fort-lauderdale-airport-to-fort-lauderdale-beach",
+        "note": "Independent review · VIP van starts at $335. The $318 Smart offer has only a short curbside grace period. The trip dates were not quoted."
+      }
+    ]
+  },
+  {
+    "id": "rightway-sprinter",
+    "vendor": "The Right Way Transportation",
+    "modes": [
+      "airport-van",
+      "vip-sprinter-13seat"
+    ],
+    "product": "Private Sprinter · group outing or airport transfer",
+    "status": "quote",
+    "price": null,
+    "pro": "Up to 14 passengers, stroller and baggage space, child seats on request. Also markets local group rides.",
+    "con": "Price, minimum charge, residential pickup and exact seat configuration unresolved.",
+    "next": "Compare a ten-person return outing and an airport transfer separately. Require the right rear-facing seat, practical luggage count and firm pickup windows.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:21:28Z",
+        "url": "https://therightwaytransportation.com/sprinter-van-and-group-transportation/",
+        "note": "Independent review · The provider lists 14 seats, family and event work and complimentary child seats."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:20:21Z",
+        "url": "https://therightwaytransportation.com/airport-shuttle-fort-lauderdale/",
+        "note": "Independent review · Reservation page mentions holiday operations and child seats on request. No slot or route-specific cost confirmed."
+      }
+    ]
+  },
+  {
+    "id": "eta-wheelchair",
+    "vendor": "Essential Transport Assistance",
+    "modes": [
+      "uber-baby-delivery"
+    ],
+    "product": "Wheelchair van · door-through-door errands with one companion",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 110,
+      "unit": "1 local wheelchair trip · one way from, plus surcharges"
+    },
+    "pro": "Provider offers lift-equipped vehicles, one companion and grocery errands. An alternative if both bus wheelchair spaces are occupied.",
+    "con": "Holiday, weekend, stairs, mileage and waiting can raise the price. A chair is different from a scooter, and this service has no confirmed holiday slot.",
+    "next": "Confirm mobility device, safe securement, time window, companion and both directions. Get a full local quote including wait time.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:25:42Z",
+        "url": "https://www.essentialtransportassistance.com/wheelchair-transportation",
+        "note": "Independent review · Starts at $110 locally, quoted by distance. Includes one companion and first 15 minutes of pickup waiting."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:25:42Z",
+        "url": "https://www.essentialtransportassistance.com/services",
+        "note": "Independent review · Advertises groceries, pharmacy and personal errands. No live capacity check."
+      }
+    ]
+  }
+]

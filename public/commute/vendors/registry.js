@@ -1,4 +1,4 @@
-// Keep the mode IDs stable. Four research categories supplement the existing vote targets.
+// Keep the mode IDs stable. Research categories supplement the existing vote targets.
 export const files = ['cycles', 'mobility', 'road', 'watercraft', 'transit', 'docks']
 export const modes = {
   'pedal-bike': 'Pedal bikes',
@@ -14,6 +14,7 @@ export const modes = {
   'golf-cart-6seat': 'Six-seat golf carts',
   'blue-moke-4seat': 'Four-seat Moke',
   'minivan-7seat': 'Minivans',
+  'group-van': 'Self-drive passenger vans',
   'vip-sprinter-13seat': 'Chauffeured vans',
   'airport-van': 'Airport transfers',
   'water-taxi-f5': 'Water Taxi',
@@ -32,6 +33,7 @@ export const related = {
   'pedal-bike': 'stepthrough-ebike',
   'group-charter': 'self-drive-pontoon',
   'airport-van': 'vip-sprinter-13seat',
+  'group-van': 'minivan-7seat',
   dock: 'standard-jetski'
 }
 export const statuses = {
@@ -67,11 +69,12 @@ export function priceLabel(price) {
 export function evidenceCount(row) {
   return row.checks.filter(check => check.checkedAt).length
 }
-export function filterRows(rows, {mode, status, kind, q, depth}) {
+export function filterRows(rows, {mode, status, kind, q, depth, review}) {
   const term = fold(q || '').trim()
   return rows.filter(r =>
     (!mode || r.modes.includes(mode)) && (!status || r.status === status) &&
     (!kind || r.checks[0].kind === kind) &&
+    (!review || (review==='pending' ? !r.checks.some(c=>c.review) : r.checks.some(c=>c.review===review))) &&
     (!depth || (depth === 'multiple' ? evidenceCount(r) > 1 : evidenceCount(r) === Number(depth))) &&
     (!term || fold([r.vendor, r.product, r.pro, r.con, r.next, r.price?.unit, ...r.modes.map(m => modes[m]), ...r.checks.map(c => c.note)].join(' ')).includes(term)))
 }

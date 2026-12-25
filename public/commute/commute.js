@@ -322,6 +322,7 @@ function renderApp() {
           For independent beach access, plan around Beach Park South. <a href="vendors/?offer=surf-club">See the private club restriction</a>.
         </p>
         <div class="hero-actions">
+          <a class="btn-primary" href="report/">Plan a round trip</a>
           <a class="btn-primary" href="../commute-map/">Explore the route map</a>
           <a class="btn-primary" href="vendors/">Compare vendors and prices</a>
           <button type="button" class="btn-primary" id="btn-open-all-photos">🖼️ Browse All 42 Photos &amp; Maps</button>
@@ -374,7 +375,7 @@ function renderApp() {
       <div class="section-head">
         <span class="kicker">Start Here · Zero Jargon</span>
         <h2>Quick Florida Legal Baseline (2026 Statutes)</h2>
-        <p>Before picking vehicles or watercraft, here are the exact verified Florida rules covering NYC learner’s permits, foreign licenses, license-free e-bikes/trikes/scooters, ADA sidewalk rights, zero-license boating/Jet Skis, the strict sunset ban, and LSV car-seat laws.</p>
+        <p>Use these summaries as starting points. Confirm the current vehicle class, local restrictions, operator terms and the driver or renter requirements for each trip. <a href="report/">See the trip report</a>.</p>
       </div>
       <div class="law-grid">
         ${LEGAL_BASELINE.map(l => `
@@ -463,7 +464,7 @@ function renderApp() {
       <div class="section-head">
         <span class="kicker">Part 2 · Map 1 + All 18 Land Photos · Zero Driver’s License</span>
         <h2>Real Fort Lauderdale Street Map &amp; All 8 License-Free Land Vehicle Tiers</h2>
-        <p>Every single category from Bird/Lime standing kick scooters → seated ≤20 mph scooters → 2-seater moped-style fat-tire e-bikes → step-through &amp; cargo e-bikes → <strong>no-license bike options for 3+ riders</strong> → <strong>3-wheel electric trikes</strong> → <strong>ADA sidewalk mobility scooters</strong> for older adults.</p>
+        <p>Legal exemptions depend on the device. Operators can require a license to rent. Compare actual eligibility and costs for <a href="report/?lane=scooter">scooters</a> or <a href="report/?lane=electric">e-bikes</a>.</p>
       </div>
 
       <div class="map-block">
@@ -511,9 +512,9 @@ function renderApp() {
 
       <div class="callout">
         <strong>So What’s the Closest Thing to a Beach Golf Cart Without a Driver’s License?</strong><br>
-        • <strong>Best self-driven solo / beach-gear feel:</strong> <em>Pedego Fat-Tire Electric Trike (Tier 7)</em> — cushioned captain backrest, wide fat tires, giant trunk tub, zero tipping.<br>
-        • <strong>Best self-driven 2-person beach cruiser:</strong> <em>RadRunner Plus (Tier 3)</em> rented 8 min walk away at Pier Sixty-Six — fits <strong>2 adults</strong>!<br>
-        • <strong>Actual open-air beach golf-cart ride (someone else drives for FREE!):</strong> Hail <strong>LauderGO! Micro Mover</strong> via the <em>Ride Circuit</em> app around the Beach, Bahia Mar, 17th St &amp; Las Olas.
+        • <strong>Electric trikes</strong> can carry gear. Confirm the actual vehicle, width, availability and handling before choosing one.<br>
+        • <strong>Two riders</strong> should price two separate bikes unless a passenger is explicitly allowed within the rental model’s limits.<br>
+        • <strong>Shuttles</strong> depend on service boundaries, pickup pins and wait times. <a href="report/?to=publix">See Route 40 for grocery runs</a>.
       </div>
     </section>
 
@@ -778,7 +779,7 @@ function renderApp() {
         </table>
       </div>
 
-      <h3 style="margin:22px 0 8px;">Where a Street-Legal Golf Cart (LSV) CAN vs. CAN’T Drive Around Mango Key</h3>
+      <h3 style="margin:22px 0 8px;">Low-speed vehicles · routes to check</h3>
       <div class="table-wrap">
         <table>
           <thead>
@@ -807,7 +808,7 @@ function renderApp() {
       <div class="callout warn">
         <strong>LSV Parking Rules &amp; Local Third-Party Comparison:</strong><br>
         • <strong>Parking:</strong> An LSV MUST park in a normal, full-sized legal car parking space — you CANNOT pull it onto a sidewalk, grass median, or beach boardwalk entrance. Metered / Pay-By-Phone beach parking applies just like a regular car (or use resort valet at Pier Sixty-Six / Marriott / B Ocean when dining there).<br>
-        • <strong>Price Check:</strong> Independent local 6-passenger LSV delivery services typically run <strong>$700–$950/week</strong> + delivery &amp; $250–$300 deposit. Latitude Key’s $1,050/week costs ~$100–$250 more, but arrives charged &amp; sanitized right in Mango Key’s driveway at 4:00 PM check-in and is picked up at 10:00 AM check-out with zero extra handoff coordination.
+        • <strong>Price and access</strong> · The lower-priced Prime contract excludes state roads. Check the <a href="report/?lane=carts">cart comparison</a> and <a href="https://github.com/prateekarora090/fl-beach-stays-2026/blob/main/research/p0/road.md">FDOT inventory</a> before relying on a posted limit.
       </div>
 
       <div class="check-list">

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mango Key (1611 Seabreeze Blvd) — Verified Walk, ADA Scooter, E-Bike &amp; Bike Commute Map</title>
+  <title>Mango Key (1611 Seabreeze Blvd) — Walk, ADA Scooter, E-Bike &amp; Bike Commute Map</title>
   <style>
     :root {
       --bg: #f8fafc;
@@ -295,10 +295,11 @@
   <div class="container">
     <header>
       <div class="title-block">
-        <h1>Mango Key (1611 Seabreeze Blvd) — Verified Walk, ADA Scooter, E-Bike &amp; Bike Map</h1>
+        <h1>Mango Key (1611 Seabreeze Blvd) — Walk, ADA Scooter, E-Bike &amp; Bike Map</h1>
         <p>Hover any road or walkway segment to preview real Google Street View · Visually vetted divider status, Wave Wall legality &amp; bridge barriers · Fort Lauderdale, FL 33316</p>
       </div>
       <div class="nav-links">
+        <a class="btn btn-sm" id="reportLink" href="../commute/report/">Trip report</a>
         <a class="btn btn-sm" href="../commute/">Vehicle &amp; Water Guide</a>
         <a class="btn btn-sm" href="../commute/vendors/">Compare vendors</a>
         <button id="themeToggle" class="btn btn-sm" type="button">Dark Mode</button>
@@ -339,7 +340,7 @@
           <span>12 vetted Street View photos</span>
         </div>
 
-        <svg id="mapSvg" viewBox="25 12 805 574" role="img" aria-label="Verified walk, ADA scooter, e-bike and pedal bike commute map from 1611 Seabreeze Blvd">
+        <svg id="mapSvg" viewBox="25 12 805 574" role="img" aria-label="Walk, ADA scooter, e-bike and pedal bike commute map from 1611 Seabreeze Blvd">
           <defs>
             <filter id="pillShadow" x="-10%" y="-10%" width="120%" height="125%">
               <feDropShadow dx="0" dy="1" stdDeviation="1.4" flood-opacity="0.24" />
@@ -456,7 +457,7 @@
     <!-- Full Interactive Commute Table -->
     <div class="section-title">
       <div>Complete Multi-Mode Commute Table (Click any row to highlight on map)</div>
-      <span>Verified from 1611 Seabreeze Blvd · Walk, ADA Scooter (~4 mph sidewalks), E-Bike / E-Trike (road lanes, no Wave Wall), Pedal Bike (GMap)</span>
+      <span>Estimates from 1611 Seabreeze Blvd · Walk, ADA Scooter (~4 mph sidewalks), E-Bike / E-Trike (road lanes, no Wave Wall), Pedal Bike (GMap)</span>
     </div>
     <div class="table-wrap">
       <table>
@@ -483,8 +484,9 @@
 
   <dialog id="svModal" aria-label="Google Street View photo inspection"></dialog>
 
+  <script src="places.js"></script>
   <script>
-    const GEO = {"home":[536,432],"drawbridge":[[411,469],[364,470]],"privateBridge":"M580,386L608,385L627,390","land":"M482,414L483,413L482,407L478,395L377,396L374,398L377,416L482,414Z M476,384L478,364L368,366L369,385L372,387L476,384Z M362,360L437,358L442,358L443,355L438,349L385,316L381,316L379,321L386,347L378,347L371,321L365,310L354,297L342,290L335,300L353,330L362,360Z M470,357L480,357L488,341L359,263L347,282L470,357Z M486,331L493,334L502,335L510,331L517,323L532,304L538,293L536,280L531,275L509,258L498,274L518,290L499,314L494,313L492,309L506,292L506,289L493,280L491,280L478,298L473,300L375,238L364,255L486,331Z M453,269L498,260L500,257L500,242L466,240L425,234L425,252L453,269Z M275,255L276,249L280,246L318,245L320,236L318,233L166,237L162,238L160,242L160,257L275,255Z M662,-60L553,-60L616,-60L613,-50L598,-20L598,7L577,3L571,52L576,54L587,54L584,70L586,75L590,77L607,76L610,75L614,43L619,42L618,56L615,68L614,98L581,98L576,102L576,112L578,115L582,117L612,116L618,123L622,123L624,142L622,158L572,151L566,191L622,200L618,221L620,222L616,227L619,227L618,236L602,245L565,241L561,244L561,273L557,293L546,311L532,327L528,346L526,381L535,381L534,394L525,394L518,419L512,425L503,430L486,424L469,423L469,439L471,445L496,471L502,473L571,471L580,455L589,409L596,320L606,320L605,338L610,362L607,393L603,420L594,443L593,455L580,511L566,512L562,508L565,481L559,478L499,480L499,499L548,498L547,504L499,506L499,525L546,524L546,531L499,532L499,541L492,541L492,477L484,473L481,464L465,447L463,440L462,424L412,424L412,442L368,453L374,478L384,477L386,496L389,496L389,500L437,499L437,503L387,504L392,549L403,583L404,602L414,611L420,612L442,605L507,603L507,609L574,608L594,590L627,592L630,594L634,606L642,604L646,606L650,604L648,594L654,530L654,438L659,372L660,300L659,263L662,228L661,207L666,39L670,-22L676,-53L682,-60L837,-60L664,-60Z M314,199L331,197L334,182L332,178L278,162L233,158L212,148L198,137L191,136L186,157L226,179L280,184L309,193L314,199Z M493,222L490,92L470,92L474,218L493,222Z M446,107L449,217L468,217L465,78L464,78L444,93L444,107L446,107Z M440,94L424,95L427,211L441,217L442,215L440,94Z M423,1L536,0L540,-19L418,-18L419,0L423,1Z M386,8L389,10L398,10L399,-12L406,-16L401,-60L385,-60L386,8Z M350,11L352,8L349,-60L332,-60L334,10L337,12L350,11Z M359,10L376,11L378,8L376,-60L359,-60L359,10Z M197,115L210,120L215,94L216,95L213,118L215,121L226,122L225,58L231,52L232,54L233,124L250,130L252,129L251,34L256,33L259,132L267,134L267,120L269,120L270,135L278,136L276,39L278,36L301,32L302,25L304,24L306,26L309,143L319,145L319,147L326,148L324,26L329,26L332,148L348,158L349,157L347,24L352,24L355,161L372,175L370,24L374,24L377,180L394,193L391,24L403,23L405,81L398,82L401,194L418,206L419,204L415,22L428,22L438,44L453,62L477,62L478,73L468,76L468,89L495,88L500,222L511,220L529,201L537,180L549,135L546,93L541,80L527,52L507,42L511,24L525,30L530,29L528,23L533,7L532,5L428,7L419,8L418,15L301,18L231,32L197,115Z M307,12L324,12L326,9L323,-60L307,-60L307,12Z M298,11L295,-60L275,-60L277,16L298,11Z M284,135L286,138L302,142L303,140L302,37L298,35L283,39L284,135Z M250,-48L234,24L255,19L266,-28L267,-47L250,-48Z M403,650L193,650L447,650L248,650L247,638L323,636L322,611L251,613L250,595L322,593L319,490L326,490L331,494L343,494L340,480L338,463L330,428L317,428L316,433L318,435L316,448L312,448L311,453L288,453L288,446L291,446L291,443L310,443L311,428L281,431L279,431L279,429L268,429L268,433L267,429L229,430L229,438L227,438L227,431L211,431L210,439L209,432L202,431L114,432L114,424L196,422L196,420L203,420L203,422L295,418L324,419L324,416L326,415L325,409L327,409L324,399L308,400L308,405L295,405L294,397L120,402L140,351L146,318L150,314L258,310L258,290L155,293L155,238L168,215L172,204L186,130L161,113L158,106L148,110L146,114L148,119L144,124L142,127L136,130L134,125L126,120L111,102L100,92L94,91L76,89L56,90L44,87L37,82L17,89L-6,83L-15,75L-42,73L-50,83L-50,94L-50,54L-50,567L-50,36L-50,90L-48,67L-41,63L-31,62L-24,66L-13,68L3,78L16,81L27,77L33,71L61,81L61,78L62,81L80,78L97,82L107,71L108,67L101,60L93,56L86,49L89,48L95,54L107,60L111,65L112,72L102,83L112,91L127,106L129,108L135,106L136,102L143,93L146,91L153,92L154,88L154,91L160,93L162,92L161,94L177,106L190,112L223,38L222,31L238,-39L237,-50L545,-50L-50,-50L-50,650Z","sand":"M623,274L655,274L658,185L662,103L667,10L648,10L646,103L641,185L639,236Z","roads":"M538,563L539,581 M397,506L403,552L418,595 M591,299L598,304L620,304 M486,320L471,345L469,354 M522,563L548,563L554,566 M554,569L580,559 M429,576L441,574 M479,474L480,541 M400,532L441,532 M483,544L550,543 M550,543L554,545L554,569 M584,329L578,407L572,435L562,460 M494,453L485,446L479,437 M596,292L586,285L573,284L574,255L602,258L618,257 M542,386L537,386 M441,545L476,544 M553,489L504,489 M377,376L465,375 M581,523L550,522 M550,514L504,516 M495,440L494,455 M544,329L554,334 M471,345L362,278 M441,471L441,496 M522,563L523,588L525,596 M385,405L469,403 M521,457L499,461 M528,461L562,460 M392,471L394,476L441,476 M441,468L441,464L396,466L392,471 M460,544L461,594 M348,305L362,326L369,349L417,347 M378,252L497,326L505,323L527,294L525,283L511,272 M478,314L492,294 M422,532L422,558L429,576 M568,297L542,332L535,404L524,425L514,435L502,440L474,435 M398,512L439,512 M581,523L591,473L597,449L602,445L609,425L611,405 M612,338L610,320L619,313L621,297 M591,299L565,335L562,346L561,371 M364,474L411,472 M482,470L495,468 M482,468L464,468 M505,466L512,464 M521,457L493,466 M493,466L482,468 M441,471L465,470 M411,469L364,470 M319,478L319,468 M562,460L557,472 M553,489L550,522 M386,328L422,350L424,357 M474,474L441,476 M424,357L424,375 M448,276L454,252 M468,396L470,413 M469,354L466,366L466,383L468,396 M471,424L474,435 M287,479L331,477 M232,467L243,470L334,468 M60,414L322,408 M559,388L580,387 M629,193L623,242L618,257 M350,470L289,472 M289,475L350,474L364,474 M460,512L460,544 M557,401L547,430L532,448 M580,386L559,386 M480,547L480,594 M614,267L596,292L591,299 M559,388L557,401 M618,257L614,267 M561,371L559,386 M480,93L484,203 M360,19L363,150 M506,95L543,94 M432,107L435,204 M480,73L534,72 M600,19L635,19 M508,185L533,185 M479,18L480,77 M507,140L545,139 M507,162L540,162 M456,95L458,206 M382,18L386,172 M404,21L410,187 M635,0L635,35 M648,99L627,99 M506,118L545,117 M505,51L509,216 M561,29L593,35 M238,34L306,22L343,22 M511,50L524,54L528,57L543,91L546,128L539,166L527,200L509,216 M650,39L657,-12 M644,138L647,113L648,99L650,51L650,39 M421,18L343,19L302,20L247,31 M343,22L404,21 M338,22L340,143 M626,68L627,99L634,135L635,142L632,168L629,193 M317,133L314,22 M293,124L292,38 M90,3L228,0 M86,20L205,18 M-30,22L61,21 M148,37L149,76 M205,36L238,34","bikeInfra":{"painted":"M103,477L185,475L235,473L289,476L350,474L364,470L371,470L411,469L444,469L482,468 M543,436L547,430L552,420L555,411L557,402L559,386L560,371L562,346L565,335L572,325L578,317L591,299L607,288L611,274L619,257 M631,182L634,168L639,153L643,144L640,118L648,99L649,80L649,60L650,39 M636,144L627,99L618,87L617,68L619,39 M619,39L650,39","shared":"M482,468L493,466L508,462L521,457L529,451L536,444L543,436 M619,257L624,237L626,217L623,199L631,182","sepWalkway":"M622,273L630,254L641,238L638,220L642,184L648,150L653,101L655,39 M440,476L411,476L364,477L289,478","noBike":"M591,299L620,304L610,325L622,333L630,365 M111,429L103,477L105,521L115,553","promenadeBeachPark":"M622,273L630,254L641,238L638,220","promenadeBos":"M622,273L630,254L641,238L638,220L642,184L648,150L651,120L640,118","promenadeDc":"M622,273L630,254L641,238L638,220L642,184L648,150L652,108L637,107","promenadeLasOlasOnly":"M622,273L630,254L641,238L638,220L642,184L648,150L653,101L655,39L650,39","drawbridgeSidewalk":"M440,476L411,476L364,477L289,478"},"routes":{"pier66_main":"M536,432L542,437L536,444L529,451L521,457L508,462L500,465L493,466L482,468L461,469L444,469L444,452","speedway":"M536,432L542,437L536,444L529,451L521,457L508,462L500,465L493,466L482,468L461,469L447,471L447,480","pier66_dining":"M536,432L542,437L536,444L529,451L521,457L508,462L500,465L493,466L482,468L461,469L444,469L444,452L427,434","pelican_wt5":"M536,432L542,437L536,444L529,451L521,457L508,462L500,465L493,466L482,468L461,469L444,469L438,466L425,466L393,464L368,453L367,430","bocean":"M536,432L543,436L547,430L552,420L555,411L557,402L559,386L560,371L562,346L565,335L572,325L578,317L591,299L595,294L607,288","beach_south":"M536,432L543,436L547,430L552,420L555,411L557,402L559,386L560,371L562,346L565,335L572,325L578,317L591,299L595,294L607,288L611,274L615,273L622,273","beach_park":"M536,432L543,436L547,430L552,420L555,411L557,402L559,386L560,371L562,346L565,335L572,325L578,317L591,299L595,294L607,288L611,274L615,273L622,273L630,254L641,238L638,220","beach_park_road":"M536,432L543,436L547,430L552,420L555,411L557,402L559,386L560,371L562,346L565,335L572,325L578,317L591,299L595,294L607,288L611,274L615,266L619,257L624,237L626,217L622,199L631,182L642,184L638,220","marriott":"M536,432L543,436L547,430L552,420L555,411L557,402L559,386L560,371L562,346L565,335L572,325L578,317L591,299L597,303L609,304L620,304L617,315L610,324L622,334","sealevel":"M536,432L543,436L547,430L552,420L555,411L557,402L559,386L560,371L562,346L565,335L572,325L578,317L591,299L597,303L609,304L620,304L617,315L610,324L622,334L624,349L630,365","wt6":"M536,432L543,436L547,430L552,420L555,411L557,402L559,386L560,371L562,346L565,335L572,325L578,317L591,299L595,294L607,288L611,274L615,266L619,257L622,248L624,237L620,232","marina_village":"M536,432L543,436L547,430L552,420L555,411L557,402L559,386L560,371L562,346L565,335L572,325L578,317L591,299L595,294L607,288L611,274L615,266L619,257L622,248L624,237L620,232L626,217L622,199","bos_starbucks":"M536,432L543,436L547,430L552,420L555,411L557,402L559,386L560,371L562,346L565,335L572,325L578,317L591,299L595,294L607,288L611,274L615,266L619,257L622,248L624,237L620,232L626,217L622,199L630,182L634,168L639,153L643,144L640,138L640,118","dc_alexander":"M536,432L543,436L547,430L552,420L555,411L557,402L559,386L560,371L562,346L565,335L572,325L578,317L591,299L595,294L607,288L611,274L615,266L619,257L622,248L624,237L620,232L626,217L622,199L630,182L636,144L637,107","coconuts":"M536,432L543,436L547,430L552,420L555,411L557,402L559,386L560,371L562,346L565,335L572,325L578,317L591,299L595,294L607,288L611,274L615,266L619,257L622,248L624,237L620,232L626,217L622,199L630,182L636,144L637,107L627,99L618,87","las_olas":"M536,432L543,436L547,430L552,420L555,411L557,402L559,386L560,371L562,346L565,335L572,325L578,317L591,299L595,294L607,288L611,274L615,266L619,257L622,248L624,237L620,232L626,217L622,199L630,182L634,168L639,153L643,144L640,138L640,118L648,99L648,80L649,60L650,39","walgreens":"M536,432L542,437L536,444L529,451L521,457L508,462L500,465L493,466L482,468L461,469L444,469L411,469L371,470L364,470L350,474L289,476L235,473L228,474L228,488","boatyard":"M536,432L542,437L536,444L529,451L521,457L508,462L500,465L493,466L482,468L461,469L444,469L411,469L371,470L364,470L350,474L289,476L235,473L234,444L200,435","hilton_wt4":"M536,432L542,437L536,444L529,451L521,457L508,462L500,465L493,466L482,468L461,469L444,469L411,469L371,470L364,470L350,474L289,476L322,454","southport":"M536,432L542,437L536,444L529,451L521,457L508,462L500,465L493,466L482,468L461,469L444,469L411,469L371,470L364,470L350,474L289,476L235,473L228,474L185,475L103,477L111,429","publix":"M536,432L542,437L536,444L529,451L521,457L508,462L500,465L493,466L482,468L461,469L444,469L411,469L371,470L364,470L350,474L289,476L235,473L228,474L185,475L103,477L104,504L104,521L115,553"},"ends":{"pier66_main":[444,452],"speedway":[447,480],"pier66_dining":[427,434],"pelican_wt5":[367,430],"bocean":[607,288],"beach_south":[622,273],"beach_park":[638,220],"marriott":[622,334],"sealevel":[630,365],"wt6":[620,232],"marina_village":[622,199],"bos_starbucks":[640,118],"dc_alexander":[637,107],"coconuts":[618,87],"las_olas":[650,39],"walgreens":[228,488],"boatyard":[200,435],"hilton_wt4":[322,454],"southport":[111,429],"publix":[115,553]}};
+
 
     const COLORS = {
       sw: '#2563eb',
@@ -648,389 +650,23 @@
       }
     ];
 
-    const PLACES = [
-      {
-        id: 'pier66_main', name: 'Pier Sixty-Six Resort & Marina',
-        shortWalk: '7–8m Pier 66', shortAda: '~5m Pier 66', shortEbike: '2m Pier 66', shortBike: '2m Pier 66',
-        addr: '2301 SE 17th St', cats: ['food'], corridor: 'sw',
-        walkTime: '7–8 min', walkDist: '0.3 mi', stroller: '~9–10m w/ stroller',
-        adaTime: '~5 min', adaDetail: '100% legal on continuous west-side concrete sidewalk (~5 ft) + concrete parapet/railed canal sidewalk — NO crossing 4-lane Seabreeze Blvd and NO tall drawbridge. Easiest mobility-scooter hop from Mango Key.',
-        ebikeTime: '2 min', ebikeDetail: 'ZERO SB bike lane directly outside 1611 (curb only) → shared Mayan Dr curve → ~4–5 ft painted unbuffered bike lane into Pier 66 (no divider). Flat, no drawbridge.',
-        bikeTime: '2 min', bikeDist: '0.5 mi', bikeElev: 'Flat (no drawbridge)',
-        bikeTier: 'warn', bikeLabel: '0 SB lane at 1611 · Painted lane at Pier 66 (no divider)',
-        bikeDetail: 'No enclosed bike path. SB Seabreeze directly outside 1611 has ZERO lane/shoulder & Mayan Dr curve is shared, then ~4–5 ft painted unbuffered bike lane into Pier 66.',
-        altKind: null, sepAlt: null,
-        bridge: false, crossing: 'Same sidewalk · no A1A crossing',
-        what: 'Newly reopened 5-star resort & superyacht marina (7m walk resort, 8m marina). Gateway to 6 waterfront dining/café spots.',
-        path: 'SW on Seabreeze Blvd (0.2 mi) → SE 17th St across small canal bridge (0.1 mi) → right into Pier Sixty-Six.',
-        pill: { x: 472, y: 404, anchor: 'middle', w: 102, showFull: false, showClose: true }
-      },
-      {
-        id: 'speedway', name: 'Speedway (24-Hr Convenience)',
-        shortWalk: '8m Speedway', shortAda: '~5–6m Speedway', shortEbike: '2m Speedway', shortBike: '2m Speedway',
-        addr: '2300 SE 17th St', cats: ['errands'], corridor: 'sw',
-        walkTime: '8 min', walkDist: '0.3 mi', stroller: '~10m w/ stroller',
-        adaTime: '~5–6 min', adaDetail: 'Continuous sidewalk SW along Seabreeze/17th St, then use marked crosswalk across SE 17th St (no drawbridge).',
-        ebikeTime: '2 min', ebikeDetail: 'ZERO SB lane outside 1611 → shared Mayan Dr curve across small canal bridge → left across SE 17th St to Harbour Inlet Dr.',
-        bikeTime: '2 min', bikeDist: '0.4 mi', bikeElev: 'Flat (no drawbridge)',
-        bikeTier: 'warn', bikeLabel: '0 SB lane at 1611 + painted lane (no divider)',
-        bikeDetail: 'No enclosed bike path. SB curb-only lane outside 1611 & shared Mayan Dr curve across small canal bridge, then left across SE 17th St to Harbour Inlet Dr.',
-        altKind: null, sepAlt: null,
-        bridge: false, crossing: 'Crosses SE 17th St (no drawbridge)',
-        what: 'Closest 24-hour store for bottled water, milk, snacks, and emergency essentials.',
-        path: 'SW on Seabreeze Blvd (0.2 mi) → SE 17th St across small canal bridge → left to Speedway.',
-        pill: { x: 462, y: 505, anchor: 'start', w: 94, showFull: true, showClose: true }
-      },
-      {
-        id: 'pier66_dining', name: 'Pier Sixty-Six Dining & Coffee',
-        shortWalk: '9–12m Pier 66', shortAda: '~6–8m Pier 66', shortEbike: '2–3m Pier 66', shortBike: '2–3m Pier 66',
-        addr: '2301 SE 17th St (Calusso · Elate · Garni · Sotogrande)', cats: ['food'], corridor: 'sw',
-        walkTime: '9–12 min', walkDist: '0.4–0.5 mi', stroller: '~12–15m w/ stroller',
-        adaTime: '~6–8 min', adaDetail: 'Best older-adult outing! 100% legal on continuous sidewalk & Pier 66 resort walkways — zero 4-lane road crossings and zero drawbridge.',
-        ebikeTime: '2–3 min', ebikeDetail: '0 SB lane at 1611 → shared Mayan Dr curve → ~4–5 ft painted unbuffered bike lane on SE 17th St (no divider) → park/lock at resort drive.',
-        bikeTime: '2–3 min', bikeDist: '0.5 mi', bikeElev: 'Flat (no drawbridge)',
-        bikeTier: 'warn', bikeLabel: '0 SB lane at 1611 + painted lane (no divider)',
-        bikeDetail: 'No enclosed bike path. 0 SB lane at 1611 → shared Mayan Dr curve → ~4–5 ft unbuffered painted bike lane on SE 17th St → resort drive.',
-        altKind: null, sepAlt: null,
-        bridge: false, crossing: 'Same sidewalk · no A1A crossing',
-        what: 'Calusso (9m walk, dinner), Elate Market Cafe (12m, closest coffee/grab-and-go until 3 PM), Garni Café (12m, breakfast from 7 AM), Sotogrande (12m, Mediterranean dinner).',
-        path: 'SW on Seabreeze Blvd (0.2 mi) → SE 17th St (0.1 mi) → right into Pier Sixty-Six marina walkway.',
-        pill: { x: 472, y: 404, anchor: 'middle', w: 108, showFull: true, showClose: false }
-      },
-      {
-        id: 'pelican_wt5', name: 'Pelican Landing & Water Taxi #F5',
-        shortWalk: '12m Pelican / WT#F5', shortAda: '~8m Pelican / WT#F5', shortEbike: '3m Pelican / WT#F5', shortBike: '3m Pelican / WT#F5',
-        addr: 'Pier Sixty-Six Marina, 2301 SE 17th St', cats: ['food', 'taxi'], corridor: 'sw',
-        walkTime: '12 min', walkDist: '0.5 mi', stroller: '~15m w/ stroller',
-        adaTime: '~8 min', adaDetail: 'Easy sidewalk ride all the way to Pelican Landing. Water Taxi note: non-folding motorized scooters can ONLY board at Stop #F4 (Hilton Marina), not #F5; folded strollers welcome here.',
-        ebikeTime: '3 min', ebikeDetail: 'Same 0 SB lane at 1611 / shared curve + painted unbuffered SE 17th St lane, then internal marina access drive (no drawbridge).',
-        bikeTime: '3 min', bikeDist: '0.6 mi', bikeElev: 'Flat (no drawbridge)',
-        bikeTier: 'warn', bikeLabel: '0 SB lane at 1611 + painted lane (no divider)',
-        bikeDetail: 'No enclosed bike path. Same 0 SB lane / shared curve + painted unbuffered SE 17th St lane, then internal marina access drive.',
-        altKind: null, sepAlt: null,
-        bridge: false, crossing: 'Same sidewalk · no A1A crossing',
-        what: 'Casual open-air Intracoastal grill & bar (closes 10 PM) + Pier Sixty-Six Marina dock for Water Taxi Stop #F5.',
-        path: 'SW on Seabreeze Blvd (0.2 mi) → SE 17th St (0.1 mi) → right along Pier 66 marina waterfront.',
-        pill: { x: 342, y: 392, anchor: 'middle', w: 136, showFull: true, showClose: true }
-      },
-      {
-        id: 'bocean', name: 'B Ocean Resort (Coffee, Wreck Bar, Beach)',
-        shortWalk: '11m B Ocean', shortAda: '~8m B Ocean', shortEbike: '2m B Ocean', shortBike: '2m B Ocean',
-        addr: '1140 Seabreeze Blvd', cats: ['food', 'beach'], corridor: 'north',
-        walkTime: '11 min', walkDist: '0.5 mi', stroller: '~14m w/ stroller',
-        adaTime: '~8 min', adaDetail: 'Continuous concrete sidewalk north along Seabreeze Blvd (0.5 mi, 30 mph road), crossing at signalized crosswalk (Mayan Dr or Holiday Dr). 100% legal inside resort walkways/lobby.',
-        ebikeTime: '2 min', ebikeDetail: 'Narrow ~3.5–4 ft unmarked white-line NB paved shoulder along 30 mph Seabreeze Blvd (paint-only, no bike stencil, no physical divider; SB return at 1611 has ZERO lane).',
-        bikeTime: '2 min', bikeDist: '0.5 mi', bikeElev: 'Flat',
-        bikeTier: 'ok', bikeLabel: '30 mph · Unmarked 3.5–4 ft NB shoulder (no divider)',
-        bikeDetail: 'No enclosed bike path. Continuous ~3.5–4 ft unmarked white-line paved shoulder northbound along 30 mph Seabreeze Blvd (no bike stencil, no physical divider; SB return at 1611 has zero lane).',
-        altKind: null, sepAlt: null,
-        bridge: false, crossing: 'Crosswalk at Mayan Dr or Holiday Dr',
-        what: 'Clipper Express (morning coffee/breakfast 6 AM–12 PM), The Wreck Bar (underwater mermaid show), Florida Sports Bar / Naked Crab, Salty Siren beach bar (13m walk via Holiday Dr).',
-        path: 'Straight north on Seabreeze Blvd (0.5 mi) to B Ocean on right.',
-        pill: { x: 592, y: 291, anchor: 'end', w: 94, showFull: true, showClose: true }
-      },
-      {
-        id: 'beach_south', name: 'Nearest Public Beach (Beach Park South)',
-        shortWalk: '12m Public Beach', shortAda: '~9m Public Beach', shortEbike: '3m Public Beach', shortBike: '3m Public Beach',
-        addr: '1100 Seabreeze Blvd (Separated walkway starts here — 0.6 mi N of house)', cats: ['beach'], corridor: 'north',
-        walkTime: '12 min', walkDist: '0.6 mi', stroller: '~15–18m w/ stroller',
-        adaTime: '~9 min', adaDetail: 'THIS is where the separated Beach Park beachfront walkway begins (0.6 mi north of 1611 — NOT outside the house). Ride Seabreeze sidewalk ~9m to 1100, cross at signalized crosswalk, then ride completely shielded from A1A cars!',
-        ebikeTime: '3 min', ebikeDetail: 'Continuous ~3.5–4 ft unmarked white-line NB shoulder (30 mph, no divider) right to the 1100 Seabreeze crosswalk. Lock e-bike/e-trike here before walking onto sand or Beach Park walkway.',
-        bikeTime: '3 min', bikeDist: '0.6 mi', bikeElev: 'Flat',
-        bikeTier: 'ok', bikeLabel: '30 mph · Unmarked 3.5–4 ft NB shoulder (no divider)',
-        bikeDetail: 'No enclosed bike path. Continuous ~3.5–4 ft unmarked NB shoulder along 30 mph Seabreeze Blvd directly to the Beach Park south entrance (where the separated walkway starts, 0.6 mi north of house).',
-        altKind: null, sepAlt: null,
-        bridge: false, crossing: 'Signalized crosswalk right at 1100 Seabreeze',
-        what: 'Closest guaranteed public municipal sand & exact starting point of the separated Beach Park seawall walkway (0.6 mi north of 1611 Seabreeze).',
-        path: 'Straight north on Seabreeze Blvd (0.6 mi) → signalized crosswalk just past B Ocean onto public sand.',
-        pill: { x: 668, y: 274, anchor: 'start', w: 120, showFull: true, showClose: true }
-      },
-      {
-        id: 'beach_park', name: 'Beach Park Playground, Restrooms & Showers',
-        shortWalk: '14–15m Beach Park', shortAda: '~10–12m Beach Park', shortEbike: '5–6m Beach Park', shortBike: '6–7m Beach Park',
-        addr: '1005 & 700 Seabreeze Blvd', cats: ['beach'], corridor: 'north',
-        walkTime: '14–15 min', walkDist: '0.7–0.8 mi', stroller: '~18–20m w/ stroller',
-        adaTime: '~10–12 min', adaDetail: 'IDEAL ADA Scooter route: ~9m north on Seabreeze sidewalk to 1100 Seabreeze (0.6 mi), then ~2–3m on the beachfront walkway separated from A1A by a hedge, black iron fence, the entire parking lot, AND a 2nd hedge!',
-        ebikeTime: '5–6 min', ebikeDetail: 'NO motorized e-bike/e-trike riding on the Beach Park beachfront walkway! Two legal choices (both ~5–6 min): (1) Loop A1A past Bahia Mar (1.2–1.4 mi, crosses 1000–750 zero-shoulder dropout), OR (2) Ride 3m to 1100 Seabreeze, dismount & walk your e-bike 2–3m along the seawall (0.75 mi, skips dropout!).',
-        bikeTime: '6–7 min', bikeDist: '1.2–1.4 mi', bikeElev: 'Flat (road loops north)',
-        bikeTier: 'purple', bikeLabel: 'Road loops past Bahia Mar · Park walkway for Walk/ADA/Slow Pedal only',
-        bikeDetail: 'Fastest road route loops up A1A past Bahia Mar (where NB has 0 ft shoulder against the hedge/fence at 1000–750!) and doubles back south (6–7m pedal / 5–6m e-bike, 1.2–1.4 mi).',
-        altKind: 'promenade',
-        sepAlt: {
-          title: 'Separated Beach Park Seawall Walkway (Starts 0.6 mi N at 1100 Seabreeze)',
-          time: '~4–5 min pedal / ~10–12 min ADA scooter (0.75 mi total)',
-          note: 'Starts 0.6 mi north of house at 1100 Seabreeze, separated from A1A by a curbed hedge + black iron fence + parking lot + 2nd hedge. 100% legal for Walk & ADA Mobility Scooters; slow-yield non-motorized pedal bikes only (e-bikes/e-trikes must dismount & walk ~2–3 min = ~5–6 min total).',
-          routePath: GEO.bikeInfra.promenadeBeachPark
-        },
-        bridge: false, crossing: 'Signalized crosswalk at 1100 → beachfront seawall walkway',
-        what: 'Shaded beachfront kids playground, public restrooms, outdoor showers, picnic tables, lifeguards, paid lot ($4/hr).',
-        path: 'Walk / ADA Scooter: North on Seabreeze 0.6 mi to 1100 → 2–3m north on separated seawall walkway. E-Bike / Road: Loop A1A past Bahia Mar (1.2–1.4 mi) or walk bike from 1100.',
-        pill: { x: 668, y: 220, anchor: 'start', w: 128, showFull: true, showClose: true }
-      },
-      {
-        id: 'marriott', name: 'Marriott Harbor Beach & Starbucks',
-        shortWalk: '15–16m Marriott', shortAda: '~11m Marriott', shortEbike: '3m Marriott', shortBike: '3–4m Marriott',
-        addr: '3030 Holiday Dr', cats: ['food'], corridor: 'holiday',
-        walkTime: '15 min', walkDist: '0.7 mi', stroller: '~19–20m w/ stroller',
-        adaTime: '~11 min', adaDetail: 'Use the SOUTH side of Holiday Dr! Street View confirms a continuous concrete sidewalk behind a grass/palm strip on the south side ONLY (north side opens into parking bays).',
-        ebikeTime: '3 min', ebikeDetail: 'Narrow ~3.5–4 ft NB white-line shoulder on 30 mph Seabreeze (0.4 mi), then unmarked 2-lane 25 mph dead-end Holiday Dr (zero bike lane, calm hotel traffic).',
-        bikeTime: '3 min', bikeDist: '0.6 mi', bikeElev: 'Flat',
-        bikeTier: 'warn', bikeLabel: 'NB shoulder on Seabreeze · 0 lane on Holiday Dr (south sidewalk only)',
-        bikeDetail: 'No enclosed bike path. ~3.5–4 ft NB shoulder on 30 mph Seabreeze (0.4 mi), then unmarked 2-lane 25 mph dead-end Holiday Dr (zero bike lane; continuous sidewalk on south side only).',
-        altKind: null, sepAlt: null,
-        bridge: false, crossing: 'Signalized crosswalk at Holiday Dr → use south sidewalk',
-        what: 'Closest full Starbucks (closes 4 PM), Riva breakfast/brunch, 3030 Ocean dinner, Ocean Jet Skis (P1), spa. (Dining/Starbucks open to public; beach loungers hotel guests only.)',
-        path: 'North on Seabreeze Blvd (0.4 mi) → right on Holiday Dr (use continuous south sidewalk) → into lobby.',
-        pill: { x: 668, y: 339, anchor: 'start', w: 118, showFull: true, showClose: true }
-      },
-      {
-        id: 'sealevel', name: 'Sea Level Oceanfront Bar & Grill (Marriott)',
-        shortWalk: '16m Sea Level', shortAda: '~12m Sea Level', shortEbike: '3–4m Sea Level', shortBike: '4m Sea Level',
-        addr: '3030 Holiday Dr (south wing)', cats: ['food'], corridor: 'holiday',
-        walkTime: '16 min', walkDist: '0.7 mi', stroller: '~20m w/ stroller',
-        adaTime: '~12 min', adaDetail: 'Same route along Seabreeze → Holiday Dr crosswalk → continuous SOUTH-side sidewalk to Marriott south wing oceanfront patio.',
-        ebikeTime: '3–4 min', ebikeDetail: 'Unmarked NB shoulder on 30 mph Seabreeze (0.4 mi), then unmarked 25 mph Holiday Dr resort loop (zero bike lane).',
-        bikeTime: '4 min', bikeDist: '0.7 mi', bikeElev: 'Flat',
-        bikeTier: 'warn', bikeLabel: 'NB shoulder on Seabreeze · 0 lane on Holiday Dr',
-        bikeDetail: 'No enclosed bike path. Unmarked NB shoulder on Seabreeze (0.4 mi), then unmarked 25 mph Holiday Dr resort loop (zero bike lane; continuous sidewalk on south side only).',
-        altKind: null, sepAlt: null,
-        bridge: false, crossing: 'Signalized crosswalk at Holiday Dr → south sidewalk',
-        what: 'Casual oceanfront patio dining above the sand: mahi tacos, burgers, seafood, cocktails (open until 10 PM; public welcome).',
-        path: 'North on Seabreeze Blvd (0.4 mi) → right on Holiday Dr (south sidewalk) → follow south to Sea Level.',
-        pill: { x: 668, y: 368, anchor: 'start', w: 106, showFull: false, showClose: true }
-      },
-      {
-        id: 'wt6', name: 'Water Taxi Stop #F6 (Bahia Mar)',
-        shortWalk: '15m Water Taxi #F6', shortAda: '~11m Water Taxi #F6', shortEbike: '3–4m Water Taxi #F6', shortBike: '4m Water Taxi #F6',
-        addr: '1001 Seabreeze Blvd', cats: ['taxi'], corridor: 'north',
-        walkTime: '15 min', walkDist: '0.7 mi', stroller: '~18–19m w/ stroller',
-        adaTime: '~11 min', adaDetail: 'Same west-side Seabreeze sidewalk (no crossing!). Note: non-folding motorized mobility scooters cannot board Water Taxi at #F6 (Stop #F4 Hilton Marina only).',
-        ebikeTime: '3–4 min', ebikeDetail: 'NB white-line shoulder disappears completely past B Ocean (0 ft shoulder against hedge/fence at 1000–750!); SB return has NO bike lane and runs directly beside parallel-parked vans/cars.',
-        bikeTime: '4 min', bikeDist: '0.7 mi', bikeElev: 'Flat',
-        bikeTier: 'warn', bikeLabel: '0 bike lane both ways past B Ocean (door-zone SB)',
-        bikeDetail: 'No enclosed bike path. NB shoulder drops completely to 0 ft against the hedge/fence approaching 1001 Seabreeze; SB return has NO bike lane & runs beside unmarked parallel parking (door-zone).',
-        altKind: null, sepAlt: null,
-        bridge: false, crossing: 'Same west side of Seabreeze Blvd',
-        what: 'Official hop-on/hop-off Intracoastal Water Taxi dock (10 AM–10 PM daily) to Las Olas, Riverwalk, Galleria, Shooters, Hollywood transfer.',
-        path: 'Straight north on Seabreeze Blvd (0.7 mi) → left into Bahia Mar / Fire Station 49 dock.',
-        pill: { x: 604, y: 237, anchor: 'end', w: 132, showFull: true, showClose: true }
-      },
-      {
-        id: 'marina_village', name: 'Marina Village Food Hall & The Market Deli',
-        shortWalk: '17m Marina Village', shortAda: '~12m Marina Village', shortEbike: '3–4m Marina Village', shortBike: '4m Marina Village',
-        addr: '849 & 801 Seabreeze Blvd (Bahia Mar)', cats: ['food', 'errands'], corridor: 'north',
-        walkTime: '17 min', walkDist: '0.8 mi', stroller: '~21m w/ stroller',
-        adaTime: '~12 min', adaDetail: 'Great older-adult food hall trip! Continuous same-side west Seabreeze sidewalk (zero 4-lane crossing) straight into open-air Marina Village.',
-        ebikeTime: '3–4 min', ebikeDetail: 'Zero NB shoulder/bike lane past B Ocean (2 lanes squeezed against hedge/fence, 0 east sidewalk); SB return has NO bike lane and passes parallel-parked vans/cars (door-zone).',
-        bikeTime: '4 min', bikeDist: '0.7 mi', bikeElev: 'Flat',
-        bikeTier: 'warn', bikeLabel: '0 bike lane both ways (1000–750) · SB door-zone',
-        bikeDetail: 'No enclosed bike path. Zero bike lane in either direction along 1000–750 Seabreeze (NB pinched against hedge/fence; SB runs beside parallel street parking with no bike lane).',
-        altKind: null, sepAlt: null,
-        bridge: false, crossing: 'Same west side of Seabreeze Blvd',
-        what: 'Open-air waterfront food hall (Quore Gelato, Burgers & Shakes, Mason’s Lobster Rolls, Blue Steel Pizza, Fresh Garden Bowls, Sushi Song, The Shorely) + The Market Deli & Liquor (closes 8 PM).',
-        path: 'Straight north on Seabreeze Blvd (0.7–0.8 mi) on the Intracoastal side into Marina Village.',
-        pill: { x: 604, y: 194, anchor: 'end', w: 132, showFull: true, showClose: true }
-      },
-      {
-        id: 'bos_starbucks', name: 'Bo’s Beach & Oceanfront Starbucks',
-        shortWalk: '21m Bo’s / Starbucks', shortAda: '~15–16m Bo’s', shortEbike: '4–5m Bo’s / Starbucks', shortBike: '5m Bo’s / Starbucks',
-        addr: '600 & 525 S Fort Lauderdale Beach Blvd', cats: ['food'], corridor: 'north',
-        walkTime: '21–22 min', walkDist: '1.0 mi', stroller: '~26–28m w/ stroller',
-        adaTime: '~15–16 min', adaDetail: '100% LEGAL scenic route! ~9m on Seabreeze sidewalk to 1100 Seabreeze, then ~6–7m off-street along Beach Park + the 15–20 ft pink brick Wave Wall Promenade right to Bo’s Beach / Starbucks.',
-        ebikeTime: '4–5 min', ebikeDetail: 'ROADWAY ONLY — NO motorized e-bike/e-trike riding on the brick Wave Wall Promenade! Crosses the 0.25-mi 1000–750 zero-shoulder dropout in mixed traffic, then merges into the real ~4.5–5 ft painted stenciled A1A NB bike lane (no physical divider).',
-        bikeTime: '5 min', bikeDist: '1.0 mi', bikeElev: 'Flat',
-        bikeTier: 'purple', bikeLabel: 'A1A road w/ 1000–750 dropout → stenciled lane (no divider)',
-        bikeDetail: 'No enclosed bike-only path. Road route crosses the 0.25-mi 1000–750 zero-shoulder dropout, then gains a real ~4.5–5 ft painted stenciled A1A NB bike lane (no bollards/divider).',
-        altKind: 'promenade',
-        sepAlt: {
-          title: 'Beach Park + Brick Wave Wall Promenade (From 1100 Seabreeze → Bo’s)',
-          time: '~6–7 min pedal / ~15–16 min ADA scooter (1.0 mi total)',
-          note: 'Starts 0.6 mi north of house at 1100 Seabreeze: full hedge/fence/lot buffer through Beach Park, then wide 15–20 ft pink brick Wave Wall Promenade behind a standard raised curb right to Bo’s Beach. 100% legal for Walk & ADA Scooters; slow-yield pedal bikes only — NO motorized e-bikes/e-trikes.',
-          routePath: GEO.bikeInfra.promenadeBos
-        },
-        bridge: false, crossing: 'Seabreeze → S Fort Lauderdale Beach Blvd',
-        what: 'Bo’s Beach (21m walk, bi-level oceanfront seafood) + oceanfront Starbucks at Hotel Maren (22m, closes 2 PM).',
-        path: 'North on Seabreeze Blvd (0.7 mi) → slight right onto S Fort Lauderdale Beach Blvd (0.2–0.3 mi).',
-        pill: { x: 668, y: 120, anchor: 'start', w: 142, showFull: true, showClose: false }
-      },
-      {
-        id: 'dc_alexander', name: 'D.C. Alexander Park Playground',
-        shortWalk: '24m DC Alexander', shortAda: '~17m DC Alexander', shortEbike: '5–6m DC Alexander', shortBike: '6m DC Alexander',
-        addr: '500 Seabreeze Blvd', cats: ['beach'], corridor: 'north',
-        walkTime: '24 min', walkDist: '1.1 mi', stroller: '~29m w/ stroller',
-        adaTime: '~17 min', adaDetail: '100% legal beachfront route from 1100 Seabreeze along Beach Park + the brick Wave Wall Promenade straight to D.C. Alexander Park!',
-        ebikeTime: '5–6 min', ebikeDetail: 'ROADWAY ONLY — NO motorized e-bikes/e-trikes on the brick Wave Wall Promenade. Ride NB A1A (0-shoulder dropout 1000–750 → stenciled paint-only A1A lane), then left on unmarked SE 5th St to SB Seabreeze.',
-        bikeTime: '6 min', bikeDist: '1.2 mi', bikeElev: 'Flat (loops via SE 5th)',
-        bikeTier: 'purple', bikeLabel: 'A1A + SE 5th road loop · Promenade for Walk/ADA/Slow Pedal only',
-        bikeDetail: 'No enclosed bike-only path. Fastest road bike crosses 1000–750 dropout → ~4.5–5 ft painted stenciled A1A NB lane (no divider), then loops left on unmarked SE 5th St to SB Seabreeze.',
-        altKind: 'promenade',
-        sepAlt: {
-          title: 'Beach Park + Brick Wave Wall Promenade (From 1100 Seabreeze → Park)',
-          time: '~7 min pedal / ~17 min ADA scooter (1.1 mi total)',
-          note: 'Starts 0.6 mi north of house at 1100 Seabreeze and runs off-street directly to D.C. Alexander Park. 100% legal for Walk & ADA Scooters; slow-yield pedal bikes only — NO motorized e-bikes/e-trikes.',
-          routePath: GEO.bikeInfra.promenadeDc
-        },
-        bridge: false, crossing: 'North on Seabreeze Blvd',
-        what: 'Waterfront green space with toddler-friendly play structures, picnic lawn, and restrooms (closes 9 PM).',
-        path: 'Walk / ADA: North on Seabreeze to 1100 → Beach Park / Wave Wall promenade. E-Bike / Bike: NB A1A → left on SE 5th St → SB Seabreeze.',
-        pill: { x: 600, y: 112, anchor: 'end', w: 124, showFull: false, showClose: false }
-      },
-      {
-        id: 'coconuts', name: 'Coconuts, G&B Oyster Bar & 7-Eleven',
-        shortWalk: '25m Coconuts', shortAda: '~18m Coconuts', shortEbike: '6m Coconuts', shortBike: '7m Coconuts',
-        addr: '429 & 401 Seabreeze Blvd', cats: ['food', 'errands'], corridor: 'north',
-        walkTime: '25–26 min', walkDist: '1.1–1.2 mi', stroller: '~30m w/ stroller',
-        adaTime: '~18 min', adaDetail: 'Continuous west-side Seabreeze sidewalk straight north to Coconuts / G&B Oyster Bar (or take Water Taxi / FREE LauderGO!).',
-        ebikeTime: '6 min', ebikeDetail: 'NB Seabreeze/A1A (crosses 1000–750 0-shoulder dropout → stenciled A1A lane) → unmarked SE 5th St → dismount & walk bike 236 ft against one-way SB Seabreeze to 429.',
-        bikeTime: '7 min', bikeDist: '1.2 mi', bikeElev: 'Flat (walk bike last 236 ft)',
-        bikeTier: 'warn', bikeLabel: '1000–750 dropout → stenciled couplet (no divider)',
-        bikeDetail: 'No enclosed bike path. NB Seabreeze/A1A (0-shoulder dropout 1000–750) → unmarked SE 5th St → walk bike 236 ft against one-way SB Seabreeze to 429.',
-        altKind: null, sepAlt: null,
-        bridge: false, crossing: 'North on Seabreeze Blvd',
-        what: 'Coconuts (25m walk, classic outdoor Intracoastal seafood w/ kids’ menu), G&B Oyster Bar (attached), and 24-hr 7-Eleven (26m).',
-        path: 'Walk: North on Seabreeze (1.1 mi). Bike/E-Bike: NB A1A → SE 5th St → walk bike final 236 ft.',
-        pill: { x: 600, y: 82, anchor: 'end', w: 102, showFull: true, showClose: false }
-      },
-      {
-        id: 'las_olas', name: 'Las Olas Beach Strip (+ 24-Hr CVS)',
-        shortWalk: '27m Las Olas Beach', shortAda: '~19–20m Las Olas', shortEbike: '5–6m Las Olas Beach', shortBike: '6m Las Olas Beach',
-        addr: 'E Las Olas Blvd & A1A', cats: ['beach', 'food', 'errands'], corridor: 'north',
-        walkTime: '27 min', walkDist: '1.3 mi', stroller: '~33m w/ stroller',
-        adaTime: '~19–20 min', adaDetail: '100% LEGAL signature coastal scooter cruise! ~9m on Seabreeze sidewalk to 1100, then ~10–11m off-street along Beach Park (hedge/fence/lot buffer) + the wide 15–20 ft pink brick Wave Wall Promenade (behind a raised curb) to E Las Olas Blvd.',
-        ebikeTime: '5–6 min', ebikeDetail: 'ROADWAY ONLY — NO motorized e-bikes/e-trikes on the brick Wave Wall Promenade! Crosses the 1000–750 0-shoulder dropout, then rides the real ~4.5–5 ft painted stenciled A1A NB bike lane (no physical divider). Lock up at bike racks on the brick edge. (Bombay Darbar is ~14–17m / 2.7 mi west; Las Olas bridge has no bike lane.)',
-        bikeTime: '6 min', bikeDist: '1.3 mi', bikeElev: 'Flat',
-        bikeTier: 'purple', bikeLabel: 'A1A road (dropout → stenciled lane, no divider) · Wave Wall for Walk/ADA/Slow Pedal',
-        bikeDetail: 'No enclosed bike-only path. Road crosses 1000–750 zero-shoulder dropout, then gains a real ~4.5–5 ft painted stenciled A1A NB bike lane (no bollards/divider). Bonus: Bombay Darbar is 17m pedal / ~14m e-bike (2.7 mi).',
-        altKind: 'promenade',
-        sepAlt: {
-          title: 'Beach Park + Brick Wave Wall Promenade (From 1100 Seabreeze → Las Olas)',
-          time: '~7–8 min pedal / ~19–20 min ADA scooter (1.3 mi total)',
-          note: 'Starts 0.6 mi north of house at 1100 Seabreeze: full hedge/fence/parking-lot buffer through Beach Park, then wide 15–20 ft pink brick promenade beside the low white curved Wave Wall (standard raised curb next to A1A; bollards at intersections). 100% legal for Walk & ADA Scooters; slow-yield pedal bikes only — NO motorized e-bikes/e-trikes.',
-          routePath: GEO.bikeInfra.promenadeLasOlasOnly
-        },
-        bridge: false, crossing: 'North on Seabreeze → Beach Blvd',
-        what: 'Main Fort Lauderdale Beach hub: Nanou French Bakery, oceanfront cafés, shops, and 24-hr CVS (32m walk / 1.5 mi, no drawbridge).',
-        path: 'North on Seabreeze Blvd (0.8 mi) → S Fort Lauderdale Beach Blvd (0.5 mi) to E Las Olas Blvd.',
-        pill: { x: 668, y: 39, anchor: 'start', w: 136, showFull: true, showClose: false }
-      },
-      {
-        id: 'walgreens', name: 'Walgreens Pharmacy & Drugstore',
-        shortWalk: '22m Walgreens', shortAda: '~16–18m Walgreens', shortEbike: '4–5m road / 7–8m barrier', shortBike: '6m Walgreens',
-        addr: '1680 SE 17th St', cats: ['errands'], corridor: 'west',
-        walkTime: '22 min', walkDist: '1.0 mi', stroller: '~27m w/ stroller',
-        adaTime: '~16–18 min', adaDetail: '100% legal behind the ~8-in raised curb + heavy double-rail steel box-beam bridge barrier on the 5–6 ft concrete drawbridge sidewalk (purple span on map, present on BOTH spans), though +49 ft climb drains battery — 4-min Uber ($9–12) is much easier.',
-        ebikeTime: '4–5m road / ~7–8m barrier', ebikeDetail: 'Painted 4–5 ft unbuffered lane next to 35 mph bridge traffic + dashed right-turn pockets on SE 17th west (zero divider — skip for casual riders/trikes). Or creep/walk bike behind the purple double-rail steel bridge barrier (~7–8 min) — or take a 4-min Uber.',
-        bikeTime: '6 min', bikeDist: '1.1 mi', bikeElev: '+49 ft / -49 ft (52 ft bridge)',
-        bikeTier: 'danger', bikeLabel: 'Paint-only 35 mph bridge lane (0 divider) · Steel-barrier sidewalk alt',
-        bikeDetail: 'No enclosed bike path. ~4–5 ft painted unbuffered bike lane (w/ stencil) across the 52-ft grooved-concrete drawbridge (no grating), then dashed bike lane slotted between through traffic & right-turn lanes on SE 17th west.',
-        altKind: 'drawbridge',
-        sepAlt: {
-          title: 'Steel-Barrier 17th St Drawbridge Sidewalk (Both Spans · Purple on Map)',
-          time: '~7–8 min bike/e-bike creep · ~16–18 min ADA scooter (1.1 mi)',
-          note: 'Across the tall drawbridge (highlighted in purple — Street View verified on BOTH westbound & eastbound spans), the ~5–6 ft concrete sidewalk is physically shielded from 35 mph traffic by a ~8-in raised concrete curb + heavy double-rail steel box-beam barrier. Yield to walkers (creep/walk on e-bikes).',
-          routePath: GEO.bikeInfra.drawbridgeSidewalk
-        },
-        bridge: true, crossing: 'Crosses tall 17th St Drawbridge',
-        what: 'Closest pharmacy & drugstore (store open until midnight) for prescriptions, diapers, baby medicine, and sunscreen.',
-        path: 'SW on Seabreeze (0.2 mi) → west on SE 17th St over drawbridge (0.7–0.8 mi) → left into Walgreens.',
-        pill: { x: 228, y: 513, anchor: 'middle', w: 106, showFull: true, showClose: false }
-      },
-      {
-        id: 'boatyard', name: 'Boatyard & 1515 Plaza (Indian / Bagels)',
-        shortWalk: '24–25m Boatyard/Indian', shortAda: '~18–20m Boatyard', shortEbike: '4–5m road / 6–7m barrier', shortBike: '5m Boatyard/Indian',
-        addr: '1555 / 1515 / 1499 SE 17th St', cats: ['food'], corridor: 'west',
-        walkTime: '24–25 min', walkDist: '1.1–1.2 mi', stroller: '~30m w/ stroller',
-        adaTime: '~18–20 min', adaDetail: 'Physically separated by raised curb + double-rail steel barrier across the drawbridge sidewalk (purple span) + wide ~6 ft Harbor Walk sidewalks on SE 17th west; Uber XL easier for dinner.',
-        ebikeTime: '4–5m road / ~6–7m barrier', ebikeDetail: '4–5 ft unbuffered painted bridge lane + dashed right-turn slot at 1650 SE 17th (zero divider) OR cross behind the purple double-rail steel bridge barrier at pedestrian pace (~6–7 min).',
-        bikeTime: '5 min', bikeDist: '1.1–1.2 mi', bikeElev: '+49 ft / -49 ft (52 ft bridge)',
-        bikeTier: 'danger', bikeLabel: 'Paint-only 35 mph bridge + dashed turn slots (0 divider)',
-        bikeDetail: 'No enclosed bike path. ~4–5 ft painted unbuffered bike lane over the 52-ft grooved-concrete drawbridge, then dashed paint slot between through & right-turn lanes on SE 17th St.',
-        altKind: 'drawbridge',
-        sepAlt: {
-          title: 'Steel-Barrier 17th St Drawbridge Sidewalk (Both Spans · Purple on Map)',
-          time: '~6–7 min bike/e-bike creep · ~18–20 min ADA scooter (1.1–1.2 mi)',
-          note: 'Highlighted in purple: ~5–6 ft concrete bridge sidewalk on BOTH spans physically shielded from 35 mph traffic by a ~8-in raised curb + heavy double-rail steel box-beam barrier (pedestrian-yield / creep pace on e-bikes).',
-          routePath: GEO.bikeInfra.drawbridgeSidewalk
-        },
-        bridge: true, crossing: 'Crosses tall 17th St Drawbridge',
-        what: 'Boatyard (24m walk / 5m bike, waterfront seafood), The Indian Harbor + Chipotle + Thai Sushi at 1515 Plaza (25m / 5m), Einstein Bros Bagels (25m), Living Green Cafe (27m).',
-        path: 'SW on Seabreeze (0.2 mi) → west on SE 17th St over drawbridge (0.7–0.9 mi) → north into plazas/Boatyard.',
-        pill: { x: 184, y: 407, anchor: 'middle', w: 158, showFull: true, showClose: false }
-      },
-      {
-        id: 'hilton_wt4', name: 'Hilton Marina / Olive & Sea / WT #F4',
-        shortWalk: '25–26m Hilton/WT#F4', shortAda: '~18–20m Hilton/WT#F4', shortEbike: '5m road / 7–8m barrier', shortBike: '6m Hilton/WT#F4',
-        addr: '1881 SE 17th St', cats: ['food', 'taxi'], corridor: 'west',
-        walkTime: '25–26 min', walkDist: '1.1–1.2 mi', stroller: '~30m w/ stroller',
-        adaTime: '~18–20 min', adaDetail: 'CRITICAL ADA NOTE: Stop #F4 (Hilton Marina) is the ONLY Water Taxi stop that boards non-folding motorized mobility scooters (~3-hr scenic loop). Cross via the purple steel-barrier drawbridge sidewalk (or Uber XL w/ folding scooter).',
-        ebikeTime: '5m road / ~7–8m barrier', ebikeDetail: 'Paint-only unbuffered bridge lane → unmarked Eisenhower / Grande Dr ramp, OR cross behind the purple double-rail steel bridge barrier at pedestrian pace (~7–8 min).',
-        bikeTime: '6 min', bikeDist: '1.3 mi', bikeElev: '+49 ft / -49 ft (52 ft bridge)',
-        bikeTier: 'danger', bikeLabel: 'Paint-only 35 mph bridge lane → unmarked ramp (0 divider)',
-        bikeDetail: 'No enclosed bike path. Painted unbuffered 4–5 ft lane over the 52-ft grooved-concrete drawbridge, then unmarked Eisenhower Blvd & Grande Dr/Marriott Dr ramp.',
-        altKind: 'drawbridge',
-        sepAlt: {
-          title: 'Steel-Barrier 17th St Drawbridge Sidewalk (Both Spans · Purple on Map)',
-          time: '~7–8 min bike/e-bike creep · ~18–20 min ADA scooter (1.3 mi)',
-          note: 'Cross the 52-ft drawbridge behind the raised curb + double-rail steel box-beam barrier on the 5–6 ft concrete sidewalk (highlighted in purple, present on both spans) instead of the unbuffered 35 mph lane.',
-          routePath: GEO.bikeInfra.drawbridgeSidewalk
-        },
-        bridge: true, crossing: 'Crosses tall 17th St Drawbridge + ramp',
-        what: 'Olive & Sea rooftop Mediterranean restaurant (26m walk) + Water Taxi Stop #F4/#H2 (Hollywood Express transfer & ONLY stop boarding non-folding scooters). Pier 66 (#F5) & Bahia Mar (#F6) are much closer for walkers.',
-        path: 'SW on Seabreeze → west over 17th St Drawbridge (0.7 mi) → ramp down to Hilton Marina.',
-        pill: { x: 318, y: 513, anchor: 'middle', w: 136, showFull: false, showClose: false }
-      },
-      {
-        id: 'southport', name: 'Southport Raw Bar & Restaurant',
-        shortWalk: '33m Southport', shortAda: '~24m Southport', shortEbike: '6m road / 9–10m barrier', shortBike: '7m Southport',
-        addr: '1536 Cordova Rd', cats: ['food'], corridor: 'west',
-        walkTime: '33 min', walkDist: '1.5 mi', stroller: '~40m w/ stroller',
-        adaTime: '~24 min', adaDetail: 'Crosses steel-barrier drawbridge sidewalk (purple span) + ~5 ft Cordova Rd sidewalks — long 1.5 mi ride over a 52-ft climb; Uber is much better.',
-        ebikeTime: '6m road / ~9–10m barrier', ebikeDetail: 'Unbuffered bridge lane + 4-lane undivided Cordova Rd (ZERO bike lane, ZERO sharrows, ZERO divider). Even using the purple steel-barrier bridge sidewalk (~9–10 min), take a 4-min Uber ($9–12).',
-        bikeTime: '7 min', bikeDist: '1.5 mi', bikeElev: '+49 ft / -46 ft (52 ft bridge)',
-        bikeTier: 'danger', bikeLabel: 'Paint-only 17th St · 0 bike lane / 0 divider on Cordova Rd',
-        bikeDetail: 'No enclosed bike path. Painted unbuffered 4–5 ft lane over 17th St Drawbridge & dashed turn slots to Cordova Rd, then 4-lane undivided Cordova Rd (ZERO bike lane, ZERO sharrows, ~5 ft sidewalks).',
-        altKind: 'drawbridge',
-        sepAlt: {
-          title: 'Steel-Barrier 17th St Drawbridge Sidewalk (Both Spans · Purple on Map)',
-          time: '~8–9 min pedal / ~9–10 min e-bike creep (1.5 mi)',
-          note: 'Cross the drawbridge span behind the raised curb + heavy double-rail steel barrier (highlighted in purple). Note that Cordova Rd west of the bridge is a 4-lane undivided road with ZERO bike lane (~5 ft sidewalks).',
-          routePath: GEO.bikeInfra.drawbridgeSidewalk
-        },
-        bridge: true, crossing: 'Crosses tall 17th St Drawbridge + Cordova Rd',
-        what: 'Classic casual dockside seafood shack ($20–30, closes 10 PM): raw bar, oysters, conch fritters. (Quarterdeck moved to 1035 SE 17th St, 34m walk.)',
-        path: 'SW on Seabreeze (0.2 mi) → west on SE 17th St over drawbridge (1.0–1.1 mi) → right on Cordova Rd.',
-        pill: { x: 96, y: 382, anchor: 'middle', w: 108, showFull: false, showClose: false }
-      },
-      {
-        id: 'publix', name: 'Publix Supermarket & Harbor Shops',
-        shortWalk: '34m Publix / Harbor', shortAda: '~25m Publix (take Uber)', shortEbike: '7–8m road / 10–12m barrier', shortBike: '9m Publix / Harbor',
-        addr: '1940 Cordova Rd (Total Wine 36m walk · Gilbert’s 33m)', cats: ['errands', 'food'], corridor: 'west',
-        walkTime: '34 min', walkDist: '1.5 mi', stroller: 'Not walkable w/ groceries',
-        adaTime: '~25 min (skip)', adaDetail: 'Too far with a 52-ft bridge climb & grocery bags — use Instacart delivery or a 4-min Uber ($9–12).',
-        ebikeTime: '7–8m road / ~10–12m barrier', ebikeDetail: 'SKIP biking groceries over the 17th St Drawbridge! Unbuffered 35 mph bridge lane + 4-lane undivided Cordova Rd (zero bike lane/divider). Even behind the purple steel bridge barrier (~10–12m creep), a 4-min Uber ($9–12) or Instacart wins every time.',
-        bikeTime: '9 min', bikeDist: '1.6 mi', bikeElev: '+49 ft / -46 ft (52 ft bridge)',
-        bikeTier: 'danger', bikeLabel: 'Paint-only 17th St · 0 bike lane / 0 divider on Cordova Rd',
-        bikeDetail: 'No enclosed bike path. Painted unbuffered 4–5 ft lane over the 52-ft grooved-concrete drawbridge (1.1 mi), then 4-lane undivided Cordova Rd / Harbor Shops Dr (zero bike lane, zero sharrows).',
-        altKind: 'drawbridge',
-        sepAlt: {
-          title: 'Steel-Barrier 17th St Drawbridge Sidewalk (Both Spans · Purple on Map)',
-          time: '~10–11 min pedal / ~10–12 min e-bike creep (1.6 mi)',
-          note: 'Highlighted in purple across the Intracoastal bridge span: stay behind the ~8-in raised curb + heavy double-rail steel barrier (5–6 ft concrete sidewalk on both spans). Cordova Rd has zero road bike lane — Uber ($9–12) or Instacart recommended.',
-          routePath: GEO.bikeInfra.drawbridgeSidewalk
-        },
-        bridge: true, crossing: 'Crosses tall 17th St Drawbridge + Cordova Rd',
-        what: 'Full Publix supermarket & pharmacy (closes 7 PM), Total Wine (closes 8 PM), Gilbert’s 17th St Grill, Five Guys. (Harbor Shops Starbucks is permanently closed.)',
-        path: 'SW on Seabreeze (0.2 mi) → west on SE 17th St over drawbridge (1.0–1.1 mi) → left on Cordova Rd / Harbor Shops Dr.',
-        pill: { x: 132, y: 556, anchor: 'start', w: 150, showFull: true, showClose: false }
-      }
-    ];
-
     const QUICK_IDS = ['beach_south', 'beach_park', 'pier66_dining', 'marriott', 'marina_village', 'walgreens', 'las_olas', 'publix'];
 
     let travelMode = 'walk'; // 'walk' | 'ada' | 'ebike' | 'bike'
     let activeCat = 'all';
     let zoomMode = 'full';
     let selectedId = 'beach_park';
+    let reportContext = '';
+    if (window.location) {
+      const query = new URLSearchParams(window.location.search);
+      if (PLACES.some(p => p.id === query.get('to'))) selectedId = query.get('to');
+      if (['walk','bike','ebike','ada'].includes(query.get('mode'))) travelMode = query.get('mode');
+      const trip = new URLSearchParams();
+      if (['pair','group','stroller','mobility'].includes(query.get('profile'))) trip.set('profile', query.get('profile'));
+      if (/^\d{4}-\d{2}-\d{2}$/.test(query.get('date'))) trip.set('date',query.get('date'));
+      for (const key of ['out','back']) if (/^\d{2}:\d{2}$/.test(query.get(key))) trip.set(key,query.get(key));
+      if (trip.size) reportContext = '&'+trip.toString();
+    }
     let hoveredSegId = null;
 
     const svg = document.getElementById('mapSvg');
@@ -1365,7 +1001,7 @@
       }
       if (travelMode === 'ada') {
         bikeBanner.className = 'bike-banner visible ada';
-        bikeBanner.innerHTML = `<div><strong>ADA Mobility Scooter Mode (Older Adults · ~4 mph on Sidewalks):</strong> 100% legal on EVERY sidewalk! The separated <strong>Beach Park walkway</strong> starts <strong>0.6 mi north at 1100 Seabreeze (~9m scooter ride)</strong>, buffered by a hedge + iron fence + entire parking lot + 2nd hedge, then continues onto the wide pink brick <strong>Wave Wall Promenade</strong> (behind a standard curb). Note: Holiday Dr has a continuous sidewalk on the <strong>south side only</strong>, and Water Taxi boards non-folding scooters at <strong>Stop #F4 (Hilton) only</strong>.</div>`;
+        bikeBanner.innerHTML = `<div><strong>ADA Mobility Scooter Mode (Older Adults · ~4 mph on Sidewalks):</strong> Check device fit, access and curb cuts in both directions. The separated <strong>Beach Park walkway</strong> starts <strong>0.6 mi north at 1100 Seabreeze (~9m scooter ride)</strong>, buffered by a hedge + iron fence + entire parking lot + 2nd hedge, then continues onto the wide pink brick <strong>Wave Wall Promenade</strong> (behind a standard curb). Note: Holiday Dr has a continuous sidewalk on the <strong>south side only</strong>, and motorized or non-folding wheelchairs use the F4 return loop only. Ask separately about scooters.</div>`;
         return;
       }
       if (travelMode === 'ebike') {
@@ -1426,7 +1062,7 @@
           </div>
           <div class="detail-block" style="display:flex;flex-direction:column;gap:7px;">
             <div style="padding:8px 10px;border-radius:8px;border:1px solid var(--border);"><strong style="color:#2563eb;">SW Pier 66 (7–12m walk · ~5–8m ADA · 2–3m e-bike):</strong> Same sidewalk, zero 4-lane crossing, zero drawbridge. Easiest walk &amp; older-adult mobility-scooter hop.</div>
-            <div style="padding:8px 10px;border-radius:8px;border:1px solid var(--border);"><strong style="color:#059669;">North Beach/Strip (11–27m walk · ~8–20m ADA · 2–6m e-bike):</strong> Separated Beach Park walkway starts <strong>0.6 mi N at 1100</strong> (hedge + iron fence + parking lot + 2nd hedge!), continuing to the pink brick <strong>Wave Wall</strong> (raised curb only). 100% legal for Walk &amp; ADA; <strong>NO motorized e-bikes/e-trikes</strong> — e-bikes stay on A1A (0-shoulder dropout 1000–750 → paint-only stenciled lane).</div>
+            <div style="padding:8px 10px;border-radius:8px;border:1px solid var(--border);"><strong style="color:#059669;">North Beach/Strip (11–27m walk · ~8–20m ADA · 2–6m e-bike):</strong> Separated Beach Park walkway starts <strong>0.6 mi N at 1100</strong> (hedge + iron fence + parking lot + 2nd hedge!), continuing to the pink brick <strong>Wave Wall</strong> (raised curb only). Check access for Walk &amp; ADA; <strong>NO motorized e-bikes/e-trikes</strong> — e-bikes stay on A1A (0-shoulder dropout 1000–750 → paint-only stenciled lane).</div>
             <div style="padding:8px 10px;border-radius:8px;border:1px solid var(--border);"><strong style="color:#e11d48;">West Over Drawbridge (22–34m walk · 4–8m e-bike road · 6–12m steel barrier):</strong> Grooved concrete bridge w/ paint-only lane OR <strong>~8-in curb + double-rail steel barrier sidewalk</strong> on BOTH spans (purple). Cordova Rd has 0 bike lane; 4-min Uber wins for Publix.</div>
           </div>`;
         return;
@@ -1471,7 +1107,7 @@
           <div class="stat-box ${travelMode === 'ada' ? 'highlight' : ''}">
             <div class="stat-label">ADA Scooter (~4 mph)</div>
             <div class="stat-val">${p.adaTime}</div>
-            <div class="stat-sub">Sidewalks + Promenade legal</div>
+            <div class="stat-sub">Check return access</div>
           </div>
           <div class="stat-box ${travelMode === 'ebike' ? 'highlight' : ''}">
             <div class="stat-label">E-Bike / E-Trike</div>
@@ -1577,6 +1213,9 @@
     }
 
     function render() {
+      const query = selectedId ? '?to=' + selectedId + '&mode=' + travelMode + reportContext : reportContext.replace(/^&/,'?');
+      document.getElementById('reportLink').href = '../commute/report/' + query;
+      if (window.history && window.location) window.history.replaceState(null, '', window.location.pathname + query);
       renderCorridors();
       renderBikeInfra();
       renderActiveRoute();

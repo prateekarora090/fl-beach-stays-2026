@@ -38,6 +38,7 @@ for (const r of rows) {
   assert.ok(Array.isArray(r.checks) && r.checks.length, `Missing evidence ${id}`)
   for (const c of r.checks) {
     assert.ok(Object.hasOwn(kinds,c.kind) && nonempty(c.note), `Check fields ${id}`)
+    if ('review' in c) assert.ok(c.kind!=='lead' && ['repeat','challenger'].includes(c.review), `Review scope ${id}`)
     const url = new URL(c.url)
     assert.ok(url.protocol === 'https:' && !url.username && !url.password && !/[?&](token|session|email|phone|votes|key|auth|cart|signature)=/i.test(c.url), `Public HTTPS source needed for ${id}`)
     if (c.kind === 'lead') assert.equal(c.checkedAt,null, `Undated lead ${id}`)

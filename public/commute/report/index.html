@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Round trips from Mango Key · Fort Lauderdale</title>
+  <link rel="stylesheet" href="report.css">
+  <script src="../../commute-map/places.js"></script>
+  <script type="module" src="report.js"></script>
+</head>
+<body>
+<header><div class="wrap top">
+  <a class="brand" href="../">Mango Key <span>/ Commute</span></a>
+  <nav aria-label="Commute"><a aria-current="page" href="./">Trip report</a><a href="../">Modes</a><a href="../../commute-map/">Route map</a><a href="../vendors/">Vendors</a></nav>
+</div></header>
+<main class="wrap">
+  <div class="title"><div><p class="label">Fort Lauderdale &nbsp; / &nbsp; Dec 26 – Jan 2</p><h1>Round trips from Mango Key</h1></div>
+    <button id="share" type="button">Copy trip link</button>
+  </div>
+  <form id="planner" aria-label="Trip settings">
+    <label>Destination<select id="to"></select></label>
+    <label>Traveling with<select id="profile"><option value="pair">Two adults, no driver</option><option value="stroller">A stroller</option><option value="mobility">A mobility aid</option><option value="group">All ten together</option></select></label>
+    <label>Trip date<select id="date"></select></label>
+  </form>
+  <p id="loading" role="status">Loading the local routes, timetables and offers…</p>
+  <noscript>JavaScript is required for the planner. <a href="https://github.com/prateekarora090/fl-beach-stays-2026/tree/main/research/p0">Read the field notes.</a></noscript>
+  <section id="choice" aria-live="polite"></section>
+  <section id="bus"></section>
+  <section id="road"></section>
+  <section class="vendors" id="comparisons">
+    <div class="section-head"><div><p class="label">Vendor comparison</p><h2>Which offers are worth a closer look?</h2></div><a href="../vendors/">All offers ↗</a></div>
+    <div id="lanes" role="group" aria-label="Research topic"></div>
+    <div id="offers" aria-live="polite"></div>
+  </section>
+  <section id="review"></section>
+</main>
+<footer class="wrap"><a href="https://github.com/prateekarora090/fl-beach-stays-2026/blob/main/COMMUTE_RESEARCH.md">Review method and open work ↗</a><a href="../#vote">Family vote</a><a href="#">Back to top ↑</a></footer>
+</body></html>

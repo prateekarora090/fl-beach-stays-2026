@@ -44,7 +44,7 @@ export const LEGAL_BASELINE = [
     badge: 'Zero license',
     statute: 'Fla. Stat. § 316.20655 · § 316.003(48) · § 316.2128',
     summary:
-      'ZERO driver’s license, registration, or insurance required for Class 1/2/3 e-bikes & 3-wheel adult e-trikes (≤750W, functional pedals, § 316.20655) and for standing OR seated electric scooters (≤20 mph, ≤3 wheels, § 316.003(48) & § 316.2128). Helmets are legally mandatory under age 16 (§ 316.2065, 16 C.F.R. 1203).'
+      'For qualifying e-bikes and trikes, check working pedals, motor under 750 watts and class limits. For a motorized scooter check the 20 mph maximum and vehicle definition. License exemptions do not override vendor terms or local restrictions.'
   },
   {
     id: 'ada-mobility',
@@ -80,7 +80,7 @@ export const LEGAL_BASELINE = [
     badge: 'Full license + car seat required',
     statute: 'Fla. Stat. § 316.2122 · § 316.613',
     summary:
-      'Street-legal golf carts are titled, plated Low-Speed Vehicles (LSVs) treated like regular cars: full driver’s license required (usually 21+/25+ + personal auto insurance), ≤35 mph posted roads only, full Florida DUI & open-container laws, must park in normal full-sized car parking spots (never sidewalks/grass/sand), and NO lap riding — ages 0–3 MUST be buckled into a federally approved rear-facing car seat (§ 316.613).'
+      'LSVs require a valid driver license, title, registration and insurance. Check each posted segment against the 35 mph limit and the contract. For car trips with a child, check Florida § 316.613 and arrange the appropriate restraint. Plan an enclosed vehicle for the infant.'
   },
   {
     id: 'red-lines',
@@ -256,18 +256,18 @@ export const OPTIONS = [
     partLabel: 'Part 2 · License-Free Land',
     tierBadge: 'Tier 1 · Standing Kick E-Scooter',
     name: 'Standing Electric Kick Scooters (Bird / Lime / Segway Style)',
-    tagline: 'App-unlock or personal standing scooters for quick, spontaneous solo hops.',
+    tagline: 'Vendor license policies may rule out a ride even when the device qualifies for a legal exemption.',
     categories: ['no-license'],
     licenseLevel: 'good',
-    licenseLabel: 'ZERO Driver’s License (Fla. Stat. § 316.2128 · ≤20 mph)',
+    licenseLabel: 'Qualifying scooter exemption · WOW requires a car license',
     capacity: '1 standing adult only',
     legality: 'Road bike lanes & streets (≤20 mph). Heavily geofenced / speed-limited near Fort Lauderdale Beach; prohibited on the red wave-wall beach sidewalk & sand.',
     babySafety: 'Solo adults only — cannot carry a baby or heavy bags; small wheels feel bumpy on uneven pavement.',
-    price: 'Pay-per-minute via Bird / Lime apps (or ~$25–$45/day rental)',
-    distanceFromMangoKey: 'Scattered around Las Olas / Downtown / A1A corridors (sparse inside private residential Harbor Beach).',
+    price: 'WOW lists $50/day with a car license. Check the dated offers.',
+    distanceFromMangoKey: 'Shared fleet availability at the house remains unverified.',
     tradeoffs: 'Super nimble for quick solo hops around Las Olas / Downtown, but standing-only, rough on bumpy pavement, zero bag space, and heavily geofenced/slowed near the beach.',
     paragraphs: [
-      'Under Fla. Stat. § 316.2128, standing micromobility kick scooters (≤20 mph) require zero driver’s license, registration, or insurance.',
+      'WOW and Greetwell point to the same rental operator. Treat the driver license rule as applying to both booking channels.',
       'Best for quick spontaneous solo hops around Las Olas / Downtown — less useful as a full-week Harbor Beach vehicle because of zero cargo capacity, bumpy small tires, and strict beach geofencing.'
     ],
     photos: [
@@ -314,16 +314,16 @@ export const OPTIONS = [
     tagline: 'Looks like a coastal mini-motorcycle/Vespa, carries 2 adults on the RadRunner Plus bench, and needs ZERO driver’s license!',
     categories: ['no-license', 'multi-person'],
     licenseLevel: 'good',
-    licenseLabel: 'ZERO Driver’s License (Fla. Stat. § 316.20655 · Class 2 E-Bike: pedals + ≤750W + ≤20 mph throttle)',
+    licenseLabel: 'ZERO Driver’s License (Fla. Stat. § 316.20655 · Class 2 E-Bike: pedals + under 750 W + ≤20 mph throttle)',
     capacity: '1–2 adults (RadRunner Plus has a built-in rear passenger bench + footpegs!)',
-    legality: 'Legal on all Green & Yellow routes on Map 1 (Harbor Beach, Pier 66, Marriott, A1A roadway bike lane, Las Olas protected lanes). NO riding on the red wave-wall beach sidewalk, sand, or 17th St Causeway drawbridge.',
+    legality: 'Check the actual class and power label. Use only permitted segments and dismount for restricted paths. Confirm passenger authorization.',
     babySafety: 'Adults / older teens; helmets strongly recommended (legally mandatory under age 16 per § 316.2065).',
     price: '~$35–$50/day multi-bike promos (Fun E Ride) up to ~$250–$425/week depending on vendor & model',
-    distanceFromMangoKey: 'HUGE local bonus: Fun E Ride operates right out of Pier Sixty-Six — an 8-min walk from Mango Key — with free drop-off/pickup!',
+    distanceFromMangoKey: 'Pier Sixty-Six entrance is about 7–8 minutes on foot. Verify the pickup location, hours and promotion.',
     tradeoffs: 'Heavier to lift than standard bikes and cannot ride on crowded beach/Las Olas sidewalks (must stay in bike lane and lock up to walk). Unbeatable coastal style + 2-person seating without a license.',
     paragraphs: [
-      'Under Fla. Stat. § 316.20655, because these fat-tire cruisers have functional pedals, ≤750W motors, and ≤20 mph throttles (Class 2 E-Bike), they require ZERO driver’s license — even though they look like a coastal Vespa/moped!',
-      'Huge local win: Fun E Ride (funeride.com) operates right out of Pier Sixty-Six (8-minute walk from Mango Key) renting RadRunner Plus utility fat-tire e-bikes (Slide 1 — built-in rear passenger bench so you can carry a 2nd adult!) with free drop-off and pickup.'
+      'Florida’s e-bike definition requires a motor under 750 W and operating pedals. Check the specific model and assistance cutoff. A bench seat alone does not establish two-rider eligibility.',
+      'Confirm two-rider capacity, delivery and the full rental window with the operator before relying on a promotion.'
     ],
     photos: [
       { src: 'photos/moped_radrunner_plus.jpg', caption: 'RadRunner Plus — Exact Moped-Style Fat-Tire E-Bike with Built-In Rear Passenger Bench (2 Adults!) Rented Near Pier 66' },
@@ -344,7 +344,7 @@ export const OPTIONS = [
     tagline: 'Best all-around personal ride from Mango Key — effortless 30–50 mi range for all 3 beaches, Pier 66, Bahia Mar & Birch State Park.',
     categories: ['no-license'],
     licenseLevel: 'good',
-    licenseLabel: 'ZERO Driver’s License (Fla. Stat. § 316.20655 · Class 1/2/3 E-Bike ≤750W)',
+    licenseLabel: 'ZERO Driver’s License (Fla. Stat. § 316.20655 · Class 1/2/3 E-Bike under 750 W)',
     capacity: '1 adult per bike (rear cargo rack / basket on commuter models)',
     legality: 'Legal on all Green & Yellow routes on Map 1 — including Hugh Taylor Birch State Park’s shady 1.7-mi paved loop (Class 1 & 3 explicitly allowed!). Stay in A1A bike lane; dismount on red wave-wall beach sidewalk & crowded Las Olas sidewalks; NEVER bike 17th St Causeway drawbridge.',
     babySafety: 'Standard step-through e-bikes are solo adult rides (see Tier 5 Cargo E-Bike if mounting a certified child seat). Helmets mandatory under 16 (§ 316.2065).',
@@ -430,29 +430,29 @@ export const OPTIONS = [
     partLabel: 'Part 2 · License-Free Land',
     tierBadge: 'Tier 7 · Closest Feel to a Mini Beach Golf Cart!',
     name: '3-Wheel Adult Electric Trikes (Pedego Fat-Tire · Lectric XP · Big Cat)',
-    tagline: 'Zero tipping risk, cushioned captain backrest, giant rear cargo trunk, 15–20 mph electric assist — sleek modern look, ZERO license!',
+    tagline: 'Three wheels support a load at rest. Check width and practice turns before a trip.',
     categories: ['no-license'],
     licenseLevel: 'good',
-    licenseLabel: 'ZERO Driver’s License (Fla. Stat. § 316.20655 · Class 2 E-Trike ≤750W)',
+    licenseLabel: 'ZERO Driver’s License (Fla. Stat. § 316.20655 · Class 2 E-Trike under 750 W)',
     capacity: '1 adult + huge rear trunk tub (Cloud of Goods also lists 2-seater electric trikes in FLL)',
     legality: 'Legal on Harbor Beach quiet streets, Pier 66, Marriott, Bahia Mar & A1A roadway bike lanes. Treated as a bicycle/e-bike (NOT an ADA sidewalk device) — must dismount on crowded sidewalks & Fort Lauderdale red wave-wall beach sidewalk.',
-    babySafety: 'Zero tipping stress for riders who dislike balancing on 2 wheels; not for riding with an unrestrained baby.',
-    price: '~$425/week verified (Big Cat + delivery) · check Cloud of Goods / Emoto / FriendWithA for 7-day quotes',
-    distanceFromMangoKey: 'Delivered to Mango Key driveway (Emoto is in zip 33316; Big Cat delivers from Lauderdale-by-the-Sea; Cloud of Goods delivers FLL-wide).',
+    babySafety: 'Plan adult use only. Three wheels can still tip in a turn.',
+    price: 'Electric trike quote needed. Big Cat’s $425 weekly rate covers a regular e-bike.',
+    distanceFromMangoKey: 'No verified electric trike handoff at the house. Confirm model, timing, delivery and collection.',
     tradeoffs: 'Wider wheelbase than a 2-wheel e-bike (watch tight bike racks and take turns smoothly), and still follows bike-lane rules rather than sidewalk pedestrian rules — yet delivers the closest self-driven feel to a personal beach golf cart without a driver’s license!',
     paragraphs: [
-      'Closest self-driven feel to a mini beach golf cart without a driver’s license: zero tipping (3 wheels!), wide cushioned seat with backrest, massive rear trunk tub for beach gear or groceries, throttle + pedal assist up to 15–20 mph, and ZERO driver’s license under § 316.20655.',
+      'Check cargo capacity, turning radius, cross-slope and storage. Three wheels do not eliminate tipping risk.',
       'As the photos of the Pedego Fat-Tire Trike and Lectric XP Trike show, modern 3-wheel electric trikes look sleek, coastal, and fun for younger adults too — not medical at all!'
     ],
     photos: [
       { src: 'photos/etrike_pedego_fat.jpg', caption: 'Pedego Fat-Tire Electric Trike — Beach Fat Tires, Captain Backrest Seat & Giant Rear Trunk Tub' },
       { src: 'photos/etrike_lectric_basket.jpg', caption: 'Lectric XP Trike — Modern Folding 3-Wheel Electric Trike with Backrest and Front/Rear Baskets' },
-      { src: 'photos/etrike_lectric_side.jpg', caption: 'Younger Adults Cruising on Modern 3-Wheel Electric Trikes — Sleek Look, Zero Tipping Stress' },
+      { src: 'photos/etrike_lectric_side.jpg', caption: 'Younger Adults Cruising on Modern 3-Wheel Electric Trikes — Sleek Look, Check Turn Stability' },
       { src: 'photos/etrike_bigcat_ftl.jpg', caption: 'Big Cat Bikes Upright Beach-Cruiser Electric Trike with Giant Rear Wire Basket (Lauderdale-by-the-Sea)' }
     ],
     vendorSuggestions: [
       { name: 'Emoto Electric Vehicle Rental (3013 SE 5th St, FLL 33316)', phone: '(307) 699-7230 / (813) 285-4445', url: 'https://rideemoto.com', note: 'Same 33316 zip code as Mango Key — rents e-bikes, scooters, and 3-wheel electric trikes.' },
-      { name: 'Big Cat Electric Bikes (Lauderdale-by-the-Sea)', phone: '(754) 206-3646 / Text (631) 316-2999', url: 'https://bigcatbikes.com', note: 'Verified $425/week rate on upright electric trikes (+$100 each way delivery, or negotiate 2-unit drop-off).' },
+      { name: 'Big Cat Electric Bikes (Lauderdale-by-the-Sea)', phone: '(754) 206-3646 / Text (631) 316-2999', url: 'https://bigcatbikes.com', note: 'Regular e-bike weekly price only. Confirm any electric trike separately.' },
       { name: 'Cloud of Goods (FLL)', phone: '(407) 545-3103', url: 'https://www.cloudofgoods.com/ft-lauderdale-fl', note: 'Lists 2-seater electric trikes for Fort Lauderdale delivery; verify holiday stock.' },
       { name: 'Pedego & FriendWithA', note: 'Additional local/peer-to-peer avenues to check for Pedego Fat-Tire or Lectric XP Trike multi-day requests.' }
     ]
@@ -462,7 +462,7 @@ export const OPTIONS = [
     section: 'land-nolicense',
     partLabel: 'Part 2 · License-Free Land',
     tierBadge: 'Tier 8 · Best for 1–2 Older Adults',
-    name: 'ADA 3-Wheel & 4-Wheel Electric Mobility Scooters (+ Free Beach Wheelchairs)',
+    name: 'ADA 3-Wheel & 4-Wheel Electric Mobility Scooters (+ Beach Wheelchairs)',
     tagline: 'Check rider fit, sidewalk continuity, storage and boarding before renting.',
     categories: ['no-license', 'older-adults'],
     licenseLevel: 'good',
@@ -470,26 +470,26 @@ export const OPTIONS = [
     capacity: '1 seated adult per scooter (recommend Qty 2 for your 1–2 older adults)',
     legality: 'Check disability-related mobility access for each venue and transport service. A portable scooter may still be difficult to board at the dock.',
     babySafety: 'Ultra-stable 3- or 4-wheel low-speed cruising (~4–5 mph) ideal for older adults; check rider weight limit carefully before choosing Ultra Light vs. Lightweight!',
-    price: '~$300–$380/week each (~$600–$760 for 2 scooters/wk) · Free balloon-tire beach wheelchairs at Sebastian St Beach (or ~$150–$225/wk delivered)',
+    price: 'Compare dated two-scooter offers, protection and handoff fees in the vendor registry. Beach equipment is separate.',
     distanceFromMangoKey: 'Delivered straight to Mango Key’s driveway (1611 Seabreeze Blvd) — specify check-in window (Dec 26 after 4:00 PM / pickup Jan 2 by 10:00 AM, do NOT drop on Dec 25!).',
     tradeoffs: 'Cloud of Goods #63 lists up to 200 lb and under 5 ft 8 in. Compare the 300 lb portable four-wheel MobiMed model. Verify fit with each operator.',
     paragraphs: [
       'Confirm the actual sidewalk, crossing and destination entrance in both directions. A four-wheel scooter needs space to turn and a suitable charging location.',
       'Check the weight of the heaviest disassembled part and available vehicle storage. Do not assume a folding scooter can board a boat at F5.',
-      'Soft Sand Bonus: Fort Lauderdale Ocean Rescue lends balloon-tire beach wheelchairs FREE at Sebastian Street Beach (954) 828-4595 (or rent one delivered to Mango Key for ~$150–$225/wk via Cloud of Goods). Hollywood Beach Broadwalk also has roll-out Mobi-Mats and free beach wheelchairs.'
+      'The Sebastian Street station lists beach chair hours of 10 am–4:30 pm. Confirm availability, fee and help with transfers. Standard rental scooters may be prohibited on sand.'
     ],
     photos: [
       { src: 'photos/scooter_lightweight.jpg', caption: 'Cloud of Goods lightweight mobility scooters · check the specific model and rider limits' },
-      { src: 'photos/scooter_ultralight.jpg', caption: 'Cloud of Goods Compact Folding Ultra Light Travel Mobility Scooters on a City Sidewalk (200-lb limit, 6–8 mi range, folds into Uber XL/SUV trunks)' }
+      { src: 'photos/scooter_ultralight.jpg', caption: 'Cloud of Goods Ultra Light #341 · up to 250 lb and 15 miles on the listed model' }
     ],
     vendorSuggestions: [
-      { name: 'Cloud of Goods — Ultra Light Compact Scooter (#341)', phone: '(407) 545-3103', url: 'https://www.cloudofgoods.com/ft-lauderdale-fl/mobility-rentals/ultra-light-mobility-scooter-341', note: '200-lb max limit, 6–8 mi range, 47.5-lb heaviest piece, 152 FLL deliveries. Add delivery note: "Deliver Dec 26 AFTER 4:00 PM (do NOT drop Dec 25) / pick up Jan 2 by 10:00 AM, include 2 chargers."' },
+      { name: 'Cloud of Goods — Ultra Light Compact Scooter (#341)', phone: '(407) 545-3103', url: 'https://www.cloudofgoods.com/ft-lauderdale-fl/mobility-rentals/ultra-light-mobility-scooter-341', note: 'Up to 250 lb and 15 miles. Heaviest piece 47.5 lb without seat and batteries. Confirm actual equipment and handoff.' },
       { name: 'Cloud of Goods — Lightweight Trunk-Fit Scooter (#63)', phone: '(407) 545-3103', url: 'https://www.cloudofgoods.com/ft-lauderdale-fl/mobility-rentals/lightweight-mobility-scooter-63', note: 'Check the current model limits and fit before booking.' },
       { name: 'Cloud of Goods — All Fort Lauderdale Scooters', url: 'https://www.cloudofgoods.com/ft-lauderdale-fl/mobility-scooter-rentals', note: 'Full Fort Lauderdale mobility scooter catalog (also carries delivered beach wheelchairs ~$150–$225/wk).' },
       { name: 'Scootaround (Fort Lauderdale / Port Everglades)', phone: '(888) 441-7575', url: 'https://scootaround.com/en/fort-lauderdale', note: 'Huge Port Everglades / FLL fleet of transportable folding 3- and 4-wheel scooters (~$250–$350/wk each).' },
       { name: 'Mobility City (Broward / FLL)', phone: '(561) 867-6395 / (800) 306-0133', url: 'https://mobilitycity.com', note: 'Local South Florida white-glove home delivery & setup.' },
       { name: 'Special Needs at Sea (Port Everglades Hub)', phone: '(800) 513-4515 / (954) 585-0575', url: 'https://specialneedsatsea.com', note: 'Based right in Fort Lauderdale near Port Everglades with deep scooter inventory.' },
-      { name: 'Fort Lauderdale Ocean Rescue (FREE Beach Wheelchairs)', phone: '(954) 828-4595', note: 'Free balloon-tire beach wheelchairs at Sebastian Street Beach.' }
+      { name: 'Fort Lauderdale Ocean Rescue (Beach Wheelchairs)', phone: '(954) 828-4595', note: 'Sebastian Street station, 10 am–4:30 pm. Confirm fee and availability.' }
     ]
   },
 
@@ -547,13 +547,13 @@ export const OPTIONS = [
     licenseLabel: 'FULL Driver’s License Required (Fla. Stat. § 316.2122 · U.S. or eligible foreign license § 322.04 · typically age 21+/25+ + auto insurance · NO learner’s permits!)',
     capacity: '6 people max (2 front + 2 mid forward-facing + 2 rear-facing bench with fold-down cargo deck)',
     legality: 'Use a licensed driver and check every posted segment against the 35 mph LSV ceiling and operator restrictions. Some contracts bar state roads, including Seabreeze (A1A). Drawbridge use remains unverified.',
-    babySafety: 'STRICT FL CAR-SEAT LAW (§ 316.613): No lap riding! Ages 0–3 MUST be in a federally approved rear-facing car seat. 6-seat golf carts typically have 2-point lap belts on Row 2 (no LATCH, open sides — NEVER install on rear-facing back bench!). Many parents push the stroller 9–11m while the cart hauls chairs, cooler & extra adults.',
+    babySafety: 'Use an enclosed vehicle with a compatible restraint for the infant. Confirm installation and fit before travel. No lap riding.',
     price: 'Latitude Key: $150/day × 7 = $1,050/wk (1d $195 · 2d $185/d · 3d $175/d · 4d $165/d) + tax/fees + $250 ref. deposit (non-refundable once paid) | Local third-party fleets: ~$700–$950/wk + delivery',
     distanceFromMangoKey: 'Delivered fully charged & sanitized right to Mango Key’s 6-car driveway (4:00 PM Dec 26 → 10:00 AM Jan 2). Plugs into standard 110V wall outlet overnight (~25–40 mi lithium range).',
     tradeoffs: 'Won’t fit all 10 people at once (6 max), can’t cross onto highways/Miami/airport, and requires licensed drivers — but shines as a 2-minute Harbor Beach shuttle hauling 4 beach chairs, cooler, and grandparents/adults while younger adults stroll or e-bike.',
     paragraphs: [
-      'Under Fla. Stat. § 316.2122, a street-legal golf cart is a titled, plated Low-Speed Vehicle (LSV) with a 17-digit VIN, Florida license plate, headlights, brake lights, turn signals, mirrors, windshield, seatbelts, and overhead LED Bluetooth soundbar.',
-      'Where it genuinely shines for 9 adults + 1 baby: (1) Zero-effort 2-minute beach shuttle — load 4 beach chairs (included at Mango Key), cooler, towels & 4–5 adults, drop at the sand in 2 min, zip back in 2 min for the rest; (2) Fun breezy Harbor Beach, Pier Sixty-Six & A1A coastal runs. Remember you can also compare full-week ($1,050) vs. 3–4 prime beach days ($525–$660) if holiday rules allow partial stays.'
+      'Confirm the actual vehicle is a titled and insured low-speed vehicle. Read the rental agreement for state-road bans and check current signs on both legs.',
+      'A six-seat cart could move part of the party. Verify loading, legal parking, seat positions and round-trip access before planning multiple runs.'
     ],
     photos: [
       { src: 'photos/lk_golf_cart_2.jpg', caption: 'Latitude Key 6-Passenger Street-Legal Golf Cart (Front 3/4) — Lifted Electric LSV with Windshield, Mirrors, Headlights, Lap Belts & Shaded Canopy ($1,050/week)' },
@@ -581,8 +581,8 @@ export const OPTIONS = [
     licenseLabel: 'FULL Driver’s License Required (Fla. Stat. § 316.2122 · NO learner’s permits)',
     capacity: '4 people max (2 front + 2 rear bench)',
     legality: 'Same LSV rules as golf cart: ≤35 mph roads only (20–25 mph max), full DUI/open-container & car parking rules, NO US-1/I-95/Miami/sidewalks/sand.',
-    babySafety: 'Visibly equipped with 3-point shoulder + lap belts mounted on the roll bar (easier rear-facing car-seat install than 2-point lap belts, though still open-sided with no doors).',
-    price: 'Latitude Key: $200/day × 7 = $1,400/wk (1d $300 · 2d $275/d · 3d $250/d · 4d $225/d) + tax/fees + $250 ref. deposit (non-refundable)',
+    babySafety: 'A photo cannot establish restraint compatibility. Plan an enclosed vehicle with a suitable child seat.',
+    price: 'Latitude Key: $200/day × 7 = $1,400/wk (1d $300 · 2d $275/d · 3d $250/d · 4d $225/d) + tax/fees + $250 refundable security (rental nonrefundable)',
     distanceFromMangoKey: 'Delivered directly to Mango Key driveway at 4:00 PM Dec 26 → picked up 10:00 AM Jan 2.',
     tradeoffs: 'Honest verdict for a 10-person family: looks awesome in photos, but paying $350 MORE than the 6-seater golf cart ($1,400 vs. $1,050) to LOSE 2 seats (4 seats vs. 6) makes little practical sense for 9 adults + 1 baby.',
     paragraphs: [
@@ -689,11 +689,11 @@ export const OPTIONS = [
     licenseLevel: 'good',
     licenseLabel: 'ZERO License & ZERO Boater Quiz (Captained Public Boat!)',
     capacity: 'Boarding all ten together depends on space and captain approval.',
-    legality: 'Captained hop-on/hop-off Intracoastal ferry running daily 10:00 AM – 10:00 PM every 30–45 min. Stops include F2 Las Olas, F4/H2 Hilton Marina, F5 Pier Sixty-Six, F6 Bahia Mar, F7 Beach, F8 Galleria, F9 Birch State Park, F10 Shooters, plus Hollywood Express to H1 Hollywood Broadwalk (every ~2 hrs via F4/H2).',
+    legality: 'Captained hop-on/hop-off Intracoastal ferry running daily 10:00 AM – 10:00 PM every 35–45 min. Stops include F2 Las Olas, F4/H2 Hilton Marina, F5 Pier Sixty-Six, F6 Bahia Mar, F7 Beach, F8 Galleria, F9 Birch State Park, F10 Shooters, plus Hollywood Express to H1 Hollywood Broadwalk (every ~2 hrs via F4/H2).',
     babySafety: 'Children under five ride free. Strollers must fold. The operator limits motorized or non-foldable wheelchair boarding to F4. Confirm scooter handling separately.',
     price: 'Published adult day pass $38 · evening $25 after 5 pm · check the fare conflict in the vendor comparison.',
     distanceFromMangoKey: 'F5 near Pelican Landing is about 12 min on foot, about 15 min with a stroller.',
-    tradeoffs: 'Scenic leisurely pace (not a 5-minute express Uber) and stops run every 30–45 min (Hollywood Express every ~2 hrs). Doubles as a narrated "Millionaire’s Row" yacht tour AND practical waterfront restaurant transport!',
+    tradeoffs: 'Scenic leisurely pace (not a 5-minute express Uber) and stops run every 35–45 min (Hollywood Express every ~2 hrs). Doubles as a narrated "Millionaire’s Row" yacht tour AND practical waterfront restaurant transport!',
     paragraphs: [
       'Check the pass type before paying. The adult checkout and published day rate differed. Tickets are nonrefundable.',
       'Connects directly to Las Olas (F2), Fort Lauderdale Beach (F7), Galleria Mall (F8), Hugh Taylor Birch State Park (F9), Shooters Waterfront (F10), and the Hollywood Broadwalk (H1) via Hilton Marina (F4/H2). Important accessibility note: non-folding motorized scooters can only board at F4 Hilton Marina for a ~3-hour scenic loop.'
@@ -709,7 +709,7 @@ export const OPTIONS = [
     partLabel: 'Part 6 · Car-Free & Public Transit',
     tierBadge: 'FREE City Shuttles & $2 Bus',
     name: 'LauderGO! Micro Mover, Beach Link & BCT Bus Route 40',
-    tagline: 'Free open-air electric beach shuttles (like a free chauffeured golf cart!), free no-app beach trolleys & $2 ADA-accessible A/C bus.',
+    tagline: 'Route 40 is a scheduled grocery option. Check coverage, pickup and holiday hours separately for shuttles.',
     categories: ['no-license', 'free-transit', 'multi-person', 'older-adults'],
     licenseLevel: 'good',
     licenseLabel: 'ZERO Driver’s License (City-Funded Public Shuttles & Bus)',
@@ -785,19 +785,19 @@ export const OPTIONS = [
     partLabel: 'Part 6 · On-Demand Rides, Baby Safety & Delivery',
     tierBadge: '24/7 Anytime + Baby Car-Seat Plan',
     name: 'Uber Family Profile, Baby (Age 1) Car-Seat Strategy & House Delivery',
-    tagline: 'Instant 4–10 min rides for every non-driver on one card, plus the exact workaround for Fort Lauderdale’s lack of Uber Car Seat & zero-commute grocery/Indian delivery.',
+    tagline: 'Compare a metered cab, an app fare and a prearranged ride with a child seat.',
     categories: ['no-license', 'multi-person', 'older-adults'],
     licenseLevel: 'good',
     licenseLabel: 'ZERO Driver’s License',
     capacity: 'UberX (up to 4) · UberXL (up to 6 + folded mobility scooter/stroller) · Split into 2 UberXLs for all 10',
     legality: '24/7 door-to-door anywhere — essential for crossing the 17th St Causeway drawbridge (Publix/Whole Foods), evening dinners, nightlife, and NYE when Jet Skis are illegal and e-bikes are risky.',
-    babySafety: 'CRITICAL WARNING: Fort Lauderdale does NOT reliably offer Uber Car Seat! Solution 1: Bring a 7-lb travel seat (e.g., Cosco Scenera Next, ~$60) that clicks into any Uber/Lyft/Circuit in 60 seconds. Solution 2: Pre-book Kidmoto (kidmoto.taxi) or iLimo Car Service for pre-installed rear-facing infant seats.',
+    babySafety: 'Verify a suitable rear-facing seat, fit and installation before pickup. Treat a generic app ride as having no seat until confirmed.',
     price: 'Mango Key sample fares: 4m Publix $9–$12 · 6–8m Las Olas / Bombay Darbar $12–$16 · 10m Galleria / Brightline $14–$18 · Cosco Scenera Next ~$60',
     distanceFromMangoKey: 'Door-to-door right at 1611 Seabreeze Blvd driveway.',
     tradeoffs: 'Surge pricing spikes on New Year’s Eve and peak beach afternoons — pre-book VIP Sprinter or Kidmoto/iLimo for key holiday evenings, and lean on Instacart / Uber Eats / DoorDash for zero-commute groceries and Indian food!',
     paragraphs: [
       'Uber Family Profile: Link all non-driving adults (younger adults + older adults) onto one shared payment profile so everyone can hail rides independently anytime without coordinating drivers (4m Publix $9–$12 · 6–8m Las Olas / Bombay Darbar $12–$16 · 10m Galleria / Brightline $14–$18).',
-      'Baby (Age 1) Car-Seat Rule: Fort Lauderdale does NOT reliably offer Uber Car Seat — bring a 7-lb travel seat (e.g., Cosco Scenera Next, ~$60) to click into any Uber/Lyft/Circuit in 60 seconds, OR pre-book Kidmoto (kidmoto.taxi) / iLimo Car Service for pre-installed rear-facing infant seats.',
+      'iLimo lists rear-facing seats by request. Verify the specific seat, group size and vehicle for both directions.',
       'Zero-Commute House Delivery: Skip the busy 17th St Causeway bridge altogether for groceries and cozy nights in by ordering Instacart (Publix / Whole Foods / Total Wine) and Uber Eats / DoorDash (including top local Indian restaurants like Bombay Darbar, Moksha, and Arun’s).'
     ],
     photos: [],
@@ -1037,12 +1037,12 @@ export const DOCK_PLATFORM_LEDGER = [
 
 // Part 5: Verified Posted Speed Limits & LSV Routes Table + 5-Question Checklist (from latitude-key-golf-cart-guide.md)
 export const LSV_SPEED_ROUTES = [
-  { dest: 'Harbor Beach Marriott & Fort Lauderdale Beach (Holiday Dr / Seabreeze)', time: '~2 min', speed: '25–30 mph', verdict: 'IDEAL', cls: 'good', note: 'Flat, quiet — exact sweet spot for a golf cart.' },
-  { dest: 'Pier Sixty-Six Marina (Calusso, Sotogrande, Pelican Landing, Garni Café)', time: '~2 min', speed: '25–35 mph', verdict: 'IDEAL', cls: 'good', note: 'Quick 2-minute hop.' },
-  { dest: 'B Ocean Resort (Salty Siren, Wreck Bar) & Bahia Mar', time: '2–4 min', speed: '30 mph (Seabreeze Blvd)', verdict: 'GREAT', cls: 'good', note: 'Scenic coastal cruise.' },
-  { dest: 'Las Olas Beach Strip (Bo’s Beach, Coconuts, S3)', time: '5–6 min', speed: '30–35 mph (A1A)', verdict: 'GOOD', cls: 'good', note: 'Expect heavier NYE beach traffic & paid parking.' },
-  { dest: 'E Las Olas Blvd (Bombay DARBAR, cafés, boutiques)', time: '8–10 min', speed: '25–35 mph (Las Olas Blvd)', verdict: 'LEGAL', cls: 'warn', note: 'Legal, though busy during holiday evenings.' },
-  { dest: 'SE 17th St Causeway (Publix, Boatyard, Quarterdeck)', time: '4–5 min', speed: 'Verify all posted segments', verdict: 'UNRESOLVED', cls: 'warn', note: 'Earlier notes disagree on limits. Check both directions and the contract before use. Take a car in the meantime.' },
+  { dest: 'Harbor Beach Marriott & Fort Lauderdale Beach (Holiday Dr / Seabreeze)', time: '~2 min', speed: '25–30 mph', verdict: 'CHECK ROUTE', cls: 'warn', note: 'Verify local signs and the operator’s state road policy.' },
+  { dest: 'Pier Sixty-Six Marina (Calusso, Sotogrande, Pelican Landing, Garni Café)', time: '~2 min', speed: '25–35 mph', verdict: 'CHECK ROUTE', cls: 'warn', note: 'Quick 2-minute hop.' },
+  { dest: 'B Ocean Resort (Salty Siren, Wreck Bar) & Bahia Mar', time: '2–4 min', speed: '30 mph (Seabreeze Blvd)', verdict: 'CHECK ROUTE', cls: 'warn', note: 'Scenic coastal cruise.' },
+  { dest: 'Las Olas Beach Strip (Bo’s Beach, Coconuts, S3)', time: '5–6 min', speed: '30–35 mph (A1A)', verdict: 'CHECK ROUTE', cls: 'warn', note: 'Expect heavier NYE beach traffic & paid parking.' },
+  { dest: 'E Las Olas Blvd (Bombay DARBAR, cafés, boutiques)', time: '8–10 min', speed: '25–35 mph (Las Olas Blvd)', verdict: 'CHECK ROUTE', cls: 'warn', note: 'Confirm each segment and parking before leaving.' },
+  { dest: 'SE 17th St Causeway (Publix, Boatyard)', time: '4–5 min plus delays', speed: 'FDOT inventory 35 mph', verdict: 'CHECK ROUTE', cls: 'warn', note: 'The centerline record covers the bridge. Verify current signs in both directions, local restrictions, turns and rental terms. Prime excludes state roads.' },
   { dest: 'US-1 / Federal Hwy, I-95, FLL Airport, Hollywood, Miami', time: '—', speed: '40–70 mph', verdict: 'STRICTLY ILLEGAL', cls: 'bad', note: 'Illegal & out of battery range.' },
   { dest: 'Sidewalks, bike lanes, beach sand', time: '—', speed: 'Prohibited', verdict: 'STRICTLY ILLEGAL', cls: 'bad', note: 'Will be ticketed or towed.' }
 ]
@@ -1062,7 +1062,7 @@ export const SCENARIO_SHOWDOWN = [
   { scenario: 'Lunch, shopping & Indian food on Las Olas (Bombay Darbar, 40+ spots)', best: 'Uber Family (6–8m, $12–$16) or Water Taxi F5 → F2', backup: 'E-Bike (15–18m Yellow route)', whyNot: 'Jet ski illegal after ~6:06 PM & you’d arrive drenched in a life vest!' },
   { scenario: 'Midday WFH thrill / adventure with a friend', best: 'Jet Ski at P3 if rider and combined weight limits allow', backup: 'Walk to public Beach Park South', whyNot: 'P1 gear and visitor access are unresolved. Check operator rules for P3.' },
   { scenario: 'Waterfront "Dock-and-Dine" lunch (15th St Fisheries, Coconuts, Shooters)', best: 'Water Taxi F5 (12m walk, hop-on/hop-off!)', backup: 'Sea-Doo Switch / Self-Drive Pontoon (4–12 pax dry!) or EcoBoats', whyNot: 'Hourly jet skis forbid unattended restaurant docking & soak your clothes!' },
-  { scenario: 'Publix / Whole Foods / Total Wine run', best: 'Ride or delivery', backup: 'Minivan with licensed driver', whyNot: 'Verify the bridge and rental terms before relying on a golf cart.' },
+  { scenario: 'Publix / Harbor Shops', best: 'Route 40 for light bags or delivery for a full shop', backup: 'Taxi or licensed driver', whyNot: 'Allow for crossings and an earlier return on Sundays and New Year’s Day.' },
   { scenario: 'Nightlife / New Year’s Eve / Dinner out', best: 'Uber Family Profile (solo/small group) or VIP 13-Pax Sprinter (all 10)', backup: 'Water Taxi Evening Pass ($25, till 10 PM)', whyNot: 'Jet skis illegal past ~6:06 PM; e-bikes risky in holiday night traffic.' }
 ]
 
@@ -1076,8 +1076,8 @@ export const HOUSE_COMPARISON = [
 
 // Optional Budget Reference & Draft Outreach Templates (from mango-key-dec26-booking-playbook.md)
 export const BUDGET_ESTIMATE = [
-  { item: '1. 2× Mobility Scooters (Older Adults)', setup: '2× Ultra Light or Lightweight (e.g., Cloud of Goods / Scootaround)', cost: '~$600 – $760 / wk' },
-  { item: '2. 1–2× E-Bikes / E-Trikes', setup: 'EzeBike (free delivery) or Fun E Ride / Emoto / Big Cat', cost: '~$350 – $850 / wk (for 2)' },
+  { item: '1. Two mobility scooters', setup: 'Scootaround base vs MobiMed earlier checkout', cost: 'Compare delivered totals, coverage and fit in the trip report' },
+  { item: '2. Two e-bikes', setup: 'Check the same six dates and return hour', cost: 'See the trip report for competing bases' },
   { item: '3. 6-Seater Street-Legal Golf Cart', setup: 'Latitude Key ($150/day × 7 + tax/fees) or local FLL backup', cost: '~$1,150 – $1,300 (+ $250 ref. dep.)' },
   { item: '4. Jet Ski + Dock (Path A: Full Week)', setup: 'Quote-only weekly PWC delivery (Lustré / Aqua Flight) + Harbor Beach slip', cost: '~$3,000 – $5,000+' },
   { item: '4. Jet Ski + Boat (Path B: Hybrid)', setup: '3× hourly Jet Ski sessions (Jet Ski FL, verify fees) + 1× 4-hr Sea-Doo Switch (7–9 pax)', cost: '~$800 – $1,050' },
@@ -1142,7 +1142,7 @@ export const ALL_PHOTOS = [
   { src: 'photos/surrey_4seat_boardwalk.jpg', group: 'Part 2 · License-Free Land', title: 'Tier 6 · 4-Wheel Canopy Surrey Bike', caption: '4-Wheel Multi-Person Canopy Surrey Bike on a Coastal Boardwalk — Fits 3 to 4 Adults Pedaling Together (+ Front Kid Basket), Zero License Needed' },
   { src: 'photos/etrike_pedego_fat.jpg', group: 'Part 2 · License-Free Land', title: 'Tier 7 · Pedego Fat-Tire E-Trike', caption: 'Pedego Fat-Tire Electric Trike — Beach Fat Tires, Captain Backrest Seat & Giant Rear Trunk Tub' },
   { src: 'photos/etrike_lectric_basket.jpg', group: 'Part 2 · License-Free Land', title: 'Tier 7 · Lectric XP Folding Trike', caption: 'Lectric XP Trike — Modern Folding 3-Wheel Electric Trike with Backrest and Front/Rear Baskets' },
-  { src: 'photos/etrike_lectric_side.jpg', group: 'Part 2 · License-Free Land', title: 'Tier 7 · Modern Adult E-Trikes', caption: 'Younger Adults Cruising on Modern 3-Wheel Electric Trikes — Sleek Look, Zero Tipping Stress' },
+  { src: 'photos/etrike_lectric_side.jpg', group: 'Part 2 · License-Free Land', title: 'Tier 7 · Modern Adult E-Trikes', caption: 'Younger Adults Cruising on Modern 3-Wheel Electric Trikes — Sleek Look, Check Turn Stability' },
   { src: 'photos/etrike_bigcat_ftl.jpg', group: 'Part 2 · License-Free Land', title: 'Tier 7 · Big Cat Upright E-Trike', caption: 'Big Cat Bikes Upright Beach-Cruiser Electric Trike with Giant Rear Wire Basket (Lauderdale-by-the-Sea)' },
   { src: 'photos/scooter_lightweight.jpg', group: 'Part 2 · License-Free Land', title: 'Tier 8 · Lightweight ADA Scooters', caption: 'Cloud of Goods 3-Wheel and 4-Wheel Mobility Scooters on a Sunny Beach Boardwalk' },
   { src: 'photos/scooter_ultralight.jpg', group: 'Part 2 · License-Free Land', title: 'Tier 8 · Ultra Light Folding Scooters', caption: 'Cloud of Goods Compact Folding Travel Mobility Scooters on a City Sidewalk' },

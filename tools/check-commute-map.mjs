@@ -6,7 +6,8 @@ import { runInNewContext } from 'node:vm'
 
 const file = 'public/commute-map/index.html'
 const html = readFileSync(file, 'utf8')
-const script = html.match(/<script>([\s\S]*?)<\/script>/)?.[1]
+assert.ok(html.includes('src="places.js"'))
+const script = readFileSync('public/commute-map/places.js','utf8') + '\n' + html.match(/<script>([\s\S]*?)<\/script>/)?.[1]
 assert.ok(script, 'Missing inline map script')
 assert.ok(!html.includes('**'), 'Raw markdown ** found inside commute-map HTML')
 
@@ -86,6 +87,7 @@ for (const mode of ['modeWalk', 'modeAda', 'modeEbike', 'modeBike']) {
   for (const [i, p] of PLACES.entries()) {
     get('pinsLayer').children[i].click()
     const detail = get('detailContent').innerHTML
+    assert.ok(get('reportLink').href.includes('?to='+p.id+'&mode='+mode.slice(4).toLowerCase()))
     assert.doesNotMatch(detail, /undefined|NaN/)
     for (const value of [p.name, p.walkTime, p.adaTime, p.ebikeTime, p.bikeTime, p.stroller, p.bikeLabel]) {
       assert.ok(value && detail.includes(value), `Incomplete details: ${mode} / ${p.id}`)
