@@ -11,14 +11,14 @@ for (const f of ['public/commute/commute.js', 'public/commute/votes.js', 'public
 
 // 2. Structured data & 42-photo disk parity
 const mod = await import(path.resolve('public/commute/data/commute-data.js'))
-const {
-  MAPS, OPTIONS, FLOATING_PORTS_INFO, PWC_VENDOR_LEDGER,
-  DOCK_PLATFORM_LEDGER, SCENARIO_SHOWDOWN, HOUSE_COMPARISON, ALL_PHOTOS
-} = mod
+const { TRIP_META, OPTIONS, ALL_PHOTOS } = mod
 
 const diskPhotos = readdirSync('public/commute/photos').filter(f => !f.startsWith('.')).sort()
 assert.equal(diskPhotos.length, 42, `Expected 42 photos on disk, found ${diskPhotos.length}`)
 assert.equal(ALL_PHOTOS.length, 42, `Expected 42 entries in ALL_PHOTOS, found ${ALL_PHOTOS.length}`)
+assert.equal(TRIP_META.totalPhotos, diskPhotos.length)
+assert.deepEqual(ALL_PHOTOS.map(p => p.src).sort(), diskPhotos.map(f => 'photos/' + f),
+  'Check for stale gallery paths, missing photos or duplicate entries')
 
 for (const file of diskPhotos) {
   const full = path.join('public/commute/photos', file)
@@ -60,6 +60,11 @@ assert.deepEqual(missingInDom, [], `Photos missing from rendered <img> DOM: ${mi
 // 5. Verify all cards, sections, tables & 10 family members rendered
 const cardMatches = Array.from(html.matchAll(/<article class="opt-card"/g))
 assert.equal(cardMatches.length, OPTIONS.length, `Expected ${OPTIONS.length} rendered option cards, got ${cardMatches.length}`)
+const optionIds = OPTIONS.map(o => o.id)
+assert.equal(new Set(optionIds).size, optionIds.length, 'Vote targets must have unique option IDs')
+for (const id of optionIds) {
+  assert.ok(id && html.includes(`id="opt-${id}"`), `Missing option link target: ${id}`)
+}
 for (const member of ['Prateek', 'Shreya', 'UT (Utkarsh)', 'VB (Vaishali)', 'Myra', 'Pankaj', 'Seema', 'Simran', 'SP Singh', 'Tanuja Singh']) {
   assert.ok(html.includes(member), `Missing family roster member in rendered DOM: ${member}`)
 }

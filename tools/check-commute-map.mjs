@@ -1,0 +1,76 @@
+// Exercise the standalone widget offline, using only elements present in its HTML.
+import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
+import { runInNewContext } from 'node:vm'
+
+const file = 'public/commute-map/index.html'
+const html = readFileSync(file, 'utf8')
+const script = html.match(/<script>([\s\S]*?)<\/script>/)?.[1]
+assert.ok(script, 'Missing inline map script')
+
+// Minimal DOM for the map renderer. Layout and actual SVG appearance need a browser.
+function element() {
+  return {
+    style: {}, children: [], attrs: {}, classList: { contains: () => false, toggle() {} },
+    set innerHTML(value) { this.html = value; this.children = [] },
+    get innerHTML() { return this.html },
+    setAttribute(key, value) { this.attrs[key] = value },
+    addEventListener(type, handler) { this[type] = handler },
+    appendChild(child) { this.children.push(child) },
+    querySelectorAll() { return [] },
+    getBBox() { return { width: 80 } }
+  }
+}
+const shell = html.slice(0, html.indexOf('<script>'))
+const nodes = new Map(Array.from(shell.matchAll(/\bid="([^"]+)"/g), m => [m[1], element()]))
+const filters = Array.from(shell.matchAll(/data-cat="([^"]+)"/g), m => ({
+  ...element(), dataset: { cat: m[1] }
+}))
+const get = id => nodes.get(id)
+const document = {
+  documentElement: element(), getElementById: get, createElement: element, createElementNS: element,
+  querySelectorAll: selector => selector === '#filterBar button' ? filters : []
+}
+const { PLACES, GEO, QUICK_IDS } = runInNewContext(
+  script + '\n;({ PLACES, GEO, QUICK_IDS })', { document, window: {} }, { filename: file }
+)
+const ids = Array.from(PLACES, p => p.id)
+assert.equal(new Set(ids).size, ids.length, 'Duplicate destination IDs')
+assert.ok(ids.length && filters.length && QUICK_IDS.length, 'Missing map destinations or controls')
+assert.ok(shell.includes(`All (${ids.length})`), 'Update the All filter count')
+for (const id of QUICK_IDS) assert.ok(ids.includes(id), `Unknown quick pick: ${id}`)
+for (const p of PLACES) {
+  const path = GEO.routes[p.id]
+  assert.ok(path?.startsWith('M' + GEO.home.join(',')), `Wrong route origin: ${p.id}`)
+  assert.ok(path.endsWith('L' + GEO.ends[p.id].join(',')), `Pin off route: ${p.id}`)
+  assert.ok(p.cats.length && p.cats.every(cat => filters.some(f => f.dataset.cat === cat)),
+    `Missing destination filter: ${p.id}`)
+}
+
+const rows = () => Array.from(get('tableBody').innerHTML.matchAll(/<tr [^>]*data-id="([^"]+)"/g), m => m[1])
+assert.deepEqual(rows(), ids)
+for (const mode of ['modeWalk', 'modeBike']) {
+  get(mode).click()
+  assert.equal(get('bikeInfraLayer').style.display === 'none', mode === 'modeWalk')
+  for (const [i, p] of PLACES.entries()) {
+    get('pinsLayer').children[i].click()
+    const detail = get('detailContent').innerHTML
+    assert.doesNotMatch(detail, /undefined|NaN/)
+    for (const value of [p.name, p.walkTime, p.bikeTime, p.stroller, p.bikeLabel]) {
+      assert.ok(value && detail.includes(value), `Incomplete details: ${mode} / ${p.id}`)
+    }
+    assert.ok(get('activeRouteLayer').children.some(n => n.attrs.d === GEO.routes[p.id]),
+      `Missing highlighted route: ${mode} / ${p.id}`)
+  }
+}
+for (const filter of filters) {
+  filter.click()
+  const cat = filter.dataset.cat
+  const expected = PLACES.filter(p => cat === 'all' || p.cats.includes(cat))
+  assert.ok(expected.length, `Empty filter: ${cat}`)
+  assert.deepEqual(rows(), Array.from(expected, p => p.id), `Incorrect table for ${cat}`)
+}
+get('resetBtn').click()
+assert.deepEqual(rows(), ids)
+assert.equal(get('activeRouteLayer').children.length, 0)
+console.log(`Verified Walk and Bike for ${ids.length} stops, pin geometry, filters and reset.`)

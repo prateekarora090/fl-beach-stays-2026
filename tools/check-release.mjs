@@ -12,6 +12,8 @@ run(['tools/check-waterfront.mjs'])
 run(['tools/check-hendrick.mjs'])
 run(['tools/check-scenic.mjs'])
 run(['tools/check-stays-render.mjs'])
+run(['tools/check-commute.mjs'])
+run(['tools/check-commute-map.mjs'])
 const dir=process.argv[2]
 if(dir){
   const git=(...args)=>execFileSync('git',args,{encoding:'utf8'}).trim()

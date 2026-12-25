@@ -1,4 +1,10 @@
-# Florida beach stays
+# Florida trip
+
+**Mango Key is booked.** Start with [the current commute handoff](COMMUTE_HANDOFF.md) for the trip context, the transport guide and the separate Walk & Bike map. The lodging search is historical. Keep commute work separate from Stays, its voting data and its approval records.
+
+Check `git status -sb`, current `origin/main` and [open PRs](https://github.com/prateekarora090/fl-beach-stays-2026/pulls) before editing. Use a branch per task. Share the branch, affected option or destination IDs, evidence, checks and unresolved questions in the PR. Run `node tools/check-release.mjs` from the repository root with Node 22. Only `public/` deploys to Pages, but **all tracked files are public**.
+
+## Lodging and release rules
 
 Read [the approval rules and registration checklist](HOUSE_REGISTRATION.md) and [the maintainer guide](FAMILY_GUIDE.md) before editing the family guide. Check [the research handoff](HANDOFF.md) for prior searches.
 
