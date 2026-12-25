@@ -1,0 +1,547 @@
+[
+  {
+    "id": "bike-dude-pair",
+    "vendor": "Bike Dude Rentals",
+    "modes": [
+      "pedal-bike"
+    ],
+    "product": "Cruiser + three-speed city bike",
+    "status": "review",
+    "price": {
+      "currency": "USD",
+      "amount": 305.1,
+      "unit": "2 bikes · 6 days from Dec 27 AM",
+      "parts": {
+        "Cruiser": 120,
+        "City bike": 150,
+        "Cruiser fees": 15.6,
+        "City bike fees": 19.5
+      },
+      "hold": 0
+    },
+    "pro": "Two different bikes with lights, helmets and locks. Delivery included for 3+ days within ten miles.",
+    "con": "Separate carts. One cruiser maximum. The 9 am–1 pm window can miss checkout. Inside 48 hours the full charge applies.",
+    "next": "Confirm both models together, sizing, delivery radius and collection Jan 1 or by 10 am Jan 2.",
+    "checks": [
+      {
+        "kind": "checkout",
+        "checkedAt": "2026-12-24",
+        "url": "https://fareharbor.com/embeds/book/riverwalkrec/items/601626/availability/1671312155/book/?flow=1763083&full-items=yes",
+        "note": "Dec 27, one six-day cruiser, $135.60 including fees. Second cruiser rejected."
+      },
+      {
+        "kind": "checkout",
+        "checkedAt": "2026-12-24",
+        "url": "https://fareharbor.com/embeds/book/riverwalkrec/items/781814/availability/-116730419/book/?flow=1763083&full-items=yes",
+        "note": "Same start, one city bike, $169.50. No simultaneous inventory guarantee."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:08:58Z",
+        "url": "https://www.bikeduderentals.com/pricing/",
+        "note": "Rate table agrees on both six-day bases."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:08:58Z",
+        "url": "https://www.bikeduderentals.com/faq/",
+        "note": "FAQ confirms accessories, radius and cancellation window."
+      }
+    ]
+  },
+  {
+    "id": "bike-dude-week",
+    "vendor": "Bike Dude Rentals",
+    "modes": [
+      "pedal-bike"
+    ],
+    "product": "Single beach cruiser",
+    "status": "review",
+    "price": {
+      "currency": "USD",
+      "amount": 141.25,
+      "unit": "1 bike · 7 days from Dec 26",
+      "parts": {
+        "Rental": 125,
+        "Fees": 16.25
+      }
+    },
+    "pro": "Full week for one rider.",
+    "con": "Only one accepted. A broad delivery window may start before check-in.",
+    "next": "Verify handoffs inside the stay and a second bike if needed.",
+    "checks": [
+      {
+        "kind": "checkout",
+        "checkedAt": "2026-12-24",
+        "url": "https://fareharbor.com/embeds/book/riverwalkrec/items/601626/availability/1671312143/book/?flow=1763083&full-items=yes",
+        "note": "One seven-day rental accepted, two rejected."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:08:58Z",
+        "url": "https://www.bikeduderentals.com/pricing/",
+        "note": "Matches $125 weekly base."
+      }
+    ]
+  },
+  {
+    "id": "big-cat-pedal",
+    "vendor": "Big Cat Bikes",
+    "modes": [
+      "pedal-bike"
+    ],
+    "product": "Geared pedal bike",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 35,
+      "unit": "1 bike · same day"
+    },
+    "pro": "A short trial with a return deadline listed by day.",
+    "con": "Lauderdale-by-the-Sea pickup. Sunday return by 4 pm.",
+    "next": "Confirm pickup, two sizes and holiday hours.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:08:58Z",
+        "url": "https://www.bigcatbikes.com/pages/fl-rentals",
+        "note": "Lists $35/day and return times."
+      }
+    ]
+  },
+  {
+    "id": "ezebike-pair",
+    "vendor": "EzeBike",
+    "modes": [
+      "stepthrough-ebike"
+    ],
+    "product": "Fat-tire step-through pair",
+    "status": "review",
+    "price": {
+      "currency": "USD",
+      "amount": 698,
+      "unit": "2 e-bikes · Dec 27 9 am – Jan 1 5 pm · subtotal"
+    },
+    "pro": "Covers all six full days and ends before checkout day.",
+    "con": "Total with taxes and any delivery charge requires contact details. The return road has gaps.",
+    "next": "Verify exact class, fit, resident delivery, locks, chargers, alternate riders and total.",
+    "checks": [
+      {
+        "kind": "calendar",
+        "checkedAt": "2026-12-24",
+        "url": "https://book.peek.com/s/729aa2a2-65f0-4fe9-9ab9-92e8ee789b25/eB8A7",
+        "note": "Two step-through bikes for six days. Other pair subtotals were $458 for three days and $738 for seven."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:08:58Z",
+        "url": "https://ezebike.us/rentals",
+        "note": "Helmets, locks and delivery within three miles of Las Olas are advertised."
+      }
+    ]
+  },
+  {
+    "id": "ezebike-four",
+    "vendor": "EzeBike",
+    "modes": [
+      "stepthrough-ebike"
+    ],
+    "product": "Four-bike bundle",
+    "status": "conflict",
+    "price": {
+      "currency": "USD",
+      "amount": 195,
+      "unit": "4 e-bikes · 4 hours from Dec 27 9 am · subtotal"
+    },
+    "pro": "Group trial without a weekly commitment.",
+    "con": "Four independent riders required. The multi-day website and booking rates diverged.",
+    "next": "Repeat the exact duration and confirm bike type, quantities and fees.",
+    "checks": [
+      {
+        "kind": "calendar",
+        "checkedAt": "2026-12-24",
+        "url": "https://book.peek.com/s/729aa2a2-65f0-4fe9-9ab9-92e8ee789b25/63xKY",
+        "note": "Four-bike menu showed $299 for 8 hours, $319/1 day, $499/2, $699/3, $799/4, $899/5."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:08:58Z",
+        "url": "https://ezebike.us/rentals",
+        "note": "The site quotes three days from $449 for up to four. Confirm which configuration qualifies and whether the promotional dates apply."
+      }
+    ]
+  },
+  {
+    "id": "fun-e-pair",
+    "vendor": "Fun E Ride",
+    "modes": [
+      "stepthrough-ebike",
+      "moped-ebike"
+    ],
+    "product": "Electric pair promotion · model unknown",
+    "status": "conflict",
+    "price": {
+      "currency": "USD",
+      "amount": 600,
+      "unit": "2 e-bikes · Dec 30 8 am – Jan 1 8 am · displayed",
+      "hold": 10
+    },
+    "pro": "Beach pickup listed and the brand advertises Pier Sixty-Six service.",
+    "con": "Promotion claims $50 per day for two, but the two-day screen showed $600 and the next page failed.",
+    "next": "Obtain corrected total and actual model. Confirm Pier Sixty-Six versus the generic beach pickup.",
+    "checks": [
+      {
+        "kind": "calendar",
+        "checkedAt": "2026-12-24",
+        "url": "https://funeride.com/bikes?view=cardetails&carid=15",
+        "note": "Two-day selection priced at $600 plus a $10 refundable deposit. No usable checkout."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-24",
+        "url": "https://funeride.com/",
+        "note": "Pier Sixty-Six service advertised without confirmation of this package."
+      }
+    ]
+  },
+  {
+    "id": "big-cat-electric",
+    "vendor": "Big Cat Bikes",
+    "modes": [
+      "stepthrough-ebike"
+    ],
+    "product": "Electric bike · frame to confirm",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 425,
+      "unit": "1 e-bike · week before delivery"
+    },
+    "pro": "Pedal-assist and throttle models listed.",
+    "con": "Hotel round trip adds $200. Residential service and trikes unverified.",
+    "next": "Get a delivered two-bike total and model names.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:08:58Z",
+        "url": "https://www.bigcatbikes.com/pages/fl-rentals",
+        "note": "$125 per 24 hours, $425 weekly and $100 each way for hotel service."
+      }
+    ]
+  },
+  {
+    "id": "beach-step",
+    "vendor": "Fort Lauderdale Beach Golf Cart",
+    "modes": [
+      "stepthrough-ebike"
+    ],
+    "product": "Step-through or folding e-bike",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 249,
+      "unit": "1 e-bike · published week"
+    },
+    "pro": "Low weekly base and multiple frames.",
+    "con": "A price table gives no dated inventory. Cart reservations have a lead-time rule.",
+    "next": "Check if the bike department can deliver two on short notice and bundle with a cart.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-24",
+        "url": "https://fortlauderdalebeachgolfcart.com/wp/e-bike-rental-service/",
+        "note": "Step-through, folding and long wheelbase show $249 each in the weekly column."
+      }
+    ]
+  },
+  {
+    "id": "wow-kick",
+    "vendor": "WOW Rentals",
+    "modes": [
+      "kick-scooter"
+    ],
+    "product": "Electric kick scooter",
+    "status": "blocked",
+    "price": {
+      "currency": "USD",
+      "amount": 50,
+      "unit": "1 scooter · day"
+    },
+    "pro": "Charger, helmet and arranged pickup.",
+    "con": "Operator requires a car driver’s license and age 18+. Exclude for unlicensed renters.",
+    "next": "Check named rider rules before considering a licensed rental.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:08:58Z",
+        "url": "https://www.flwowrentals.com/shop/p/electric-kick-scooter-rentals-50day",
+        "note": "The electric kick scooter page explicitly requires a US or international car license."
+      }
+    ]
+  },
+  {
+    "id": "greetwell-kick",
+    "vendor": "Greetwell",
+    "modes": [
+      "kick-scooter"
+    ],
+    "product": "Ninebot G30 Max delivery request",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 226,
+      "unit": "1 scooter · 24 hours"
+    },
+    "pro": "Delivery, charger and helmet listed.",
+    "con": "Request only. The underlying operator and license rule remain unclear.",
+    "next": "Identify operator, acceptable ID and permitted routes before comparing.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:09:29Z",
+        "url": "https://www.greetwell.com/us/direct/fort-lauderdale-electric-scooter-rental-delivery",
+        "note": "Also lists $282.50 for two days and $339 for three."
+      }
+    ]
+  },
+  {
+    "id": "emoto-link",
+    "vendor": "Emoto",
+    "modes": [
+      "kick-scooter",
+      "seated-scooter",
+      "electric-trike"
+    ],
+    "product": "Guide link to electric vehicle store",
+    "status": "conflict",
+    "price": null,
+    "pro": "Possible lead for a separate local rental business.",
+    "con": "Linked site describes a Tampa retailer. It does not establish Fort Lauderdale rental stock.",
+    "next": "Resolve the business identity, model, motor rating, allowed routes and ID requirements.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:09:29Z",
+        "url": "https://rideemoto.com/",
+        "note": "Landing page identifies a Tampa shop."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-24",
+        "url": "https://www.visitlauderdale.com/listing/emoto-electric-vehicle-rental/10927/",
+        "note": "Earlier local directory lead. Relationship to retailer unresolved."
+      }
+    ]
+  },
+  {
+    "id": "big-cat-trike",
+    "vendor": "Big Cat Bikes",
+    "modes": [
+      "electric-trike"
+    ],
+    "product": "Adult electric trike",
+    "status": "lead",
+    "price": null,
+    "pro": "Local dealer familiar with e-bikes.",
+    "con": "Regular two-wheel rates cannot price this request.",
+    "next": "Ask about actual three-wheel models, width, delivery and an introductory ride.",
+    "checks": [
+      {
+        "kind": "lead",
+        "checkedAt": null,
+        "url": "https://www.bigcatbikes.com/pages/fl-rentals",
+        "note": "Earlier research lead. Current service, price and dates need direct verification."
+      }
+    ]
+  },
+  {
+    "id": "ezebike-cargo",
+    "vendor": "EzeBike",
+    "modes": [
+      "cargo-ebike"
+    ],
+    "product": "Long-tail cargo model",
+    "status": "lead",
+    "price": null,
+    "pro": "Potential delivered carrier for groceries.",
+    "con": "Family setup and specific cargo model are different products.",
+    "next": "Check actual model, rack, passenger policy and fit.",
+    "checks": [
+      {
+        "kind": "lead",
+        "checkedAt": null,
+        "url": "https://ezebike.us/rentals",
+        "note": "Earlier research lead. Current service, price and dates need direct verification."
+      }
+    ]
+  },
+  {
+    "id": "friendwitha-cycles",
+    "vendor": "FriendWithA",
+    "modes": [
+      "cargo-ebike",
+      "electric-trike"
+    ],
+    "product": "Peer rentals",
+    "status": "lead",
+    "price": null,
+    "pro": "Owner inventory may include specialty frames.",
+    "con": "Listings and insurance vary by owner.",
+    "next": "Find dated local listings with proof of model and delivery.",
+    "checks": [
+      {
+        "kind": "lead",
+        "checkedAt": null,
+        "url": "https://friendwitha.com/",
+        "note": "Earlier research lead. Current service, price and dates need direct verification."
+      }
+    ]
+  },
+  {
+    "id": "cloud-trike",
+    "vendor": "Cloud of Goods",
+    "modes": [
+      "electric-trike"
+    ],
+    "product": "Three-wheel cycle request",
+    "status": "lead",
+    "price": null,
+    "pro": "Local delivery network.",
+    "con": "A mobility scooter listing cannot establish trike availability.",
+    "next": "Identify a pedal-equipped model in stock.",
+    "checks": [
+      {
+        "kind": "lead",
+        "checkedAt": null,
+        "url": "https://www.cloudofgoods.com/ft-lauderdale-fl",
+        "note": "Earlier research lead. Current service, price and dates need direct verification."
+      }
+    ]
+  },
+  {
+    "id": "pedego-trike",
+    "vendor": "Pedego",
+    "modes": [
+      "electric-trike"
+    ],
+    "product": "Dealer rental",
+    "status": "lead",
+    "price": null,
+    "pro": "Dealer may offer a test ride.",
+    "con": "Local rental fleet unverified.",
+    "next": "Locate an active Broward dealer and exact model.",
+    "checks": [
+      {
+        "kind": "lead",
+        "checkedAt": null,
+        "url": "https://github.com/prateekarora090/fl-beach-stays-2026/blob/714b7b9/public/commute/data/commute-data.js",
+        "note": "Earlier research lead. Current service, price and dates need direct verification."
+      }
+    ]
+  },
+  {
+    "id": "bird",
+    "vendor": "Bird",
+    "modes": [
+      "kick-scooter"
+    ],
+    "product": "Dockless scooter app",
+    "status": "lead",
+    "price": null,
+    "pro": "Potential short trips.",
+    "con": "Service area and return zones around Harbor Beach unknown.",
+    "next": "Check the current service map, parking zones and age rules.",
+    "checks": [
+      {
+        "kind": "lead",
+        "checkedAt": null,
+        "url": "https://github.com/prateekarora090/fl-beach-stays-2026/blob/714b7b9/public/commute/data/commute-data.js",
+        "note": "Earlier research lead. Current service, price and dates need direct verification."
+      }
+    ]
+  },
+  {
+    "id": "lime",
+    "vendor": "Lime",
+    "modes": [
+      "kick-scooter"
+    ],
+    "product": "Dockless scooter app",
+    "status": "lead",
+    "price": null,
+    "pro": "Potential short trips.",
+    "con": "Service area and return zones around Harbor Beach unknown.",
+    "next": "Check the current service map, parking zones and age rules.",
+    "checks": [
+      {
+        "kind": "lead",
+        "checkedAt": null,
+        "url": "https://github.com/prateekarora090/fl-beach-stays-2026/blob/714b7b9/public/commute/data/commute-data.js",
+        "note": "Earlier research lead. Current service, price and dates need direct verification."
+      }
+    ]
+  },
+  {
+    "id": "sun-fun",
+    "vendor": "Sun & Fun Cycles",
+    "modes": [
+      "surrey-3rider"
+    ],
+    "product": "Canopy surrey lead",
+    "status": "lead",
+    "price": null,
+    "pro": "Potential shared ride for several adults.",
+    "con": "This is an off-site sightseeing lead. Service near the house is unverified.",
+    "next": "Verify location, operating area, capacity, restraint policy and holiday stock.",
+    "checks": [
+      {
+        "kind": "lead",
+        "checkedAt": null,
+        "url": "https://github.com/prateekarora090/fl-beach-stays-2026/blob/714b7b9/public/commute/data/commute-data.js",
+        "note": "Earlier research lead. Current service, price and dates need direct verification."
+      }
+    ]
+  },
+  {
+    "id": "billys",
+    "vendor": "Billy’s Rentals",
+    "modes": [
+      "surrey-3rider"
+    ],
+    "product": "Canopy surrey lead",
+    "status": "lead",
+    "price": null,
+    "pro": "Potential shared ride for several adults.",
+    "con": "This is an off-site sightseeing lead. Service near the house is unverified.",
+    "next": "Verify location, operating area, capacity, restraint policy and holiday stock.",
+    "checks": [
+      {
+        "kind": "lead",
+        "checkedAt": null,
+        "url": "https://github.com/prateekarora090/fl-beach-stays-2026/blob/714b7b9/public/commute/data/commute-data.js",
+        "note": "Earlier research lead. Current service, price and dates need direct verification."
+      }
+    ]
+  },
+  {
+    "id": "trikke",
+    "vendor": "Hollywood Beach Trikke",
+    "modes": [
+      "surrey-3rider"
+    ],
+    "product": "Canopy surrey lead",
+    "status": "lead",
+    "price": null,
+    "pro": "Potential shared ride for several adults.",
+    "con": "This is an off-site sightseeing lead. Service near the house is unverified.",
+    "next": "Verify location, operating area, capacity, restraint policy and holiday stock.",
+    "checks": [
+      {
+        "kind": "lead",
+        "checkedAt": null,
+        "url": "https://github.com/prateekarora090/fl-beach-stays-2026/blob/714b7b9/public/commute/data/commute-data.js",
+        "note": "Earlier research lead. Current service, price and dates need direct verification."
+      }
+    ]
+  }
+]

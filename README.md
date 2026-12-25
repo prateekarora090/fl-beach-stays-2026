@@ -5,17 +5,18 @@
 | Start here | What it covers | Source |
 | --- | --- | --- |
 | [Transport and water guide](https://prateekarora090.github.io/fl-beach-stays-2026/commute/) | Compare vehicles, transit and watercraft, filter for non-drivers, inspect vendors and vote | [Guide](public/commute/) · [Options and evidence](public/commute/data/commute-data.js) |
-| [Interactive Walk & Bike map](https://prateekarora090.github.io/fl-beach-stays-2026/commute-map/) | Select a destination, compare adult and stroller estimates, inspect bike lanes and crossings | [Map and route data](public/commute-map/index.html) |
+| [Interactive commute map](https://prateekarora090.github.io/fl-beach-stays-2026/commute-map/) | Compare walking, mobility scooters, e-bikes / trikes and pedal bikes. Inspect crossings and road photos | [Map and route data](public/commute-map/index.html) |
+| [Transport vendors](https://prateekarora090.github.io/fl-beach-stays-2026/commute/vendors/) | Compare up to three offers, check price evidence, tradeoffs, restrictions and dates | [JSON registry](public/commute/data/vendors/) · [Review process and open work](COMMUTE_RESEARCH.md) |
 | [Family lodging guide](https://prateekarora090.github.io/fl-beach-stays-2026/family/#stay/mango-key) | Booked home profile, past comparisons and research | [Maintainer guide](FAMILY_GUIDE.md) |
 
-**Continuing from a new laptop, cloud session or another agent?** Read [AGENTS.md](AGENTS.md) and the [commute handoff](COMMUTE_HANDOFF.md) first. The handoff lists open discrepancies, including beach access. Start from current `main`. No install or rebuild is needed for the two commute pages.
+**Continuing from a new laptop, cloud session or another agent?** Read [AGENTS.md](AGENTS.md), the [commute handoff](COMMUTE_HANDOFF.md) and the [research queue](COMMUTE_RESEARCH.md). Start from current `main`. The three commute pages run without an install or rebuild.
 
 ```sh
 node tools/check-release.mjs                  # Node 22, same command as CI
 python3 -m http.server 8765 --bind 127.0.0.1 --directory public
 ```
 
-Open [the local guide](http://127.0.0.1:8765/commute/) and [the local map](http://127.0.0.1:8765/commute-map/).
+Open [the local guide](http://127.0.0.1:8765/commute/), [map](http://127.0.0.1:8765/commute-map/) and [vendor comparison](http://127.0.0.1:8765/commute/vendors/). Serve over HTTP so the registry can load its JSON files.
 
 ## Earlier lodging search
 

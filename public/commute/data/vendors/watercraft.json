@@ -1,0 +1,661 @@
+[
+  {
+    "id": "jetskifl-pair",
+    "vendor": "Jet Ski FL",
+    "modes": [
+      "standard-jetski"
+    ],
+    "product": "GalleryONE · two solo riders",
+    "status": "conflict",
+    "price": {
+      "currency": "USD",
+      "amount": 322.5,
+      "unit": "2 craft · Dec 28 11 am–noon",
+      "parts": {
+        "Base": 250,
+        "Tax": 17.5,
+        "Fuel": 40,
+        "Fees": 15
+      },
+      "hold": 600
+    },
+    "pro": "No storage needed. Pickup by Water Taxi F8.",
+    "con": "Fuel conflict. Bring original payment card, photo IDs and boater credentials. Rebooking terms showed $75 and $100.",
+    "next": "Check both riders’ eligibility, fuel, cancellation and arrival time. Allow a direct ride for check-in.",
+    "checks": [
+      {
+        "kind": "checkout",
+        "checkedAt": "2026-12-24",
+        "url": "https://fareharbor.com/embeds/book/jetskifl/items/318903/availability/2135257580/book/?flow=597819&full-items=yes",
+        "note": "Two singles at $125 each plus charges. 290 lb solo, 350 lb combined. Full refund or credit with 24 hours’ notice."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:11:23Z",
+        "url": "https://www.jetskifl.com/jet-ski-rentals-fort-lauderdale-florida/",
+        "note": "Published $125/hour, $300 security and $15 gas. Checkout used $20 gas per craft."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:08:58Z",
+        "url": "https://www.jetskifl.com/",
+        "note": "Operator lists GalleryONE, 18+ to rent and boater test rules."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:11:23Z",
+        "url": "https://myfwc.com/boating/safety-education/temporary-certificate/",
+        "note": "State program lists approved exam providers for operators who need certification."
+      }
+    ]
+  },
+  {
+    "id": "jetskifl-single",
+    "vendor": "Jet Ski FL",
+    "modes": [
+      "standard-jetski"
+    ],
+    "product": "GalleryONE · one solo rider",
+    "status": "conflict",
+    "price": {
+      "currency": "USD",
+      "amount": 161.25,
+      "unit": "1 craft · Dec 30 12:20–1:20 pm",
+      "hold": 300
+    },
+    "pro": "A later start and one refundable hold.",
+    "con": "Same fuel discrepancy. Rider ID and training still apply.",
+    "next": "Repeat for one rider and confirm the checkout charge.",
+    "checks": [
+      {
+        "kind": "checkout",
+        "checkedAt": "2026-12-24",
+        "url": "https://fareharbor.com/embeds/book/jetskifl/items/318903/availability/2135257709/book/",
+        "note": "Wednesday single-rider payment screen showed $161.25."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:11:23Z",
+        "url": "https://www.jetskifl.com/jet-ski-rentals-fort-lauderdale-florida/",
+        "note": "Published $125/hour, $300 security and $15 gas. Checkout used $20 gas per craft."
+      }
+    ]
+  },
+  {
+    "id": "jetskifl-delivery",
+    "vendor": "Jet Ski FL",
+    "modes": [
+      "standard-jetski"
+    ],
+    "product": "Private waterfront delivery",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 250,
+      "unit": "per craft · round-trip delivery only"
+    },
+    "pro": "Instructor accompanies the delivery.",
+    "con": "Rental is extra. No berth at the house or verified overnight authorization.",
+    "next": "Price rental, storage, insurance, lead time and named riders together.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:08:58Z",
+        "url": "https://www.jetskifl.com/jet-ski-delivery-service-in-fort-lauderdale/",
+        "note": "Delivery fee explicitly separate from rental."
+      }
+    ]
+  },
+  {
+    "id": "bouyah-marriott",
+    "vendor": "BouYah Watersports",
+    "modes": [
+      "standard-jetski"
+    ],
+    "product": "Marriott Harbor Beach concession",
+    "status": "conflict",
+    "price": {
+      "currency": "USD",
+      "amount": 210,
+      "unit": "1 hour · separate catalog only"
+    },
+    "pro": "Nearby ocean launch if available.",
+    "con": "Current resort operator page lists guest-only kayaks and paddleboards. A separate catalog still offers Jet Skis.",
+    "next": "Confirm non-guest access, actual craft, price, ocean conditions and dates.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:09:08Z",
+        "url": "https://bouyahwatersports-marriottharborbeach.rezdy.com/index",
+        "note": "Catalog lists $110 for 30 minutes and $210 for 60 minutes."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:09:08Z",
+        "url": "https://www.bouyahwatersports.com/marriott-harbor-beach",
+        "note": "Current location page does not establish Jet Ski access."
+      }
+    ]
+  },
+  {
+    "id": "doctor-jetski",
+    "vendor": "Doctor Jetski Rentals",
+    "modes": [
+      "standard-jetski"
+    ],
+    "product": "One-hour rental",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 165,
+      "unit": "1 craft · standard hour"
+    },
+    "pro": "Also offers a shorter $99 half hour.",
+    "con": "An advertised hourly price omits the dated total and security terms.",
+    "next": "Check early special, gas, briefing time and security deposit.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:09:29Z",
+        "url": "https://doctorjetskirentals.com/jet-ski-rentals/",
+        "note": "One-hour menu price and shorter rentals listed."
+      }
+    ]
+  },
+  {
+    "id": "lustre-hour",
+    "vendor": "Lustré Watersports",
+    "modes": [
+      "standard-jetski"
+    ],
+    "product": "Guided hourly Jet Ski",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 150,
+      "unit": "1 craft · hour from"
+    },
+    "pro": "Fuel and life vests advertised with guide support.",
+    "con": "A guided trip has less flexibility than an independent ride.",
+    "next": "Request route, fees, operator requirements and two-craft availability.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:09:08Z",
+        "url": "https://lustrewatersports.com/",
+        "note": "Hourly starting price and guide support on operator site."
+      }
+    ]
+  },
+  {
+    "id": "lustre-week",
+    "vendor": "Lustré Watersports",
+    "modes": [
+      "standard-jetski"
+    ],
+    "product": "Multi-day delivery",
+    "status": "quote",
+    "price": null,
+    "pro": "Weekly arrangements advertised.",
+    "con": "No proof of unattended use, lift, nearby dock or price.",
+    "next": "Obtain separate delivery, fuel, weather, liability and overnight terms.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-24",
+        "url": "https://lustrewatersports.com/",
+        "note": "Operator advertised daily, weekly and monthly delivery by inquiry."
+      }
+    ]
+  },
+  {
+    "id": "lustre-car",
+    "vendor": "Lustré Watersports",
+    "modes": [
+      "jet-car"
+    ],
+    "product": "Two- or four-seat jet car",
+    "status": "quote",
+    "price": null,
+    "pro": "Small groups can share an outing.",
+    "con": "Cannot move the entire group and does not solve weekly transport.",
+    "next": "Check operator rules, weights, guide, fuel and all-in price.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:09:08Z",
+        "url": "https://lustrewatersports.com/",
+        "note": "Two- and four-seat categories listed."
+      }
+    ]
+  },
+  {
+    "id": "miami-seven",
+    "vendor": "Jet Ski Miami 7",
+    "modes": [
+      "standard-jetski"
+    ],
+    "product": "Daily or multi-day rental",
+    "status": "quote",
+    "price": null,
+    "pro": "Offers rentals starting at 24 hours.",
+    "con": "Miami offer. Harbor Beach delivery and storage remain open.",
+    "next": "Confirm service area before requesting a quote with delivery and overnight coverage.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:11:23Z",
+        "url": "https://jet-ski-miami.com/multi-day-jet-ski-rental-miami/",
+        "note": "Multi-day quotes are individual. The hourly rate is a different product."
+      }
+    ]
+  },
+  {
+    "id": "aqua-toys",
+    "vendor": "Aqua Flight",
+    "modes": [
+      "standard-jetski",
+      "dock"
+    ],
+    "product": "Yacht toys and floating platforms",
+    "status": "quote",
+    "price": null,
+    "pro": "Can package equipment for a week.",
+    "con": "Advertised for yachts. A platform is not necessarily an approved PWC lift.",
+    "next": "Confirm standalone delivery to a residential berth and lift compatibility.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:09:29Z",
+        "url": "https://www.aqua-flight.com/daily-rentals",
+        "note": "Operator describes week-long yacht packages."
+      }
+    ]
+  },
+  {
+    "id": "switch-sport",
+    "vendor": "Boatsetter",
+    "modes": [
+      "seadoo-switch"
+    ],
+    "product": "Dania Beach · Switch Sport 21",
+    "status": "blocked",
+    "price": null,
+    "pro": "Captain optional and parking advertised.",
+    "con": "Listing caps passengers at nine. Exclude for all ten together.",
+    "next": "For a smaller group, check capacity with captain, insurance, security and launch point.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:09:08Z",
+        "url": "https://www.boatsetter.com/boats/nwkktlp?pos=1",
+        "note": "Specific boat lists nine passengers maximum."
+      }
+    ]
+  },
+  {
+    "id": "baymingo-four",
+    "vendor": "Baymingo",
+    "modes": [
+      "group-charter"
+    ],
+    "product": "27 ft Four Winns · 10 guests",
+    "status": "review",
+    "price": {
+      "currency": "USD",
+      "amount": 590.47,
+      "unit": "1 boat · Dec 29 10 am–noon · before tip",
+      "parts": {
+        "Rental": 430,
+        "Card fee": 12.9,
+        "Taxes and fees": 57.57,
+        "Captain paid separately": 90
+      }
+    },
+    "pro": "Ten guests accepted in the selector. Fuel and infant life jackets advertised.",
+    "con": "Separate captain hire required. Five-day free cancellation threshold, 50% between two and five days, none inside two. Weather restrictions.",
+    "next": "Confirm available captain, boarding help, exact life jacket fit, parking, cancellation timing and final total.",
+    "checks": [
+      {
+        "kind": "checkout",
+        "checkedAt": "2026-12-24",
+        "url": "https://fareharbor.com/embeds/book/baymingo/items/331964/availability/1832132333/book/?flow=463760&full-items=yes",
+        "note": "Two hours for ten. $500.47 on payment page plus $45/hour captain. $27.57 down-payment option goes toward the rental. Optional $150 weather protection excluded."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:08:58Z",
+        "url": "https://baymingoboatrental.com/boat-rental-fort-lauderdale-faq/",
+        "note": "Fuel included, separate captain, infant jackets and 1520 SE 15th St departure."
+      }
+    ]
+  },
+  {
+    "id": "sun-crew",
+    "vendor": "Sun Boat Rentals",
+    "modes": [
+      "group-charter"
+    ],
+    "product": "Excalibur 24 ft with captain",
+    "status": "conflict",
+    "price": {
+      "currency": "USD",
+      "amount": 566.03,
+      "unit": "1 boat · Dec 29 10 am–2 pm · partial",
+      "parts": {
+        "Boat": 329,
+        "Captain": 200,
+        "Tax": 37.03
+      }
+    },
+    "pro": "Four hours with a captain option.",
+    "con": "Insurance, fuel and tip extra. Operator and listing capacity language differ.",
+    "next": "Establish insurance cost before paying, headcount including crew, weight cap and infant equipment.",
+    "checks": [
+      {
+        "kind": "checkout",
+        "checkedAt": "2026-12-24",
+        "url": "https://app.rentaltide.com/booking/customerId/ten_41308496/item/1792538503630",
+        "note": "Excalibur at Dania Beach Marina showed $352.03 before adding captain and $566.03 with captain. Limit 1,695 lb."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:08:58Z",
+        "url": "https://newriverboatrentals.com/",
+        "note": "FAQ requires separate insurance after booking. Most boats cap at ten, while this specific listing says twelve."
+      }
+    ]
+  },
+  {
+    "id": "sun-bare",
+    "vendor": "Sun Boat Rentals",
+    "modes": [
+      "self-drive-pontoon"
+    ],
+    "product": "Excalibur 24 ft self-drive",
+    "status": "conflict",
+    "price": {
+      "currency": "USD",
+      "amount": 352.03,
+      "unit": "1 boat · Dec 29 10 am–2 pm · partial",
+      "parts": {
+        "Boat": 329,
+        "Tax": 23.03
+      }
+    },
+    "pro": "Same boat and duration for a direct captain-cost comparison.",
+    "con": "Insurance and fuel extra. Renter 25+ with major credit card and ID. Capacity conflict.",
+    "next": "Verify qualified experienced operator, insurance, weight, route, boarding and safety equipment.",
+    "checks": [
+      {
+        "kind": "checkout",
+        "checkedAt": "2026-12-24",
+        "url": "https://app.rentaltide.com/booking/customerId/ten_41308496/item/1792538503630",
+        "note": "Excalibur at Dania Beach Marina showed $352.03 before adding captain and $566.03 with captain. Limit 1,695 lb."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:08:58Z",
+        "url": "https://newriverboatrentals.com/",
+        "note": "FAQ requires separate insurance after booking. Most boats cap at ten, while this specific listing says twelve."
+      }
+    ]
+  },
+  {
+    "id": "godfrey",
+    "vendor": "Lauderdale Charters",
+    "modes": [
+      "group-charter"
+    ],
+    "product": "Godfrey 24 ft tritoon",
+    "status": "review",
+    "price": {
+      "currency": "USD",
+      "amount": 575,
+      "unit": "1 boat · Dec 29 10 am–2 pm · rate estimate",
+      "parts": {
+        "Boat": 375,
+        "Captain": 200
+      }
+    },
+    "pro": "Four hours with a professional captain. Shorter 2½-hour option from $400.",
+    "con": "Booking widget requires contact before final charges. Ten guests is the listed limit for this model.",
+    "next": "Verify ten plus captain, infant gear, fuel, fees and dock.",
+    "checks": [
+      {
+        "kind": "calendar",
+        "checkedAt": "2026-12-24",
+        "url": "https://book.peek.com/s/5ce05b5f-e86a-4d3f-9994-fb8d0df2794f/7Dbbr",
+        "note": "Four-hour selection showed the $375 boat option."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:09:08Z",
+        "url": "https://ftlcharters.com/pontoon-boat-rentals-fort-lauderdale/",
+        "note": "Rate table adds $200 captain for four hours."
+      }
+    ]
+  },
+  {
+    "id": "aqua-patio",
+    "vendor": "Lauderdale Charters",
+    "modes": [
+      "group-charter"
+    ],
+    "product": "Aqua Patio 27 ft tritoon",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 619,
+      "unit": "1 boat · 4 hours before extras",
+      "parts": {
+        "Boat": 419,
+        "Captain": 200
+      }
+    },
+    "pro": "Larger deck may give ten guests more room.",
+    "con": "Model and general passenger limits differ. No dated total.",
+    "next": "Confirm exact capacity, fees and available captain.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:09:08Z",
+        "url": "https://ftlcharters.com/pontoon-boat-rentals-fort-lauderdale/",
+        "note": "Published four-hour base and captain charge."
+      }
+    ]
+  },
+  {
+    "id": "coastal-24",
+    "vendor": "Coastal Florida Rides",
+    "modes": [
+      "self-drive-pontoon",
+      "group-charter"
+    ],
+    "product": "24 ft pontoon · captain optional",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 450,
+      "unit": "1 boat · 4 hours · boat only"
+    },
+    "pro": "Operator lists room for eleven plus a captain.",
+    "con": "Captain arrangement extra. Inland only. Holiday pricing may vary.",
+    "next": "Verify delivered total, boarding site, captain cost and weather terms.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-24",
+        "url": "https://www.coastalfloridarides.com/pontoon",
+        "note": "Lists $299 for two hours and $450 for four before captain. Capacity includes captain."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:09:08Z",
+        "url": "https://www.coastalfloridarides.com/pontoon",
+        "note": "Four-hour base reconfirmed."
+      }
+    ]
+  },
+  {
+    "id": "eco-cruise",
+    "vendor": "EcoBoats Fort Lauderdale",
+    "modes": [
+      "ecoboats-captained"
+    ],
+    "product": "Bahia Mar private cruise",
+    "status": "blocked",
+    "price": {
+      "currency": "USD",
+      "amount": 279,
+      "unit": "1 private boat · starting rate"
+    },
+    "pro": "Nearby electric boat with captain.",
+    "con": "Six guests including infants. Two boats would be needed for ten.",
+    "next": "For split groups, verify simultaneous departures and accessible boarding.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:11:23Z",
+        "url": "https://www.ecoboatsfl.com/",
+        "note": "Advertises a starting whole-boat rate."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:08:58Z",
+        "url": "https://www.ecoboatsfl.com/faq",
+        "note": "FAQ limits each boat to six passengers plus captain."
+      }
+    ]
+  },
+  {
+    "id": "rent-boat",
+    "vendor": "Rent A Boat Fort Lauderdale",
+    "modes": [
+      "self-drive-pontoon",
+      "jet-car"
+    ],
+    "product": "Pontoons or jet cars",
+    "status": "lead",
+    "price": null,
+    "pro": "Alternative launch or inventory source.",
+    "con": "No verified matching craft and date.",
+    "next": "Identify the vessel, operator, group limit, insurance and total before ranking.",
+    "checks": [
+      {
+        "kind": "lead",
+        "checkedAt": null,
+        "url": "https://www.rentaboatfortlauderdale.com/",
+        "note": "Earlier research lead. Current service, price and dates need direct verification."
+      }
+    ]
+  },
+  {
+    "id": "hollywood",
+    "vendor": "Hollywood Boat Rentals",
+    "modes": [
+      "self-drive-pontoon",
+      "standard-jetski"
+    ],
+    "product": "Hollywood watercraft",
+    "status": "lead",
+    "price": null,
+    "pro": "Alternative launch or inventory source.",
+    "con": "No verified matching craft and date.",
+    "next": "Identify the vessel, operator, group limit, insurance and total before ranking.",
+    "checks": [
+      {
+        "kind": "lead",
+        "checkedAt": null,
+        "url": "https://www.hollywoodboatrentals.com/",
+        "note": "Earlier research lead. Current service, price and dates need direct verification."
+      }
+    ]
+  },
+  {
+    "id": "boatsetter",
+    "vendor": "Boatsetter",
+    "modes": [
+      "self-drive-pontoon",
+      "standard-jetski"
+    ],
+    "product": "Local owner listings",
+    "status": "lead",
+    "price": null,
+    "pro": "Alternative launch or inventory source.",
+    "con": "No verified matching craft and date.",
+    "next": "Identify the vessel, operator, group limit, insurance and total before ranking.",
+    "checks": [
+      {
+        "kind": "lead",
+        "checkedAt": null,
+        "url": "https://www.boatsetter.com/",
+        "note": "Earlier research lead. Current service, price and dates need direct verification."
+      }
+    ]
+  },
+  {
+    "id": "getmyboat",
+    "vendor": "GetMyBoat",
+    "modes": [
+      "seadoo-switch",
+      "standard-jetski"
+    ],
+    "product": "Local owner listings",
+    "status": "lead",
+    "price": null,
+    "pro": "Alternative launch or inventory source.",
+    "con": "No verified matching craft and date.",
+    "next": "Identify the vessel, operator, group limit, insurance and total before ranking.",
+    "checks": [
+      {
+        "kind": "lead",
+        "checkedAt": null,
+        "url": "https://www.getmyboat.com/",
+        "note": "Earlier research lead. Current service, price and dates need direct verification."
+      }
+    ]
+  },
+  {
+    "id": "sailo",
+    "vendor": "Sailo",
+    "modes": [
+      "seadoo-switch"
+    ],
+    "product": "Switch search",
+    "status": "lead",
+    "price": null,
+    "pro": "Alternative launch or inventory source.",
+    "con": "No verified matching craft and date.",
+    "next": "Identify the vessel, operator, group limit, insurance and total before ranking.",
+    "checks": [
+      {
+        "kind": "lead",
+        "checkedAt": null,
+        "url": "https://www.sailo.com/",
+        "note": "Earlier research lead. Current service, price and dates need direct verification."
+      }
+    ]
+  },
+  {
+    "id": "blue-moon",
+    "vendor": "Blue Moon Outdoor Adventures",
+    "modes": [
+      "standard-jetski"
+    ],
+    "product": "Park launch lead",
+    "status": "lead",
+    "price": null,
+    "pro": "Alternative launch or inventory source.",
+    "con": "No verified matching craft and date.",
+    "next": "Identify the vessel, operator, group limit, insurance and total before ranking.",
+    "checks": [
+      {
+        "kind": "lead",
+        "checkedAt": null,
+        "url": "https://github.com/prateekarora090/fl-beach-stays-2026/blob/714b7b9/public/commute/data/commute-data.js",
+        "note": "Earlier research lead. Current service, price and dates need direct verification."
+      }
+    ]
+  }
+]

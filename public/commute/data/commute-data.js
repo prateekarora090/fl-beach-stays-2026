@@ -50,10 +50,10 @@ export const LEGAL_BASELINE = [
     id: 'ada-mobility',
     question: 'ADA 3-wheel & 4-wheel electric mobility scooters?',
     status: 'good',
-    badge: 'Pedestrian legal',
+    badge: 'Mobility aid access',
     statute: 'ADA / Pedestrian Rights',
     summary:
-      'Zero driver’s license required — legally treated as pedestrians under ADA law. That gives them a major superpower: 100% legal on EVERY sidewalk (Pier Sixty-Six, Marriott, Harbor Beach, Las Olas Blvd sidewalks, malls, and hotel lobbies) where e-bikes and e-trikes must dismount.'
+      'ADA disability access depends on use of a mobility aid and the device involved. Check the specific venue, vehicle and boarding conditions.'
   },
   {
     id: 'boating-jetski',
@@ -101,15 +101,15 @@ export const MAPS = {
     caption:
       'Real OSRM street geometries on ESRI World Street Map leaving Mango Key (Blue Star), plotting all 3 distinct beach areas (B1, B2, B3), restaurant/bar hubs (1–6), and exact Red No-Go barriers (✕).',
     routes: [
-      { pin: 'B1', destination: 'Beach 1: Harbor Beach Private Beach', vibe: 'Quiet, exclusive sand', time: '3 min', zone: 'GREEN', zoneClass: 'good', rule: 'Ride quiet residential Harbor Beach streets; lock at Surf Club gate & walk onto sand.' },
+      { pin: 'B1', destination: 'Harbor Beach Surf Club', vibe: 'Private access', time: 'Gate only', zone: 'RESTRICTED', zoneClass: 'bad', rule: 'Unrelated renters need a member escort. Use Beach Park South at 1100 Seabreeze for independent access.' },
       { pin: '1', destination: 'Pier Sixty-Six Marina', vibe: '4 waterfront restaurants, cafés, Water Taxi F5, Fun E Ride bikes', time: '4 min', zone: 'GREEN', zoneClass: 'good', rule: 'Flat, super easy hop west along Harbor Beach edge.' },
-      { pin: '2', destination: 'Harbor Beach Marriott', vibe: 'Starbucks, 3 restaurants, Ocean Jet Skis P1', time: '4 min', zone: 'GREEN', zoneClass: 'good', rule: 'Quiet residential ride up Holiday Dr / Seabreeze.' },
+      { pin: '2', destination: 'Harbor Beach Marriott', vibe: 'Starbucks, 3 restaurants, P1 water sports unconfirmed', time: '4 min', zone: 'GREEN', zoneClass: 'good', rule: 'Quiet residential ride up Holiday Dr / Seabreeze.' },
       { pin: '3', destination: 'Bahia Mar', vibe: 'Marina Village Food Hall, bars, EcoBoats, Water Taxi F6', time: '7 min', zone: 'GREEN', zoneClass: 'good', rule: 'Straight north in the Seabreeze / A1A bike lane.' },
       { pin: 'B2', destination: 'Beach 2: Fort Lauderdale Main Beach / Las Olas Oceanside', vibe: 'Lively bars, cafés, Beach Place', time: '12 min', zone: 'GREEN lane / RED sidewalk', zoneClass: 'warn', rule: 'Stay in A1A roadway bike lane. Lock up & walk — NO motorized riding on the red wave-wall beach sidewalk or sand!' },
       { pin: 'B3', destination: 'Beach 3: Hugh Taylor Birch State Park', vibe: '1.7-mi shady coastal loop + Park & Ocean beach bar', time: '18–20 min', zone: 'GREEN', zoneClass: 'good', rule: 'Hidden gem! State Park explicitly allows Class 1 & 3 e-bikes on the paved park loop (unlike city parks).' },
       { pin: '4', destination: 'The Galleria Mall', vibe: 'A/C shopping, Capital Grille, Seasons 52', time: '~16 min', zone: 'YELLOW', zoneClass: 'warn', rule: 'Cross Sunrise Blvd bridge cautiously (or take a 10-min Uber / Water Taxi F8).' },
       { pin: '5 → 6', destination: 'Las Olas Isles → Downtown Las Olas & Bombay Darbar', vibe: '40+ bars, restaurants, galleries, Indian dining', time: '12–18 min', zone: 'YELLOW', zoneClass: 'warn', rule: 'Use south sidewalk slowly across Las Olas Bridge → cruise mansion isles → green protected bike lanes SE 15th–11th Ave → dismount & walk on crowded downtown sidewalks!' },
-      { pin: '✕', destination: 'SE 17th St Causeway Drawbridge → Publix / Whole Foods', vibe: 'Grocery / wine runs', time: 'Skip biking', zone: 'RED', zoneClass: 'bad', rule: 'High-speed 45 mph cruise-port truck drawbridge — take a 4-min Uber ($9–$12) or Instacart instead!' },
+      { pin: '✕', destination: 'SE 17th St Causeway Drawbridge → Publix / Whole Foods', vibe: 'Grocery / wine runs', time: 'Check return', zone: 'RED', zoneClass: 'bad', rule: 'The bridge bike lane is painted. The barrier protects the sidewalk. Consider a car or delivery for groceries.' },
       { pin: '✕', destination: 'Port Everglades (South of Harbor Beach)', vibe: 'Cruise & cargo seaport', time: 'Blocked', zone: 'RED', zoneClass: 'bad', rule: 'Restricted federal cruise/cargo seaport — dead-end south of the house.' }
     ]
   },
@@ -123,10 +123,10 @@ export const MAPS = {
       {
         pin: 'P1',
         spot: 'Harbor Beach Marriott Beach (BouYah / Aloha Watersports · 3030 Holiday Dr)',
-        distance: '9-min walk (713 m) or 4-min e-bike',
+        distance: '15 min walk to lobby · concession access unconfirmed',
         waterType: 'Atlantic Ocean (designated offshore orange box)',
-        price: '~$130–$160/hr',
-        details: 'Fastest access — literally walk down in swim trunks! Open-ocean wave-jumping inside a designated offshore riding box. Cannot enter the Intracoastal canals or dock at restaurants. Weather-dependent if Atlantic surf is choppy.'
+        price: 'Catalog $210/hr · availability disputed',
+        details: 'The resort operator page and booking catalog disagree. Confirm Jet Ski service, access for outside visitors, meeting point and weather policy before relying on P1.'
       },
       {
         pin: 'P2',
@@ -353,7 +353,7 @@ export const OPTIONS = [
     tradeoffs: 'Needs an outdoor 110V driveway outlet for overnight charging and heavy locks when parked at beach/restaurants. Handles 30–50 mi easily across all Green + Yellow routes on Map 1.',
     paragraphs: [
       'Easy step-through mounting, upright beach posture, and 30–50 mile battery range make classic Aventon step-through e-bikes the most versatile independent option for non-driving young adults at Mango Key.',
-      'Reaches Harbor Beach Private Beach in 3 min, Pier Sixty-Six & Marriott in 4 min, Bahia Mar in 7 min, Main Beach (B2) in 12 min, Downtown Las Olas & Bombay Darbar in 12–18 min, and Hugh Taylor Birch State Park (B3) in 18–20 min.'
+      'Reaches the restricted Surf Club gate in 3 min, Pier Sixty-Six & Marriott in 4 min, Bahia Mar in 7 min, Main Beach (B2) in 12 min, Downtown Las Olas & Bombay Darbar in 12–18 min, and Hugh Taylor Birch State Park (B3) in 18–20 min.'
     ],
     photos: [
       { src: 'photos/ebike_ezebike_ftl.jpg', caption: 'EzeBike Fort Lauderdale Riders on Step-Through Fat-Tire Aventon E-Bikes by the Palm-Lined Beach' },
@@ -463,28 +463,28 @@ export const OPTIONS = [
     partLabel: 'Part 2 · License-Free Land',
     tierBadge: 'Tier 8 · Best for 1–2 Older Adults',
     name: 'ADA 3-Wheel & 4-Wheel Electric Mobility Scooters (+ Free Beach Wheelchairs)',
-    tagline: 'The pedestrian legal superpower: 100% legal on EVERY sidewalk, Pier 66, Marriott, Las Olas, malls & hotel lobbies!',
+    tagline: 'Check rider fit, sidewalk continuity, storage and boarding before renting.',
     categories: ['no-license', 'older-adults'],
     licenseLevel: 'good',
     licenseLabel: 'ZERO Driver’s License (ADA Pedestrian Classification)',
     capacity: '1 seated adult per scooter (recommend Qty 2 for your 1–2 older adults)',
-    legality: '100% LEGAL ON EVERY SIDEWALK — Pier Sixty-Six, Marriott, Harbor Beach, Las Olas Blvd sidewalks, malls, and hotel lobbies where e-bikes & e-trikes must dismount! (Note: On Water Taxi, non-folding motorized scooters can only board at F4 Hilton Marina for a ~3-hr scenic loop; folding models fit in Uber XL / SUV trunks!)',
+    legality: 'Check disability-related mobility access for each venue and transport service. A portable scooter may still be difficult to board at the dock.',
     babySafety: 'Ultra-stable 3- or 4-wheel low-speed cruising (~4–5 mph) ideal for older adults; check rider weight limit carefully before choosing Ultra Light vs. Lightweight!',
     price: '~$300–$380/week each (~$600–$760 for 2 scooters/wk) · Free balloon-tire beach wheelchairs at Sebastian St Beach (or ~$150–$225/wk delivered)',
     distanceFromMangoKey: 'Delivered straight to Mango Key’s driveway (1611 Seabreeze Blvd) — specify check-in window (Dec 26 after 4:00 PM / pickup Jan 2 by 10:00 AM, do NOT drop on Dec 25!).',
-    tradeoffs: 'CRITICAL SPEC CATCH: Cloud of Goods Ultra Light (#341) has a strict 200-lb (91 kg) max weight limit, 6–8 mi range, 47.5-lb heaviest piece & smaller FLL stock (152 deliveries). Their Lightweight (#63) STILL disassembles cleanly into a car/Uber/SUV trunk (heaviest piece ~30–35 lbs), supports ~250–300 lbs with longer range, and has 5× deeper local stock (825 deliveries)! Cannot drive on soft beach sand — pair with FREE beach wheelchairs or Mobi-Mats.',
+    tradeoffs: 'Cloud of Goods #63 lists up to 200 lb and under 5 ft 8 in. Compare the 300 lb portable four-wheel MobiMed model. Verify fit with each operator.',
     paragraphs: [
-      'The Legal Superpower: Treated as pedestrians under ADA law → 100% legal on EVERY sidewalk (Pier Sixty-Six, Marriott, Harbor Beach, Las Olas Blvd sidewalks, malls, hotel lobbies) where e-bikes and trikes must dismount!',
-      'Spec comparison before booking: Ask for a folding/disassembling travel model so it fits cleanly into an Uber XL or SUV trunk. Ultra Light (#341) caps out at 200 lbs / 6–8 mi range (smaller stock), whereas Lightweight (#63) still fits in a standard car trunk with ~250–300 lb capacity, longer range, and 5× deeper Fort Lauderdale stock — book 2× Ultra Light ONLY if both riders are well under 200 lbs, otherwise book 2× Lightweight (or 1 of each!).',
+      'Confirm the actual sidewalk, crossing and destination entrance in both directions. A four-wheel scooter needs space to turn and a suitable charging location.',
+      'Check the weight of the heaviest disassembled part and available vehicle storage. Do not assume a folding scooter can board a boat at F5.',
       'Soft Sand Bonus: Fort Lauderdale Ocean Rescue lends balloon-tire beach wheelchairs FREE at Sebastian Street Beach (954) 828-4595 (or rent one delivered to Mango Key for ~$150–$225/wk via Cloud of Goods). Hollywood Beach Broadwalk also has roll-out Mobi-Mats and free beach wheelchairs.'
     ],
     photos: [
-      { src: 'photos/scooter_lightweight.jpg', caption: 'Cloud of Goods 3-Wheel and 4-Wheel Lightweight Mobility Scooters on a Sunny Beach Boardwalk (Trunk-Disassembly, ~250–300 lb cap, 5× deeper FLL stock)' },
+      { src: 'photos/scooter_lightweight.jpg', caption: 'Cloud of Goods lightweight mobility scooters · check the specific model and rider limits' },
       { src: 'photos/scooter_ultralight.jpg', caption: 'Cloud of Goods Compact Folding Ultra Light Travel Mobility Scooters on a City Sidewalk (200-lb limit, 6–8 mi range, folds into Uber XL/SUV trunks)' }
     ],
     vendorSuggestions: [
       { name: 'Cloud of Goods — Ultra Light Compact Scooter (#341)', phone: '(407) 545-3103', url: 'https://www.cloudofgoods.com/ft-lauderdale-fl/mobility-rentals/ultra-light-mobility-scooter-341', note: '200-lb max limit, 6–8 mi range, 47.5-lb heaviest piece, 152 FLL deliveries. Add delivery note: "Deliver Dec 26 AFTER 4:00 PM (do NOT drop Dec 25) / pick up Jan 2 by 10:00 AM, include 2 chargers."' },
-      { name: 'Cloud of Goods — Lightweight Trunk-Fit Scooter (#63)', phone: '(407) 545-3103', url: 'https://www.cloudofgoods.com/ft-lauderdale-fl/mobility-rentals/lightweight-mobility-scooter-63', note: 'Disassembles into standard car/Uber/SUV trunk (heaviest piece ~30–35 lbs), ~250–300 lb cap, 5× deeper local FLL stock (825 deliveries).' },
+      { name: 'Cloud of Goods — Lightweight Trunk-Fit Scooter (#63)', phone: '(407) 545-3103', url: 'https://www.cloudofgoods.com/ft-lauderdale-fl/mobility-rentals/lightweight-mobility-scooter-63', note: 'Check the current model limits and fit before booking.' },
       { name: 'Cloud of Goods — All Fort Lauderdale Scooters', url: 'https://www.cloudofgoods.com/ft-lauderdale-fl/mobility-scooter-rentals', note: 'Full Fort Lauderdale mobility scooter catalog (also carries delivered beach wheelchairs ~$150–$225/wk).' },
       { name: 'Scootaround (Fort Lauderdale / Port Everglades)', phone: '(888) 441-7575', url: 'https://scootaround.com/en/fort-lauderdale', note: 'Huge Port Everglades / FLL fleet of transportable folding 3- and 4-wheel scooters (~$250–$350/wk each).' },
       { name: 'Mobility City (Broward / FLL)', phone: '(561) 867-6395 / (800) 306-0133', url: 'https://mobilitycity.com', note: 'Local South Florida white-glove home delivery & setup.' },
@@ -508,12 +508,12 @@ export const OPTIONS = [
     legality: 'STRICT FLORIDA SUNSET BAN (§ 327.39(3)): Legal ~6:36 AM to ~6:06 PM in late Dec ONLY (illegal 30 min after sunset even with lights!). 5-mph No-Wake zones in South Intracoastal yacht canals; open throttle north of Sunrise Blvd (P3) or offshore ocean box (P1).',
     babySafety: 'NOT for a 1-year-old baby. Mandatory USCG life vests, swimwear, constant water spray, small waterproof glovebox only. Most hourly rentals forbid tying up unattended at restaurants.',
     price: 'Hourly: $125–$160/hr (+$15 fuel, +$10 2nd rider) · 2–3 sessions/wk = ~$300–$450 | Full-week private delivery + nearby Harbor Beach dock = ~$3,000–$5,000+ (quote-only)',
-    distanceFromMangoKey: 'P1 Harbor Beach Marriott (Atlantic Ocean): 9-min walk (713 m) / 4-min e-bike! · P3 GalleryONE (Calm Intracoastal): 10-min Uber ($14–$18) or Water Taxi F8.',
+    distanceFromMangoKey: 'P1 Harbor Beach Marriott (Atlantic Ocean): 15 min walk to lobby, beach pickup unconfirmed. · P3 GalleryONE (Calm Intracoastal): 10-min Uber ($14–$18) or Water Taxi F8.',
     tradeoffs: 'Be crystal clear on the mental model: a Jet Ski is a thrilling 1–2 hour water-sports activity, NOT a dry dinner/bar commuter! You wear swimwear + life vest, get sprayed wet, cannot legally ride past ~6:06 PM, and hourly shops prohibit unattended restaurant docking. For full-week dock storage near Mango Key, see the Objective Dock & Vendor Ledger directly below.',
     paragraphs: [
-      'All 5 PWC classes pictured below: (1) Standard 3-Seater Touring (Sea-Doo GTI 130 / Yamaha VX — #1 FLL workhorse, stable, great solo or 2-up); (2) Luxury/Performance 3-Seater (Sea-Doo GTX / Yamaha FX SVHO — widest hull, smoothest in chop, larger front dry bin); (3) Beach-Launch Ocean Skis (walk 9 min to Marriott sand!); (4) Compact Rec-Lite 2-Up (Sea-Doo Spark — playful, lighter, bouncier, minimal storage); and (5) Stand-Up Stunt Ski (Yamaha SuperJet — DO NOT rent for touring; athletic standing stunt machine with zero seat).',
+      'All 5 PWC classes pictured below: (1) Standard 3-Seater Touring (Sea-Doo GTI 130 / Yamaha VX — #1 FLL workhorse, stable, great solo or 2-up); (2) Luxury/Performance 3-Seater (Sea-Doo GTX / Yamaha FX SVHO — widest hull, smoothest in chop, larger front dry bin); (3) Beach-Launch Ocean Skis (check Marriott access first); (4) Compact Rec-Lite 2-Up (Sea-Doo Spark — playful, lighter, bouncier, minimal storage); and (5) Stand-Up Stunt Ski (Yamaha SuperJet — DO NOT rent for touring; athletic standing stunt machine with zero seat).',
       'Can you take someone else? YES — 3-seater touring skis comfortably carry 2 adults (only +$10 at Jet Ski FL), and you can even swap drivers mid-ride as long as both riders complete the $10–$12.99 online Florida Temporary Boater Safety quiz (if born 1988+).',
-      'WFH / Daily Rhythm Tip: Hourly 1–2 hr sessions fit seamlessly into remote-work days (e.g., 12–2 PM lunch break or 2:30 PM wrap-up): walk 9 min to P1 or hop a 10-min Uber to P3, blast around with zero refueling/knot-tying/overnight-slip hassle, and be back showered and dry before sunset dinner!'
+      'For a work break, budget for both rides to GalleryONE, check-in and instructions in addition to the hour on the water. The Marriott launch remains unconfirmed.'
     ],
     photos: [
       { src: 'photos/pwc_seadoo_gti.jpg', caption: 'Standard 3-Seater Touring Rental (Sea-Doo GTI 130 / Yamaha VX Class) — #1 Fort Lauderdale Rental Workhorse' },
@@ -528,7 +528,7 @@ export const OPTIONS = [
       { name: 'Lustré Watersports (Advertises Daily / Weekly / Monthly Delivery)', phone: '+1 (786) 850-6489', email: 'info@lustrewatersports.com', url: 'https://lustrewatersports.com/', note: 'Quote-only weekly private residence/dock delivery + hourly guided skis from $150/hr. Confirm unsupervised riding & lift/fender rules.' },
       { name: 'Aqua Flight (Yacht Toys + PWCs + Floating Docks by the Week!)', phone: '+1 (754) 300-1964', email: 'info@aqua-flight.com', url: 'https://aqua-flight.com/fort-lauderdale-yacht-charter-toy-rentals', note: '224 SW 33rd St — rents Jet Skis AND modular floating platforms/docks for 4h / full day / whole week (quote-only). Ask if they deploy a PWC + floating port to a residential Harbor Beach slip without a yacht.' },
       { name: 'Jet Ski FL (GalleryONE Intracoastal Dock P3 + Delivery)', phone: '(954) 383-8724', url: 'https://www.jetskifl.com/jet-ski-delivery-service-in-fort-lauderdale/', note: '2670 E Sunrise Blvd: $125/hr (+$15 fuel, +$10 2nd rider, $300 dep, 2.5-mi fast zone). Delivery page: retail rate + $250/ski round-trip with instructor.' },
-      { name: 'BouYah / Aloha Watersports (Harbor Beach Marriott — 9-min walk!)', note: '3030 Holiday Dr: oceanfront WaveRunners (~$130–$160/hr), kayaks, paddleboards, parasailing right off the sand.' },
+      { name: 'BouYah / Aloha Watersports (Harbor Beach Marriott · access unresolved)', note: '3030 Holiday Dr. Check the conflicting resort and catalog listings before planning any activity.' },
       { name: 'Blue Moon Outdoor Adventures (George English Park)', note: '1101 Bayview Dr: authorized city-park vendor for guided Jet Ski tours, kayaks, paddleboards & water bikes.' },
       { name: 'Official Florida Temporary Boater Quiz (Boat-Ed)', url: 'https://www.boat-ed.com/florida/rental/', note: '$12.99 FWC-approved online quiz (valid 90 days) for any rider born on/after Jan 1, 1988.' }
     ]
@@ -546,7 +546,7 @@ export const OPTIONS = [
     licenseLevel: 'bad',
     licenseLabel: 'FULL Driver’s License Required (Fla. Stat. § 316.2122 · U.S. or eligible foreign license § 322.04 · typically age 21+/25+ + auto insurance · NO learner’s permits!)',
     capacity: '6 people max (2 front + 2 mid forward-facing + 2 rear-facing bench with fold-down cargo deck)',
-    legality: 'ONLY posted ≤35 mph roads (20–25 mph top speed): Harbor Beach (25 mph, ~2m), Pier 66 (~2m), B Ocean / Bahia Mar (30 mph, 2–4m), Las Olas Beach & Blvd (25–35 mph, 5–10m). Technically legal on steep 35-mph 17th St Causeway drawbridge but NOT recommended in port traffic. STRICTLY ILLEGAL on US-1/Federal Hwy (40–45 mph), I-95, FLL Airport, Miami, sidewalks, bike lanes, or beach sand. Must park in normal car spots; full Florida DUI & open-container laws apply.',
+    legality: 'Use a licensed driver and check every posted segment against the 35 mph LSV ceiling and operator restrictions. Some contracts bar state roads, including Seabreeze (A1A). Drawbridge use remains unverified.',
     babySafety: 'STRICT FL CAR-SEAT LAW (§ 316.613): No lap riding! Ages 0–3 MUST be in a federally approved rear-facing car seat. 6-seat golf carts typically have 2-point lap belts on Row 2 (no LATCH, open sides — NEVER install on rear-facing back bench!). Many parents push the stroller 9–11m while the cart hauls chairs, cooler & extra adults.',
     price: 'Latitude Key: $150/day × 7 = $1,050/wk (1d $195 · 2d $185/d · 3d $175/d · 4d $165/d) + tax/fees + $250 ref. deposit (non-refundable once paid) | Local third-party fleets: ~$700–$950/wk + delivery',
     distanceFromMangoKey: 'Delivered fully charged & sanitized right to Mango Key’s 6-car driveway (4:00 PM Dec 26 → 10:00 AM Jan 2). Plugs into standard 110V wall outlet overnight (~25–40 mi lithium range).',
@@ -661,18 +661,18 @@ export const OPTIONS = [
     partLabel: 'Part 6 · Car-Free & Public Transit',
     tierBadge: 'Zero-Cost Out-the-Door',
     name: 'Pure Walking From Mango Key (Harbor Beach)',
-    tagline: '8 verified walkable spots within 10 minutes on flat, safe, quiet residential streets + private beach access.',
+    tagline: 'Compare the actual entrance, dining area, dock and beach access point.',
     categories: ['no-license', 'free-transit', 'older-adults'],
     licenseLevel: 'good',
     licenseLabel: 'ZERO License Needed',
     capacity: 'All 10 people (stroller-friendly flat Harbor Beach sidewalks)',
-    legality: 'Flat sidewalks & quiet residential Harbor Beach streets to private Surf Club beach gate, Pier Sixty-Six Marina, Marriott, B Ocean & Bahia Mar.',
+    legality: 'The Surf Club requires unrelated renters to be accompanied by a member in good standing. Use the public entrance at 1100 Seabreeze.',
     babySafety: 'Ideal for pushing the 1-year-old in a stroller with zero car-seat hassle.',
     price: 'FREE',
-    distanceFromMangoKey: '5–6 min Private Harbor Beach · 8–9 min Pier Sixty-Six (4 restaurants + Water Taxi F5 + Fun E Ride) · 9–10 min Harbor Beach Marriott (Starbucks, 3 restaurants, Ocean Jet Skis P1) · 12 min B Ocean Resort · 16–17 min Bahia Mar.',
+    distanceFromMangoKey: 'Pier Sixty-Six entrance 7–8 min · dining 9–12 · F5 dock 12 · Marriott lobby 15 · public Beach Park South entrance 12.',
     tradeoffs: 'Main Fort Lauderdale Beach strip (B2) and Downtown Las Olas / Bombay Darbar are too far to walk comfortably in Florida sun — pair walking with e-bikes, Water Taxi F5, LauderGO!, or Uber.',
     paragraphs: [
-      'Mango Key puts 8 verified spots within a 10-minute walk on calm, gated-feel Harbor Beach streets — including the private beach (5–6 min), Pier Sixty-Six Marina’s 4 waterfront restaurants & Water Taxi F5 (8–9 min), and Harbor Beach Marriott’s Starbucks, 3 restaurants & ocean Jet Skis (9–10 min).',
+      'Allow about 15–18 minutes with a stroller to Beach Park South. The separated beachfront walkway starts there, 0.6 mi north of the house.',
       'Stretching to 12–17 minutes reaches B Ocean Resort (Salty Siren, Wreck Bar) and Bahia Mar (Marina Village Food Hall & EcoBoats).'
     ],
     photos: [],
@@ -684,18 +684,18 @@ export const OPTIONS = [
     partLabel: 'Part 6 · Car-Free & Public Transit',
     tierBadge: 'Scenic Boat Hop-On / Hop-Off',
     name: 'Fort Lauderdale Water Taxi — Stop F5 Pier Sixty-Six',
-    tagline: 'Board an 8–9 min walk from Mango Key for scenic Intracoastal transit to Las Olas, Beach, Galleria, Birch Park, Shooters & Hollywood Broadwalk!',
+    tagline: 'Allow about 12 minutes on foot to F5 and extra time for the next boat.',
     categories: ['no-license', 'free-transit', 'multi-person', 'water', 'older-adults'],
     licenseLevel: 'good',
     licenseLabel: 'ZERO License & ZERO Boater Quiz (Captained Public Boat!)',
-    capacity: 'Fits entire 10-person group together easily!',
+    capacity: 'Boarding all ten together depends on space and captain approval.',
     legality: 'Captained hop-on/hop-off Intracoastal ferry running daily 10:00 AM – 10:00 PM every 30–45 min. Stops include F2 Las Olas, F4/H2 Hilton Marina, F5 Pier Sixty-Six, F6 Bahia Mar, F7 Beach, F8 Galleria, F9 Birch State Park, F10 Shooters, plus Hollywood Express to H1 Hollywood Broadwalk (every ~2 hrs via F4/H2).',
-    babySafety: 'Kids under 5 ride FREE! Folded strollers welcome at EVERY stop. Note for older adults: non-folding motorized mobility scooters can ONLY board at Stop F4 (Hilton Marina) for a ~3-hr scenic loop.',
-    price: '$32–$38 all-day hop-on/hop-off · $25 evening pass (5:00–10:00 PM) · Kids under 5 FREE',
-    distanceFromMangoKey: 'Stop F5 (Pier Sixty-Six) is an 8–9 minute flat walk (678 m) from 1611 Seabreeze Blvd!',
+    babySafety: 'Children under five ride free. Strollers must fold. The operator limits motorized or non-foldable wheelchair boarding to F4. Confirm scooter handling separately.',
+    price: 'Published adult day pass $38 · evening $25 after 5 pm · check the fare conflict in the vendor comparison.',
+    distanceFromMangoKey: 'F5 near Pelican Landing is about 12 min on foot, about 15 min with a stroller.',
     tradeoffs: 'Scenic leisurely pace (not a 5-minute express Uber) and stops run every 30–45 min (Hollywood Express every ~2 hrs). Doubles as a narrated "Millionaire’s Row" yacht tour AND practical waterfront restaurant transport!',
     paragraphs: [
-      'Boarding right at Stop F5 (Pier Sixty-Six, 8–9 min walk / 678 m from Mango Key), the Fort Lauderdale Water Taxi runs daily 10 AM – 10 PM every 30–45 minutes — $32–$38 all-day hop-on/hop-off, $25 evening (5–10 PM), and kids under 5 FREE (folded strollers welcome at every stop!).',
+      'Check the pass type before paying. The adult checkout and published day rate differed. Tickets are nonrefundable.',
       'Connects directly to Las Olas (F2), Fort Lauderdale Beach (F7), Galleria Mall (F8), Hugh Taylor Birch State Park (F9), Shooters Waterfront (F10), and the Hollywood Broadwalk (H1) via Hilton Marina (F4/H2). Important accessibility note: non-folding motorized scooters can only board at F4 Hilton Marina for a ~3-hour scenic loop.'
     ],
     photos: [],
@@ -708,20 +708,20 @@ export const OPTIONS = [
     section: 'transit-rides',
     partLabel: 'Part 6 · Car-Free & Public Transit',
     tierBadge: 'FREE City Shuttles & $2 Bus',
-    name: 'FREE LauderGO! Micro Mover, Beach Link, Seabreeze Tram & BCT Bus Route 40',
+    name: 'LauderGO! Micro Mover, Beach Link & BCT Bus Route 40',
     tagline: 'Free open-air electric beach shuttles (like a free chauffeured golf cart!), free no-app beach trolleys & $2 ADA-accessible A/C bus.',
     categories: ['no-license', 'free-transit', 'multi-person', 'older-adults'],
     licenseLevel: 'good',
     licenseLabel: 'ZERO Driver’s License (City-Funded Public Shuttles & Bus)',
     capacity: 'Micro Mover: small groups (~5–6 pax per open-air EV) · Trolleys & BCT Bus 40: full group + ADA ramp',
-    legality: 'LauderGO! Micro Mover (Ride Circuit app): FREE open-air EVs around Beach, Bahia Mar, 17th St & Las Olas — Mon–Thu 8 AM–10 PM, Fri 8 AM–11 PM, Sat 10 AM–11 PM, Sun 10 AM–8 PM. Beach Link & Seabreeze Tram: FREE fixed trolleys (no app needed). BCT Bus Route 40: $2.00/ride, A/C, ADA ramp on SE 17th St / Seabreeze → Galleria Mall.',
+    legality: 'The city lists Beach Link as active and posts a suspension notice for Seabreeze Tram. Verify the Micro Mover service area and BCT holiday schedule separately.',
     babySafety: 'IMPORTANT: LauderGO! Micro Mover requires a parent-provided car seat for kids <65 lbs! BCT Bus Route 40 has an ADA wheelchair/scooter ramp and A/C.',
-    price: 'FREE (LauderGO! Micro Mover, Beach Link, Seabreeze Tram) · $2.00/ride (BCT Route 40) · Bonus: $2 Sun Shuttle on Hollywood Broadwalk',
+    price: 'Beach Link is free. Check BCT fares separately.',
     distanceFromMangoKey: 'Check exact Harbor Beach southern edge pin inside the Ride Circuit app (may pick up right at Seabreeze / Pier 66 / Marriott edge); BCT Route 40 runs right along SE 17th St / Seabreeze.',
     tradeoffs: 'Micro Mover wait times stretch during busy holiday beach hours and requires verifying exact pickup pins near Harbor Beach’s southern edge, but for zero-cost open-air beach hopping it is an awesome free perk.',
     paragraphs: [
       'LauderGO! Micro Mover (via the free Ride Circuit app) operates free open-air electric shuttles around Fort Lauderdale Beach, Bahia Mar, 17th St, and Las Olas (Mon–Thu 8 AM–10 PM, Fri 8 AM–11 PM, Sat 10 AM–11 PM, Sun 10 AM–8 PM) — literally giving non-drivers an open-air beach golf-cart ride driven by someone else for FREE! (Verify the exact Harbor Beach southern edge pin in the app; kids <65 lbs need a parent-provided car seat.)',
-      'Also free with zero app needed: LauderGO! Beach Link & Seabreeze Tram fixed-route trolleys — plus Broward County Transit (BCT) Bus Route 40 ($2.00/ride, air-conditioned, full ADA ramp) running right along SE 17th St / Seabreeze Blvd straight to The Galleria Mall.'
+      'Use the city schedule for Beach Link. Do not count on Seabreeze Tram without a current resumption notice.'
     ],
     photos: [],
     vendorSuggestions: [
@@ -823,11 +823,11 @@ export const JETSKI_CLASSES = [
 export const JETSKI_QA = [
   {
     q: 'Q1: "Mango Key doesn’t have a marina dock — how bad is that?"',
-    a: 'For hourly sessions, barely a downside at all — and for a 1-week trip, it is much simpler. For ocean jet skiing (P1), you walk 9 minutes straight from Mango Key’s driveway to the Marriott beach (zero car/Uber). For calm Intracoastal jet skiing (P3), a 10-minute Uber drops you right at the floating dock where staff fuel it, hand you vests, brief you, and take it back when you finish — zero refueling, zero tying knots, zero overnight theft worry. The only thing a private house dock (or rented nearby slip) unlocks is keeping a ski overnight for a full week.'
+    a: 'For hourly sessions, barely a downside at all — and for a 1-week trip, it is much simpler. P1 is an unconfirmed option. The walk estimate of 15 minutes ends at the hotel lobby. For calm Intracoastal jet skiing (P3), a 10-minute Uber drops you right at the floating dock where staff fuel it, hand you vests, brief you, and take it back when you finish — zero refueling, zero tying knots, zero overnight theft worry. The only thing a private house dock (or rented nearby slip) unlocks is keeping a ski overnight for a full week.'
   },
   {
     q: 'Q2: "1–2 Hours, 1 Day, or Full Week (especially while WFH a few days)?"',
-    a: 'For most trips, 2–3 separate 1-to-2-hour afternoon sessions (~$300–$450 total) beat a weekly rental (~$3,000–$5,000+ with slip/delivery) because: (1) Mango Key has no house dock, so overnight marina/private slips cost extra; (2) Florida’s Sunset Law (§ 327.39(3)) bans Jet Skis past ~6:06 PM in late Dec even with lights; and (3) on WFH days, wrapping up calls at 2:30 PM (or taking a 12–2 PM lunch break) to ride P1 or P3 gets you back showered before dinner! Still want to pursue a full-week Harbor Beach slip + delivered ski? Every raw vendor & dock lead is in the Objective Evidence Ledger below.'
+    a: 'For most trips, 2–3 separate 1-to-2-hour afternoon sessions (~$300–$450 total) beat a weekly rental (~$3,000–$5,000+ with slip/delivery) because: (1) Mango Key has no house dock, so overnight marina/private slips cost extra; (2) Florida’s Sunset Law (§ 327.39(3)) bans Jet Skis past ~6:06 PM in late Dec even with lights; and (3) on WFH days, wrapping up calls at 2:30 PM (or taking a 12–2 PM lunch break) still requires checking the round trip and the operator’s last return time. Still want to pursue a full-week Harbor Beach slip + delivered ski? Every raw vendor & dock lead is in the Objective Evidence Ledger below.'
   },
   {
     q: 'Q3: "Can I take someone else on it with me?"',
@@ -840,11 +840,11 @@ export const JETSKI_QA = [
 ]
 
 export const JETSKI_COMMUTE_MATRIX = [
-  { activity: 'Midday / 3 PM WFH adrenaline break', works: 'YES — 10/10 AMAZING', badgeClass: 'good', why: 'Walk 9 min to P1 (ocean waves) or 10-min Uber to P3 (calm Intracoastal open-throttle blast!).' },
+  { activity: 'Midday / 3 PM WFH adrenaline break', works: 'Check timing', badgeClass: 'warn', why: 'Allow travel in both directions and check-in at P3. P1 access and craft are unresolved.' },
   { activity: 'Exploring Millionaire’s Row yachts & canals', works: 'YES (from P2 / P3)', badgeClass: 'good', why: 'Cruise at 5 mph through the cyan No-Wake canals gawking at $100M superyachts, then open the throttle north of Sunrise Blvd!' },
   { activity: 'Going out to eat / cafés / bars in dry clothes', works: 'NO', badgeClass: 'bad', why: 'Mandatory USCG life vest + swimwear + constant water spray. Most hourly rentals forbid tying up unattended at restaurants (hull-scratch/theft liability), AND Fort Lauderdale’s South Intracoastal is a 5-mph idle zone!' },
   { activity: 'Dinner / Sunset bars / Nightlife', works: 'ILLEGAL', badgeClass: 'bad', why: 'Florida Sunset Law (§ 327.39(3)) strictly bans riding past ~6:06 PM in late December — even with lights!' },
-  { activity: 'Waterfront "Dock-and-Dine" (15th St Fisheries, Coconuts, Shooters)', works: 'Swap to Sea-Doo Switch, Pontoon, or Water Taxi!', badgeClass: 'warn', why: 'Use a Sea-Doo Switch or Self-Drive Pontoon (same $10–$13 quiz, stay 100% dry, bring 4–12 people!) OR Water Taxi F5 (8-min walk from Mango Key).' }
+  { activity: 'Waterfront "Dock-and-Dine" (15th St Fisheries, Coconuts, Shooters)', works: 'Swap to Sea-Doo Switch, Pontoon, or Water Taxi!', badgeClass: 'warn', why: 'Use a Sea-Doo Switch or Self-Drive Pontoon (same $10–$13 quiz, stay 100% dry, bring 4–12 people!) OR Water Taxi F5 (12-min walk from Mango Key).' }
 ]
 
 // Plain-English Visual Explanation of Floating Jet Ski Ports & Lifts (2 real photos)
@@ -889,12 +889,12 @@ export const PWC_VENDOR_LEDGER = [
   },
   {
     vendor: 'BouYah / Aloha Watersports (Harbor Beach Marriott)',
-    contact: '3030 Holiday Dr · 9-min walk (713 m) from Mango Key!',
+    contact: '3030 Holiday Dr · 15 min walk to lobby',
     url: '',
-    publishedOffer: 'Oceanfront WaveRunners (~$130–$160/hr), kayaks, paddleboards, parasailing right off the sand.',
+    publishedOffer: 'Catalog lists Jet Skis. The separate operator page lists guest-only kayaks and paddleboards.',
     weeklyDelivery: 'No (hourly beach concession)',
     weeklyClass: 'bad',
-    toConfirm: 'Daily Atlantic ocean surf conditions (windy days pause launches).'
+    toConfirm: 'Confirm craft, visitor access, rate, launch point and surf conditions.'
   },
   {
     vendor: 'Blue Moon Outdoor Adventures (George English Park)',
@@ -1042,7 +1042,7 @@ export const LSV_SPEED_ROUTES = [
   { dest: 'B Ocean Resort (Salty Siren, Wreck Bar) & Bahia Mar', time: '2–4 min', speed: '30 mph (Seabreeze Blvd)', verdict: 'GREAT', cls: 'good', note: 'Scenic coastal cruise.' },
   { dest: 'Las Olas Beach Strip (Bo’s Beach, Coconuts, S3)', time: '5–6 min', speed: '30–35 mph (A1A)', verdict: 'GOOD', cls: 'good', note: 'Expect heavier NYE beach traffic & paid parking.' },
   { dest: 'E Las Olas Blvd (Bombay DARBAR, cafés, boutiques)', time: '8–10 min', speed: '25–35 mph (Las Olas Blvd)', verdict: 'LEGAL', cls: 'warn', note: 'Legal, though busy during holiday evenings.' },
-  { dest: 'SE 17th St Causeway (Publix, Boatyard, Quarterdeck)', time: '4–5 min', speed: '35 mph (steep 4-lane drawbridge)', verdict: 'NOT RECOMMENDED', cls: 'warn', note: 'Technically legal, but fast port/cruise traffic over a tall bridge feels sketchy at 22 mph — take a car/Uber instead.' },
+  { dest: 'SE 17th St Causeway (Publix, Boatyard, Quarterdeck)', time: '4–5 min', speed: 'Verify all posted segments', verdict: 'UNRESOLVED', cls: 'warn', note: 'Earlier notes disagree on limits. Check both directions and the contract before use. Take a car in the meantime.' },
   { dest: 'US-1 / Federal Hwy, I-95, FLL Airport, Hollywood, Miami', time: '—', speed: '40–70 mph', verdict: 'STRICTLY ILLEGAL', cls: 'bad', note: 'Illegal & out of battery range.' },
   { dest: 'Sidewalks, bike lanes, beach sand', time: '—', speed: 'Prohibited', verdict: 'STRICTLY ILLEGAL', cls: 'bad', note: 'Will be ticketed or towed.' }
 ]
@@ -1057,20 +1057,20 @@ export const LSV_CHECKLIST = [
 
 // Part 7: Scenario Showdown Table (all 7 rows from no-license-mobility-guide.md)
 export const SCENARIO_SHOWDOWN = [
-  { scenario: 'Morning coffee & beach stroll (Starbucks / Pier 66 / Beach 1)', best: 'Walk (5–9m) or E-Bike / E-Trike (3–4m)', backup: 'ADA Mobility Scooter (older adults!)', whyNot: 'Too close to bother with Uber or boats.' },
-  { scenario: 'Explore beaches & coastal bars solo (Bahia Mar, Main Beach B2, Birch State Park B3)', best: 'E-Bike / Moped E-Bike / E-Trike (7–20m in Green A1A bike lane!)', backup: 'FREE LauderGO! Micro Mover', whyNot: 'Jet ski can’t dock at beach bars; stay off red wave-wall sidewalk!' },
+  { scenario: 'Morning coffee and a public beach stroll', best: 'Walk to Pier Sixty-Six dining (9–12 min) or Beach Park South (12 min)', backup: 'Allow 15–18 min with a stroller to the beach', whyNot: 'The private Surf Club requires a member escort.' },
+  { scenario: 'Explore Bahia Mar, the main beach and Birch State Park', best: 'Check the map for a walk or pedal route', backup: 'Beach Link or a ride home', whyNot: 'The shoulder disappears near Bahia Mar. Check both directions before riding.' },
   { scenario: 'Lunch, shopping & Indian food on Las Olas (Bombay Darbar, 40+ spots)', best: 'Uber Family (6–8m, $12–$16) or Water Taxi F5 → F2', backup: 'E-Bike (15–18m Yellow route)', whyNot: 'Jet ski illegal after ~6:06 PM & you’d arrive drenched in a life vest!' },
-  { scenario: 'Midday WFH thrill / adventure with a friend', best: 'Jet Ski 2-Up (P1 9m walk OR P3 10m Uber — 1–2 hrs!)', backup: 'Paddleboard / Kayak at Marriott (P1)', whyNot: 'Unbeatable rush — zero driver’s license needed!' },
-  { scenario: 'Waterfront "Dock-and-Dine" lunch (15th St Fisheries, Coconuts, Shooters)', best: 'Water Taxi F5 (8m walk, hop-on/hop-off!)', backup: 'Sea-Doo Switch / Self-Drive Pontoon (4–12 pax dry!) or EcoBoats', whyNot: 'Hourly jet skis forbid unattended restaurant docking & soak your clothes!' },
-  { scenario: 'Publix / Whole Foods / Total Wine run', best: 'Uber (4m, $9–$12) or Instacart delivery', backup: 'Family 6-Seater Golf Cart / Minivan (licensed driver)', whyNot: 'NEVER bike over the Red 17th St Causeway Drawbridge!' },
+  { scenario: 'Midday WFH thrill / adventure with a friend', best: 'Jet Ski at P3 if rider and combined weight limits allow', backup: 'Walk to public Beach Park South', whyNot: 'P1 gear and visitor access are unresolved. Check operator rules for P3.' },
+  { scenario: 'Waterfront "Dock-and-Dine" lunch (15th St Fisheries, Coconuts, Shooters)', best: 'Water Taxi F5 (12m walk, hop-on/hop-off!)', backup: 'Sea-Doo Switch / Self-Drive Pontoon (4–12 pax dry!) or EcoBoats', whyNot: 'Hourly jet skis forbid unattended restaurant docking & soak your clothes!' },
+  { scenario: 'Publix / Whole Foods / Total Wine run', best: 'Ride or delivery', backup: 'Minivan with licensed driver', whyNot: 'Verify the bridge and rental terms before relying on a golf cart.' },
   { scenario: 'Nightlife / New Year’s Eve / Dinner out', best: 'Uber Family Profile (solo/small group) or VIP 13-Pax Sprinter (all 10)', backup: 'Water Taxi Evening Pass ($25, till 10 PM)', whyNot: 'Jet skis illegal past ~6:06 PM; e-bikes risky in holiday night traffic.' }
 ]
 
 // Finalist Non-Driver Context Snapshot: Mango Key vs Broadwalk House (from master report Part 6)
 export const HOUSE_COMPARISON = [
-  { factor: 'Out-the-Door Walkability', mangoKey: '8 verified spots in 10 min (Pier 66, Marriott) + private beach (5–6m).', broadwalk: '16 verified spots in 10 min starting at 2 min (169 m) onto a 2.5-mi car-free Broadwalk.' },
+  { factor: 'Out-the-Door Walkability', mangoKey: 'Pier Sixty-Six entrance 7–8 min, Beach Park South 12 min and Marriott lobby 15 min.', broadwalk: '16 verified spots in 10 min starting at 2 min (169 m) onto a 2.5-mi car-free Broadwalk.' },
   { factor: 'Multi-Person Bikes & Shuttles', mangoKey: 'Delivered e-bikes, 2-seater RadRunner Plus (8m walk), 3-wheel e-trikes, ADA sidewalk scooters + FREE LauderGO! + Water Taxi F5 (every 30–45m).', broadwalk: '3–4 Person Canopy Surrey Bikes right on the Broadwalk ($25–$65) + $2 Sun Shuttle + Mobi-Mat roll-out beach mats + H1 Water Taxi (every 2 hrs).' },
-  { factor: 'Water Toys (No Driver’s License!)', mangoKey: 'Ocean Jet Skis 9m walk (Marriott), Calm Intracoastal Jet Skis 10m Uber (Jet Ski FL), Sea-Doo Switch (4–9 pax) & Self-Drive Pontoons (10–12 pax) right in FLL / Dania!', broadwalk: 'Easy access to Hollywood / Dania Beach Sea-Doo Switch, Hollywood Boat Rentals, and Broadwalk beach rentals.' },
+  { factor: 'Water Toys (No Driver’s License!)', mangoKey: 'Marriott launch unconfirmed, Calm Intracoastal Jet Skis 10m Uber (Jet Ski FL), Sea-Doo Switch (4–9 pax) & Self-Drive Pontoons (10–12 pax) right in FLL / Dania!', broadwalk: 'Easy access to Hollywood / Dania Beach Sea-Doo Switch, Hollywood Boat Rentals, and Broadwalk beach rentals.' },
   { factor: 'Price Gap (Booked Mango Key Savings)', mangoKey: '$17,595 Airbnb (7 nights) — saves ~$8,600 (easily funds e-bikes + ADA scooters + Sea-Doo Switch half-day + Jet Skis + Uber Family + 6-seat golf cart + NYE Sprinter, and still saves ~$4,000+!).', broadwalk: '$26,203 Airbnb (6 nights) — effortless step-out-the-door car-free walking at a steep premium.' }
 ]
 
@@ -1080,7 +1080,7 @@ export const BUDGET_ESTIMATE = [
   { item: '2. 1–2× E-Bikes / E-Trikes', setup: 'EzeBike (free delivery) or Fun E Ride / Emoto / Big Cat', cost: '~$350 – $850 / wk (for 2)' },
   { item: '3. 6-Seater Street-Legal Golf Cart', setup: 'Latitude Key ($150/day × 7 + tax/fees) or local FLL backup', cost: '~$1,150 – $1,300 (+ $250 ref. dep.)' },
   { item: '4. Jet Ski + Dock (Path A: Full Week)', setup: 'Quote-only weekly PWC delivery (Lustré / Aqua Flight) + Harbor Beach slip', cost: '~$3,000 – $5,000+' },
-  { item: '4. Jet Ski + Boat (Path B: Hybrid)', setup: '3× hourly Jet Ski sessions (Marriott 9m walk / Jet Ski FL) + 1× 4-hr Sea-Doo Switch (7–9 pax)', cost: '~$800 – $1,050' },
+  { item: '4. Jet Ski + Boat (Path B: Hybrid)', setup: '3× hourly Jet Ski sessions (Jet Ski FL, verify fees) + 1× 4-hr Sea-Doo Switch (7–9 pax)', cost: '~$800 – $1,050' },
   { item: '5. Official FL Boater Safety Quiz', setup: 'Boat-Ed official 90-day FWC certificate (anyone born ≥1988)', cost: '$12.99 per rider' }
 ]
 

@@ -64,7 +64,12 @@ const optionIds = OPTIONS.map(o => o.id)
 assert.equal(new Set(optionIds).size, optionIds.length, 'Vote targets must have unique option IDs')
 for (const id of optionIds) {
   assert.ok(id && html.includes(`id="opt-${id}"`), `Missing option link target: ${id}`)
+  assert.ok(html.includes(`href="vendors/?mode=${id}"`), `Missing vendor link for ${id}`)
 }
+for (const id of ['pedal-bike','group-charter','airport-van','dock']) {
+  assert.ok(html.includes(`href="vendors/?mode=${id}"`), `Missing extra category ${id}`)
+}
+assert.ok(!/250–300 lb|8 verified spots in 10 min|Seabreeze Tram fixed-route|walk 9 min to P1|Marriott 9m walk/i.test(html), 'Stale fit, beach, launch or shuttle claim')
 for (const member of ['Prateek', 'Shreya', 'UT (Utkarsh)', 'VB (Vaishali)', 'Myra', 'Pankaj', 'Seema', 'Simran', 'SP Singh', 'Tanuja Singh']) {
   assert.ok(html.includes(member), `Missing family roster member in rendered DOM: ${member}`)
 }

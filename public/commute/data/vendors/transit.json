@@ -1,0 +1,385 @@
+[
+  {
+    "id": "taxi-cart",
+    "vendor": "Water Taxi",
+    "modes": [
+      "water-taxi-f5"
+    ],
+    "product": "Fort Lauderdale adult cart",
+    "status": "conflict",
+    "price": {
+      "currency": "USD",
+      "amount": 268.2,
+      "unit": "9 adults · pass type needs confirmation",
+      "parts": {
+        "Nine adult tickets": 225,
+        "Admin": 7.2,
+        "Fuel": 36
+      }
+    },
+    "pro": "Direct access to F5 and F8. A child under five rides free.",
+    "con": "Cart labeled Adult charged the published evening price. Tickets are nonrefundable and group boarding is not guaranteed.",
+    "next": "Resolve daytime validity, group pricing, stroller storage and mobility device boarding before paying.",
+    "checks": [
+      {
+        "kind": "checkout",
+        "checkedAt": "2026-12-24",
+        "url": "https://watertaxi.com/tickets/",
+        "note": "Fort Lauderdale/Hollywood/Pompano Adult, quantity nine. Distinct evening item also appeared. Cart subtotal $225."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:09:09Z",
+        "url": "https://watertaxi.com/how-it-works/",
+        "note": "Fort Lauderdale lists $38 adult, $25 after 5 pm, $140 for 30 days and free under five."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:11:23Z",
+        "url": "https://watertaxi.com/frequently-asked-questions/",
+        "note": "Strollers must fold. Stop 4 only for motorized or non-foldable wheelchairs. Captain has boarding discretion."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:11:23Z",
+        "url": "https://watertaxi.com/route-map-ftl/",
+        "note": "Pier Sixty-Six is F5. GalleryONE is F8."
+      }
+    ]
+  },
+  {
+    "id": "taxi-day",
+    "vendor": "Water Taxi",
+    "modes": [
+      "water-taxi-f5"
+    ],
+    "product": "Published adult day pass",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 38,
+      "unit": "1 adult · day before fees"
+    },
+    "pro": "Flexible stops for an independent outing.",
+    "con": "Nine adult bases total $342 before charges. Check hours and boarding limits.",
+    "next": "Compare a confirmed daytime cart with the after-5 pm and multi-day products.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:09:09Z",
+        "url": "https://watertaxi.com/how-it-works/",
+        "note": "Fort Lauderdale lists $38 adult, $25 after 5 pm, $140 for 30 days and free under five."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:11:23Z",
+        "url": "https://watertaxi.com/frequently-asked-questions/",
+        "note": "Strollers must fold. Stop 4 only for motorized or non-foldable wheelchairs. Captain has boarding discretion."
+      }
+    ]
+  },
+  {
+    "id": "laudergo-beach",
+    "vendor": "LauderGO",
+    "modes": [
+      "laudergo-transit"
+    ],
+    "product": "Beach Link",
+    "status": "review",
+    "price": {
+      "currency": "USD",
+      "amount": 0,
+      "unit": "per passenger"
+    },
+    "pro": "Free shuttle with city route information.",
+    "con": "Service to the doorstep and the holiday return timetable are unverified.",
+    "next": "Map nearest stops in both directions, operating hours and stroller access.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:09:29Z",
+        "url": "https://www.fortlauderdale.gov/Government/Departments/Transportation-and-Mobility/Transportation-Division/LauderGO-Mobility-Services/LauderGO-Community-Shuttle",
+        "note": "City lists Beach Link among free shuttle services."
+      }
+    ]
+  },
+  {
+    "id": "laudergo-tram",
+    "vendor": "LauderGO",
+    "modes": [
+      "laudergo-transit"
+    ],
+    "product": "Seabreeze Tram",
+    "status": "blocked",
+    "price": {
+      "currency": "USD",
+      "amount": 0,
+      "unit": "advertised fare · suspended"
+    },
+    "pro": "Short beach connection if service resumes.",
+    "con": "The city still displays a suspension notice dated June 2022.",
+    "next": "Require current city confirmation before relying on the tram.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:09:09Z",
+        "url": "https://www.fortlauderdale.gov/Government/Departments/Transportation-and-Mobility/Transportation-Division/LauderGO-Mobility-Services/LauderGO-Seabreeze-Tram",
+        "note": "Published notice says service is temporarily suspended."
+      }
+    ]
+  },
+  {
+    "id": "surf-club",
+    "vendor": "Harbor Beach Surf Club",
+    "modes": [
+      "walking-mango-key"
+    ],
+    "product": "Private beach access check",
+    "status": "blocked",
+    "price": null,
+    "pro": "Explains an apparent shortcut in older walking notes.",
+    "con": "Unrelated renters require accompaniment by a member in good standing.",
+    "next": "Use Beach Park South for independent outings. Keep club access separate from public routes.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:09:09Z",
+        "url": "https://harborbeachsurfclub.com/become-a-member/",
+        "note": "Membership agreement limits rental guest access."
+      }
+    ]
+  },
+  {
+    "id": "route-40",
+    "vendor": "Broward County Transit",
+    "modes": [
+      "laudergo-transit"
+    ],
+    "product": "Route 40",
+    "status": "lead",
+    "price": null,
+    "pro": "Potential low-cost ride along the corridor.",
+    "con": "Exact stops and holiday service need a current schedule.",
+    "next": "Check both stops, fare, service alerts, frequency and wheelchair space.",
+    "checks": [
+      {
+        "kind": "lead",
+        "checkedAt": null,
+        "url": "https://www.broward.org/BCT/Schedules/Documents/rt40web.pdf",
+        "note": "Earlier research lead. Current service, price and dates need direct verification."
+      }
+    ]
+  },
+  {
+    "id": "circuit",
+    "vendor": "Circuit",
+    "modes": [
+      "laudergo-transit"
+    ],
+    "product": "Micro Mover",
+    "status": "lead",
+    "price": null,
+    "pro": "App dispatch may fill short gaps.",
+    "con": "Geofence may exclude the house.",
+    "next": "Check service boundary, hours and passenger limits.",
+    "checks": [
+      {
+        "kind": "lead",
+        "checkedAt": null,
+        "url": "https://www.ridecircuit.com/",
+        "note": "Earlier research lead. Current service, price and dates need direct verification."
+      }
+    ]
+  },
+  {
+    "id": "brightline",
+    "vendor": "Brightline",
+    "modes": [
+      "brightline-waymo"
+    ],
+    "product": "Rail to Miami",
+    "status": "lead",
+    "price": null,
+    "pro": "Intercity alternative.",
+    "con": "Local transfers needed at both ends.",
+    "next": "Check service zone, actual group needs, schedule and total at the planned time.",
+    "checks": [
+      {
+        "kind": "lead",
+        "checkedAt": null,
+        "url": "https://www.gobrightline.com/",
+        "note": "Earlier research lead. Current service, price and dates need direct verification."
+      }
+    ]
+  },
+  {
+    "id": "waymo",
+    "vendor": "Waymo",
+    "modes": [
+      "brightline-waymo"
+    ],
+    "product": "Miami rides",
+    "status": "lead",
+    "price": null,
+    "pro": "Possible last mile within service area.",
+    "con": "Local access and pickup geofence unverified.",
+    "next": "Check service zone, actual group needs, schedule and total at the planned time.",
+    "checks": [
+      {
+        "kind": "lead",
+        "checkedAt": null,
+        "url": "https://waymo.com/",
+        "note": "Earlier research lead. Current service, price and dates need direct verification."
+      }
+    ]
+  },
+  {
+    "id": "uber",
+    "vendor": "Uber",
+    "modes": [
+      "uber-baby-delivery"
+    ],
+    "product": "On-demand car",
+    "status": "lead",
+    "price": null,
+    "pro": "Door-to-door backup.",
+    "con": "No verified seat or group capacity.",
+    "next": "Check service zone, actual group needs, schedule and total at the planned time.",
+    "checks": [
+      {
+        "kind": "lead",
+        "checkedAt": null,
+        "url": "https://www.uber.com/",
+        "note": "Earlier research lead. Current service, price and dates need direct verification."
+      }
+    ]
+  },
+  {
+    "id": "lyft",
+    "vendor": "Lyft",
+    "modes": [
+      "uber-baby-delivery"
+    ],
+    "product": "On-demand car",
+    "status": "lead",
+    "price": null,
+    "pro": "Potential return ride.",
+    "con": "Multiple vehicles may be needed.",
+    "next": "Check service zone, actual group needs, schedule and total at the planned time.",
+    "checks": [
+      {
+        "kind": "lead",
+        "checkedAt": null,
+        "url": "https://www.lyft.com/",
+        "note": "Earlier research lead. Current service, price and dates need direct verification."
+      }
+    ]
+  },
+  {
+    "id": "kidmoto",
+    "vendor": "Kidmoto",
+    "modes": [
+      "uber-baby-delivery",
+      "airport-van"
+    ],
+    "product": "Prearranged family ride",
+    "status": "lead",
+    "price": null,
+    "pro": "Potential child seat provision.",
+    "con": "Seat type and airport coverage unverified.",
+    "next": "Check service zone, actual group needs, schedule and total at the planned time.",
+    "checks": [
+      {
+        "kind": "lead",
+        "checkedAt": null,
+        "url": "https://kidmoto.taxi/",
+        "note": "Earlier research lead. Current service, price and dates need direct verification."
+      }
+    ]
+  },
+  {
+    "id": "ilimo",
+    "vendor": "iLimo",
+    "modes": [
+      "uber-baby-delivery",
+      "vip-sprinter-13seat"
+    ],
+    "product": "Car service lead",
+    "status": "lead",
+    "price": null,
+    "pro": "Potential larger vehicle.",
+    "con": "Exact provider identity needs verification.",
+    "next": "Check service zone, actual group needs, schedule and total at the planned time.",
+    "checks": [
+      {
+        "kind": "lead",
+        "checkedAt": null,
+        "url": "https://github.com/prateekarora090/fl-beach-stays-2026/blob/714b7b9/public/commute/data/commute-data.js",
+        "note": "Earlier research lead. Current service, price and dates need direct verification."
+      }
+    ]
+  },
+  {
+    "id": "instacart",
+    "vendor": "Instacart",
+    "modes": [
+      "uber-baby-delivery"
+    ],
+    "product": "Grocery delivery",
+    "status": "lead",
+    "price": null,
+    "pro": "Avoids a shopping trip.",
+    "con": "Holiday windows, fees and substitutions vary.",
+    "next": "Check service zone, actual group needs, schedule and total at the planned time.",
+    "checks": [
+      {
+        "kind": "lead",
+        "checkedAt": null,
+        "url": "https://www.instacart.com/",
+        "note": "Earlier research lead. Current service, price and dates need direct verification."
+      }
+    ]
+  },
+  {
+    "id": "uber-eats",
+    "vendor": "Uber Eats",
+    "modes": [
+      "uber-baby-delivery"
+    ],
+    "product": "Food delivery",
+    "status": "lead",
+    "price": null,
+    "pro": "Meal delivery without a car.",
+    "con": "Restaurant coverage and fees vary.",
+    "next": "Check service zone, actual group needs, schedule and total at the planned time.",
+    "checks": [
+      {
+        "kind": "lead",
+        "checkedAt": null,
+        "url": "https://www.ubereats.com/",
+        "note": "Earlier research lead. Current service, price and dates need direct verification."
+      }
+    ]
+  },
+  {
+    "id": "doordash",
+    "vendor": "DoorDash",
+    "modes": [
+      "uber-baby-delivery"
+    ],
+    "product": "Food delivery",
+    "status": "lead",
+    "price": null,
+    "pro": "Additional restaurant options.",
+    "con": "Check delivery area and fees.",
+    "next": "Check service zone, actual group needs, schedule and total at the planned time.",
+    "checks": [
+      {
+        "kind": "lead",
+        "checkedAt": null,
+        "url": "https://www.doordash.com/",
+        "note": "Earlier research lead. Current service, price and dates need direct verification."
+      }
+    ]
+  }
+]
