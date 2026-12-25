@@ -17,9 +17,9 @@
         "Fuel": 36
       }
     },
-    "pro": "Direct access to F5 and F8. A child under five rides free.",
-    "con": "Cart labeled Adult charged the published evening price. Tickets are nonrefundable and group boarding is not guaranteed.",
-    "next": "Resolve daytime validity, group pricing, stroller storage and mobility device boarding before paying.",
+    "pro": "F5 and F8 are on the route. Under-fives travel free.",
+    "con": "Nine Adult cart bases match evening pricing. The capture does not prove daytime use or a discount. Tickets are nonrefundable and boarding together is uncertain.",
+    "next": "Require explicit daytime validity and fee breakdown. Verify group terms, return departure and exact device before paying.",
     "checks": [
       {
         "kind": "checkout",
@@ -44,6 +44,30 @@
         "checkedAt": "2026-12-25T05:11:23Z",
         "url": "https://watertaxi.com/route-map-ftl/",
         "note": "Pier Sixty-Six is F5. GalleryONE is F8."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:21:25Z",
+        "url": "https://watertaxi.com/how-it-works/",
+        "note": "Fort Lauderdale adults $38 day or $25 after 5 pm, children under five free. Nine day bases are $342 versus $225 in the evening. Fees extra."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:21:32Z",
+        "url": "https://watertaxi.com/plan-your-trip/",
+        "note": "Fold and stow strollers. A folding wheelchair requires a rider who can stand and walk on. Motorized or non-folding wheelchairs use Stop 4 both ways for a roughly three-hour circuit, subject to the captain. The page does not explicitly admit rental scooters."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:20:10Z",
+        "url": "https://watertaxi.com/hours-maps-tracking/",
+        "note": "Fort Lauderdale publishes 10 am–10 pm daily and 35–45 minute intervals. Regular service resumes Dec 26. Check the tracker and crew for last return at each stop."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:19:54Z",
+        "url": "https://watertaxi.com/tickets/",
+        "note": "The group contact threshold is ten or more. Confirm how the under-five rider counts and whether the nine paid tickets qualify."
       }
     ]
   },
@@ -61,9 +85,33 @@
       "unit": "1 adult · day before fees"
     },
     "pro": "Flexible stops for an independent outing.",
-    "con": "Nine adult bases total $342 before charges. Check hours and boarding limits.",
-    "next": "Compare a confirmed daytime cart with the after-5 pm and multi-day products.",
+    "con": "Nine adult bases total $342 before fees. The 10 pm service window end is not a guaranteed departure back to F5.",
+    "next": "Check pass name at checkout, group availability, boarding direction and the last boat back. Use a road return if uncertain.",
     "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:21:25Z",
+        "url": "https://watertaxi.com/how-it-works/",
+        "note": "Fort Lauderdale adults $38 day or $25 after 5 pm, children under five free. Nine day bases are $342 versus $225 in the evening. Fees extra."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:20:10Z",
+        "url": "https://watertaxi.com/hours-maps-tracking/",
+        "note": "Fort Lauderdale publishes 10 am–10 pm daily and 35–45 minute intervals. Regular service resumes Dec 26. Check the tracker and crew for last return at each stop."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:21:25Z",
+        "url": "https://watertaxi.com/route-map/",
+        "note": "Pier Sixty-Six at 2301 SE 17th St is F5. Hilton Marina is F4. Check boarding direction at the dock."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:21:32Z",
+        "url": "https://watertaxi.com/plan-your-trip/",
+        "note": "Fold and stow strollers. A folding wheelchair requires a rider who can stand and walk on. Motorized or non-folding wheelchairs use Stop 4 both ways for a roughly three-hour circuit, subject to the captain. The page does not explicitly admit rental scooters."
+      },
       {
         "kind": "source",
         "checkedAt": "2026-12-25T05:09:09Z",
@@ -92,9 +140,21 @@
       "unit": "per passenger"
     },
     "pro": "Free shuttle with city route information.",
-    "con": "Service to the doorstep and the holiday return timetable are unverified.",
-    "next": "Map nearest stops in both directions, operating hours and stroller access.",
+    "con": "Limited to listed stops, with service ending early evening. Downtown connections can require a fare.",
+    "next": "Use live shuttle tracking to match both stops. Verify service on Jan 1, stroller rules and the actual last bus back.",
     "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:20:02Z",
+        "url": "https://www.fortlauderdale.gov/Government/Departments/Transportation-and-Mobility/Transportation-Division/LauderGO-Mobility-Services/LauderGO-Community-Shuttle",
+        "note": "City lists free Beach Link from 9:30 am to 6:33 pm weekdays, 6:29 pm Saturdays and 6:40 pm Sundays. Two accessible seats. These are route hours, not stop times."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:20:10Z",
+        "url": "https://www.fortlauderdale.gov/files/assets/public/v/1/transportation-and-mobility/documents/transportation-division/beach-link-weekdays-saturday-sunday.pdf",
+        "note": "Three schedules show Harbor Shops and Galleria Mall. Check the individual pickup point rather than flagging a vehicle down."
+      },
       {
         "kind": "source",
         "checkedAt": "2026-12-25T05:09:29Z",
@@ -125,6 +185,12 @@
         "checkedAt": "2026-12-25T05:09:09Z",
         "url": "https://www.fortlauderdale.gov/Government/Departments/Transportation-and-Mobility/Transportation-Division/LauderGO-Mobility-Services/LauderGO-Seabreeze-Tram",
         "note": "Published notice says service is temporarily suspended."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:21:25Z",
+        "url": "https://www.fortlauderdale.gov/Government/Departments/Transportation-and-Mobility/Transportation-Division/LauderGO-Mobility-Services/LauderGO-Seabreeze-Tram",
+        "note": "The June 10, 2022 temporary suspension notice remains posted on Dec 25. No verified restart date."
       }
     ]
   },
@@ -155,13 +221,47 @@
     "modes": [
       "laudergo-transit"
     ],
-    "product": "Route 40",
-    "status": "lead",
-    "price": null,
-    "pro": "Potential low-cost ride along the corridor.",
-    "con": "Exact stops and holiday service need a current schedule.",
-    "next": "Check both stops, fare, service alerts, frequency and wheelchair space.",
+    "product": "Route 40 · Harbor Beach to Harbor Shops",
+    "status": "review",
+    "price": {
+      "currency": "USD",
+      "amount": 2,
+      "unit": "1 adult · one local bus ride · $4 round trip"
+    },
+    "pro": "Crosses the drawbridge. Two adults pay $8 for one direct round trip each. All four stop records indicate accessible boarding.",
+    "con": "Walks and street crossings at both ends. Service gaps can exceed 40 minutes. Stops are approximate times. Sunday schedule Jan 1.",
+    "next": "Check MyRide alerts. Take 2498 to 1900 and return from 1887 to 3054. Target 19:34 or earlier on Dec 27 and Jan 1, ahead of the last scheduled 20:15 bus.",
     "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:20:10Z",
+        "url": "https://www.broward.org/BCT/Fares",
+        "note": "Local one-way cash fare $2 or $5 day pass. Two direct rides cost less than the pass."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:22:01Z",
+        "url": "https://www.browardcdn.org/api/public/content/5813c48c805a4851a24a52a26f6f487c",
+        "note": "BCT schedule ZIP Nov 22–Jan 30. Last Cordova return departs 22:52 weekdays, 22:53 Saturdays and 20:15 Sundays including the Jan 1 exception. Intermediate timing estimates exclude the walks."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:19:54Z",
+        "url": "https://www.broward.org/BCT",
+        "note": "Sunday service on New Year’s Day. Route 40 has a Sunrise Boulevard bridge alert, north of this corridor. Check for changes."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:20:10Z",
+        "url": "https://www.broward.org/BCT/Riders",
+        "note": "BCT reports wheelchair and scooter access across its bus fleet. Confirm securement, stop approach and space for the specific device."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:20:32Z",
+        "url": "https://www.browardcdn.org/api/public/content/e4893335d05d45209597c7aead680db8?v=839d7493",
+        "note": "The county schedule effective Sep 27, 2026 advises arriving five minutes early."
+      },
       {
         "kind": "lead",
         "checkedAt": null,
@@ -177,12 +277,28 @@
       "laudergo-transit"
     ],
     "product": "Micro Mover",
-    "status": "lead",
-    "price": null,
-    "pro": "App dispatch may fill short gaps.",
-    "con": "Geofence may exclude the house.",
-    "next": "Check service boundary, hours and passenger limits.",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 0,
+      "unit": "per passenger · inside service area only"
+    },
+    "pro": "Free pooled ride in the downtown and beach zone. City lists vehicles seating up to five.",
+    "con": "Neither home pickup nor a return is guaranteed. Adult supplies a child seat below 65 lb. Shared space may be limited.",
+    "next": "Check both map pins in the app before counting on service. Check holiday changes and use a separate ride if outside the zone.",
     "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:20:02Z",
+        "url": "https://www.fortlauderdale.gov/Government/Departments/Transportation-and-Mobility/Transportation-Division/LauderGO-Mobility-Services/LauderGO-Micro-Mover",
+        "note": "Downtown and beach regular hours are Mon–Thu 8 am–10 pm, Fri 8 am–11 pm, Sat 10 am–11 pm and Sun 10 am–8 pm. An adult must accompany minors. Seat and rider limits apply."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:20:02Z",
+        "url": "https://www.ridecircuit.com/fortlauderdale",
+        "note": "Operator confirms free pooled trips and no advance scheduling."
+      },
       {
         "kind": "lead",
         "checkedAt": null,
@@ -379,6 +495,68 @@
         "checkedAt": null,
         "url": "https://www.doordash.com/",
         "note": "Earlier research lead. Current service, price and dates need direct verification."
+      }
+    ]
+  },
+  {
+    "id": "taxi-evening",
+    "vendor": "Water Taxi",
+    "modes": [
+      "water-taxi-f5"
+    ],
+    "product": "Fort Lauderdale evening pass",
+    "status": "review",
+    "price": {
+      "currency": "USD",
+      "amount": 25,
+      "unit": "1 adult · after 5 pm · before fees"
+    },
+    "pro": "Lower price for short evening visits. Nine adult bases total $225.",
+    "con": "Short return window and no guaranteed group boarding. The Dec 24 cart had a different label.",
+    "next": "Check the last return before boarding. Only use a pass explicitly valid at the planned time.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:21:25Z",
+        "url": "https://watertaxi.com/how-it-works/",
+        "note": "Fort Lauderdale adults $38 day or $25 after 5 pm, children under five free. Nine day bases are $342 versus $225 in the evening. Fees extra."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:20:10Z",
+        "url": "https://watertaxi.com/hours-maps-tracking/",
+        "note": "Fort Lauderdale publishes 10 am–10 pm daily and 35–45 minute intervals. Regular service resumes Dec 26. Check the tracker and crew for last return at each stop."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:21:32Z",
+        "url": "https://watertaxi.com/plan-your-trip/",
+        "note": "Fold and stow strollers. A folding wheelchair requires a rider who can stand and walk on. Motorized or non-folding wheelchairs use Stop 4 both ways for a roughly three-hour circuit, subject to the captain. The page does not explicitly admit rental scooters."
+      }
+    ]
+  },
+  {
+    "id": "rideyellow-meter",
+    "vendor": "RideYellow",
+    "modes": [
+      "uber-baby-delivery"
+    ],
+    "product": "Metered taxi · Harbor Shops backup",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 2.5,
+      "unit": "base per cab + $2.40/mi and $24/hour waiting"
+    },
+    "pro": "An alternative to app surges. Operator lists wheelchair vans. At two miles, the published formula gives $7.30 before waiting and extras.",
+    "con": "Two miles is an illustration, not a measured route. Bridge traffic, dispatch minimums, tips and equipment can change the fare.",
+    "next": "Check the live quote and pickup point. Request the right vehicle for a device, child seat or groceries.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:21:48Z",
+        "url": "https://rideyellow.com/cities/broward-county/",
+        "note": "Broward tariff lists $2.50 base, $0.40 per sixth of a mile and $24 per hour in traffic or waiting. No vehicle availability checked."
       }
     ]
   }
