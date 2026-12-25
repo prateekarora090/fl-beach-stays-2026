@@ -80,6 +80,9 @@ for (const p of PLACES) {
 }
 
 const rows = () => Array.from(get('tableBody').innerHTML.matchAll(/<tr [^>]*data-id="([^"]+)"/g), m => m[1])
+assert.ok(ids.includes('holiday_beach') && ids.includes('beach_south'))
+assert.match(html,/FDOT lane records/)
+assert.doesNotMatch(html+JSON.stringify(PLACES),/ZERO Physical Dividers|0 SB [Ll]ane|ZERO SB|ZERO lane|100% ADA legal|Ocean Jet Skis \(P1\)|Closest guaranteed public|NO physical divider on ANY/i)
 assert.deepEqual(rows(), ids)
 for (const mode of ['modeWalk', 'modeAda', 'modeEbike', 'modeBike']) {
   get(mode).click()
@@ -101,7 +104,7 @@ for (const mode of ['modeWalk', 'modeAda', 'modeEbike', 'modeBike']) {
     if (p.altKind === 'promenade') {
       if (mode === 'modeEbike') {
         assert.deepEqual(purple, [], `E-Bike mode must not draw purple promenade for ${p.id}`)
-        assert.ok(detail.includes('NO Motorized E-Bikes / E-Trikes'), `Missing Wave Wall e-bike warning: ${p.id}`)
+        assert.ok(detail.includes('Walk the e-bike on park paths'), `Missing park dismount advice: ${p.id}`)
       } else if (mode === 'modeAda' || mode === 'modeBike') {
         assert.deepEqual(purple, [p.sepAlt.routePath], `Missing trimmed purple promenade: ${mode} / ${p.id}`)
         if (p.id !== 'las_olas') assert.ok(!p.sepAlt.routePath.includes('655,39'), `Promenade overshoots to Las Olas: ${p.id}`)
@@ -122,4 +125,4 @@ for (const filter of filters) {
 get('resetBtn').click()
 assert.deepEqual(rows(), ids)
 assert.equal(get('activeRouteLayer').children.length, 0)
-console.log(`Verified Walk, ADA Scooter, E-Bike and Pedal Bike for ${ids.length} stops, pin geometry, promenade legality, drawbridge overlays, filters and reset.`)
+console.log(`Verified Walk, ADA Scooter, E-Bike and Pedal Bike for ${ids.length} stops, pin geometry, park path warnings, drawbridge overlays, filters and reset.`)

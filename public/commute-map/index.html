@@ -290,17 +290,24 @@
     .pin-dot { transition: transform 0.15s ease; }
     footer { margin-top: 18px; font-size: 0.74rem; color: var(--muted); text-align: center; }
   </style>
+  <style>
+    .fold {padding:14px 0;cursor:pointer;font-weight:700}
+    details {margin-top:12px;border-top:1px solid var(--border)}
+    details p {font-size:14px;max-width:80ch;line-height:1.55}
+    details a {color:inherit}
+    .inspector {max-height:none}
+  </style>
 </head>
 <body>
   <div class="container">
     <header>
       <div class="title-block">
-        <h1>Mango Key (1611 Seabreeze Blvd) — Walk, ADA Scooter, E-Bike &amp; Bike Map</h1>
-        <p>Hover any road or walkway segment to preview real Google Street View · Visually vetted divider status, Wave Wall legality &amp; bridge barriers · Fort Lauderdale, FL 33316</p>
+        <h1>Routes from Mango Key</h1>
+        <p>Estimated times each way. Route lines do not indicate protection. Select a road to see the dated image.</p>
       </div>
       <div class="nav-links">
         <a class="btn btn-sm" id="reportLink" href="../commute/report/">Trip report</a>
-        <a class="btn btn-sm" href="../commute/">Vehicle &amp; Water Guide</a>
+        <a class="btn btn-sm" href="../commute/">Three answers</a>
         <a class="btn btn-sm" href="../commute/vendors/">Compare vendors</a>
         <button id="themeToggle" class="btn btn-sm" type="button">Dark Mode</button>
       </div>
@@ -316,7 +323,7 @@
           <button id="modeBike" type="button">Pedal Bike</button>
         </div>
         <div class="btn-group" id="filterBar">
-          <button data-cat="all" class="btn btn-pill active" type="button">All (20)</button>
+          <button data-cat="all" class="btn btn-pill active" type="button">All (21)</button>
           <button data-cat="beach" class="btn btn-pill" type="button">Beach &amp; Parks</button>
           <button data-cat="food" class="btn btn-pill" type="button">Food &amp; Coffee</button>
           <button data-cat="taxi" class="btn btn-pill" type="button">Water Taxi</button>
@@ -336,8 +343,8 @@
     <div class="main-grid">
       <div class="card map-wrap">
         <div class="map-hint-bar">
-          <span><strong>Hover any road or walkway segment</strong> on the map to see real Google Street View + divider check (click segment to zoom)</span>
-          <span>12 vetted Street View photos</span>
+          <span><strong>Tap a street for its photo.</strong> Lines follow corridors and do not identify the correct sidewalk or lane.</span>
+          <span>12 historical Street View photos</span>
         </div>
 
         <svg id="mapSvg" viewBox="25 12 805 574" role="img" aria-label="Walk, ADA scooter, e-bike and pedal bike commute map from 1611 Seabreeze Blvd">
@@ -423,62 +430,35 @@
       </div>
     </div>
 
-    <!-- Road-by-Road Bike Infrastructure Visual Audit -->
-    <div class="section-title">
-      <div>Road-by-Road Divider &amp; Path Separation Audit</div>
-      <span>Visually vetted directly against Google Street View imagery (2024–2025; Cordova 2021) — click any photo below</span>
-    </div>
-    <div class="audit-grid">
-      <div class="audit-card">
-        <h3><span class="swatch" style="background:#ef4444;width:14px;height:5px;"></span>Protected Bike-Only Paths: ZERO (0 mi)</h3>
-        <p><strong>NO physical divider on ANY road bike lane</strong> between Publix, 1611 Seabreeze, and Las Olas Beach. Every on-road bike lane is <strong>paint-only (no curbs, no bollards, no posts)</strong>.</p>
-      </div>
-      <div class="audit-card">
-        <h3><span class="swatch" style="background:#7c3aed;width:14px;height:5px;"></span>Real Physical Dividers (Pedestrian Walkways Only)</h3>
-        <p><strong>1) Beach Park Seawall (starts 0.6 mi N at 1100):</strong> separated from A1A by a <strong>curbed hedge + black iron fence + entire parking lot + 2nd hedge</strong>! <strong>2) 17th St Drawbridge Sidewalks (BOTH spans):</strong> ~5–6 ft concrete behind a <strong>~8-in raised curb + heavy double-rail steel box-beam barrier</strong>. <em>(Wave Wall north of Beach Park has a raised curb only — no mid-block fence/hedge.)</em></p>
-      </div>
-      <div class="audit-card">
-        <h3><span class="swatch" style="background:#16a34a;width:14px;height:5px;"></span>Painted Unbuffered Bike Lanes / Shoulders (No Divider)</h3>
-        <p><strong>A1A Wave Wall NB</strong> (~4.5–5 ft dedicated lane w/ bike stencil, paint-only), <strong>SE 17th St</strong> (Pier 66 &rarr; Drawbridge grooved concrete &rarr; West dashed right-turn slots, 4–5 ft, paint-only), and <strong>Seabreeze NB</strong> (1611 &rarr; 1140 B Ocean: <strong>30 mph</strong>, narrow ~3.5–4 ft unmarked white-line shoulder — no bike stencil; <strong>0 SB lane</strong> at 1611).</p>
-      </div>
-      <div class="audit-card">
-        <h3><span class="swatch" style="background:#d97706;width:14px;height:5px;"></span>Zero-Lane Dropouts, Door-Zone &amp; One-Sided Sidewalks</h3>
-        <p><strong>Seabreeze 1000–750 (Bahia Mar):</strong> <strong>0 bike lane in EITHER direction</strong> — NB squeezed against hedge/fence (0 east sidewalk), SB runs beside parallel-parked vans/cars (door-zone). <strong>Holiday Dr:</strong> no bike lane; continuous sidewalk on <strong>south side ONLY</strong>. <strong>Cordova Rd:</strong> 4-lane undivided, 0 bike lane/sharrows (~5 ft sidewalks).</p>
-      </div>
-    </div>
+    <details id="street-evidence">
+      <summary class="fold">Which dividers protect riders? See street photos</summary>
+      <p>The house-to-beach road has striped lanes both ways. Separate curbs, fencing and medians are visible in several places. None establishes a continuous protected bike route. The photos are historical, from 2021 to 2025.</p>
+      <p><a href="https://services1.arcgis.com/O1JpcwDW8sjYuddV/ArcGIS/rest/services/Bike_Lane_TDA/FeatureServer/0/query?where=ROADWAY%3D%2786180000%27%20AND%20BEGIN_POST%3C2.45%20AND%20END_POST%3E1.65&amp;returnGeometry=false&amp;geometryType=esriGeometryEnvelope&amp;inSR=4326&amp;spatialRel=esriSpatialRelIntersects&amp;outFields=*&amp;outSR=4326&amp;geometryPrecision=6&amp;f=pjson">FDOT lane records</a> · <a href="https://ftp.fdot.gov/public/file/FEpK78STbEepvxkCCln3Dw/FDOT_RCI_Handbook_F216.pdf#page=2">Lane definitions</a> · <a href="https://www.arcgis.com/home/item.html?id=8da3a348bce44bf3b27df75015faff4a">January 2026 aerials</a> · <a href="https://github.com/prateekarora090/fl-beach-stays-2026/blob/main/research/three-answers.md">Route checks</a></p>
 
-    <!-- Clickable Google Street View Proof Strip -->
-    <div class="section-title">
-      <div>Google Street View Proof Strip (Hover Map Segments Above or Click Any Photo to Inspect)</div>
-      <span>Every photo below matches the exact text &amp; divider verdict shown on the map</span>
-    </div>
     <div id="svGallery" class="sv-grid"></div>
-
-    <!-- Full Interactive Commute Table -->
-    <div class="section-title">
-      <div>Complete Multi-Mode Commute Table (Click any row to highlight on map)</div>
-      <span>Estimates from 1611 Seabreeze Blvd · Walk, ADA Scooter (~4 mph sidewalks), E-Bike / E-Trike (road lanes, no Wave Wall), Pedal Bike (GMap)</span>
-    </div>
+    </details>
+    <details id="all-destinations">
+      <summary class="fold">Compare all destinations by travel time</summary>
     <div class="table-wrap">
       <table>
         <thead>
           <tr>
             <th>Destination</th>
-            <th>Walk (GMap)</th>
+            <th>Walk estimate</th>
             <th>ADA Scooter</th>
             <th>E-Bike / E-Trike</th>
             <th>Pedal Bike</th>
-            <th>Divider &amp; Path Legality</th>
-            <th>What It Actually Is</th>
+            <th>Biking conditions</th>
+            <th>Destination</th>
           </tr>
         </thead>
         <tbody id="tableBody"></tbody>
       </table>
     </div>
-
+    </details>
     <footer>
       <a href="../family/">Family Stays</a> ·
-      Origin: 1611 Seabreeze Blvd, Fort Lauderdale, FL 33316 (26.102366, -80.110006) · Routes &amp; Street View divider status visually vetted Dec 24, 2026 via Google Maps &amp; OpenStreetMap (ODbL).
+      Fort Lauderdale · Schematic paths based on OpenStreetMap (ODbL). Google Street View dates are shown with each photo. Route review Dec 25, 2026.
     </footer>
   </div>
 
@@ -498,164 +478,165 @@
     const STREET_SEGMENTS = [
       {
         id: 'seg_1611',
-        title: '1611 Seabreeze Blvd (Outside Mango Key)',
+        title: 'Seabreeze by Mango Key',
         date: 'Nov 2024',
-        badge: 'NO DIVIDER · 0 SB Lane · 3.5–4 ft NB Shoulder',
+        badge: 'Striped bike lanes · raised sidewalk',
         badgeCls: 'badge-danger',
         img: 'streetview/sv_1611_seabreeze.jpg',
         svUrl: 'https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=26.1021495,-80.1096801&heading=205&pitch=-4&fov=95',
         path: 'M543,436L536,444L529,451L521,457L508,462L493,466L482,468',
         pos: 'left',
-        desc: '4-lane undivided curved road (30 mph, double-yellow centerline). NB (left of photo) has a ~3.5–4 ft unmarked paved shoulder (paint line only, no bike stencil, no barrier). SB directly outside 1611 (right of photo) has ZERO bike lane or shoulder — cars drive straight along the curb. Continuous west sidewalk.',
+        desc: 'FDOT inventories designated lanes in both directions. The photo shows a stripe on the road and a curb at the sidewalk. Neither this image nor the inventory confirms continuous barriers for riders.',
         photos: [
-          { img: 'streetview/sv_1611_seabreeze.jpg', cap: '1611 Jimmy Buffett Mem Hwy / Seabreeze Blvd (Nov 2024, looking south) — unmarked NB white-line shoulder on left, ZERO SB bike lane outside house driveway on right.' }
+          { img: 'streetview/sv_1611_seabreeze.jpg', cap: 'Seabreeze by Mango Key · Nov 2024 · Striped bike lanes · raised sidewalk' }
         ]
       },
       {
         id: 'seg_seabreeze_nb',
-        title: 'Seabreeze Blvd NB (1611 → B Ocean 1140 → 1100 Beach Park)',
+        title: 'Seabreeze to Holiday Drive',
         date: 'Nov 2024',
-        badge: 'NO DIVIDER · 30 mph · Narrow 3.5 ft Paint Shoulder',
+        badge: 'White stripe and sidewalk curb',
         badgeCls: 'badge-warn',
         img: 'streetview/sv_seabreeze_nb.jpg',
         svUrl: 'https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=26.1082297,-80.1072205&heading=22&pitch=-4&fov=95',
         path: 'M543,436L547,430L552,420L555,411L557,402L559,386L560,371L562,346L565,335L572,325L578,317L591,299L607,288L611,274L619,257',
         pos: 'left',
-        desc: 'Posted SPEED LIMIT 30 (sign visible on right). Narrow ~3.5 ft unmarked paved shoulder strip northbound (single white line — no bike stencil, no bollards, no curb buffer). SB has no bike lane. Wide concrete sidewalk runs along B Ocean.',
+        desc: 'The road stripe is inside the curb. The sidewalk has driveway crossings. Dismount at the Holiday Drive crossing and use the street end for beach access.',
         photos: [
-          { img: 'streetview/sv_seabreeze_nb.jpg', cap: '1147 Seabreeze Blvd opposite B Ocean Resort (Nov 2024, looking north) — SPEED LIMIT 30 sign, narrow ~3.5 ft paint-only NB shoulder (no barrier, no stencil), wide concrete sidewalk.' }
+          { img: 'streetview/sv_seabreeze_nb.jpg', cap: 'Seabreeze to Holiday Drive · Nov 2024 · White stripe and sidewalk curb' }
         ]
       },
       {
         id: 'seg_beach_park',
-        title: 'Beach Park Seawall Walkway (Starts 0.6 mi N at 1100 Seabreeze)',
+        title: 'Beach Park path',
         date: 'Jun 2024',
-        badge: 'PHYSICAL DIVIDER · Hedge + Black Fence + Parking Lot + 2nd Hedge',
+        badge: 'Fence and parking separate the path',
         badgeCls: 'badge-purple',
         img: 'streetview/sv_beach_park.jpg',
         svUrl: 'https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=26.1104629,-80.1057314&heading=15&pitch=-3&fov=95',
         path: 'M622,273L630,254L641,238L638,220L642,184',
         pos: 'left',
-        desc: 'Starts 0.6 mi north of 1611 (12m walk / ~9m ADA scooter / 3m bike). Separated from NORTH A1A (left) by a raised curb, hedge, continuous black iron fence, the entire Beach Park parking lot, AND a 2nd curbed hedge before the beachfront walkway & seawall (far right). Best car-free stretch for Walk & ADA Mobility Scooters; no motorized e-bikes.',
+        desc: 'The view is from the parking aisle. The hedge and fence are beside Seabreeze. Farther east the park path follows the sand. Watch for moving cars when crossing the lot.',
         photos: [
-          { img: 'streetview/sv_beach_park.jpg', cap: 'Fort Lauderdale Beach Park (Jun 2024, looking north) — NORTH A1A on left separated by curb + hedge + black iron fence, then parking lot + 2nd hedge separating the beachfront seawall walkway on far right.' }
+          { img: 'streetview/sv_beach_park.jpg', cap: 'Beach Park path · Jun 2024 · Fence and parking separate the path' }
         ]
       },
       {
         id: 'seg_bahia_dropout',
-        title: 'Seabreeze 1000–750 (Bahia Mar Dropout & SB Door-Zone)',
+        title: 'Harbor Drive toward Bahia Mar',
         date: 'Jun & Nov 2024',
-        badge: 'NO BIKE LANE EITHER WAY · 0 NB Shoulder · SB Door-Zone',
+        badge: 'Median between traffic directions · shared bike markings',
         badgeCls: 'badge-danger',
         img: 'streetview/sv_bahia_dropout.jpg',
         svUrl: 'https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=26.1114,-80.1057&heading=12&pitch=-5&fov=95',
         path: 'M619,257L624,237L626,217L623,199L631,182',
         pos: 'left',
-        desc: 'Complete bike-lane dropout in BOTH directions. NB (right) squeezes 2 car lanes straight against the curbed hedge & iron fence (0 ft shoulder, 0 east sidewalk). SB (left) has NO bike lane — just a travel lane right beside parallel-parked vans/cars (door-zone hazard) + west sidewalk.',
+        desc: 'The center planting divides traffic directions. At the right edge, the hedge separates the road from the park. FDOT records shared markings on the road here.',
         photos: [
-          { img: 'streetview/sv_bahia_dropout.jpg', cap: '951 Seabreeze Blvd (Jun 2024, looking north) — 0 ft NB bike lane against hedge/fence on right; NO SB bike lane & parallel-parked van door-zone on left.' },
-          { img: 'streetview/sv_bahia_north.jpg', cap: '790 Seabreeze Blvd past Bahia Mar (Nov 2024, looking north) — 2 NB lanes pinched between landscaped center median and curbed hedge/fence (zero shoulder or bike lane).' }
+          { img: 'streetview/sv_bahia_dropout.jpg', cap: 'Harbor Drive toward Bahia Mar · Jun & Nov 2024 · Median between traffic directions · shared bike markings' },
+          { img: 'streetview/sv_bahia_north.jpg', cap: 'Harbor Drive toward Bahia Mar · Second view · Jun & Nov 2024 · Median between traffic directions · shared bike markings' }
         ]
       },
       {
         id: 'seg_wave_wall',
-        title: 'Fort Lauderdale Beach “Wave Wall” Promenade & A1A (600 → Las Olas)',
+        title: 'Wave Wall and A1A',
         date: 'Nov 2024',
-        badge: 'A1A ROAD: Paint-Only Stenciled Lane (NO Divider) · WALKWAY: Raised Curb Only',
+        badge: 'Curb alongside the promenade',
         badgeCls: 'badge-warn',
         img: 'streetview/sv_wave_wall.jpg',
         svUrl: 'https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=26.1179898,-80.1046251&heading=165&pitch=-3&fov=95',
         path: 'M631,182L634,168L639,153L643,144L640,118L648,99L649,80L649,60L650,39 M642,184L648,150L653,101L655,39',
         pos: 'left',
-        desc: 'The “Wave Wall” is the low curved white concrete seawall (left) separating the sand from the wide 15–20 ft pink brick pedestrian promenade. Between the brick promenade and A1A cars is ONLY a standard raised curb (no mid-block fence/hedge). Right beside that curb is a real ~4.5–5 ft painted NB bike lane with white bicycle stencil + arrow (paint-only, NO physical divider from cars). Walk & ADA scooters use the brick promenade; e-bikes stay in the A1A bike lane.',
+        desc: 'The wave wall runs beside the sand. The photo shows a painted bike lane on the road beside the raised promenade. Follow signs and walk the bike in pedestrian areas.',
         photos: [
-          { img: 'streetview/sv_wave_wall.jpg', cap: '411 S Fort Lauderdale Beach Blvd / A1A (Nov 2024) — low white curved Wave Wall on sand side, 15–20 ft pink brick promenade w/ palms & bike racks, standard curb, and painted stenciled A1A NB bike lane (no bollards/divider).' }
+          { img: 'streetview/sv_wave_wall.jpg', cap: 'Wave Wall and A1A · Nov 2024 · Curb alongside the promenade' }
         ]
       },
       {
         id: 'seg_holiday_dr',
-        title: 'Holiday Dr (Seabreeze → Marriott Harbor Beach)',
+        title: 'Holiday Drive at the bend',
         date: 'Jul 2024',
-        badge: 'NO BIKE LANE · Calm 2-Lane Road · Sidewalk South Side Only',
+        badge: 'Sidewalk and planting strip',
         badgeCls: 'badge-warn',
         img: 'streetview/sv_holiday_dr.jpg',
         svUrl: 'https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=26.107888,-80.1064925&heading=105&pitch=-6&fov=95',
         path: 'M591,299L620,304L610,325L622,333L630,365',
         pos: 'left',
-        desc: 'Unmarked 2-lane dead-end hotel/condo road (25 mph) with ZERO bike lane, ZERO sharrows, and ZERO divider. Street View confirms a continuous concrete sidewalk (behind a palm/grass strip) on the SOUTH (right) side ONLY — north side opens into head-in parking bays without a continuous sidewalk.',
+        desc: 'Facing east, the sidewalk is on the right. Go left at the bend for the public beach access and right for the Marriott. Watch for turning vehicles.',
         photos: [
-          { img: 'streetview/sv_holiday_dr.jpg', cap: '3010 Holiday Dr (Jul 2024, looking east toward Marriott curve) — unmarked 2-lane road (no bike lane), continuous concrete sidewalk on south (right) side only, parking bays on north side.' }
+          { img: 'streetview/sv_holiday_dr.jpg', cap: 'Holiday Drive at the bend · Jul 2024 · Sidewalk and planting strip' }
         ]
       },
       {
         id: 'seg_pier66',
-        title: 'SE 17th St East / Pier Sixty-Six (2301–2699)',
+        title: 'SE 17th Street by Pier Sixty-Six',
         date: 'Nov 2024',
-        badge: 'ROAD: 4–5 ft Paint Only (NO Divider) · SIDEWALK: Concrete Parapet + Railing',
+        badge: 'Median and sidewalk railing',
         badgeCls: 'badge-warn',
         img: 'streetview/sv_pier66_17th.jpg',
         svUrl: 'https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=26.100847,-80.112605&heading=270&pitch=-5&fov=95',
         path: 'M482,468L461,469L444,469',
         pos: 'right',
-        desc: 'Raised center median separates opposing car lanes; ~4–5 ft painted unbuffered WB bike lane on right (signed “BIKE LANE”, single white stripe, NO physical divider from cars). Alongside the small canal bridge sits a raised ~5–6 ft concrete sidewalk behind a low concrete curb/parapet wall + metal railings.',
+        desc: 'The median separates traffic directions. The roadside rail is between the walkway and the canal. The striped bike space is on the roadway.',
         photos: [
-          { img: 'streetview/sv_pier66_17th.jpg', cap: '2699 Seabreeze / SE 17th St approaching Pier Sixty-Six (Nov 2024, looking west) — painted unbuffered bike lane (no divider), concrete parapet & metal-railed canal sidewalk on right.' }
+          { img: 'streetview/sv_pier66_17th.jpg', cap: 'SE 17th Street by Pier Sixty-Six · Nov 2024 · Median and sidewalk railing' }
         ]
       },
       {
         id: 'seg_drawbridge',
-        title: 'SE 17th St Bascule Drawbridge (Both Spans · 52-ft Peak)',
+        title: 'SE 17th Street drawbridge',
         date: 'Jun & Nov 2024',
-        badge: 'ROAD: Paint-Only (NO Divider) · SIDEWALK: Curb + Double-Rail Steel Barrier',
+        badge: 'Steel railing by the sidewalk',
         badgeCls: 'badge-purple',
         img: 'streetview/sv_drawbridge_west.jpg',
         svUrl: 'https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=26.1007126,-80.119095&heading=270&pitch=-5&fov=95',
         path: 'M444,469L411,469L371,470L364,470L350,474L289,476 M440,476L411,476L364,477L289,478',
         pos: 'right',
-        desc: 'Two separate one-way grooved-concrete spans (NO metal grating!). Road has a ~4–5 ft painted unbuffered bike lane w/ bicycle stencil next to 35 mph port/bridge cars (zero divider). On the outer edge of BOTH westbound & eastbound spans sits a ~5–6 ft concrete sidewalk shielded by a ~8-in raised curb + heavy double-rail box-beam steel bridge barrier.',
+        desc: 'The bridge has real physical barriers. The road stripe marks the bike space on the traffic side of the outer barrier. Bridge openings affect both directions.',
         photos: [
-          { img: 'streetview/sv_drawbridge_west.jpg', cap: '1881 SE 17th St Drawbridge westbound (Nov 2024) — 4–5 ft paint-only bike lane on right next to 35 mph SUVs, with raised curb + double-rail steel barrier protecting the concrete sidewalk.' },
-          { img: 'streetview/sv_drawbridge_span.jpg', cap: '1971 E Clay Shaw, Jr. Drawbridge span (Jun 2024) — close-up of grooved concrete deck (no grating), painted bicycle stencil, and heavy double-rail steel barrier separating both spans’ sidewalks.' }
+          { img: 'streetview/sv_drawbridge_west.jpg', cap: 'SE 17th Street drawbridge · Jun & Nov 2024 · Steel railing by the sidewalk' },
+          { img: 'streetview/sv_drawbridge_span.jpg', cap: 'SE 17th Street drawbridge · Second view · Jun & Nov 2024 · Steel railing by the sidewalk' }
         ]
       },
       {
         id: 'seg_17th_west',
-        title: 'SE 17th St West (Hilton → Walgreens → Boatyard → Cordova)',
+        title: 'SE 17th near Harbor Shops',
         date: 'Dec 2025',
-        badge: 'NO DIVIDER · Dashed Paint Bike Slot Between Car Lanes',
+        badge: 'Painted bike space at turns',
         badgeCls: 'badge-danger',
         img: 'streetview/sv_17th_west.jpg',
         svUrl: 'https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=26.1003755,-80.1253368&heading=270&pitch=-5&fov=95',
         path: 'M289,476L235,473L185,475L103,477',
         pos: 'right',
-        desc: 'Multi-lane 35 mph arterial with flush center paint (no raised median). The ~4 ft painted bike lane shifts into a dashed-line slot squeezed BETWEEN through traffic and curbside right-turn/driveway lanes — zero physical divider, zero green paint. Wide ~6 ft concrete sidewalk behind curb & grass strip.',
+        desc: 'Dashed lines lead between lanes used by turning and through traffic. Allow for conflicts between bikes and cars.',
         photos: [
-          { img: 'streetview/sv_17th_west.jpg', cap: '1650 SE 17th St by Harbor Walk / Boatyard (Dec 2025, looking west) — dashed paint-only bike lane pocket slotted between through cars and curbside turn lane (zero physical divider); wide sidewalk behind grass strip.' }
+          { img: 'streetview/sv_17th_west.jpg', cap: 'SE 17th near Harbor Shops · Dec 2025 · Painted bike space at turns' }
         ]
       },
       {
         id: 'seg_cordova',
-        title: 'Cordova Rd (Southport Raw Bar ↔ Publix / Harbor Shops)',
+        title: 'Cordova Road near Publix',
         date: 'Jan 2021',
-        badge: 'NO BIKE LANE & NO DIVIDER · 4-Lane Undivided Road',
+        badge: 'Raised sidewalks · older photo',
         badgeCls: 'badge-danger',
         img: 'streetview/sv_cordova_rd.jpg',
         svUrl: 'https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=26.1017883,-80.1307734&heading=180&pitch=-5&fov=95',
         path: 'M111,429L103,477L105,521L115,553',
         pos: 'right',
-        desc: '4-lane undivided commercial street with flush double-yellow paint only — ZERO bike lane, ZERO sharrows, ZERO divider; outer motor-vehicle lanes run straight to the concrete gutter. Continuous ~5 ft concrete sidewalks along both sides behind curbs.',
+        desc: 'The image shows curbs and a double yellow centerline. It does not establish a protected cycling route to the shops.',
         photos: [
-          { img: 'streetview/sv_cordova_rd.jpg', cap: '1625 Cordova Rd (Jan 2021, looking south toward Publix) — 4-lane undivided road with zero bike lane, zero sharrows, and zero divider; ~5 ft sidewalks behind curbs on both sides.' }
+          { img: 'streetview/sv_cordova_rd.jpg', cap: 'Cordova Road near Publix · Jan 2021 · Raised sidewalks · older photo' }
         ]
       }
     ];
 
-    const QUICK_IDS = ['beach_south', 'beach_park', 'pier66_dining', 'marriott', 'marina_village', 'walgreens', 'las_olas', 'publix'];
+    if (window.location?.hash === '#street-evidence') document.getElementById('street-evidence').open=true;
+    const QUICK_IDS = ['holiday_beach', 'beach_south', 'beach_park', 'pier66_dining', 'marriott', 'marina_village', 'walgreens', 'las_olas', 'publix'];
 
     let travelMode = 'walk'; // 'walk' | 'ada' | 'ebike' | 'bike'
     let activeCat = 'all';
     let zoomMode = 'full';
-    let selectedId = 'beach_park';
+    let selectedId = 'holiday_beach';
     let reportContext = '';
     if (window.location) {
       const query = new URLSearchParams(window.location.search);
@@ -1001,23 +982,23 @@
       }
       if (travelMode === 'ada') {
         bikeBanner.className = 'bike-banner visible ada';
-        bikeBanner.innerHTML = `<div><strong>ADA Mobility Scooter Mode (Older Adults · ~4 mph on Sidewalks):</strong> Check device fit, access and curb cuts in both directions. The separated <strong>Beach Park walkway</strong> starts <strong>0.6 mi north at 1100 Seabreeze (~9m scooter ride)</strong>, buffered by a hedge + iron fence + entire parking lot + 2nd hedge, then continues onto the wide pink brick <strong>Wave Wall Promenade</strong> (behind a standard curb). Note: Holiday Dr has a continuous sidewalk on the <strong>south side only</strong>, and motorized or non-folding wheelchairs use the F4 return loop only. Ask separately about scooters.</div>`;
+        bikeBanner.innerHTML = 'Purple marks a paved path or bridge sidewalk. Curb cuts, width and step-free access to sand are unverified.';
         return;
       }
       if (travelMode === 'ebike') {
         bikeBanner.className = 'bike-banner visible danger';
-        bikeBanner.innerHTML = `<div><strong>E-Bike / RadRunner / 3-Wheel E-Trike Mode (Road Lanes Only — ZERO Physical Dividers!):</strong> <strong>DO NOT ride motorized e-bikes/e-trikes on the Beach Park or Wave Wall Promenade</strong> (red dashed — Walk / ADA / slow pedal only). Hover any road to see Google Street View: <strong>Seabreeze 1000–750</strong> has 0 bike lane in EITHER direction; <strong>A1A by the Wave Wall</strong> has a real stenciled ~4.5–5 ft paint-only lane (no divider); across the <strong>17th St Drawbridge</strong>, the purple sidewalk sits behind a heavy double-rail steel barrier (creep/walk bike — or take a 4-min Uber).</div>`;
+        bikeBanner.innerHTML = 'Seabreeze has striped lanes both ways near the house, then shared markings near Harbor Drive. Walk e-bikes on park paths. Follow local signs.';
         return;
       }
       bikeBanner.className = 'bike-banner visible';
-      bikeBanner.innerHTML = `<div><strong>Traditional Pedal Bike Mode (Non-Motorized):</strong> Hover any road segment to inspect real Google Street View! Zero road bike lanes have a physical divider (all paint-only). Two pedestrian-shared walkways are physically separated: <strong>Beach Park</strong> (starts 0.6 mi N at 1100; hedge + fence + parking lot + 2nd hedge, continuing to brick Wave Wall behind a raised curb) and <strong>17th St Drawbridge sidewalks</strong> (both spans: raised curb + double-rail steel barrier).</div>`;
+      bikeBanner.innerHTML = 'The curb protects the sidewalk. The striped bike lanes on Seabreeze change to shared markings near Harbor Drive. For a family beach trip, walk.';
     }
 
     function renderLegend() {
       if (travelMode === 'ada') {
         mapLegend.innerHTML = `
           <div class="legend-items">
-            <span class="leg-item"><span class="swatch" style="background:#7c3aed;"></span>Beach Park / Wave Wall Promenade &amp; Steel-Barrier Bridge Sidewalk (100% ADA legal)</span>
+            <span class="leg-item"><span class="swatch" style="background:#7c3aed;"></span>Beach path or bridge sidewalk · access unverified</span>
             <span class="leg-item"><span class="swatch-dot" style="background:#2563eb;"></span>SW Pier 66 (~5–8m)</span>
             <span class="leg-item"><span class="swatch-dot" style="background:#059669;"></span>North Strip (~8–20m)</span>
           </div>
@@ -1025,20 +1006,20 @@
       } else if (travelMode === 'ebike') {
         mapLegend.innerHTML = `
           <div class="legend-items">
-            <span class="leg-item"><span class="swatch" style="background:#16a34a;"></span>Paint-only bike lane / shoulder (NO divider)</span>
-            <span class="leg-item"><span class="swatch" style="background:#d97706;"></span>0 bike lane (1000–750 dropout / SB door-zone)</span>
-            <span class="leg-item"><span class="swatch" style="background:#e11d48;"></span>Wave Wall — NO motorized e-bikes</span>
-            <span class="leg-item"><span class="swatch" style="background:#7c3aed;"></span>Bridge steel-barrier sidewalk (creep/walk)</span>
-            <span class="leg-item"><span class="swatch" style="background:#94a3b8;"></span>No bike lane</span>
+            <span class="leg-item"><span class="swatch" style="background:#16a34a;"></span>Striped lane or shoulder</span>
+            <span class="leg-item"><span class="swatch" style="background:#d97706;"></span>Shared traffic</span>
+            <span class="leg-item"><span class="swatch" style="background:#e11d48;"></span>Park path · dismount</span>
+            <span class="leg-item"><span class="swatch" style="background:#7c3aed;"></span>Bridge sidewalk</span>
+            <span class="leg-item"><span class="swatch" style="background:#94a3b8;"></span>No verified lane</span>
           </div>
           <span>Hover roads for Street View</span>`;
       } else if (travelMode === 'bike') {
         mapLegend.innerHTML = `
           <div class="legend-items">
-            <span class="leg-item"><span class="swatch" style="background:#16a34a;"></span>Paint-only bike lane / shoulder (NO divider)</span>
-            <span class="leg-item"><span class="swatch" style="background:#d97706;"></span>0 bike lane (1000–750 dropout / SB door-zone)</span>
-            <span class="leg-item"><span class="swatch" style="background:#7c3aed;"></span>Separated walkway (slow pedal / yield)</span>
-            <span class="leg-item"><span class="swatch" style="background:#94a3b8;"></span>No bike lane</span>
+            <span class="leg-item"><span class="swatch" style="background:#16a34a;"></span>Striped lane or shoulder</span>
+            <span class="leg-item"><span class="swatch" style="background:#d97706;"></span>Shared traffic</span>
+            <span class="leg-item"><span class="swatch" style="background:#7c3aed;"></span>Pedestrian route · walk bikes</span>
+            <span class="leg-item"><span class="swatch" style="background:#94a3b8;"></span>No verified lane</span>
           </div>
           <span>Hover roads for Street View</span>`;
       } else {
@@ -1046,7 +1027,7 @@
           <div class="legend-items">
             <span class="leg-item"><span class="swatch-dot" style="background:#2563eb;"></span>SW Pier 66 (7–12m)</span>
             <span class="leg-item"><span class="swatch-dot" style="background:#059669;"></span>North Beach/Strip (11–27m)</span>
-            <span class="leg-item"><span class="swatch-dot" style="background:#d97706;"></span>Holiday Dr (15–16m)</span>
+            <span class="leg-item"><span class="swatch-dot" style="background:#d97706;"></span>Holiday Dr (12–16m)</span>
             <span class="leg-item"><span class="swatch-dot" style="background:#e11d48;"></span>Over Drawbridge (22–34m)</span>
           </div>
           <span>Hover roads for Street View · Click stop to trace</span>`;
@@ -1057,14 +1038,10 @@
       if (!selectedId) {
         detailContent.innerHTML = `
           <div>
-            <div style="font-size:0.72rem;font-weight:700;text-transform:uppercase;letter-spacing:0.04em;color:var(--muted);">Overview · 1611 Seabreeze Blvd</div>
-            <div style="font-size:1rem;font-weight:800;margin-top:2px;">3 Allowable Corridors + Street View Vetted Dividers</div>
-          </div>
-          <div class="detail-block" style="display:flex;flex-direction:column;gap:7px;">
-            <div style="padding:8px 10px;border-radius:8px;border:1px solid var(--border);"><strong style="color:#2563eb;">SW Pier 66 (7–12m walk · ~5–8m ADA · 2–3m e-bike):</strong> Same sidewalk, zero 4-lane crossing, zero drawbridge. Easiest walk &amp; older-adult mobility-scooter hop.</div>
-            <div style="padding:8px 10px;border-radius:8px;border:1px solid var(--border);"><strong style="color:#059669;">North Beach/Strip (11–27m walk · ~8–20m ADA · 2–6m e-bike):</strong> Separated Beach Park walkway starts <strong>0.6 mi N at 1100</strong> (hedge + iron fence + parking lot + 2nd hedge!), continuing to the pink brick <strong>Wave Wall</strong> (raised curb only). Check access for Walk &amp; ADA; <strong>NO motorized e-bikes/e-trikes</strong> — e-bikes stay on A1A (0-shoulder dropout 1000–750 → paint-only stenciled lane).</div>
-            <div style="padding:8px 10px;border-radius:8px;border:1px solid var(--border);"><strong style="color:#e11d48;">West Over Drawbridge (22–34m walk · 4–8m e-bike road · 6–12m steel barrier):</strong> Grooved concrete bridge w/ paint-only lane OR <strong>~8-in curb + double-rail steel barrier sidewalk</strong> on BOTH spans (purple). Cordova Rd has 0 bike lane; 4-min Uber wins for Publix.</div>
-          </div>`;
+          <strong>Pick a destination</strong>
+          <p>Walk to Holiday Drive for public sand, Beach Park for facilities or Pier 66 for coffee. For groceries, Route 40 crosses the drawbridge.</p>
+          <a href="../commute/">See the three answers →</a>
+        </div>`;
         return;
       }
 
@@ -1077,8 +1054,8 @@
       let altHtml = '';
       if (p.altKind === 'promenade' && travelMode === 'ebike') {
         altHtml = `<div class="no-ebike-box">
-          <div style="font-weight:700;margin-bottom:2px;">Wave Wall Promenade: NO Motorized E-Bikes / E-Trikes</div>
-          <div class="detail-muted">Unlike Walk &amp; ADA Mobility Scooters, e-bikes/e-trikes cannot ride motorized on the Beach Park / brick Wave Wall Promenade. Stay on the A1A roadway (${p.ebikeTime}) — or for Beach Park, ride 3m to 1100 Seabreeze and dismount/walk your bike 2–3m (~5–6m total).</div>
+            <div style="font-weight:700;margin-bottom:2px;">Walk the e-bike on park paths</div>
+            <div class="detail-muted">City park rule 5.7 restricts electric vehicles off roads in parks. Follow posted rules on other paths.</div>
         </div>`;
       } else if (p.sepAlt) {
         altHtml = `<div class="alt-box">
@@ -1086,10 +1063,9 @@
           <div class="detail-muted">${p.sepAlt.note}</div>
         </div>`;
       } else {
-        altHtml = `<div class="no-alt-box"><strong>Separate enclosed bike path:</strong> None on this corridor (hover the road on the map to inspect Street View).</div>`;
+        altHtml = '';
       }
 
-      const modeNoteLabel = travelMode === 'ada' ? 'ADA Scooter reality:' : (travelMode === 'ebike' ? 'E-Bike / E-Trike reality:' : 'Bike-lane reality:');
       const modeNoteBody = travelMode === 'ada' ? p.adaDetail : (travelMode === 'ebike' ? p.ebikeDetail : p.bikeDetail);
 
       detailContent.innerHTML = `
@@ -1100,7 +1076,7 @@
 
         <div class="stat-row">
           <div class="stat-box ${travelMode === 'walk' ? 'highlight' : ''}">
-            <div class="stat-label">Walk (GMap)</div>
+            <div class="stat-label">Walk estimate</div>
             <div class="stat-val" style="color:${COLORS[p.corridor]}">${p.walkTime}</div>
             <div class="stat-sub">${p.walkDist} · ${p.stroller}</div>
           </div>
@@ -1112,10 +1088,10 @@
           <div class="stat-box ${travelMode === 'ebike' ? 'highlight' : ''}">
             <div class="stat-label">E-Bike / E-Trike</div>
             <div class="stat-val">${p.ebikeTime}</div>
-            <div class="stat-sub">Road lanes · No Wave Wall</div>
+            <div class="stat-sub">Dismount on park paths</div>
           </div>
           <div class="stat-box ${travelMode === 'bike' ? 'highlight' : ''}">
-            <div class="stat-label">Pedal Bike (GMap)</div>
+            <div class="stat-label">Pedal bike</div>
             <div class="stat-val">${p.bikeTime}</div>
             <div class="stat-sub">${p.bikeDist} · ${p.bikeElev}</div>
           </div>
@@ -1127,9 +1103,9 @@
         </div>
 
         <div class="detail-block"><span class="lbl">What it is:</span> ${p.what}</div>
-        <div class="detail-block detail-muted"><span class="lbl" style="color:var(--text);">${modeNoteLabel}</span> ${modeNoteBody}</div>
+        <div class="detail-block detail-muted">${travelMode==='walk' ? p.crossing : modeNoteBody}</div>
         ${altHtml}
-        <div class="detail-block detail-muted"><span class="lbl" style="color:var(--text);">Allowable path:</span> ${p.path}</div>
+        <div class="detail-block detail-muted">${p.path}</div>
       `;
     }
 
@@ -1152,10 +1128,8 @@
         const sel = p.id === selectedId ? 'selected-row' : '';
         const bCls = p.bikeTier === 'ok' ? 'badge-ok' : (p.bikeTier === 'purple' ? 'badge-purple' : (p.bikeTier === 'danger' ? 'badge-danger' : 'badge-warn'));
         const altLine = p.altKind === 'promenade'
-          ? `<div style="margin-top:4px;font-size:0.74rem;"><strong>Beach Park / Wave Wall (starts 0.6 mi N at 1100):</strong> Walk / ADA legal · Slow pedal only · <strong>NO e-bikes</strong></div>`
-          : (p.altKind === 'drawbridge'
-            ? `<div style="margin-top:4px;font-size:0.74rem;"><strong>Steel-barrier bridge sidewalk (both spans, purple):</strong> ${p.sepAlt.time}</div>`
-            : `<div style="margin-top:3px;font-size:0.73rem;color:var(--muted);">No physical bike divider (hover map for Street View)</div>`);
+          ? '<small> Walk bikes on park paths.</small>'
+          : (p.altKind === 'drawbridge' ? '<small> Barrier by sidewalk.</small>' : '');
         return `
           <tr class="${sel}" data-id="${p.id}">
             <td>

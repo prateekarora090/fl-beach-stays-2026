@@ -19,10 +19,28 @@
       },
       "hold": 600
     },
-    "pro": "No storage needed. Pickup by Water Taxi F8.",
-    "con": "Fuel conflict. Bring original payment card, photo IDs and boater credentials. Rebooking terms showed $75 and $100.",
-    "next": "Check both riders’ eligibility, fuel, cancellation and arrival time. Allow a direct ride for check-in.",
+    "pro": "Date-specific checkout at GalleryONE, 2670 E Sunrise Blvd. Local Intracoastal ride past yachts and mansions.",
+    "con": "2.5-mile riding area only. No ocean run. Fuel cost differs on the rate page. Security is $300 per ski. Photo ID, original payment card and applicable boating credentials required.",
+    "next": "Recheck before booking. Use direct transport for a timed slot. Allow for check-in, training and weather.",
     "checks": [
+      {
+        "kind": "checkout",
+        "checkedAt": "2026-12-25",
+        "url": "https://fareharbor.com/embeds/book/jetskifl/items/318903/availability/2135257580/book/?flow=597819&full-items=yes",
+        "note": "Reopened the Dec 28 11 am–noon form. Two solo skis priced at $250 base + $17.50 tax + $40 fuel + $15 fees. Separate refundable $300 security per ski at check-in. No hold."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25",
+        "url": "https://www.jetskifl.com/",
+        "note": "Standard rental has a 2.5-mile Intracoastal riding zone with yachts, mansions and a fast zone. The page still says $15 fuel per ski. Checkout charged $20 in the calculation."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25",
+        "url": "https://watertaxi.com/route-map/",
+        "note": "F5 at Pier 66 and F8 at GalleryONE are on the Water Taxi route. Boarding and arrival time for a rental are not guaranteed."
+      },
       {
         "kind": "checkout",
         "checkedAt": "2026-12-24",
@@ -63,10 +81,28 @@
       "unit": "1 craft · Dec 30 12:20–1:20 pm",
       "hold": 300
     },
-    "pro": "A later start and one refundable hold.",
-    "con": "Same fuel discrepancy. Rider ID and training still apply.",
-    "next": "Repeat for one rider and confirm the checkout charge.",
+    "pro": "Date-specific checkout at GalleryONE, 2670 E Sunrise Blvd. Local Intracoastal ride past yachts and mansions.",
+    "con": "2.5-mile riding area only. No ocean run. Fuel cost differs on the rate page. Security is $300 per ski. Photo ID, original payment card and applicable boating credentials required.",
+    "next": "Recheck before booking. Use direct transport for a timed slot. Allow for check-in, training and weather.",
     "checks": [
+      {
+        "kind": "checkout",
+        "checkedAt": "2026-12-25",
+        "url": "https://fareharbor.com/embeds/book/jetskifl/items/318903/availability/2135257709/book/",
+        "note": "Reopened the Dec 30 12:20–1:20 pm booking form. One ski with one rider priced at $161.25 including $20 fuel. No hold."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25",
+        "url": "https://www.jetskifl.com/",
+        "note": "Standard rental has a 2.5-mile Intracoastal riding zone with yachts, mansions and a fast zone. The page still says $15 fuel per ski. Checkout charged $20 in the calculation."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25",
+        "url": "https://watertaxi.com/route-map/",
+        "note": "F5 at Pier 66 and F8 at GalleryONE are on the Water Taxi route. Boarding and arrival time for a rental are not guaranteed."
+      },
       {
         "kind": "checkout",
         "checkedAt": "2026-12-24",
@@ -112,17 +148,31 @@
     "modes": [
       "standard-jetski"
     ],
-    "product": "Marriott Harbor Beach concession",
-    "status": "conflict",
-    "price": {
-      "currency": "USD",
-      "amount": 210,
-      "unit": "1 hour · separate catalog only"
-    },
-    "pro": "Nearby ocean launch if available.",
-    "con": "Current resort operator page lists guest-only kayaks and paddleboards. A separate catalog still offers Jet Skis.",
-    "next": "Confirm non-guest access, actual craft, price, ocean conditions and dates.",
+    "product": "Marriott Harbor Beach · no online slots found",
+    "status": "blocked",
+    "price": null,
+    "pro": "The resort is on Holiday Drive, close to the house.",
+    "con": "Both jet-ski calendars returned no availability. The current operator page lists guest-only kayaks and paddleboards.",
+    "next": "Exclude from the plan unless the operator releases a dated jet-ski slot open to non-guests.",
     "checks": [
+      {
+        "kind": "calendar",
+        "checkedAt": "2026-12-25",
+        "url": "https://bouyahwatersports-marriottharborbeach.rezdy.com/327911/60-minute-jet-ski-waverunner-recreational-riding",
+        "note": "The 60-minute product returned no availability in the booking panel. The catalog amount is not a quote."
+      },
+      {
+        "kind": "calendar",
+        "checkedAt": "2026-12-25",
+        "url": "https://bouyahwatersports-marriottharborbeach.rezdy.com/327907/30-minute-jet-ski-waverunner-recreational-riding",
+        "note": "The 30-minute booking panel also returned no availability. No dates or times offered."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25",
+        "url": "https://www.bouyahwatersports.com/marriott-harbor-beach",
+        "note": "The concession lists only guest kayaks and paddleboards at 3030 Holiday Drive."
+      },
       {
         "kind": "source",
         "checkedAt": "2026-12-25T05:09:08Z",
@@ -655,6 +705,87 @@
         "checkedAt": null,
         "url": "https://github.com/prateekarora090/fl-beach-stays-2026/blob/714b7b9/public/commute/data/commute-data.js",
         "note": "Earlier research lead. Current service, price and dates need direct verification."
+      }
+    ]
+  },
+  {
+    "id": "seabreeze-listing",
+    "vendor": "Fort Lauderdale Water Sports",
+    "modes": [
+      "standard-jetski"
+    ],
+    "product": "Directory lead · 1005 Seabreeze Blvd",
+    "status": "conflict",
+    "price": null,
+    "pro": "The tourism directory places this listing near Beach Park.",
+    "con": "Its Visit Website link led to Atlantic Watersports in Pompano Beach. No dated departure here.",
+    "next": "Keep off the walkable shortlist until a dated rental names this departure point.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25",
+        "url": "https://www.visitlauderdale.com/listing/fort-lauderdale-water-sports/12245/",
+        "note": "Visit Website in the live listing redirected to Atlantic Watersports."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25",
+        "url": "https://atlanticwatersportsfl.com/",
+        "note": "The resulting jet ski page names Pompano Beach."
+      }
+    ]
+  },
+  {
+    "id": "all-access-address",
+    "vendor": "All Access",
+    "modes": [
+      "standard-jetski"
+    ],
+    "product": "Bahia Mar · address conflict",
+    "status": "conflict",
+    "price": null,
+    "pro": "The operator offers guided rides in a defined zone.",
+    "con": "The provider explicitly calls 801 Seabreeze a mailing address. A reseller also shows 1881 SE 17th. No specific departure established.",
+    "next": "Keep off the walkable shortlist until a dated rental names this departure point.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25",
+        "url": "https://allaccessmia.com/fort-lauderdale",
+        "note": "The Fort Lauderdale operator page labels 801 Seabreeze as mailing only."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25",
+        "url": "https://evendo.com/product/all-access-of-fort-lauderdale-jet-ski-rentals/876059-494741",
+        "note": "The meeting point includes two different addresses."
+      }
+    ]
+  },
+  {
+    "id": "prime-water-address",
+    "vendor": "Prime Watersports",
+    "modes": [
+      "standard-jetski"
+    ],
+    "product": "301 Seabreeze listing",
+    "status": "conflict",
+    "price": null,
+    "pro": "Advertises guided and independent sessions.",
+    "con": "The current operator site lists a business address at 3100 NE 9th St, with no local departure verified.",
+    "next": "Keep off the walkable shortlist until a dated rental names this departure point.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25",
+        "url": "https://primewatersportsfl.com/",
+        "note": "Contact information on the operator page differs from the Seabreeze listing."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25",
+        "url": "https://about.me/primewatersports",
+        "note": "Earlier profile lists 301 Seabreeze."
       }
     ]
   }

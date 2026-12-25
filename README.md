@@ -4,8 +4,8 @@
 
 | Start here | What it covers | Source |
 | --- | --- | --- |
+| [Getting around Mango Key](https://prateekarora090.github.io/fl-beach-stays-2026/commute/) | Start with the three answers on non-driver trips, cycling to the beach and jet skis. Expand for options and votes | [Answers](public/commute/answers.js) · [Verification](research/three-answers.md) |
 | [Round trips from Mango Key](https://prateekarora090.github.io/fl-beach-stays-2026/commute/report/) | Choose who is going, where and when. Compare both legs, seasonal bus service and dated vendor alternatives | [Report](public/commute/report/) · [Independent review](research/p0/review.md) |
-| [Transport and water guide](https://prateekarora090.github.io/fl-beach-stays-2026/commute/) | Compare vehicles, transit and watercraft, filter for non-drivers, inspect vendors and vote | [Guide](public/commute/) · [Options and evidence](public/commute/data/commute-data.js) |
 | [Interactive commute map](https://prateekarora090.github.io/fl-beach-stays-2026/commute-map/) | Compare walking, mobility scooters, e-bikes / trikes and pedal bikes. Inspect crossings and road photos | [Map and route data](public/commute-map/index.html) |
 | [Transport vendors](https://prateekarora090.github.io/fl-beach-stays-2026/commute/vendors/) | Compare up to three offers, check price evidence, tradeoffs, restrictions and dates | [JSON registry](public/commute/data/vendors/) · [Review process and open work](COMMUTE_RESEARCH.md) |
 | [Family lodging guide](https://prateekarora090.github.io/fl-beach-stays-2026/family/#stay/mango-key) | Booked home profile, past comparisons and research | [Maintainer guide](FAMILY_GUIDE.md) |

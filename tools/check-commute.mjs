@@ -5,7 +5,7 @@ import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs'
 import path from 'node:path'
 
 // 1. JS syntax checks
-for (const f of ['public/commute/commute.js', 'public/commute/votes.js', 'public/commute/data/commute-data.js']) {
+for (const f of ['public/commute/commute.js', 'public/commute/answers.js', 'public/commute/votes.js', 'public/commute/data/commute-data.js']) {
   execFileSync(process.execPath, ['--check', f], { stdio: 'inherit' })
 }
 
@@ -51,6 +51,29 @@ const html = appEl.innerHTML
 assert.ok(html.length > 40000, `Rendered HTML suspiciously short: ${html.length} bytes`)
 assert.ok(!html.includes('undefined'), 'Rendered HTML contains literal "undefined"')
 assert.ok(!html.includes('NaN'), 'Rendered HTML contains literal "NaN"')
+
+// The three answers precede the directory. Check against the current evidence, not old captions.
+const [intro, directory] = html.split('<details id="options">')
+assert.ok(directory?.includes('id="vote"'))
+assert.deepEqual([...intro.matchAll(/<section id="([^"]+)"/g)].map(m=>m[1]),
+  ['transit-rides', 'land-nolicense', 'jetski-docks'])
+assert.match(intro, /holiday_beach&amp;mode=walk/)
+assert.match(intro, /both directions/)
+assert.doesNotMatch(html, /ZERO SB|ZERO physical|zero southbound|no southbound lane|no license required/i)
+const offers = ['transit','watercraft'].flatMap(file =>
+  JSON.parse(readFileSync('public/commute/data/vendors/'+file+'.json', 'utf8')))
+const offer = id => offers.find(o => o.id === id)
+assert.equal(offer('holiday-walk').price.amount, 0)
+assert.ok(intro.includes('vendors/?offer=holiday-walk'))
+for (const id of ['jetskifl-pair','jetskifl-single']) {
+  const {price,checks} = offer(id)
+  assert.equal(checks[0].kind, 'checkout')
+  assert.ok(intro.replaceAll('&amp;', '&').includes(checks[0].url), 'Outdated booking link for ' + id)
+  assert.ok(intro.includes('$'+price.amount.toFixed(2)) && intro.includes('$'+price.hold+' '),
+    'Review the displayed total and security for ' + id)
+}
+assert.equal(offer('bouyah-marriott').status, 'blocked', 'Revisit the Marriott advice when slots appear')
+assert.ok(existsSync('research/three-answers.md'), 'Missing evidence notes')
 
 // 4. Verify EVERY SINGLE ONE of the 42 photos is rendered as an <img src="photos/..."> in the live DOM!
 const renderedImgs = new Set(Array.from(html.matchAll(/<img\s+src="photos\/([^"]+)"/g), m => m[1]))

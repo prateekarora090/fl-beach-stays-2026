@@ -2,7 +2,13 @@
 
 Start with [the trip handoff](COMMUTE_HANDOFF.md) and the [mode guide](https://prateekarora090.github.io/fl-beach-stays-2026/commute/). Check the [route map](https://prateekarora090.github.io/fl-beach-stays-2026/commute-map/) and [offer registry](https://prateekarora090.github.io/fl-beach-stays-2026/commute/vendors/) together. The stay is Dec 26, 2026 at 4 pm to Jan 2, 2027 at 10 am Eastern. Price the actual usable period, including handoff at both ends.
 
-## P0 review • Dec 25, 2026
+## Start with the three answers
+
+[Current evidence and corrections](research/three-answers.md) supersede the earlier beach and jet-ski assumptions. Holiday Drive is a public access point. Both directions have designated bike lanes by the house. Marriott showed no jet-ski slots. GalleryONE totals include checkout fuel. The map now has 21 destinations and the report has 17 comparison groups.
+
+## Earlier P0 review • Dec 25, 2026
+
+The counts and comparisons in this section describe [the previous release](https://github.com/prateekarora090/fl-beach-stays-2026/tree/923a282).
 
 [Open the live trip report](https://prateekarora090.github.io/fl-beach-stays-2026/commute/report/). Compare 20 destinations for two non-drivers, a stroller, a mobility aid or ten people together. Five priority destinations have extra round-trip research. Other destinations use the existing map and corridor notes. Choose a date for the timetables. Vendor dates stay attached to each quote.
 

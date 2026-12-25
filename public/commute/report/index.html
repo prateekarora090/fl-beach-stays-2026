@@ -12,7 +12,7 @@
 <body>
 <header><div class="wrap top">
   <a class="brand" href="../">Mango Key <span>/ Commute</span></a>
-  <nav aria-label="Commute"><a aria-current="page" href="./">Trip report</a><a href="../">Modes</a><a href="../../commute-map/">Route map</a><a href="../vendors/">Vendors</a></nav>
+  <nav aria-label="Commute"><a aria-current="page" href="./">Trip report</a><a href="../">Three answers</a><a href="../../commute-map/">Route map</a><a href="../vendors/">Vendors</a></nav>
 </div></header>
 <main class="wrap">
   <div class="title"><div><p class="label">Fort Lauderdale &nbsp; / &nbsp; Dec 26 – Jan 2</p><h1>Round trips from Mango Key</h1></div>
@@ -28,12 +28,13 @@
   <section id="choice" aria-live="polite"></section>
   <section id="bus"></section>
   <section id="road"></section>
-  <section class="vendors" id="comparisons">
+  <details class="vendors" id="comparisons">
+    <summary>Compare transport and prices</summary>
     <div class="section-head"><div><p class="label">Vendor comparison</p><h2>Which offers are worth a closer look?</h2></div><a href="../vendors/">All offers ↗</a></div>
-    <div id="lanes" role="group" aria-label="Research topic"></div>
+    <label class="choose-lane">Show offers for <select id="lanes"></select></label>
     <div id="offers" aria-live="polite"></div>
-  </section>
-  <section id="review"></section>
+  </details>
+  <details id="checks"><summary>Sources and open questions</summary><section id="review"></section></details>
 </main>
 <footer class="wrap"><a href="https://github.com/prateekarora090/fl-beach-stays-2026/blob/main/COMMUTE_RESEARCH.md">Review method and open work ↗</a><a href="../#vote">Family vote</a><a href="#">Back to top ↑</a></footer>
 </body></html>
