@@ -1,3 +1,4 @@
+import { modes, related } from './vendors/registry.js'
 import {
   TRIP_META,
   LEGAL_BASELINE,
@@ -103,14 +104,20 @@ function renderPhotosGrid(photos, optionName) {
 }
 
 function renderVendorsFooter(opt) {
-  if (!opt.vendorSuggestions || !opt.vendorSuggestions.length) return ''
+  const extra = Object.keys(related).filter(id => related[id] === opt.id)
+  const links = [opt.id, ...extra].map(id =>
+    `<a class="btn-secondary" href="vendors/?mode=${id}">${id === 'walking-mango-key' ? 'Check beach access' : id === opt.id ? 'Compare vendors' : esc(modes[id])} ↗</a>`
+  ).join(' ')
+  const registry = `<div class="hero-actions">${links}</div>`
+  if (!opt.vendorSuggestions?.length) return registry
   return `
+    ${registry}
     <details class="vendor-details">
       <summary>
-        <span>Suggested Vendors &amp; Contacts (${opt.vendorSuggestions.length} starting points — not exhaustive)</span>
+        <span>Earlier contacts &amp; leads (${opt.vendorSuggestions.length})</span>
         <span>▾</span>
       </summary>
-      <p class="vendor-disclaimer">Starting-point local leads collected during research — NOT claimed to be the only or best providers, and calling is not necessarily the only way to book. Future agents and family members can expand, verify, or replace these leads.</p>
+      <p class="vendor-disclaimer">Earlier notes can differ from current terms. Check the vendor comparison for dated prices, exclusions and open questions.</p>
       <ul class="vendor-list">
         ${opt.vendorSuggestions.map(v => `
           <li>
@@ -308,15 +315,15 @@ function renderApp() {
     <section class="hero">
       <div>
         <span class="kicker">Fort Lauderdale · Dec 26, 2026 – Jan 2, 2027 · Booked Home: Mango Key</span>
-        <h1>Complete Commute, Bikes, Sea-Doo Switch &amp; Jet Ski Guide</h1>
+        <h1>Getting around Mango Key</h1>
         <p class="hero-lead">
-          Everything researched for getting around Fort Lauderdale from <strong>${esc(TRIP_META.houseName)}</strong> —
-          covering <strong>no-license land vehicles</strong> (kick scooters to 3-wheel electric trikes &amp; ADA sidewalk mobility scooters for older adults),
-          <strong>zero-license watercraft</strong> (4–12 person <em>Sea-Doo Switch</em> / pontoons, Jet Cars &amp; standard Jet Skis),
-          <strong>street-legal golf carts &amp; chauffeur fleet</strong>, and <strong>free city transit / Water Taxi / baby car-seat logistics</strong>.
-          Every single one of our <strong>42 verified photos and custom Fort Lauderdale maps</strong> is embedded below — click any image to zoom full-screen.
+          Choose a way to travel, check the round trip on the map and compare dated offers.
+          Some operators require a license even when a mode can be used without one. The original mode notes below include estimates and unresolved claims.
+          For independent beach access, plan around Beach Park South. <a href="vendors/?offer=surf-club">See the private club restriction</a>.
         </p>
         <div class="hero-actions">
+          <a class="btn-primary" href="../commute-map/">Explore the route map</a>
+          <a class="btn-primary" href="vendors/">Compare vendors and prices</a>
           <button type="button" class="btn-primary" id="btn-open-all-photos">🖼️ Browse All 42 Photos &amp; Maps</button>
           <a class="btn-secondary" href="#vote">🗳️ Family Voting Board</a>
           <a class="btn-secondary" href="#scenarios">⚡ Scenario Cheat Sheet</a>
@@ -647,8 +654,8 @@ function renderApp() {
       <div id="objective-ledger" style="scroll-margin-top:90px;">
         <div class="section-head" style="margin-top:28px;">
           <span class="kicker">Part 4 · Zero Spin · Directly Verified Online vs. Quote-Only</span>
-          <h2>Pure Objective Evidence Ledger — Watercraft Vendors &amp; Nearby Docks</h2>
-          <p>No assumptions — below is the exact raw evidence observed live across every Fort Lauderdale PWC vendor and dock/marina platform swept around <strong>1611 Seabreeze Blvd</strong>, clearly separating published online facts from items that require direct confirmation.</p>
+          <h2>Earlier watercraft and dock research</h2>
+          <p>These initial findings include older rates. Compare <a href="vendors/?mode=standard-jetski">Jet Ski offers</a> and <a href="vendors/?mode=dock">dock access</a> for later evidence, conflicts and missing quotes.</p>
         </div>
 
         <h3 style="margin:14px 0 8px;">A. Every Fort Lauderdale Jet Ski / Watercraft Vendor Inspected Live</h3>

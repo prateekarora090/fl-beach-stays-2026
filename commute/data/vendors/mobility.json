@@ -1,0 +1,248 @@
+[
+  {
+    "id": "mobimed-portable",
+    "vendor": "MobiMed Rentals",
+    "modes": [
+      "ada-mobility-scooter"
+    ],
+    "product": "Portable four-wheel scooter pair",
+    "status": "review",
+    "price": {
+      "currency": "USD",
+      "amount": 474,
+      "unit": "2 scooters · Dec 26 4–5 pm – Jan 2 9–10 am",
+      "parts": {
+        "Scooter one": 237,
+        "Scooter two": 237
+      }
+    },
+    "pro": "The two units fit the handoff windows. Up to 300 lb and 12 miles per charge per the supplier.",
+    "con": "Inside cancellation cutoff. In-person handoff required. Optional $50 waiver for two excludes loss and theft.",
+    "next": "Check both riders’ fit, address surcharge, storage, chargers and delivery times before payment.",
+    "checks": [
+      {
+        "kind": "checkout",
+        "checkedAt": "2026-12-24",
+        "url": "https://www.mobimedrentals.com/product/portable-4-wheel-scooter-rental-fort-lauderdale/",
+        "note": "Two available on selected dates. Checkout showed $474 without optional coverage, $524 with it. Re-enter dates to reproduce."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:09:08Z",
+        "url": "https://www.mobimedrentals.com/fort-lauderdale-scooter-rentals/",
+        "note": "Portable four-wheel model and rated capacity match."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:09:08Z",
+        "url": "https://www.mobimedrentals.com/policies-procedures-2/",
+        "note": "Vacation rental requires someone present. Prior checkout review found a deadline 48 hours before 8 am on start day."
+      }
+    ]
+  },
+  {
+    "id": "cloud-63",
+    "vendor": "Cloud of Goods",
+    "modes": [
+      "ada-mobility-scooter"
+    ],
+    "product": "Lightweight mobility scooter #63",
+    "status": "conflict",
+    "price": null,
+    "pro": "Portable and disassembles for a car.",
+    "con": "The model page says up to 200 lb and under 5 ft 8 in. Older guide advice could overstate fit.",
+    "next": "Confirm two matching units, individual sizing, fee and handoff windows.",
+    "checks": [
+      {
+        "kind": "calendar",
+        "checkedAt": "2026-12-24",
+        "url": "https://www.cloudofgoods.com/ft-lauderdale-fl/mobility-rentals/lightweight-mobility-scooter-63",
+        "note": "Pair entered for Dec 26 4–6 pm to Jan 2 8–10 am. Email gate before price."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:09:08Z",
+        "url": "https://www.cloudofgoods.com/ft-lauderdale-fl/mobility-rentals/lightweight-mobility-scooter-63",
+        "note": "Current sizing text also gives a 6–8 mile range."
+      }
+    ]
+  },
+  {
+    "id": "antilles-light",
+    "vendor": "Antilles Specialty Medical",
+    "modes": [
+      "ada-mobility-scooter"
+    ],
+    "product": "Lightweight portable scooter",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 80,
+      "unit": "starting price · duration unknown"
+    },
+    "pro": "300 lb capacity advertised.",
+    "con": "Wheel count depends on availability. The starting amount has no verified weekly basis.",
+    "next": "Request two four-wheel units, matching batteries, full fee and dated pickup.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:09:29Z",
+        "url": "https://www.antillesspecialtymedical.com/products/compact-small-mobility-scooter",
+        "note": "Catalog lists $80 and advertises delivery and pickup within 40 miles."
+      }
+    ]
+  },
+  {
+    "id": "headway-local",
+    "vendor": "Headway Rentals",
+    "modes": [
+      "ada-mobility-scooter"
+    ],
+    "product": "Fort Lauderdale delivery lead",
+    "status": "conflict",
+    "price": null,
+    "pro": "A nearby market advertised a lower weekly price.",
+    "con": "Fort Lauderdale page appeared inactive. A Delray Beach rate does not establish a local price.",
+    "next": "Verify active local service and a full delivered quote.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-24",
+        "url": "https://headwayrentals.com/mobility-scooter-rental-fort-lauderdale",
+        "note": "Local landing page did not provide a working booking flow."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-24",
+        "url": "https://headwayrentals.com/mobility-scooter-rental-delray-beach",
+        "note": "Delray Beach advertised from $125 a week. Excluded from local cost comparisons."
+      }
+    ]
+  },
+  {
+    "id": "cloud-341",
+    "vendor": "Cloud of Goods",
+    "modes": [
+      "ada-mobility-scooter"
+    ],
+    "product": "Ultra Light #341",
+    "status": "lead",
+    "price": null,
+    "pro": "Folding model could simplify car transfers.",
+    "con": "Payload, folded weight and local inventory need a fresh check.",
+    "next": "Verify fit, two units, home delivery Dec 26, early Jan 2 collection and final price.",
+    "checks": [
+      {
+        "kind": "lead",
+        "checkedAt": null,
+        "url": "https://www.cloudofgoods.com/ft-lauderdale-fl/mobility-rentals/ultra-light-mobility-scooter-341",
+        "note": "Earlier research lead. Current service, price and dates need direct verification."
+      }
+    ]
+  },
+  {
+    "id": "scootaround",
+    "vendor": "Scootaround",
+    "modes": [
+      "ada-mobility-scooter"
+    ],
+    "product": "Fort Lauderdale rentals",
+    "status": "lead",
+    "price": null,
+    "pro": "Regional rental location.",
+    "con": "Cruise delivery terms may differ from residential pickup.",
+    "next": "Verify fit, two units, home delivery Dec 26, early Jan 2 collection and final price.",
+    "checks": [
+      {
+        "kind": "lead",
+        "checkedAt": null,
+        "url": "https://scootaround.com/en/fort-lauderdale/",
+        "note": "Earlier research lead. Current service, price and dates need direct verification."
+      }
+    ]
+  },
+  {
+    "id": "cj-mobility",
+    "vendor": "CJ Mobility",
+    "modes": [
+      "ada-mobility-scooter"
+    ],
+    "product": "Broward delivery lead",
+    "status": "lead",
+    "price": null,
+    "pro": "Regional service alternative.",
+    "con": "Exact model and holiday fees unknown.",
+    "next": "Verify fit, two units, home delivery Dec 26, early Jan 2 collection and final price.",
+    "checks": [
+      {
+        "kind": "lead",
+        "checkedAt": null,
+        "url": "https://cjmobilityscooters.com/",
+        "note": "Earlier research lead. Current service, price and dates need direct verification."
+      }
+    ]
+  },
+  {
+    "id": "mobility-city",
+    "vendor": "Mobility City",
+    "modes": [
+      "ada-mobility-scooter"
+    ],
+    "product": "Residential delivery",
+    "status": "lead",
+    "price": null,
+    "pro": "Potential setup support.",
+    "con": "Nearest branch and service radius unconfirmed.",
+    "next": "Verify fit, two units, home delivery Dec 26, early Jan 2 collection and final price.",
+    "checks": [
+      {
+        "kind": "lead",
+        "checkedAt": null,
+        "url": "https://mobilitycity.com/",
+        "note": "Earlier research lead. Current service, price and dates need direct verification."
+      }
+    ]
+  },
+  {
+    "id": "special-needs",
+    "vendor": "Special Needs at Sea",
+    "modes": [
+      "ada-mobility-scooter"
+    ],
+    "product": "Port-area rentals",
+    "status": "lead",
+    "price": null,
+    "pro": "Near the cruise terminal.",
+    "con": "May require cruise booking.",
+    "next": "Verify fit, two units, home delivery Dec 26, early Jan 2 collection and final price.",
+    "checks": [
+      {
+        "kind": "lead",
+        "checkedAt": null,
+        "url": "https://specialneedsatsea.com/",
+        "note": "Earlier research lead. Current service, price and dates need direct verification."
+      }
+    ]
+  },
+  {
+    "id": "beach-chair",
+    "vendor": "Fort Lauderdale Ocean Rescue",
+    "modes": [
+      "ada-mobility-scooter"
+    ],
+    "product": "Beach wheelchair loan",
+    "status": "lead",
+    "price": null,
+    "pro": "Potential way to reach sand.",
+    "con": "Pickup location, hours and stock need confirmation. This is a beach-only aid.",
+    "next": "Verify the Sebastian Street program and how to reserve or borrow a chair.",
+    "checks": [
+      {
+        "kind": "lead",
+        "checkedAt": null,
+        "url": "https://github.com/prateekarora090/fl-beach-stays-2026/blob/714b7b9/public/commute/data/commute-data.js",
+        "note": "Earlier research lead. Current service, price and dates need direct verification."
+      }
+    ]
+  }
+]
