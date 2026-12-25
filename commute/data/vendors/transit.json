@@ -315,6 +315,12 @@
         "url": "https://www.browardcdn.org/api/public/content/5813c48c805a4851a24a52a26f6f487c",
         "note": "Independent review · Current BCT schedule and earlier ArcGIS feed agree on all 176 grocery and 176 Sebastian stop pairs. Jan 1 runs Sunday service. Times are estimates at intermediate stops.",
         "review": "repeat"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25",
+        "url": "https://www.broward.org/BCT",
+        "note": "The active Sunrise Boulevard bridge detour uses Bayview Drive and NE 11th. Do not rely on the scheduled Galleria turnaround to make a jet-ski appointment."
       }
     ]
   },
@@ -827,6 +833,49 @@
         "checkedAt": "2026-12-25T16:25:42Z",
         "url": "https://www.essentialtransportassistance.com/services",
         "note": "Independent review · Advertises groceries, pharmacy and personal errands. No live capacity check."
+      }
+    ]
+  },
+  {
+    "id": "holiday-walk",
+    "vendor": "Holiday Drive public access",
+    "modes": [
+      "walking-mango-key"
+    ],
+    "product": "Walk to the north end of Holiday Drive",
+    "status": "review",
+    "price": {
+      "currency": "USD",
+      "amount": 0,
+      "unit": "travel on foot only"
+    },
+    "pro": "Public access FL2150. Roughly 0.6 mile each way to the street end by the Holiday Drive signal.",
+    "con": "No confirmation of step-free sand access. State record lists no restrooms. The main park is farther north.",
+    "next": "Use the marked crossing and reverse the walk home. Use Beach Park for facilities.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25",
+        "url": "https://ca.dep.state.fl.us/arcgis/rest/services/External_Services/ORP_APP/MapServer/1/query?geometry=-80.114%2C26.100%2C-80.100%2C26.116&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=*&outSR=4326&geometryPrecision=6&f=pjson",
+        "note": "State beach inventory separates Holiday Drive FL2150 from South Beach Park FL2151."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25",
+        "url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/MapServer/18/query?geometry=-80.114%2C26.100%2C-80.100%2C26.116&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=*&outSR=4326&geometryPrecision=6&f=pjson",
+        "note": "FDOT signal 2308 at Holiday Drive. Signals 2189 and 2275 are farther north."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25",
+        "url": "https://www.arcgis.com/home/item.html?id=8da3a348bce44bf3b27df75015faff4a",
+        "note": "January 2026 orthophotos show the marked crossing at Holiday Drive and the bend toward the public access."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25",
+        "url": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/-80.10980,26.10218;-80.10738,26.10810;-80.10593,26.10826?overview=full&steps=true&geometries=geojson",
+        "note": "Pedestrian routing to the street end totals 899 m from the road by the house. Walking time excludes signal delay and walking on sand."
       }
     ]
   }
