@@ -267,6 +267,12 @@
         "checkedAt": null,
         "url": "https://www.broward.org/BCT/Schedules/Documents/rt40web.pdf",
         "note": "Earlier research lead. Current service, price and dates need direct verification."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:21:25Z",
+        "url": "https://www.publix.com/locations/1097-the-harbor-shops",
+        "note": "The Harbor Shops store at 1940 Cordova Rd lists Instacart and curbside. It closes at 9 pm Dec 31, with adjusted hours Jan 1. Check pharmacy hours separately."
       }
     ]
   },
@@ -284,7 +290,7 @@
       "unit": "per passenger · inside service area only"
     },
     "pro": "Free pooled ride in the downtown and beach zone. City lists vehicles seating up to five.",
-    "con": "Neither home pickup nor a return is guaranteed. Adult supplies a child seat below 65 lb. Shared space may be limited.",
+    "con": "Harbor Shops appears outside the zone and the house is near its southern edge. Adult supplies a child seat below 65 lb. No dispatch guarantee.",
     "next": "Check both map pins in the app before counting on service. Check holiday changes and use a separate ride if outside the zone.",
     "checks": [
       {
@@ -304,6 +310,12 @@
         "checkedAt": null,
         "url": "https://www.ridecircuit.com/",
         "note": "Earlier research lead. Current service, price and dates need direct verification."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:23:28Z",
+        "url": "https://www.fortlauderdale.gov/files/assets/public/v/1/transportation-and-mobility/images/transportation-division/micromover2.jpg",
+        "note": "City map narrows along the beach and leaves Harbor Shops outside the shaded service corridor. The southern edge is too coarse for a house pin."
       }
     ]
   },
@@ -314,12 +326,18 @@
       "brightline-waymo"
     ],
     "product": "Rail to Miami",
-    "status": "lead",
+    "status": "quote",
     "price": null,
-    "pro": "Intercity alternative.",
-    "con": "Local transfers needed at both ends.",
-    "next": "Check service zone, actual group needs, schedule and total at the planned time.",
+    "pro": "Downtown station connects to local transfer options.",
+    "con": "Both ends need onward rides. The family trip has no confirmed Miami travel window.",
+    "next": "Price the requested date and party, including station transfers and the last train back.",
     "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:23:46Z",
+        "url": "https://www.gobrightline.com/train-stations/fl/fort-lauderdale",
+        "note": "Operator identifies 101 NW 2nd Avenue and local Circuit connections. No dated train price checked."
+      },
       {
         "kind": "lead",
         "checkedAt": null,
@@ -335,12 +353,18 @@
       "brightline-waymo"
     ],
     "product": "Miami rides",
-    "status": "lead",
+    "status": "quote",
     "price": null,
-    "pro": "Possible last mile within service area.",
-    "con": "Local access and pickup geofence unverified.",
-    "next": "Check service zone, actual group needs, schedule and total at the planned time.",
+    "pro": "Miami onward trips can be requested by app inside the service area.",
+    "con": "Miami availability does not establish a Fort Lauderdale pickup.",
+    "next": "Check both Miami pins and return time in the app. Avoid relying on this as a ride home to Harbor Beach.",
     "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:23:29Z",
+        "url": "https://waymo.com/blog/2026/04/floridas-new-way-to-ride/",
+        "note": "Operator announced public service in Miami and Orlando. No Fort Lauderdale geofence established here."
+      },
       {
         "kind": "lead",
         "checkedAt": null,
@@ -355,13 +379,31 @@
     "modes": [
       "uber-baby-delivery"
     ],
-    "product": "On-demand car",
-    "status": "lead",
+    "product": "UberXL · group or return ride",
+    "status": "quote",
     "price": null,
-    "pro": "Door-to-door backup.",
-    "con": "No verified seat or group capacity.",
-    "next": "Check service zone, actual group needs, schedule and total at the planned time.",
+    "pro": "Up to six riders per XL. Can avoid carrying bags across the drawbridge.",
+    "con": "At least two vehicles for ten. Trunk space varies. Uber names Miami for its reserved Car Seat product but does not confirm this pickup.",
+    "next": "Compare a live fare with a taxi. Bring a compatible seat unless a suitable one is confirmed. Check luggage and mobility gear separately.",
     "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:23:18Z",
+        "url": "https://www.uber.com/global/en/r/cities/fort-lauderdale-fl-us/",
+        "note": "Fort Lauderdale city page confirms local rides. No live quote for the grocery trip."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:23:18Z",
+        "url": "https://www.uber.com/us/en/ride/uberxl/",
+        "note": "UberXL carries up to six passengers. The platform distinguishes extra baggage capacity on XXL."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:23:18Z",
+        "url": "https://www.uber.com/us/en/ride/car-seat/",
+        "note": "One seat per Car Seat vehicle, reservation only. Fort Lauderdale is not named separately in the city list."
+      },
       {
         "kind": "lead",
         "checkedAt": null,
@@ -376,13 +418,25 @@
     "modes": [
       "uber-baby-delivery"
     ],
-    "product": "On-demand car",
-    "status": "lead",
+    "product": "Lyft XL · group or return ride",
+    "status": "quote",
     "price": null,
-    "pro": "Potential return ride.",
-    "con": "Multiple vehicles may be needed.",
-    "next": "Check service zone, actual group needs, schedule and total at the planned time.",
+    "pro": "Up to six passengers on XL. Compare against Uber for a return with groceries.",
+    "con": "Lyft lists its Car Seat option only in New York City. A single XL cannot transport ten.",
+    "next": "Bring a compatible child restraint for family rides and confirm luggage space. Check the in-app fare at pickup.",
     "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:23:18Z",
+        "url": "https://help.lyft.com/hc/en-us/all/articles/115012927427-Lyft-XL-and-XXL-rides",
+        "note": "XL up to six and Car Seat only in New York City. No vehicle or child equipment reserved."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:23:02Z",
+        "url": "https://help.lyft.com/hc/en-us/all/articles/115013080308-How-to-estimate-a-Lyft-ride-s-cost",
+        "note": "Pickup and destination are required for a fare estimate. No fixed local fare established."
+      },
       {
         "kind": "lead",
         "checkedAt": null,
@@ -399,12 +453,24 @@
       "airport-van"
     ],
     "product": "Prearranged family ride",
-    "status": "lead",
+    "status": "quote",
     "price": null,
-    "pro": "Potential child seat provision.",
-    "con": "Seat type and airport coverage unverified.",
-    "next": "Check service zone, actual group needs, schedule and total at the planned time.",
+    "pro": "FLL airport and advance local rides with car seats installed. Can arrange both directions at once.",
+    "con": "Local rides need advance arrangement. A driver for a last-minute return is uncertain.",
+    "next": "Match restraint size, quote both directions and confirm availability for the exact window, passenger count and luggage.",
     "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:23:29Z",
+        "url": "https://help.kidmoto.taxi/en/articles/15905656-where-does-kidmoto-operate-service-locations-airports",
+        "note": "Operator lists FLL, advance point-to-point service and preinstalled child seats. Reserve the return together with the outbound trip."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:23:55Z",
+        "url": "https://help.kidmoto.taxi/en/articles/14771370-how-can-i-obtain-and-understand-a-fare-quote-from-kidmoto",
+        "note": "Price depends on timing, route, vehicle and requested seat configuration."
+      },
       {
         "kind": "lead",
         "checkedAt": null,
@@ -415,18 +481,30 @@
   },
   {
     "id": "ilimo",
-    "vendor": "iLimo",
+    "vendor": "iLimo Car Service",
     "modes": [
       "uber-baby-delivery",
       "vip-sprinter-13seat"
     ],
-    "product": "Car service lead",
-    "status": "lead",
+    "product": "Private van with requested child seat",
+    "status": "quote",
     "price": null,
-    "pro": "Potential larger vehicle.",
-    "con": "Exact provider identity needs verification.",
-    "next": "Check service zone, actual group needs, schedule and total at the planned time.",
+    "pro": "Advertises vans for up to 14 people and a complimentary rear-facing seat on request, including local shopping trips.",
+    "con": "No dated price or confirmation of a specific van, installation, luggage space or minimum hire.",
+    "next": "Request a quote for ten total riders with a suitable rear-facing seat, luggage and return. Confirm tolls, gratuity and cancellation.",
     "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:23:47Z",
+        "url": "https://www.ilimocarservice.com/free-car-seat-transportation.php",
+        "note": "Provider confirms rear-facing restraints at no additional seat charge and mentions shopping trips."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:23:55Z",
+        "url": "https://www.ilimocarservice.com/private-shuttle-services-in-fort-lauderdale.php",
+        "note": "Indexed operator shuttle page advertises vans up to 14 passengers. Direct reopening failed. Confirm the actual assigned vehicle."
+      },
       {
         "kind": "lead",
         "checkedAt": null,
@@ -441,13 +519,25 @@
     "modes": [
       "uber-baby-delivery"
     ],
-    "product": "Grocery delivery",
-    "status": "lead",
+    "product": "Publix delivery · Harbor Shops comparison",
+    "status": "quote",
     "price": null,
-    "pro": "Avoids a shopping trip.",
-    "con": "Holiday windows, fees and substitutions vary.",
-    "next": "Check service zone, actual group needs, schedule and total at the planned time.",
+    "pro": "Avoids crossing the drawbridge with groceries and multiple bags.",
+    "con": "Publix platform prices exceed in-store prices. Fees, tip, substitutions and holiday slots affect the total.",
+    "next": "Compare the same basket with in-store prices plus the return ride. Confirm delivery address, substitutions and an attended slot.",
     "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:21:25Z",
+        "url": "https://www.publix.com/locations/1097-the-harbor-shops",
+        "note": "The Harbor Shops store at 1940 Cordova Rd lists Instacart and curbside. It closes at 9 pm Dec 31, with adjusted hours Jan 1. Check pharmacy hours separately."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:21:25Z",
+        "url": "https://delivery.publix.com/store/publix/pages/pricing-policy",
+        "note": "Publix discloses higher item prices on its own delivery and pickup storefront. Actual checkout and fulfillment store are unknown."
+      },
       {
         "kind": "lead",
         "checkedAt": null,
@@ -463,12 +553,18 @@
       "uber-baby-delivery"
     ],
     "product": "Food delivery",
-    "status": "lead",
+    "status": "quote",
     "price": null,
     "pro": "Meal delivery without a car.",
     "con": "Restaurant coverage and fees vary.",
-    "next": "Check service zone, actual group needs, schedule and total at the planned time.",
+    "next": "Check final basket, tip, minimums and wait time against DoorDash or pickup.",
     "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:23:29Z",
+        "url": "https://www.ubereats.com/city/fort-lauderdale-fl",
+        "note": "Local delivery storefront for Fort Lauderdale includes restaurants. Destination, holiday supply and final cart unconfirmed."
+      },
       {
         "kind": "lead",
         "checkedAt": null,
@@ -484,12 +580,18 @@
       "uber-baby-delivery"
     ],
     "product": "Food delivery",
-    "status": "lead",
+    "status": "quote",
     "price": null,
     "pro": "Additional restaurant options.",
     "con": "Check delivery area and fees.",
-    "next": "Check service zone, actual group needs, schedule and total at the planned time.",
+    "next": "Compare total and delivery time for the same basket and destination including holiday availability.",
     "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:23:46Z",
+        "url": "https://www.doordash.com/food-delivery/fort-lauderdale-fl-restaurants",
+        "note": "Fort Lauderdale storefront lists local restaurants. No address-level availability or fees verified."
+      },
       {
         "kind": "lead",
         "checkedAt": null,
@@ -557,6 +659,93 @@
         "checkedAt": "2026-12-25T16:21:48Z",
         "url": "https://rideyellow.com/cities/broward-county/",
         "note": "Broward tariff lists $2.50 base, $0.40 per sixth of a mile and $24 per hour in traffic or waiting. No vehicle availability checked."
+      }
+    ]
+  },
+  {
+    "id": "pier66-walk",
+    "vendor": "Pier Sixty-Six",
+    "modes": [
+      "walking-mango-key"
+    ],
+    "product": "Walk to Elate for coffee",
+    "status": "review",
+    "price": {
+      "currency": "USD",
+      "amount": 0,
+      "unit": "on foot · round trip · purchases excluded"
+    },
+    "pro": "Lobby café open to non-guests. The mapped approach avoids the drawbridge.",
+    "con": "Internal pathways, driveways and holiday restaurant hours can affect arrival. A timed walk to the resort entrance ends short of coffee.",
+    "next": "Use the main lobby entrance and verify any holiday hours before setting out.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:21:47Z",
+        "url": "https://piersixtysix.com/faq",
+        "note": "Elate in the lobby serves non-guests daily from 6 am–3 pm. Standard dining self-parking up to two hours costs $10 plus tax."
+      }
+    ]
+  },
+  {
+    "id": "pelican-walk",
+    "vendor": "Pelican Landing",
+    "modes": [
+      "walking-mango-key"
+    ],
+    "product": "Marina restaurant on foot",
+    "status": "review",
+    "price": {
+      "currency": "USD",
+      "amount": 0,
+      "unit": "on foot · round trip · food and boat fares excluded"
+    },
+    "pro": "Walk-ins and accessible marina facilities. The same area serves Water Taxi F5.",
+    "con": "Seating depends on demand. Access to the marina does not guarantee boarding the boat.",
+    "next": "Check the marina path and holiday kitchen hours. Identify the dock separately for F5.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:21:47Z",
+        "url": "https://www.pelicanlandingrestaurant.com/faq",
+        "note": "Daily 11 am–10 pm, walk-in seating. Accessible facilities. Pelican-validated garage parking costs $5 plus tax for the first two hours with no re-entry."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:21:47Z",
+        "url": "https://piersixtysix.com/faq",
+        "note": "Elate in the lobby serves non-guests daily from 6 am–3 pm. Standard dining self-parking up to two hours costs $10 plus tax."
+      }
+    ]
+  },
+  {
+    "id": "beach-park-walk",
+    "vendor": "Fort Lauderdale Beach Park",
+    "modes": [
+      "walking-mango-key"
+    ],
+    "product": "Public beach and facilities on foot",
+    "status": "review",
+    "price": {
+      "currency": "USD",
+      "amount": 0,
+      "unit": "on foot · travel only · parking and equipment excluded"
+    },
+    "pro": "Public park has showers, a playground and restrooms. No private club membership needed.",
+    "con": "The public entrance, picnic area and beach wheelchair station are separate. A paved approach cannot establish sand access.",
+    "next": "Check curb cuts and the return crossing. Use the Sebastian Street location for the city beach wheelchair.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:21:47Z",
+        "url": "https://www.parks.fortlauderdale.gov/home/components/facilitydirectory/facilitydirectory/12/1091",
+        "note": "City park listing places the park at 1100 Seabreeze Blvd. Facilities are farther along the park path."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:21:07Z",
+        "url": "https://www.fortlauderdale.gov/Government/Departments/Human-Resources/Risk-Management/Accessibility/ADA-Accessibility-in-City-Parks",
+        "note": "City lists accessible restrooms, showers and parking at South Beach Picnic Area, 600 South A1A. The wheelchair station is on Sebastian Street."
       }
     ]
   }
