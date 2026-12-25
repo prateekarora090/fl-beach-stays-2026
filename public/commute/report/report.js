@@ -6,7 +6,7 @@ const query = new URLSearchParams(location.search)
 const esc = s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 const notes = 'https://github.com/prateekarora090/fl-beach-stays-2026/blob/main/research/p0/'
 const evidence = id=>'../vendors/?offer='+id
-const hot = ['beach_south','pier66_dining','beach_park','pelican_wt5','publix']
+const hot = ['holiday_beach','beach_south','pier66_dining','beach_park','pelican_wt5','publix']
 function map(p,m){
   const q=new URLSearchParams({to:p.id,mode:m,profile:el('profile').value,date:el('date').value})
   return '../../commute-map/?'+esc(q.toString())
@@ -60,7 +60,7 @@ function launch([rows,grocery,beach]) {
     const p=place(),who=profile(),d=decision(p,who),date=el('date').value
     const [photo,caption,month]=pics[p.corridor]
     const mode=who==='mobility'?'ada':'walk'
-    const access = {pier66_dining:['pier66-walk','Elate in the lobby welcomes non-guests. Published hours are 6 am–3 pm.'],pelican_wt5:['pelican-walk','Allow a 35–45 minute interval for the boat. Confirm the final pickup at F5.'],beach_south:['beach-park-walk','Use a signalized crossing near Harbor Drive. Confirm curb and ramp access.'],beach_park:['beach-park-walk','1100 Seabreeze is the park listing. The lot is at 700 Seabreeze.']}[p.id]
+    const access = {holiday_beach:['holiday-walk','Public access FL2150. The marked crossing and approach were checked against county aerials.'],pier66_dining:['pier66-walk','Elate in the lobby welcomes non-guests. Published hours are 6 am–3 pm.'],pelican_wt5:['pelican-walk','Allow a 30–45 minute interval for the boat. Confirm the final pickup at F5.'],beach_south:['beach-park-walk','Use a signalized crossing near Harbor Drive. Confirm curb and ramp access.'],beach_park:['beach-park-walk','1100 Seabreeze is the park listing. The lot is at 700 Seabreeze.']}[p.id]
     const clock=who==='stroller'||who==='group'?p.stroller:p.walkTime
     const labels=[['walk',who==='stroller'||who==='group'?'With stroller':'Walking',clock],['ada','Mobility scooter',p.adaTime],['bike','Pedal bike',p.bikeTime],['ebike','E-bike / trike',p.ebikeTime]]
     const special=date==='2026-12-26'?'Arrival day starts at 4 pm. Allow time for handoff.':date==='2027-01-02'?'Checkout is at 10 am. Arrange collections earlier.':date==='2027-01-01'?'New Year’s Day uses the Sunday bus schedule. Check holiday opening hours.':date==='2026-12-31'?'Allow for New Year’s Eve closures and early last trips.':''
@@ -127,7 +127,7 @@ function launch([rows,grocery,beach]) {
     update()
   }
   function renderOffers(){
-    el('lanes').innerHTML=Object.entries(lanes).map(([k,[label]])=>`<button data-topic="${k}" aria-pressed="${k===lane}">${label}</button>`).join('')
+    el('lanes').innerHTML=Object.entries(lanes).map(([k,[label]])=>`<option value="${k}" ${k===lane?'selected':''}>${label}</option>`).join('')
     const [,title,note,ids]=lanes[lane], list=ids.map(id=>byId.get(id))
     const gap=costGap(lane,list)
     const groupModes=[...new Set(list.flatMap(r=>r.modes))]
@@ -156,7 +156,8 @@ function launch([rows,grocery,beach]) {
     }
     share()
   }
-  el('lanes').onclick=e=>{if(e.target.dataset.topic){lane=e.target.dataset.topic;renderOffers();el('lanes').querySelector('[aria-pressed="true"]').focus({preventScroll:true})}}
+  el('lanes').onchange=e=>{lane=e.target.value;renderOffers()}
+  el('comparisons').open=Object.hasOwn(lanes,query.get('lane')) || location.hash==='#comparisons'
   el('planner').onchange=e=>{if(e.target.id!=='date')lane=null;renderTrip()}
   el('planner').onsubmit=e=>e.preventDefault()
   const count=key=>rows.filter(r=>r.status===key).length
@@ -166,6 +167,7 @@ function launch([rows,grocery,beach]) {
     <div class="links">${[['ride','Bikes and mobility'],['routes','Routes and transit'],['road','Group vehicles'],['review','Independent review']].map(([file,label])=>`<a href="${notes}${file}.md">${label} ↗</a>`).join('')}</div>`
   renderTrip()
   el('loading').hidden=true
+  if(location.hash==='#review') el('checks').open=true
   if(location.hash==='#comparisons') el('comparisons').scrollIntoView()
 }
 Promise.all([loadRows(),load('route40'),load('route40-beach')]).then(launch).catch(e=>{

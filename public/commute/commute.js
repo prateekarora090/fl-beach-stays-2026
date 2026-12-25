@@ -1,23 +1,6 @@
 import { modes, related } from './vendors/registry.js'
-import {
-  TRIP_META,
-  LEGAL_BASELINE,
-  MAPS,
-  OPTIONS,
-  JETSKI_CLASSES,
-  JETSKI_QA,
-  JETSKI_COMMUTE_MATRIX,
-  FLOATING_PORTS_INFO,
-  PWC_VENDOR_LEDGER,
-  DOCK_PLATFORM_LEDGER,
-  LSV_SPEED_ROUTES,
-  LSV_CHECKLIST,
-  SCENARIO_SHOWDOWN,
-  HOUSE_COMPARISON,
-  BUDGET_ESTIMATE,
-  OUTREACH_TEMPLATES,
-  ALL_PHOTOS
-} from './data/commute-data.js'
+import { OPTIONS, ALL_PHOTOS } from './data/commute-data.js'
+import { answers } from './answers.js'
 
 import {
   ROSTER,
@@ -44,7 +27,7 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': 
 
 const FILTERS = [
   { id: 'all', label: 'All Options' },
-  { id: 'no-license', label: '✅ No Driver’s License' },
+  { id: 'no-license', label: 'Walk or ride as a passenger' },
   { id: 'older-adults', label: '♿ Older Adults / Sidewalk' },
   { id: 'multi-person', label: '👨‍👩‍👧‍👦 Multi-Person (2–13 Pax)' },
   { id: 'water', label: '🚤 Water, Boats & Jet Skis' },
@@ -59,24 +42,12 @@ let lbIndex = 0
 let pendingVoteOptionId = null
 
 function optionMatches(opt) {
-  if (activeFilter !== 'all' && !opt.categories.includes(activeFilter)) return false
+  if (activeFilter === 'no-license' ? !carFree.has(opt.id) : activeFilter !== 'all' && !opt.categories.includes(activeFilter)) return false
   if (searchQuery) {
     const q = searchQuery.toLowerCase()
     const hay = [
-      opt.name,
-      opt.tagline,
-      opt.partLabel,
-      opt.tierBadge,
-      opt.licenseLabel,
-      opt.capacity,
-      opt.legality,
-      opt.babySafety,
-      opt.price,
-      opt.distanceFromMangoKey,
-      opt.tradeoffs,
-      ...opt.paragraphs,
-      ...opt.photos.map(p => p.caption),
-      ...opt.vendorSuggestions.map(v => `${v.name} ${v.note || ''} ${v.phone || ''}`)
+      modes[opt.id], notes[opt.id], ...opt.photos.map(photoCaption),
+      ...opt.vendorSuggestions.map(v => v.name)
     ].join(' ').toLowerCase()
     return hay.includes(q)
   }
@@ -90,12 +61,12 @@ function renderPhotosGrid(photos, optionName) {
     <div class="opt-gallery">
       <div class="${cls}">
         ${photos.map((p, idx) => `
-          <button type="button" class="photo-tile" data-lb-src="${esc(p.src)}" data-lb-title="${esc(optionName)}" data-lb-cap="${esc(p.caption)}" aria-label="Zoom photo: ${esc(p.caption)}">
+          <button type="button" class="photo-tile" data-lb-src="${esc(p.src)}" data-lb-title="${esc(optionName)}" data-lb-cap="${esc(photoCaption(p))}" aria-label="Zoom photo: ${esc(photoCaption(p))}">
             <span class="photo-tile-img">
-              <img src="${esc(p.src)}" alt="${esc(p.caption)}" loading="lazy">
+              <img src="${esc(p.src)}" alt="${esc(photoCaption(p))}" loading="lazy">
               <span class="photo-tile-num">${idx + 1} / ${photos.length}</span>
             </span>
-            <span class="photo-tile-cap">${esc(p.caption)}</span>
+            <span class="photo-tile-cap">${esc(photoCaption(p))}</span>
           </button>
         `).join('')}
       </div>
@@ -103,115 +74,61 @@ function renderPhotosGrid(photos, optionName) {
   `
 }
 
-function renderVendorsFooter(opt) {
-  const extra = Object.keys(related).filter(id => related[id] === opt.id)
-  const links = [opt.id, ...extra].map(id =>
-    `<a class="btn-secondary" href="vendors/?mode=${id}">${id === 'walking-mango-key' ? 'Check beach access' : id === opt.id ? 'Compare vendors' : esc(modes[id])} ↗</a>`
-  ).join(' ')
-  const registry = `<div class="hero-actions">${links}</div>`
-  if (!opt.vendorSuggestions?.length) return registry
-  return `
-    ${registry}
-    <details class="vendor-details">
-      <summary>
-        <span>Earlier contacts &amp; leads (${opt.vendorSuggestions.length})</span>
-        <span>▾</span>
-      </summary>
-      <p class="vendor-disclaimer">Earlier notes can differ from current terms. Check the vendor comparison for dated prices, exclusions and open questions.</p>
-      <ul class="vendor-list">
-        ${opt.vendorSuggestions.map(v => `
-          <li>
-            <div class="vendor-head">
-              <strong>${v.url ? `<a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.name)} ↗</a>` : esc(v.name)}</strong>
-              ${v.phone ? `<span class="vendor-contact">${esc(v.phone)}</span>` : ''}
-              ${v.email ? `<span class="vendor-contact">${esc(v.email)}</span>` : ''}
-            </div>
-            ${v.note ? `<div>${esc(v.note)}</div>` : ''}
-          </li>
-        `).join('')}
-      </ul>
-    </details>
-  `
+// Keep the original photos, individual mode links and voting IDs. The longer
+// research and superseded estimates stay in the repository, outside the trip advice.
+const notes = {
+  'walking-mango-key': 'Use Holiday Drive for sand or the park farther north for facilities. The Surf Club entrance is private.',
+  'laudergo-transit': 'Route 40 crosses the bridge to Harbor Shops. Beach Link is free at designated stops. Circuit pickup at the house is unconfirmed.',
+  'water-taxi-f5': 'Walk to F5 at Pier 66 for Marina Village, Las Olas or GalleryONE. Allow for waiting and boarding.',
+  'uber-baby-delivery': 'Use a cab or rideshare for heavier loads. A ride category alone cannot guarantee an appropriate child seat.',
+  'kick-scooter': 'WOW requires a car license. Greetwell uses the same supplier. No suitable local pair is confirmed.',
+  'seated-scooter': 'A seat alone does not establish the vehicle class or who may rent it. An eligible local model has not been established.',
+  'stepthrough-ebike': 'Useful for longer trips with confident adult riders. The beach approach includes street riding or dismounts. Compare pedal bikes too.',
+  'moped-ebike': 'Working pedals, motor power and class matter. An electric moped can have different licensing requirements.',
+  'cargo-ebike': 'No specific rental with an appropriate child seat and weight limits has been verified. Prefer walking with the stroller.',
+  'electric-trike': 'Availability, width and the turning space needed on the return are unresolved. Three wheels do not provide traffic separation.',
+  'surrey-3rider': 'Treat this as an outing within a rental area. Road access from the house has not been established.',
+  'ada-mobility-scooter': 'For paved travel, match the device to the rider and route. A beach wheelchair is a separate service at Sebastian Street.',
+  'standard-jetski': 'GalleryONE showed timed rentals on the Intracoastal. Marriott showed no availability. See the jet-ski answer above for totals.',
+  'seadoo-switch': 'This is a boat. Capacity and operator requirements depend on the actual model and the rental agreement.',
+  'self-drive-pontoon': 'Confirm capacity including the child, the allowed route and boating credentials. A captained charter is another option.',
+  'jet-car': 'A recreational watercraft. Riding limits and eligibility depend on the operator.',
+  'golf-cart-6seat': 'A street-legal low-speed vehicle requires a licensed driver. Six seats split the group. The Prime agreement excludes state roads.',
+  'blue-moke-4seat': 'Requires a qualified driver. Check vehicle class and route restrictions. Four seats limit its value for this group.',
+  'minivan-7seat': 'Seven seats leave three people needing other transport. Compare a larger self-drive van if there is a qualified driver.',
+  'vip-sprinter-13seat': 'A chauffeured alternative for all ten. Luggage room, a suitable rear-facing seat and total waiting costs remain open.',
+  'ecoboats-captained': 'A captained outing avoids needing a family operator. Verify route and child policies for a particular boat.',
+  'brightline-waymo': 'For a regional trip, include the ride to the station and the connection at the other end.'
 }
-
+const carFree = new Set(['walking-mango-key','laudergo-transit','water-taxi-f5','uber-baby-delivery','vip-sprinter-13seat','ecoboats-captained','brightline-waymo'])
+const photoCaption = p => {
+  if (p.src.includes('/map_')) return 'Archived illustration · routes and availability have changed'
+  const title = ALL_PHOTOS.find(item => item.src === p.src)?.title || 'Example'
+  return title.replace(/^Tier \d+ · /, '').replace(' (2-Seater!)', '').replace('≤20 mph ', '')
+    .replace('Beach-Launch Ocean Jet Skis', 'Illustration only · no local beach launch verified')
+    .replace('Luxury 3-Seater & Sunset Curfew', 'Touring jet ski')
+}
 function renderOptionCard(opt) {
   const voter = getActiveVoter()
-  const myPicks = voter ? getVoterPicks(voter.id) : []
-  const voted = myPicks.includes(opt.id)
+  const voted = !!voter && getVoterPicks(voter.id).includes(opt.id)
   const voters = getOptionVoters(opt.id)
-  const hidden = !optionMatches(opt)
-  const licClass = opt.licenseLevel === 'good' ? 'license-good' : opt.licenseLevel === 'warn' ? 'license-warn' : 'license-bad'
-  const licPillClass = opt.licenseLevel === 'good' ? 'good' : opt.licenseLevel === 'warn' ? 'warn' : 'bad'
-  const licShort = opt.licenseLevel === 'good' ? 'No Driver’s License Needed' : opt.licenseLevel === 'warn' ? 'Conditional / Check Rules' : 'Full Driver’s License Required'
-
+  const extra = Object.keys(related).filter(id => related[id] === opt.id)
+  const links = [opt.id,...extra].map(id => `<a href="vendors/?mode=${id}">${id === opt.id ? 'Compare offers' : esc(modes[id])} ↗</a>`).join(' ')
   return `
-    <article class="opt-card${hidden ? ' hidden-by-filter' : ''}" id="opt-${esc(opt.id)}" data-opt-id="${esc(opt.id)}">
-      <div class="opt-head">
-        <div class="opt-title-block">
-          <div class="opt-meta-row">
-            <span class="pill neutral">${esc(opt.partLabel)}</span>
-            <span class="pill neutral">${esc(opt.tierBadge)}</span>
-            <span class="pill ${licPillClass}">${esc(licShort)}</span>
-          </div>
-          <h3>${esc(opt.name)}</h3>
-          <p class="opt-tagline">${esc(opt.tagline)}</p>
-        </div>
-        <div class="opt-vote-box">
-          <button type="button" class="vote-btn${voted ? ' voted' : ''}" data-vote-opt="${esc(opt.id)}" aria-pressed="${voted ? 'true' : 'false'}">
-            <span>${voted ? '★ Voted' : '☆ Vote for this'}</span>
-            <span>(${voters.length})</span>
+    <article class="opt-card" id="opt-${opt.id}" data-opt-id="${opt.id}">
+      <details>
+        <summary>${esc(modes[opt.id])}</summary>
+        <p>${esc(notes[opt.id])}</p>
+        <div class="hero-actions">
+          ${links}
+          <button type="button" class="vote-btn${voted ? ' voted' : ''}" data-vote-opt="${opt.id}" aria-pressed="${voted}">
+            <span>${voted ? '★ Voted' : '☆ Vote for this'}</span> <span>(${voters.length})</span>
           </button>
-          <div class="opt-voters" data-voters-for="${esc(opt.id)}">${voterPillsHtml(voters, '')}</div>
+          <div class="opt-voters" data-voters-for="${opt.id}">${voterPillsHtml(voters, '')}</div>
         </div>
-      </div>
-
-      ${renderPhotosGrid(opt.photos, opt.name)}
-
-      <div class="opt-body">
-        <div class="opt-prose">
-          ${opt.paragraphs.map(p => `<p>${esc(p)}</p>`).join('')}
-        </div>
-
-        <div class="param-grid">
-          <div class="param-box ${licClass}">
-            <span class="param-label">Driver’s License &amp; Legal Requirement</span>
-            <div class="param-val">${esc(opt.licenseLabel)}</div>
-          </div>
-          <div class="param-box">
-            <span class="param-label">Passenger Capacity</span>
-            <div class="param-val">${esc(opt.capacity)}</div>
-          </div>
-          <div class="param-box">
-            <span class="param-label">Where It CAN vs. CAN’T Go (Legality)</span>
-            <div class="param-val">${esc(opt.legality)}</div>
-          </div>
-          <div class="param-box">
-            <span class="param-label">Baby (Age 1), Older Adults &amp; Safety</span>
-            <div class="param-val">${esc(opt.babySafety)}</div>
-          </div>
-          <div class="param-box">
-            <span class="param-label">Typical Pricing &amp; Duration</span>
-            <div class="param-val">${esc(opt.price)}</div>
-          </div>
-          <div class="param-box">
-            <span class="param-label">Distance / Access From Mango Key (1611 Seabreeze Blvd)</span>
-            <div class="param-val">${esc(opt.distanceFromMangoKey)}</div>
-          </div>
-          <div class="param-box full">
-            <span class="param-label">Key Tradeoffs &amp; Practical Reality Check</span>
-            <div class="param-val">${esc(opt.tradeoffs)}</div>
-          </div>
-        </div>
-
-        ${renderVendorsFooter(opt)}
-      </div>
-    </article>
-  `
-}
-
-function renderSectionOptions(sectionId) {
-  const items = OPTIONS.filter(o => o.section === sectionId)
-  return `<div class="options-stack">${items.map(renderOptionCard).join('')}</div>`
+        ${renderPhotosGrid(opt.photos, opt.name)}
+      </details>
+    </article>`
 }
 
 function renderVoteBoardHtml() {
@@ -266,7 +183,6 @@ function renderVoteBoardHtml() {
           <thead>
             <tr>
               <th>Commute / Water Option</th>
-              <th>Category</th>
               <th>Votes</th>
               <th>Who Voted</th>
               <th>Action</th>
@@ -277,8 +193,7 @@ function renderVoteBoardHtml() {
               const myVoted = voter && getVoterPicks(voter.id).includes(option.id)
               return `
                 <tr>
-                  <td><a href="#opt-${esc(option.id)}">${esc(option.name)}</a></td>
-                  <td>${esc(option.tierBadge)}</td>
+                  <td><a href="#opt-${esc(option.id)}">${esc(modes[option.id])}</a></td>
                   <td><strong>${count}</strong></td>
                   <td>${voterPillsHtml(voters, 'No votes yet')}</td>
                   <td>
@@ -311,53 +226,18 @@ function renderApp() {
   const voter = getActiveVoter()
 
   app.innerHTML = `
-    <div id="top"></div>
-    <section class="hero">
-      <div>
-        <span class="kicker">Fort Lauderdale · Dec 26, 2026 – Jan 2, 2027 · Booked Home: Mango Key</span>
-        <h1>Getting around Mango Key</h1>
-        <p class="hero-lead">
-          Choose a way to travel, check the round trip on the map and compare dated offers.
-          Some operators require a license even when a mode can be used without one. The original mode notes below include estimates and unresolved claims.
-          For independent beach access, plan around Beach Park South. <a href="vendors/?offer=surf-club">See the private club restriction</a>.
-        </p>
-        <div class="hero-actions">
-          <a class="btn-primary" href="report/">Plan a round trip</a>
-          <a class="btn-primary" href="../commute-map/">Explore the route map</a>
-          <a class="btn-primary" href="vendors/">Compare vendors and prices</a>
-          <button type="button" class="btn-primary" id="btn-open-all-photos">🖼️ Browse All 42 Photos &amp; Maps</button>
-          <a class="btn-secondary" href="#vote">🗳️ Family Voting Board</a>
-          <a class="btn-secondary" href="#scenarios">⚡ Scenario Cheat Sheet</a>
-          <a class="btn-secondary" href="#objective-ledger">📋 Raw Dock &amp; PWC Ledger</a>
-        </div>
-      </div>
-      <aside class="trip-box">
-        <h3>Booked Base: Mango Key</h3>
-        <dl>
-          <div><dt>Address: </dt><dd>${esc(TRIP_META.address)}</dd></div>
-          <div><dt>Dates: </dt><dd>${esc(TRIP_META.dates)}</dd></div>
-          <div><dt>Check-in/out: </dt><dd>${esc(TRIP_META.checkInOut)}</dd></div>
-          <div><dt>Group: </dt><dd>${esc(TRIP_META.party)}</dd></div>
-          <div><dt>Key Context: </dt><dd>No private house dock (baby-safety pick) + several non-driving younger &amp; older adults + licensed relatives in group.</dd></div>
-        </dl>
-      </aside>
-    </section>
-
-    <section class="stats-strip" aria-label="Guide summary statistics">
-      <div class="stat-tile"><strong>${OPTIONS.length} Options</strong><span>Full spectrum from walking &amp; free shuttles to Sea-Doo Switch &amp; Sprinter</span></div>
-      <div class="stat-tile"><strong>${ALL_PHOTOS.length} Verified Visuals</strong><span>40 real vehicle/watercraft/port photos + 2 OSRM Fort Lauderdale maps</span></div>
-      <div class="stat-tile"><strong>15+ PWC · 9 Dock Sites</strong><span>Pure objective ledger separating confirmed online facts vs. quote-only</span></div>
-      <div class="stat-tile"><strong>10-Person Family Poll</strong><span>Vote with <code>iam&lt;name&gt;</code> &amp; share <code>?votes=</code> links in chat</span></div>
-    </section>
-
-    <section class="filter-dock" aria-label="Filter commute options">
+    ${answers}
+    <div class="more">
+      <details id="options">
+        <summary>Explore all transport options</summary>
+        <section class="filter-dock" aria-label="Filter commute options">
       <div class="filter-row">
         ${FILTERS.map(f => `
           <button type="button" class="filter-chip" data-filter="${esc(f.id)}" aria-pressed="${activeFilter === f.id ? 'true' : 'false'}">${esc(f.label)}</button>
         `).join('')}
       </div>
       <div class="search-row">
-        <input type="search" id="search-input" class="search-input" value="${esc(searchQuery)}" placeholder="Search options, statutes, places (e.g. Sea-Doo, trike, Bombay Darbar, car seat, sunset, Pier 66, 200 lb)…">
+        <input type="search" id="search-input" class="search-input" value="${esc(searchQuery)}" aria-label="Search transport options" placeholder="Search by activity or vendor">
         <div class="voter-status-bar">
           <span id="visible-count">Showing <strong>${visibleCount}</strong> of ${OPTIONS.length} options</span>
           <button type="button" id="btn-reset-filter" class="btn-secondary" style="padding:5px 10px;font-size:12.5px;display:${activeFilter !== 'all' || searchQuery ? 'inline-flex' : 'none'};">Reset filters</button>
@@ -369,567 +249,49 @@ function renderApp() {
         </div>
       </div>
     </section>
-
-    <!-- SECTION 1: LEGAL BASELINE -->
-    <section class="section" id="laws">
-      <div class="section-head">
-        <span class="kicker">Start Here · Zero Jargon</span>
-        <h2>Quick Florida Legal Baseline (2026 Statutes)</h2>
-        <p>Use these summaries as starting points. Confirm the current vehicle class, local restrictions, operator terms and the driver or renter requirements for each trip. <a href="report/">See the trip report</a>.</p>
-      </div>
-      <div class="law-grid">
-        ${LEGAL_BASELINE.map(l => `
-          <div class="law-card">
-            <div class="law-card-top">
-              <div>
-                <h3>${esc(l.question)}</h3>
-                <div class="law-statute">${esc(l.statute)}</div>
-              </div>
-              <span class="pill ${esc(l.status)}">${esc(l.badge)}</span>
-            </div>
-            <p>${esc(l.summary)}</p>
-          </div>
-        `).join('')}
-      </div>
-    </section>
-
-    <!-- SECTION 2: PART 1 - BIG 4-10 PERSON JET-SKI BOAT, PONTOONS & JET CARS -->
-    <section class="section" id="water-group">
-      <div class="section-head">
-        <span class="kicker">Part 1 · 5 Verified Photos · Zero Driver’s License</span>
-        <h2>The “Big 4–10 Person Jet-Ski Boat” (Sea-Doo Switch), Self-Drive Pontoons &amp; Jet Cars</h2>
-        <p>The big 4–10 person Jet-Ski style craft is the <strong>Sea-Doo Switch</strong> — a jet-propelled modular pontoon steered with actual Jet Ski handlebars that keeps 4 to 9 people completely DRY, alongside 10–12 person self-drive pontoons and novelty 2- &amp; 4-seater Jet Cars.</p>
-      </div>
-
-      ${renderSectionOptions('water-group')}
-
-      <div class="callout">
-        <strong>Smart First-Timer Check Before Booking a Self-Drive Sea-Doo Switch or Pontoon:</strong>
-        While Florida law requires <strong>zero driver’s license</strong>, some individual Boatsetter owners and 17th St commercial marinas ask whether the driver has basic boat-docking experience (tight Intracoastal currents &amp; yacht wakes!). When inquiring, be upfront — if you want zero docking stress on your very first outing, adding a <strong>licensed captain (~$150–$350 for 4 hours)</strong> lets the whole family relax with drinks while still riding the exact same boat!
-      </div>
-
-      <h3 style="margin:22px 0 8px;">Verified Fort Lauderdale Watercraft Comparison (No Driver’s License Needed)</h3>
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr>
-              <th>Watercraft</th>
-              <th>Capacity</th>
-              <th>Driver’s License?</th>
-              <th>Typical Fort Lauderdale Price</th>
-              <th>Where to Look Locally</th>
-              <th>Key Notes &amp; Caveats</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><strong>Sea-Doo Switch Compact (13-ft)</strong></td>
-              <td><strong>4–5 people</strong></td>
-              <td><span class="pill good">No</span> (ID + $10–$13 quiz if born ≥1988)</td>
-              <td>$300–$450 (4 hrs) · $550+ (8 hrs)</td>
-              <td><a href="https://www.boatsetter.com/" target="_blank" rel="noopener">Boatsetter ↗</a>, <a href="https://www.getmyboat.com/" target="_blank" rel="noopener">GetMyBoat ↗</a>, <a href="https://www.sailo.com/" target="_blank" rel="noopener">Sailo ↗</a> (FLL / Dania / Hollywood)</td>
-              <td>Jet-Ski handlebars, super nimble; many owners restrict to Intracoastal/sandbars (no rough ocean). Optional captain: +$150–$350.</td>
-            </tr>
-            <tr>
-              <td><strong>Sea-Doo Switch Cruise / Sport (21-ft)</strong></td>
-              <td><strong>7–9 people</strong></td>
-              <td><span class="pill good">No</span> (ID + $10–$13 quiz)</td>
-              <td>$350–$500 (4 hrs) · $600–$750+ (8 hrs)</td>
-              <td><a href="https://www.boatsetter.com/" target="_blank" rel="noopener">Boatsetter ↗</a>, <a href="https://www.getmyboat.com/" target="_blank" rel="noopener">GetMyBoat ↗</a>, <a href="https://www.sailo.com/" target="_blank" rel="noopener">Sailo ↗</a></td>
-              <td><strong>Best “giant Jet Ski” feel for the group!</strong> Shade top, Bluetooth, couches, dry storage. Confirm if owner requires prior boating experience or allows first-timers!</td>
-            </tr>
-            <tr>
-              <td><strong>Self-Drive Pontoon / Tritoon (21–27 ft)</strong></td>
-              <td><strong>6–8 pax</strong> or <strong>10–12 pax</strong> (fits ALL 10!)</td>
-              <td><span class="pill good">No</span> (ID + $10–$13 quiz; some marinas require age 22+ &amp; basic comfort)</td>
-              <td>$90–$115/hr (Rent A Boat FLL) · $350–$450 (4h, 6–8 pax) · $500–$700 (4h, 10–12 pax) · $850–$1,200 (8h)</td>
-              <td><a href="https://www.rentaboatfortlauderdale.com/" target="_blank" rel="noopener">Rent A Boat Fort Lauderdale ↗</a>, <a href="https://www.hollywoodboatrentals.com/" target="_blank" rel="noopener">Hollywood Boat Rentals ↗</a>, <a href="https://www.boatsetter.com/" target="_blank" rel="noopener">Boatsetter ↗</a> (“Without Captain”), Coastal Florida Rides</td>
-              <td>Easiest way to fit <strong>all 9 adults + baby</strong> dry and dock-and-dine at <em>15th St Fisheries</em>, <em>Coconuts</em>, or <em>Shooters</em>, or anchor at <em>Whiskey Creek / Fort Lauderdale Sandbar</em>!</td>
-            </tr>
-            <tr>
-              <td><strong>2-Seater / 4-Seater Jet Car</strong></td>
-              <td><strong>2 or 4 people</strong></td>
-              <td><span class="pill good">No</span> (ID + $10–$13 quiz)</td>
-              <td>From $64–$150+/hr depending on operator &amp; duration</td>
-              <td><a href="https://lustrewatersports.com/" target="_blank" rel="noopener">Lustré Watersports ↗</a> (+1 786-850-6489), <a href="https://www.rentaboatfortlauderdale.com/" target="_blank" rel="noopener">Rent A Boat FLL ↗</a> (“LamBOAT”)</td>
-              <td>Novelty supercar-shaped jet boat for photos &amp; cruising the Intracoastal!</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
-
-    <!-- SECTION 3: PART 2 - REAL STREET MAP + ALL 8 LICENSE-FREE LAND VEHICLE TIERS -->
-    <section class="section" id="land-nolicense">
-      <div class="section-head">
-        <span class="kicker">Part 2 · Map 1 + All 18 Land Photos · Zero Driver’s License</span>
-        <h2>Real Fort Lauderdale Street Map &amp; All 8 License-Free Land Vehicle Tiers</h2>
-        <p>Legal exemptions depend on the device. Operators can require a license to rent. Compare actual eligibility and costs for <a href="report/?lane=scooter">scooters</a> or <a href="report/?lane=electric">e-bikes</a>.</p>
-      </div>
-
-      <div class="map-block">
-        <div class="map-header">
-          <div>
-            <span class="kicker">Map 1 · Real OSRM Street Geometries From 1611 Seabreeze Blvd</span>
-            <h3>${esc(MAPS.land.title)}</h3>
-          </div>
-          <a class="btn-secondary" href="${esc(MAPS.land.src)}" target="_blank" rel="noopener">Open Full-Res Map ↗</a>
+        <div class="options-stack">
+          ${[...OPTIONS].sort((a,b) => Number(carFree.has(b.id))-Number(carFree.has(a.id))).map(renderOptionCard).join('')}
         </div>
-        <button type="button" class="map-img-wrap" data-lb-src="${esc(MAPS.land.src)}" data-lb-title="${esc(MAPS.land.title)}" data-lb-cap="${esc(MAPS.land.caption)}">
-          <img src="${esc(MAPS.land.src)}" alt="${esc(MAPS.land.title)}">
-          <span class="map-zoom-badge">🔍 Click map to zoom full-screen</span>
-        </button>
-        <p class="map-caption">${esc(MAPS.land.caption)}</p>
-      </div>
-
-      <h3 style="margin:20px 0 8px;">The Quintessential Street Runs From Mango Key (All 3 Beaches &amp; Red No-Go Barriers)</h3>
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr>
-              <th>Map Pin</th>
-              <th>Destination &amp; Vibe</th>
-              <th>Bike Time</th>
-              <th>Zone</th>
-              <th>Key Rule</th>
-            </tr>
-          </thead>
-          <tbody>
-            ${MAPS.land.routes.map(r => `
-              <tr>
-                <td><strong><code>${esc(r.pin)}</code></strong></td>
-                <td><strong>${esc(r.destination)}</strong><br><small style="color:var(--sub);">${esc(r.vibe)}</small></td>
-                <td><strong>${esc(r.time)}</strong></td>
-                <td><span class="pill ${esc(r.zoneClass)}">${esc(r.zone)}</span></td>
-                <td>${esc(r.rule)}</td>
-              </tr>
-            `).join('')}
-          </tbody>
-        </table>
-      </div>
-
-      ${renderSectionOptions('land-nolicense')}
-
-      <div class="callout">
-        <strong>So What’s the Closest Thing to a Beach Golf Cart Without a Driver’s License?</strong><br>
-        • <strong>Electric trikes</strong> can carry gear. Confirm the actual vehicle, width, availability and handling before choosing one.<br>
-        • <strong>Two riders</strong> should price two separate bikes unless a passenger is explicitly allowed within the rental model’s limits.<br>
-        • <strong>Shuttles</strong> depend on service boundaries, pickup pins and wait times. <a href="report/?to=publix">See Route 40 for grocery runs</a>.
-      </div>
-    </section>
-
-    <!-- SECTION 4: PART 3 & PART 4 - STANDARD JET SKIS, WATERWAY MAP, FLOATING PORTS & OBJECTIVE LEDGER -->
-    <section class="section" id="jetski-docks">
-      <div class="section-head">
-        <span class="kicker">Parts 3 &amp; 4 · Map 2 + 9 Jet Ski &amp; Port Photos + Objective Evidence Ledger</span>
-        <h2>Standard Jet Skis, Waterway Map, Floating Ports Explained &amp; Raw Dock / Vendor Ledger</h2>
-        <p>All 7 real Jet Ski photos across every class, Map 2 with exact pickups &amp; water travel times, honest Q1–Q4 logistics, plain-English visual explanation of Floating Jet Ski Ports/Lifts, and the complete objective audit of 15+ watercraft vendors and 9 dock/marina platforms around Mango Key.</p>
-      </div>
-
-      ${renderSectionOptions('jetski-docks')}
-
-      <h3 style="margin:24px 0 8px;">Every Kind of Jet Ski &amp; Watercraft Class (Side-by-Side)</h3>
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr>
-              <th>Photo Slide</th>
-              <th>Watercraft Class</th>
-              <th>People?</th>
-              <th>Dry Storage?</th>
-              <th>Rentable in FLL?</th>
-              <th>Best Use Case</th>
-            </tr>
-          </thead>
-          <tbody>
-            ${JETSKI_CLASSES.map(c => `
-              <tr>
-                <td><strong>${esc(c.slides)}</strong></td>
-                <td><strong>${esc(c.name)}</strong></td>
-                <td>${esc(c.people)}</td>
-                <td>${esc(c.storage)}</td>
-                <td>${esc(c.rentable)}</td>
-                <td>${esc(c.bestFor)}</td>
-              </tr>
-            `).join('')}
-          </tbody>
-        </table>
-      </div>
-
-      <div class="map-block">
-        <div class="map-header">
-          <div>
-            <span class="kicker">Map 2 · Pickups P1 / P2 / P3, Speed Zones &amp; Dock-and-Dine</span>
-            <h3>${esc(MAPS.water.title)}</h3>
-          </div>
-          <a class="btn-secondary" href="${esc(MAPS.water.src)}" target="_blank" rel="noopener">Open Full-Res Map ↗</a>
-        </div>
-        <button type="button" class="map-img-wrap" data-lb-src="${esc(MAPS.water.src)}" data-lb-title="${esc(MAPS.water.title)}" data-lb-cap="${esc(MAPS.water.caption)}">
-          <img src="${esc(MAPS.water.src)}" alt="${esc(MAPS.water.title)}">
-          <span class="map-zoom-badge">🔍 Click map to zoom full-screen</span>
-        </button>
-        <p class="map-caption">${esc(MAPS.water.caption)}</p>
-      </div>
-
-      <h3 style="margin:20px 0 8px;">How Far Are the Real Jet Ski Pickups From Mango Key?</h3>
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr>
-              <th>Pin</th>
-              <th>Pickup Spot &amp; Vendor</th>
-              <th>Distance From Mango Key</th>
-              <th>Water Type</th>
-              <th>Price</th>
-              <th>What You Can Actually Do From Here</th>
-            </tr>
-          </thead>
-          <tbody>
-            ${MAPS.water.pickups.map(p => `
-              <tr>
-                <td><strong><code>${esc(p.pin)}</code></strong></td>
-                <td><strong>${esc(p.spot)}</strong></td>
-                <td><strong>${esc(p.distance)}</strong></td>
-                <td>${esc(p.waterType)}</td>
-                <td>${esc(p.price)}</td>
-                <td>${esc(p.details)}</td>
-              </tr>
-            `).join('')}
-          </tbody>
-        </table>
-      </div>
-
-      <div class="callout">
-        <strong>Key Water Travel Times From 17th St / Harbor Beach &amp; Local Waterway Reality:</strong><br>
-        ${MAPS.water.travelTimes.map(t => `• <strong>${esc(t.dest)}</strong> (${esc(t.time)}) — ${esc(t.note)}`).join('<br>')}<br>
-        • <strong>${esc(MAPS.water.fuelDock)}</strong><br>
-        • <strong>Local Waterway Note (Fort Lauderdale boater / traveler consensus):</strong> South Intracoastal yacht canals near 17th St / Las Olas are strictly 5-mph No-Wake zones (save open-throttle blasting for north of Sunrise Blvd from P3 or offshore ocean waves from P1); late-December Atlantic ocean surf can get choppy on windy days while the Intracoastal stays calm and protected.
-      </div>
-
-      <h3 style="margin:24px 0 8px;">Straight Answers to Key Jet Ski Logistics (Q1–Q4)</h3>
-      <div class="qa-grid">
-        ${JETSKI_QA.map(item => `
-          <div class="qa-card">
-            <h4>${esc(item.q)}</h4>
-            <p>${esc(item.a)}</p>
-          </div>
-        `).join('')}
-      </div>
-
-      <h3 style="margin:20px 0 8px;">What Commutes / Errands CAN a Jet Ski Support vs. CAN’T Support?</h3>
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr>
-              <th>Thing You Want to Do</th>
-              <th>Works on a Jet Ski?</th>
-              <th>Why (Zero Fluff)</th>
-            </tr>
-          </thead>
-          <tbody>
-            ${JETSKI_COMMUTE_MATRIX.map(r => `
-              <tr>
-                <td><strong>${esc(r.activity)}</strong></td>
-                <td><span class="pill ${esc(r.badgeClass)}">${esc(r.works)}</span></td>
-                <td>${esc(r.why)}</td>
-              </tr>
-            `).join('')}
-          </tbody>
-        </table>
-      </div>
-
-      <div class="opt-card" style="margin:24px 0;">
-        <div class="opt-head">
-          <div class="opt-title-block">
-            <div class="opt-meta-row">
-              <span class="pill neutral">Plain-English Visual Explainer</span>
-              <span class="pill warn">Why Bare Seawalls Scratch Jet Skis</span>
-            </div>
-            <h3>${esc(FLOATING_PORTS_INFO.title)}</h3>
-            <p class="opt-tagline">${esc(FLOATING_PORTS_INFO.explanation)}</p>
-          </div>
-        </div>
-        ${renderPhotosGrid(FLOATING_PORTS_INFO.photos, 'Floating Jet Ski Ports & Lifts')}
-      </div>
-
-      <div id="objective-ledger" style="scroll-margin-top:90px;">
-        <div class="section-head" style="margin-top:28px;">
-          <span class="kicker">Part 4 · Zero Spin · Directly Verified Online vs. Quote-Only</span>
-          <h2>Earlier watercraft and dock research</h2>
-          <p>These initial findings include older rates. Compare <a href="vendors/?mode=standard-jetski">Jet Ski offers</a> and <a href="vendors/?mode=dock">dock access</a> for later evidence, conflicts and missing quotes.</p>
-        </div>
-
-        <h3 style="margin:14px 0 8px;">A. Every Fort Lauderdale Jet Ski / Watercraft Vendor Inspected Live</h3>
-        <div class="table-wrap">
-          <table>
-            <thead>
-              <tr>
-                <th>Vendor &amp; Direct Contact</th>
-                <th>Published Online Offer</th>
-                <th>Multi-Day / Weekly Dock Delivery?</th>
-                <th>What Requires Calling / Texting to Confirm</th>
-              </tr>
-            </thead>
-            <tbody>
-              ${PWC_VENDOR_LEDGER.map(v => `
-                <tr>
-                  <td>
-                    <strong>${v.url ? `<a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.vendor)} ↗</a>` : esc(v.vendor)}</strong>
-                    <br><small style="color:var(--sub);">${esc(v.contact)}</small>
-                  </td>
-                  <td>${esc(v.publishedOffer)}</td>
-                  <td><span class="pill ${esc(v.weeklyClass)}">${esc(v.weeklyDelivery)}</span></td>
-                  <td>${esc(v.toConfirm)}</td>
-                </tr>
-              `).join('')}
-            </tbody>
-          </table>
-        </div>
-
-        <h3 style="margin:22px 0 8px;">B. Every Dock &amp; Marina Platform Swept Live Around Mango Key (1611 Seabreeze Blvd)</h3>
-        <div class="table-wrap">
-          <table>
-            <thead>
-              <tr>
-                <th>Platform Checked Live</th>
-                <th>Closest Verified Listings &amp; Real Street Walk / E-Bike From Mango Key</th>
-                <th>Published Pricing &amp; Minimum Stay</th>
-                <th>Jet Ski Lift / Floating Port?</th>
-              </tr>
-            </thead>
-            <tbody>
-              ${DOCK_PLATFORM_LEDGER.map(d => `
-                <tr>
-                  <td><strong>${d.url ? `<a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.platform)} ↗</a>` : esc(d.platform)}</strong></td>
-                  <td>
-                    ${d.closestListings.map(c => `
-                      <div style="margin-bottom:6px;">
-                        ${c.url ? `<a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.label)} ↗</a>` : `<strong>${esc(c.label)}</strong>`}
-                        ${c.dist && c.dist !== '—' ? `<br><small style="color:var(--sub);">${esc(c.dist)}</small>` : ''}
-                      </div>
-                    `).join('')}
-                  </td>
-                  <td>${esc(d.pricing)}</td>
-                  <td><span class="pill ${esc(d.liftClass)}">${esc(d.liftStatus)}</span></td>
-                </tr>
-              `).join('')}
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECTION 5: PART 5 - LICENSED-DRIVER FLEET & CHAUFFEUR OPTIONS -->
-    <section class="section" id="licensed-fleet">
-      <div class="section-head">
-        <span class="kicker">Part 5 · All 8 Fleet Photos · Licensed Drivers &amp; Chauffeur Sprinter</span>
-        <h2>Street-Legal Golf Cart (LSV), Blue Moke, 7-Seat Minivan &amp; 13-Seat VIP Sprinter</h2>
-        <p>For the licensed drivers in the group (who can chauffeur up to 5 non-drivers in the golf cart or 6–7 in the minivan) — plus the <strong>13-passenger VIP Chauffeur Mercedes Sprinter</strong> where nobody in the family has to drive.</p>
-      </div>
-
-      ${renderSectionOptions('licensed-fleet')}
-
-      <h3 style="margin:24px 0 8px;">Side-by-Side Fleet Pricing &amp; Policy Comparison (Latitude Key Official Amenity Rates)</h3>
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr>
-              <th>Option</th>
-              <th>Capacity</th>
-              <th>Full-Week (7 Days)</th>
-              <th>Shorter-Stay Pricing</th>
-              <th>Deposit &amp; Refund Policy</th>
-              <th>Highway / Miami?</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><strong>6-Passenger Street-Legal Golf Cart (LSV)</strong></td>
-              <td>6 people max (2 front + 2 mid + 2 rear-facing)</td>
-              <td><strong>$1,050</strong> ($150/day)</td>
-              <td>1d: $195 · 2d: $185/d · 3d: $175/d · 4d: $165/d</td>
-              <td>$250 refundable deposit · Rental non-refundable once paid</td>
-              <td><span class="pill bad">No</span> (≤35 mph roads only; 20–25 mph max)</td>
-            </tr>
-            <tr>
-              <td><strong>Exclusive Blue Moke (Electric LSV)</strong></td>
-              <td>4 people max (2 front + 2 rear bench)</td>
-              <td><strong>$1,400</strong> ($200/day)</td>
-              <td>1d: $300 · 2d: $275/d · 3d: $250/d · 4d: $225/d</td>
-              <td>$250 refundable deposit · Rental non-refundable once paid</td>
-              <td><span class="pill bad">No</span> (≤35 mph roads only; 20–25 mph max)</td>
-            </tr>
-            <tr>
-              <td><strong>Toyota Sienna Minivan (Self-Drive)</strong></td>
-              <td>7–8 people + luggage/stroller/folded scooters</td>
-              <td><strong>$1,000</strong> (weekly special — $50 less than golf cart!)</td>
-              <td>$250/day (2-day min); $135/day after 7d</td>
-              <td>$250 refundable deposit · Min driver age 25+</td>
-              <td><span class="pill good">Yes</span> (FLL, Miami, I-95, A/C, LATCH)</td>
-            </tr>
-            <tr>
-              <td><strong>13-Passenger VIP Mercedes Sprinter (Chauffeur)</strong></td>
-              <td>13 people (ENTIRE 10-person family together!)</td>
-              <td>Hourly charter</td>
-              <td><strong>$295 first hr</strong> + <strong>$250/extra hr</strong></td>
-              <td>Quoted per trip (2-hr min to Delray; MIA/FLL/Miami)</td>
-              <td><span class="pill good">Yes</span> (private chauffeur, leather, TV)</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      <h3 style="margin:22px 0 8px;">Low-speed vehicles · routes to check</h3>
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr>
-              <th>Destination From Mango Key (1611 Seabreeze Blvd)</th>
-              <th>Drive Time in Cart</th>
-              <th>Posted Road Speed</th>
-              <th>Verdict</th>
-              <th>Notes</th>
-            </tr>
-          </thead>
-          <tbody>
-            ${LSV_SPEED_ROUTES.map(r => `
-              <tr>
-                <td><strong>${esc(r.dest)}</strong></td>
-                <td>${esc(r.time)}</td>
-                <td>${esc(r.speed)}</td>
-                <td><span class="pill ${esc(r.cls)}">${esc(r.verdict)}</span></td>
-                <td>${esc(r.note)}</td>
-              </tr>
-            `).join('')}
-          </tbody>
-        </table>
-      </div>
-
-      <div class="callout warn">
-        <strong>LSV Parking Rules &amp; Local Third-Party Comparison:</strong><br>
-        • <strong>Parking:</strong> An LSV MUST park in a normal, full-sized legal car parking space — you CANNOT pull it onto a sidewalk, grass median, or beach boardwalk entrance. Metered / Pay-By-Phone beach parking applies just like a regular car (or use resort valet at Pier Sixty-Six / Marriott / B Ocean when dining there).<br>
-        • <strong>Price and access</strong> · The lower-priced Prime contract excludes state roads. Check the <a href="report/?lane=carts">cart comparison</a> and <a href="https://github.com/prateekarora090/fl-beach-stays-2026/blob/main/research/p0/road.md">FDOT inventory</a> before relying on a posted limit.
-      </div>
-
-      <div class="check-list">
-        <h3>5-Question Checklist Before Adding a Street-Legal Golf Cart</h3>
-        <ol>
-          ${LSV_CHECKLIST.map(item => `<li>${esc(item)}</li>`).join('')}
-        </ol>
-      </div>
-    </section>
-
-    <!-- SECTION 6: PART 6 - WALKING, FREE & PUBLIC TRANSIT, ON-DEMAND RIDES & BABY CAR SEATS -->
-    <section class="section" id="transit-rides">
-      <div class="section-head">
-        <span class="kicker">Part 6 · Zero-Driving Mobility, Water Taxi, Free Shuttles &amp; Baby Car Seats</span>
-        <h2>Walking, Free &amp; Public Car-Free Transit, Uber Family, Baby Safety &amp; Delivery</h2>
-        <p>Every zero-driving way to explore Fort Lauderdale, Aventura, Hollywood Broadwalk, and Miami right outside Mango Key — plus the critical baby car-seat plan since Fort Lauderdale does not reliably offer Uber Car Seat.</p>
-      </div>
-
-      ${renderSectionOptions('transit-rides')}
-    </section>
-
-    <!-- SECTION 7: SCENARIO SHOWDOWN, HOUSE CONTEXT & OPTIONAL NOTES -->
-    <section class="section" id="scenarios">
-      <div class="section-head">
-        <span class="kicker">Part 7 · Quick Decision Cheat Sheet</span>
-        <h2>Scenario Showdown: Which Option to Grab for Each Activity</h2>
-        <p>Use this quick matrix all week so anyone in the family instantly grabs the right option for coffee, beach exploring, Indian food on Las Olas, WFH Jet Ski breaks, dock-and-dine lunches, groceries, or New Year’s Eve.</p>
-      </div>
-
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr>
-              <th>What You Feel Like Doing From Mango Key</th>
-              <th>#1 Best Choice</th>
-              <th>Backup Choice</th>
-              <th>Why NOT the Others?</th>
-            </tr>
-          </thead>
-          <tbody>
-            ${SCENARIO_SHOWDOWN.map(s => `
-              <tr>
-                <td><strong>${esc(s.scenario)}</strong></td>
-                <td><strong style="color:var(--teal-dark);">${esc(s.best)}</strong></td>
-                <td>${esc(s.backup)}</td>
-                <td>${esc(s.whyNot)}</td>
-              </tr>
-            `).join('')}
-          </tbody>
-        </table>
-      </div>
-
-      <h3 style="margin:26px 0 8px;">Trip Context Snapshot for Non-Drivers: Booked Mango Key vs. The Broadwalk House</h3>
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr>
-              <th>Factor</th>
-              <th>Mango Key (Booked · 1611 Seabreeze Blvd, Fort Lauderdale)</th>
-              <th>The Broadwalk House (Reference · 320 Polk St, Hollywood Beach)</th>
-            </tr>
-          </thead>
-          <tbody>
-            ${HOUSE_COMPARISON.map(h => `
-              <tr>
-                <td><strong>${esc(h.factor)}</strong></td>
-                <td>${esc(h.mangoKey)}</td>
-                <td>${esc(h.broadwalk)}</td>
-              </tr>
-            `).join('')}
-          </tbody>
-        </table>
-      </div>
-
-      <details class="vendor-details" style="margin-top:22px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 20px;">
-        <summary style="background:#f3f7f5;">
-          <span>Optional Reference: Rough Weekly Budget Rollup &amp; Draft Inquiry Notes (Starting Points Only)</span>
-          <span>▾</span>
-        </summary>
-        <p class="vendor-disclaimer">These estimates and draft inquiry messages were compiled during initial research as optional starting points for future planning or follow-up agents — NOT mandatory steps or exclusive vendor endorsements.</p>
-
-        <div class="table-wrap" style="margin:12px 0;">
-          <table>
-            <thead>
-              <tr>
-                <th>Item</th>
-                <th>Example Setup</th>
-                <th>Estimated Full-Week Cost</th>
-              </tr>
-            </thead>
-            <tbody>
-              ${BUDGET_ESTIMATE.map(b => `
-                <tr>
-                  <td><strong>${esc(b.item)}</strong></td>
-                  <td>${esc(b.setup)}</td>
-                  <td><strong>${esc(b.cost)}</strong></td>
-                </tr>
-              `).join('')}
-            </tbody>
-          </table>
-        </div>
-
-        <h4 style="font-family:var(--serif);font-size:18px;margin:16px 0 6px;">Optional Copy-Paste Inquiry Templates (If You Decide to Message Any Provider)</h4>
-        ${OUTREACH_TEMPLATES.map(t => `
-          <div class="template-card">
-            <strong>${esc(t.title)}</strong>
-            <div style="font-size:12.5px;color:var(--sub);margin-top:2px;">Target: ${esc(t.recipient)}</div>
-            <pre>${esc(t.text)}</pre>
-          </div>
-        `).join('')}
+        <details id="objective-ledger">
+          <summary>Earlier sketches and dock photos</summary>
+          <p>These sketches predate the route and launch checks. Use the <a href="../commute-map/">current map</a> and <a href="vendors/?mode=dock">dock research</a> for decisions.</p>
+          ${renderPhotosGrid(ALL_PHOTOS.filter(photo => !OPTIONS.some(o=>o.photos.some(p=>p.src===photo.src))), 'Archive')}
+          <button type="button" class="btn-secondary" id="btn-open-all-photos">Browse all photos</button>
+        </details>
       </details>
-    </section>
-
-    <!-- SECTION 8: FAMILY VOTING BOARD -->
-    <section class="section" id="vote">
-      <div id="vote-mount">${renderVoteBoardHtml()}</div>
-    </section>
+      <details id="vote">
+        <summary>Family vote</summary>
+        <div id="vote-mount">${renderVoteBoardHtml()}</div>
+      </details>
+    </div>
   `
-
   bindEvents()
+  showLinkedSection()
 }
+
+// Existing vote, option and topic bookmarks work even when research is folded.
+function showLinkedSection() {
+  const fragment = location.hash.slice(1)
+  if (!fragment) return
+  const alias = { laws:'land-nolicense', scenarios:'transit-rides', 'water-group':'opt-seadoo-switch', 'licensed-fleet':'opt-golf-cart-6seat' }
+  const id = Object.hasOwn(alias,fragment) ? alias[fragment] : fragment
+  const target = document.getElementById(id)
+  if(!target) return
+  if(id.startsWith('opt-')) {
+    if(!optionMatches(OPTIONS.find(o=>o.id===target.dataset.optId))) {
+      activeFilter='all'
+      searchQuery=''
+      document.getElementById('search-input').value=''
+      applyFiltersToDom()
+    }
+    target.querySelector('details').open=true
+  }
+  for(let parent=target;parent;parent=parent.parentElement) {
+    if(parent.tagName==='DETAILS') parent.open=true
+  }
+  target.scrollIntoView({block:'start',behavior:'instant'})
+}
+window.addEventListener('hashchange',showLinkedSection)
 
 function openLightbox(items, startIndex = 0) {
   lbItems = items && items.length ? items : ALL_PHOTOS
@@ -947,7 +309,7 @@ function renderLightboxFrame() {
       <div class="lb-top">
         <div>
           <small>${esc(item.group || 'Mango Key Commute Guide')} · ${lbIndex + 1} / ${lbItems.length}</small>
-          <div style="font-weight:700;font-size:16px;margin-top:2px;">${esc(item.title || '')}</div>
+          <div style="font-weight:700;font-size:16px;margin-top:2px;">${esc(photoCaption(item))}</div>
         </div>
         <div style="display:flex;gap:8px;align-items:center;">
           <a class="lb-raw" href="${esc(item.src)}" target="_blank" rel="noopener">Open Full Resolution ↗</a>
@@ -956,11 +318,11 @@ function renderLightboxFrame() {
       </div>
       <div class="lb-stage">
         ${lbItems.length > 1 ? `<button type="button" class="lb-nav prev" id="lb-prev-btn" aria-label="Previous photo">‹</button>` : ''}
-        <img src="${esc(item.src)}" alt="${esc(item.caption)}">
+        <img src="${esc(item.src)}" alt="${esc(photoCaption(item))}">
         ${lbItems.length > 1 ? `<button type="button" class="lb-nav next" id="lb-next-btn" aria-label="Next photo">›</button>` : ''}
       </div>
       <div class="lb-foot">
-        <p>${esc(item.caption)}</p>
+        <p>Reference image only. Check the specific rental and its limits in the vendor list.</p>
       </div>
     </div>
   `
@@ -1206,6 +568,7 @@ onVotesChange(() => {
   if (status) {
     const voter = getActiveVoter()
     const visible = OPTIONS.filter(optionMatches).length
+    const reset = document.getElementById('btn-reset-filter')
     status.innerHTML = `
       <span id="visible-count">Showing <strong>${visible}</strong> of ${OPTIONS.length} options</span>
       <span>·</span>
@@ -1214,6 +577,7 @@ onVotesChange(() => {
         : `<button type="button" class="text-btn" id="btn-bar-signin" style="color:var(--teal);font-weight:700;">Sign in to vote ↗</button>`
       }
     `
+    if (reset) status.append(reset)
     document.getElementById('btn-bar-signin')?.addEventListener('click', () => openVoterDialog())
   }
 })

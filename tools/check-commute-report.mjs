@@ -20,6 +20,11 @@ for(const path of ['public/commute-map/index.html',root+'index.html',root+'vendo
 }
 for(const [,key] of app.matchAll(/evidence\('([\w-]+)'\)/g)) assert.ok(byId.has(key),key)
 for(const file of ['ride','routes','road','review']) assert.ok(existsSync('research/p0/'+file+'.md'))
+const holiday=places.find(p=>p.id==='holiday_beach')
+assert.equal(chooseLane(holiday,'pair'),'access')
+assert.ok(lanes.access[3].includes('holiday-walk'))
+assert.match(decision(holiday,'pair').reason,/Holiday Drive/)
+assert.deepEqual(lanes.jetski[3],['jetskifl-pair','jetskifl-single','bouyah-marriott'])
 for(const p of places){
   for(const profile of ['pair','group','stroller','mobility']){
     assert.ok(Object.hasOwn(lanes,chooseLane(p,profile)),p.id)

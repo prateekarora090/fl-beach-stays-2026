@@ -819,3 +819,54 @@ dialog::backdrop { background: rgba(10, 22, 28, 0.82); backdrop-filter: blur(4px
   .law-grid, .qa-grid, .param-grid, .photo-grid.pair { grid-template-columns: 1fr; }
   .roster-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+
+/* Lead with decisions. The underlying directory stays available from bookmarks. */
+.intro {margin:clamp(25px,4vw,54px) auto 28px}
+.intro p,.topic {font-size:13px;font-weight:700;letter-spacing:.04em;color:var(--teal)}
+.intro h1 {text-wrap:balance;font-size:clamp(32px,4.2vw,58px);margin-top:7px}
+.answers {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;gap:18px}
+.answers section {display:flex;flex-direction:column;background:white;padding:clamp(18px,2vw,27px);border:1px solid var(--line);border-top:4px solid var(--teal);border-radius:12px;gap:14px}
+.answers section:nth-child(2) {border-top-color:#af652f}
+.answers section:nth-child(3) {border-top-color:#366d8b}
+.answers h2 {font-size:clamp(25px,2.3vw,32px);text-wrap:balance}
+.answers p {color:#354f58;line-height:1.51;text-wrap:pretty}
+.answers b {color:var(--ink)}
+.topic {display:flex;align-items:baseline;gap:10px;letter-spacing:0;font-size:15px}
+.topic span {font-size:12px;letter-spacing:.06em;color:var(--sub)}
+.answer-link {text-decoration:underline;text-underline-offset:4px;text-decoration-color:#80b4a9}
+.answers details {border-top:1px solid var(--line);padding-top:13px;font-size:14px}
+#app :is(section,details,article,header)[id] {scroll-margin-top:88px}
+#app summary {cursor:pointer;color:var(--teal-dark);font-weight:650}
+#app summary:focus-visible {outline:3px solid #dc802a;outline-offset:4px}
+.answers details p,.more details p {margin-top:10px}
+.more {margin:24px 0 18px}
+.more>details {border-top:1px solid var(--line);padding:13px 2px}
+.more .options-stack {display:grid;grid-template-columns:1fr 1fr;align-items:start;gap:10px;margin-bottom:14px}
+.more .opt-card {border-radius:10px;padding:14px 18px;box-shadow:none;min-width:0}
+.more .opt-gallery {margin-top:15px}
+.more .hero-actions {align-items:center;gap:18px}
+.more .filter-dock {position:static}
+.more .vote-board {margin-top:15px}
+.site-footer {margin-top:9px}
+@media(min-width:921px) {
+  .answers:not(:has(details[open])) {align-items:stretch}
+  .answers .answer-link {margin-top:auto}
+}
+@media(max-width:920px) {
+  .answers,.more .options-stack {grid-template-columns:1fr;gap:13px}
+  #app.wrap {max-width:690px}
+  .answers section {gap:9px}
+  .intro {margin-bottom:20px}
+  .site-header {position:static}
+  .site-header .bar {gap:6px;justify-content:space-between}
+  #app :is(section,details,article,header)[id] {scroll-margin-top:10px}
+}
+@media(max-width:570px) {
+  .main-nav {justify-content:space-between;width:100%;gap:7px}
+  .brand {font-size:19px}
+  .site-header .bar {padding:6px 5px 9px}
+  .intro {margin:19px 5px}
+  .answers p {font-size:15px}
+  .intro p {font-size:12px}
+}
+@media(prefers-reduced-motion:reduce) {html {scroll-behavior:auto}}
