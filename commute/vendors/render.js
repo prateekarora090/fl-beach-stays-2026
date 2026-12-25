@@ -15,7 +15,7 @@ function evidence(row) {
     ${price?.parts ? `<dl class="parts">${Object.entries(price.parts).map(([name,amount]) =>
       `<div><dt>${esc(name)}</dt><dd>${money(amount)}</dd></div>`).join('')}</dl>` : ''}
     ${checks.map(c => `<div class="check"><a href="${esc(c.url)}" target="_blank" rel="noopener noreferrer">${kinds[c.kind]} · ${esc(new URL(c.url).hostname.replace(/^www\./,''))} ↗</a>
-      <small>${checkedAt(c.checkedAt)}</small><p>${esc(c.note)}</p></div>`).join('')}
+      <small>${checkedAt(c.checkedAt)}${c.review==='challenger'?' · Found by independent reviewer':''}</small><p>${esc(c.note)}</p></div>`).join('')}
     </details>`
 }
 function badge(row) {
@@ -32,6 +32,7 @@ function card(row, selected) {
     <div class="mode">${modeLinks(row)}</div>
     <div class="price">${cost(row.price)}</div>
     <div class="stamp">${kinds[first.kind]} · ${checkedAt(first.checkedAt)}</div>
+    ${row.checks.some(c=>c.review==='repeat')?'<small>Independent recheck · see scope below</small>':row.checks.some(c=>c.review==='challenger')?'<small>Independent reviewer’s alternative</small>':''}
     <dl class="trade">
       <dt>Benefit</dt><dd>${esc(row.pro)}</dd>
       <dt>Constraint</dt><dd>${esc(row.con)}</dd>
