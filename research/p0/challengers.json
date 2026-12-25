@@ -163,5 +163,36 @@
         "note": "Independent review · Reservation page mentions holiday operations and child seats on request. No slot or route-specific cost confirmed."
       }
     ]
+  },
+  {
+    "id": "eta-wheelchair",
+    "vendor": "Essential Transport Assistance",
+    "modes": [
+      "uber-baby-delivery"
+    ],
+    "product": "Wheelchair van · door-through-door errands with one companion",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 110,
+      "unit": "1 local wheelchair trip · one way from, plus surcharges"
+    },
+    "pro": "Provider offers lift-equipped vehicles, one companion and grocery errands. An alternative if both bus wheelchair spaces are occupied.",
+    "con": "Holiday, weekend, stairs, mileage and waiting can raise the price. A chair is different from a scooter, and this service has no confirmed holiday slot.",
+    "next": "Confirm mobility device, safe securement, time window, companion and both directions. Get a full local quote including wait time.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:25:42Z",
+        "url": "https://www.essentialtransportassistance.com/wheelchair-transportation",
+        "note": "Independent review · Starts at $110 locally, quoted by distance. Includes one companion and first 15 minutes of pickup waiting."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:25:42Z",
+        "url": "https://www.essentialtransportassistance.com/services",
+        "note": "Independent review · Advertises groceries, pharmacy and personal errands. No live capacity check."
+      }
+    ]
   }
 ]
