@@ -1,23 +1,28 @@
 // Exercise the standalone widget offline, using only elements present in its HTML.
 import assert from 'node:assert/strict'
-import { readFileSync } from 'node:fs'
+import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs'
+import path from 'node:path'
 import { runInNewContext } from 'node:vm'
 
 const file = 'public/commute-map/index.html'
 const html = readFileSync(file, 'utf8')
 const script = html.match(/<script>([\s\S]*?)<\/script>/)?.[1]
 assert.ok(script, 'Missing inline map script')
+assert.ok(!html.includes('**'), 'Raw markdown ** found inside commute-map HTML')
 
 // Minimal DOM for the map renderer. Layout and actual SVG appearance need a browser.
 function element() {
   return {
-    style: {}, children: [], attrs: {}, classList: { contains: () => false, toggle() {} },
+    style: {}, children: [], attrs: {}, dataset: {}, classList: { contains: () => false, toggle() {} },
     set innerHTML(value) { this.html = value; this.children = [] },
     get innerHTML() { return this.html },
     setAttribute(key, value) { this.attrs[key] = value },
     addEventListener(type, handler) { this[type] = handler },
-    appendChild(child) { this.children.push(child) },
+    appendChild(child) { this.children.push(child); return child },
+    querySelector() { return element() },
     querySelectorAll() { return [] },
+    showModal() { this.open = true },
+    close() { this.open = false },
     getBBox() { return { width: 80 } }
   }
 }
@@ -31,9 +36,35 @@ const document = {
   documentElement: element(), getElementById: get, createElement: element, createElementNS: element,
   querySelectorAll: selector => selector === '#filterBar button' ? filters : []
 }
-const { PLACES, GEO, QUICK_IDS } = runInNewContext(
-  script + '\n;({ PLACES, GEO, QUICK_IDS })', { document, window: {} }, { filename: file }
+const { PLACES, GEO, QUICK_IDS, STREET_SEGMENTS } = runInNewContext(
+  script + '\n;({ PLACES, GEO, QUICK_IDS, STREET_SEGMENTS })', { document, window: {} }, { filename: file }
 )
+
+// Verify all 12 Street View JPEGs exist on disk and every segment hover/modal works cleanly!
+const svDir = 'public/commute-map/streetview'
+const diskSv = readdirSync(svDir).filter(f => f.endsWith('.jpg')).sort()
+assert.equal(diskSv.length, 12, `Expected 12 Street View JPEGs, found ${diskSv.length}`)
+const usedSv = new Set()
+assert.equal(STREET_SEGMENTS.length, 10, `Expected 10 interactive Street View segments, got ${STREET_SEGMENTS.length}`)
+for (const seg of STREET_SEGMENTS) {
+  for (const ph of seg.photos) {
+    const full = path.join('public/commute-map', ph.img)
+    assert.ok(existsSync(full) && statSync(full).size > 10000, `Missing or tiny Street View image: ${ph.img}`)
+    usedSv.add(path.basename(ph.img))
+  }
+}
+assert.deepEqual([...usedSv].sort(), diskSv, 'Every Street View JPEG on disk must be wired into STREET_SEGMENTS')
+const hitPaths = get('svHitLayer').children.filter(c => c.attrs.class === 'sv-hit')
+assert.equal(hitPaths.length, STREET_SEGMENTS.length, 'Missing SVG hover hit paths')
+for (const hit of hitPaths) {
+  hit.mouseenter()
+  assert.ok(get('svPopover').innerHTML.includes('streetview/'), 'Hover popover missing Street View image')
+  assert.doesNotMatch(get('svPopover').innerHTML, /undefined|NaN/)
+  hit.click({})
+  assert.ok(get('svModal').open && get('svModal').innerHTML.includes('Open in Google Street View'), 'Click modal failed')
+  get('svModal').close()
+  hit.mouseleave()
+}
 const ids = Array.from(PLACES, p => p.id)
 assert.equal(new Set(ids).size, ids.length, 'Duplicate destination IDs')
 assert.ok(ids.length && filters.length && QUICK_IDS.length, 'Missing map destinations or controls')
