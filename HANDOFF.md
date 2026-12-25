@@ -1,6 +1,6 @@
-# Local / Non-Remote Conversation Handoff (Bot-Gated OTA & Arbitrage Queue)
+# Lodging research archive
 
-**Before adding a house**, read [AGENTS.md](AGENTS.md) and [house registration](HOUSE_REGISTRATION.md). Research can proceed independently. Stays edits need explicit approval. Only Broadwalk, Villa Del Sol and Gritz Carlton are Top Picks. Southern Exposure is a Candidate. Beachside Bungalow is the approved connected duplex. Other split plans stay in Two units unless separately authorized. Run `node tools/check-release.mjs` before merging.
+**Mango Key is booked.** For current work read [AGENTS.md](AGENTS.md) and [COMMUTE_HANDOFF.md](COMMUTE_HANDOFF.md). This is a history of the housing search. Older shortlists, search tasks and publishing instructions below describe earlier stages. For current Stays rules see [house registration](HOUSE_REGISTRATION.md) and [deployment](FAMILY_GUIDE.md#deployment).
 
 This file lists the exact websites and URLs that blocked our remote sandbox browser with CAPTCHAs / WAF challenges on **Dec 12–13, 2026** (never bypassed), plus the active search brief so any local or remote session can pick up seamlessly.
 
@@ -92,7 +92,7 @@ Check across **Dec 26–Jan 1 (6 nts)**, **Dec 26–Jan 2 (7 nts Sat–Sat)**, *
 1. Add any new verified property's photo URLs to `fetch_new_photos.py` and run `python3 fetch_new_photos.py`.
 2. Add/update its entry, arbitrage rows, and editorial card in `build_master_data.py` / `editorial_content.py` and run `python3 build_master_data.py`.
 3. Run `python3 build_shareable.py` to refresh the offline single-file HTML.
-4. Commit & push `main`, then sync `public/` to `gh-pages` so the live GitHub Pages site updates automatically.
+4. Follow the [current PR and deployment procedure](FAMILY_GUIDE.md#deployment).
 
 ## 3. Dec 13, 2026 — Lively City-Proximate & Walkable Beach-Village Vrbo Sweep ($10k–$26.5k)
 - Completed a 100%-capture live Chrome Vrbo sweep (zero bot blocks) across 12 lively city-proximate and walkable beach-village hubs (30 search pages across Dec 26–Jan 1, Dec 26–Jan 2, and Dec 27–Jan 2, `adults=9`, `children=1_1`, `4+ BR`): Miami Beach, Hollywood Beach, Fort Lauderdale, Delray/Palm Beach, Pinellas, Sarasota/AMI, Naples/FMB, Jax/Neptune, NSB/Daytona, Seaside, Rosemary/Inlet Beach, and Gulf Place.
