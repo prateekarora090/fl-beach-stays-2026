@@ -49,18 +49,34 @@ for (const p of PLACES) {
 
 const rows = () => Array.from(get('tableBody').innerHTML.matchAll(/<tr [^>]*data-id="([^"]+)"/g), m => m[1])
 assert.deepEqual(rows(), ids)
-for (const mode of ['modeWalk', 'modeBike']) {
+for (const mode of ['modeWalk', 'modeAda', 'modeEbike', 'modeBike']) {
   get(mode).click()
   assert.equal(get('bikeInfraLayer').style.display === 'none', mode === 'modeWalk')
   for (const [i, p] of PLACES.entries()) {
     get('pinsLayer').children[i].click()
     const detail = get('detailContent').innerHTML
     assert.doesNotMatch(detail, /undefined|NaN/)
-    for (const value of [p.name, p.walkTime, p.bikeTime, p.stroller, p.bikeLabel]) {
+    for (const value of [p.name, p.walkTime, p.adaTime, p.ebikeTime, p.bikeTime, p.stroller, p.bikeLabel]) {
       assert.ok(value && detail.includes(value), `Incomplete details: ${mode} / ${p.id}`)
     }
-    assert.ok(get('activeRouteLayer').children.some(n => n.attrs.d === GEO.routes[p.id]),
+    const expectedPrimary = (p.id === 'beach_park' && (mode === 'modeEbike' || mode === 'modeBike'))
+      ? GEO.routes.beach_park_road
+      : GEO.routes[p.id]
+    assert.ok(get('activeRouteLayer').children.some(n => n.attrs.d === expectedPrimary),
       `Missing highlighted route: ${mode} / ${p.id}`)
+    const purple = get('activeRouteLayer').children.filter(n => n.attrs.stroke === '#7c3aed').map(n => n.attrs.d)
+    if (p.altKind === 'promenade') {
+      if (mode === 'modeEbike') {
+        assert.deepEqual(purple, [], `E-Bike mode must not draw purple promenade for ${p.id}`)
+        assert.ok(detail.includes('NO Motorized E-Bikes / E-Trikes'), `Missing Wave Wall e-bike warning: ${p.id}`)
+      } else if (mode === 'modeAda' || mode === 'modeBike') {
+        assert.deepEqual(purple, [p.sepAlt.routePath], `Missing trimmed purple promenade: ${mode} / ${p.id}`)
+        if (p.id !== 'las_olas') assert.ok(!p.sepAlt.routePath.includes('655,39'), `Promenade overshoots to Las Olas: ${p.id}`)
+      }
+    }
+    if (p.altKind === 'drawbridge' && mode !== 'modeWalk') {
+      assert.deepEqual(purple, [GEO.bikeInfra.drawbridgeSidewalk], `Missing purple drawbridge highlight: ${mode} / ${p.id}`)
+    }
   }
 }
 for (const filter of filters) {
@@ -73,4 +89,4 @@ for (const filter of filters) {
 get('resetBtn').click()
 assert.deepEqual(rows(), ids)
 assert.equal(get('activeRouteLayer').children.length, 0)
-console.log(`Verified Walk and Bike for ${ids.length} stops, pin geometry, filters and reset.`)
+console.log(`Verified Walk, ADA Scooter, E-Bike and Pedal Bike for ${ids.length} stops, pin geometry, promenade legality, drawbridge overlays, filters and reset.`)
