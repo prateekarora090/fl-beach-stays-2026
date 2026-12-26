@@ -1,5 +1,5 @@
 import {readFileSync, writeFileSync, readdirSync} from 'node:fs'
-import {answers,notes} from '../public/commute/answers.js'
+import {answers,modeNotes} from '../public/commute/answers.js'
 import {files,modes} from '../public/commute/vendors/registry.js'
 import {Script} from 'node:vm'
 import {resolve} from 'node:path'
@@ -18,8 +18,6 @@ const registry=simple(read('vendors/registry.js')).replace("const url='../'+pic.
 function codeFor(type){
   let body=type==='report'?simple(read('report/model.js'))+'\n'+simple(read('report/report.js')).replace(/const load = async file=>\{[\s\S]*?\n\}/,"const load=async file=>parent.tripData.network[file]").replace('src="../../commute-map/streetview/sv_${photo}.jpg"','src="${parent.tripData.img[\'sv_\'+photo+\'.jpg\']}"'):simple(read('vendors/render.js'))+'\n'+simple(read('vendors/vendors.js'))
   body=(type==='report'?shared+'\n':'')+registry+'\n'+body.replace(/history\.replaceState\([^\n]+/g,'').replaceAll('location.','offlineAddress.')
-  // Keep the actual mode when leaving a comparison. The original vote target can be a different mode.
-  body=body.replaceAll("(related[groupModes[0]]||groupModes[0])","groupModes[0]").replaceAll("(related[mode]||mode)","mode")
   new Script(body)
   return body
 }
@@ -53,7 +51,7 @@ const portableAnswers=answers.replace(/src="((?:gear|photos)\/[\w.-]+\.(jpg|webp
   return 'data-road="'+name+'"'
 })
 if(portableAnswers.includes('src="../'))throw Error('Local image dependency in offline answers')
-const logic=String.raw`
+const logic=simple(read('timing.js'))+'\ninitDecisionTime(document);\n'+String.raw`
 const modal=document.getElementById("tool"),pane=document.getElementById("view")
 for(const img of document.querySelectorAll('img[data-gear]'))img.src=tripData.gear[img.dataset.gear]
 for(const img of document.querySelectorAll('img[data-road]'))img.src=tripData.img[img.dataset.road]
@@ -89,15 +87,7 @@ new Script(logic)
 const nav='<nav class="preview-links" aria-label="Explore"><a href="../commute-map/">Route map</a><a href="report/">Trip planner</a><a href="vendors/">Compare rentals</a></nav>'
 const escape=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
 const options='<details id="options"><summary>Explore transport modes</summary><div class="inside">'+Object.entries(modes).map(([id,name])=>{
-  const note=notes[id]||({
-    'pedal-bike':'See the bike rental and crossing instructions above. Stock and delivery are separate from passport acceptance.',
-    'group-charter':'Private rentals require an approved operator and a check of total capacity, boarding and safety.',
-    'group-van':'A licensed driver, a suitable rear-facing seat and adequate luggage room are essential.',
-    'airport-van':'An airport price may apply only to hotels. Match both endpoints and the seat before relying on it.',
-    dock:'No verified near-house match between a rentable ski and a permitted berth.',
-    paddle:'The Birch lagoon is separated from the Intracoastal. Other water launches may have passing motorboats.',
-    'mini-boat':'Las Olas Boat & Paddle limits trips to sightseeing, with no passenger stops.'
-  })[id]
+  const note=modeNotes[id]
   if(!note)throw Error('Missing portable mode '+id)
   return '<details id="opt-'+id+'"><summary>'+escape(name)+'</summary><p>'+escape(note)+'</p><a href="vendors/?mode='+id+'">Compare all offers ↗</a></details>'
 }).join('')+'</div></details>'

@@ -5917,6 +5917,13 @@
     "checks": [
       {
         "kind": "checkout",
+        "checkedAt": "2026-12-26T17:28:00Z",
+        "url": "https://fareharbor.com/embeds/book/jetskifl/items/318903/availability/-90368117/book/?flow=597819&full-items=yes",
+        "review": "repeat",
+        "note": "Checked again for two solo skis, Sun Dec 27 from 1:40 to 2:40 pm. Same $322.50 including fees and $300 refundable security per ski at check-in. No voluntary refund inside 24 hours. Price check only."
+      },
+      {
+        "kind": "checkout",
         "checkedAt": "2026-12-26T17:03:00Z",
         "url": "https://fareharbor.com/embeds/book/jetskifl/items/318903/availability/-90368117/book/?flow=597819&full-items=yes",
         "review": "repeat",

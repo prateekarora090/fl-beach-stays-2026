@@ -1,4 +1,4 @@
-import {money} from '../vendors/registry.js'
+import {money} from '../vendors/registry.js?v=weekend4'
 
 // A lane is an editorial comparison set. All prices and offer statuses come from the live registry.
 export const lanes = {
@@ -28,7 +28,7 @@ export const lanes = {
   jetski: ['Jet skis · two','Inland, Atlantic or guided tour','Dec 28 for two skis. Monday seas forecast at 4–6 ft in the Dec 26 bulletin. GalleryONE is inland. Doctor Jetski offers a bounded Atlantic ride. Blue Moon may reach the ocean on a two-hour tour. Security and ID terms differ.', ['jetskifl-pair','doctor-ocean','blue-moon-ocean']],
   ocean: ['Atlantic options','Different durations and departure points','Two skis on Dec 28. The 30 and 60 minute options are at Ocean Sky. Blue Moon starts at George English Park. Ocean conditions can cancel any ride.', ['doctor-ocean-half','doctor-ocean','blue-moon-ocean']],
   jetgroup: ['Four on jet skis','Compare seating before cost','One driver per ski. Jet Ski FL lists 350 lb combined. Blue Moon advertises 490 lb, above the older 400 lb proposal. Check the specific machine. No confirmed rider swaps.', ['jetskifl-double-pair','jetskifl-four','blue-moon-ocean-four']],
-  waterid:['Jet ski ID','Which operator accepts a passport?','Dec 29, two solo riders. Localbird explicitly names passports for drivers but hides the launch. Doctor accepts passports to rent. Jan 1, 1988 or later needs photo ID plus boating proof. Earlier birthdays face a driver’s license rule. GalleryONE specifies photo ID. Security and taxes differ.', ['localbird-pair','doctor-tue','jetskifl-tue']],
+  waterid:['Jet ski ID','Which operator accepts a passport?','Dec 29, two solo riders. Localbird explicitly names passports for drivers but hides the launch. Doctor accepts passports to rent. Jan 1, 1988 or later needs photo ID plus boating proof. Earlier birthdays face a driver’s license rule. GalleryONE accepted passports for the weekend inquiry. Recheck for Tuesday. Security and taxes differ.', ['localbird-pair','doctor-tue','jetskifl-tue']],
   charterskis:['Charters with skis','Can a crewed boat include the ride?','Published four-hour boat prices. Bahia Mar lists equipment, Hollywood’s Prestige includes a ski, and the Azimut charges extra. No holiday, infant or operator clearance. Deposits are separate.', ['astondoa-bahia','prestige-hollywood','azimut-four']],
   charter: ['Nearby marinas','Boat boarding with possible jet skis','Crewed boat listings. Ski use, launch site, holiday pricing and baby arrangements remain unresolved. No independent rental verified at these docks.', ['galeon-bahia','ferretti-pier','intermarine-bahia']],
   park: ['State park bikes','One-hour outing inside Birch','Dec 30 at 10:30 am. Government photo ID held. Entry and bus add $6 per adult. The shared loop can close for flooding.', ['birch-cruisers','birch-tandem','birch-four']],

@@ -41,7 +41,7 @@ globalThis.location = { hash: '', search: '', pathname: '/commute/', href: 'http
 globalThis.history = { replaceState() {} }
 globalThis.document = {
   getElementById: id => id === 'app' ? appEl : stub(),
-  querySelector: () => stub(),
+  querySelector: selector => selector==='[data-clock]' ? null : stub(),
   querySelectorAll: () => [],
   addEventListener() {}
 }
@@ -63,6 +63,22 @@ assert.doesNotMatch(html, /ZERO SB|ZERO physical|zero southbound|no southbound l
 const offers = ['transit','watercraft','cycles','docks','mobility','road'].flatMap(file =>
   JSON.parse(readFileSync('public/commute/data/vendors/'+file+'.json', 'utf8')))
 const offer = id => offers.find(o => o.id === id)
+const {modes,guideTarget}=await import('../public/commute/vendors/registry.js')
+const {decisionTime,scheduleET}=await import('../public/commute/timing.js')
+for(const key of Object.keys(modes)){
+  assert.ok(intro.includes('data-mode-guide="'+key+'"') && intro.includes('vendors/?mode='+key+'"'),key)
+  assert.ok(html.includes('id="'+guideTarget(key)+'"'),key)
+}
+assert.equal(guideTarget('pedal-bike'),'pick-pedal')
+assert.equal(guideTarget('dock'),'docks')
+for(const [milestone,key] of [['pickup','pickup'],['trial','trial'],['lastDelivery','mobility'],['jetDeparture','jet'],['weekendEnd','weekend']]){
+  const when=Date.parse(scheduleET[milestone])
+  assert.equal(decisionTime(when-1).elapsed[key],false)
+  assert.equal(decisionTime(when).elapsed[key],true)
+}
+assert.equal(decisionTime(Date.parse('2026-12-26T18:39:59Z')).upcoming,true)
+assert.match(decisionTime(Date.parse('2026-12-26T18:40:00Z')).alert[1],/no voluntary refund/)
+assert.equal(decisionTime(Date.parse('2027-01-02T15:00:00Z')).closed,true)
 const quick = intro.split('<div class="today"')[1].split('<div class="answers">')[0]
 assert.equal((quick.match(/id="pick-/g)||[]).length,6)
 assert.equal((quick.match(/<summary><img /g)||[]).length,6)

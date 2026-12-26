@@ -1,6 +1,7 @@
-import { modes, related } from './vendors/registry.js'
-import { OPTIONS, ALL_PHOTOS } from './data/commute-data.js'
-import { answers, notes } from './answers.js?v=weekend3'
+import { modes, related } from './vendors/registry.js?v=weekend4'
+import { OPTIONS, ALL_PHOTOS } from './data/commute-data.js?v=weekend4'
+import { initDecisionTime } from './timing.js?v=weekend4'
+import { answers, notes } from './answers.js?v=weekend4'
 
 import {
   ROSTER,
@@ -21,7 +22,7 @@ import {
   importVotesFromText,
   tallyByOption,
   voterPillsHtml
-} from './votes.js'
+} from './votes.js?v=weekend4'
 
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]))
 
@@ -575,3 +576,4 @@ onVotesChange(() => {
   }
 })
 renderApp()
+initDecisionTime(document)

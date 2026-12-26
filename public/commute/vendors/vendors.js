@@ -1,5 +1,5 @@
-import { modes, statuses, kinds, related, loadRows, filterRows } from './registry.js'
-import { card, comparison } from './render.js'
+import { modes, statuses, kinds, guideTarget, loadRows, filterRows } from './registry.js?v=weekend4'
+import { card, comparison } from './render.js?v=weekend4'
 
 const el = id => document.getElementById(id)
 const fields = ['mode', 'q', 'status', 'kind', 'depth', 'review']
@@ -66,12 +66,18 @@ function start(rows) {
     el('results').classList.toggle('single',!!single)
     const result = curated ? examples.map(id=>records.get(id)).filter(Boolean) : comparing ? [...selected].map(id => records.get(id)) :
       single ? [records.get(single)].filter(Boolean) : filterRows(rows, filters)
+    if(filters.mode && !comparing && !single) {
+      // Preserve the registry order after the dated shortlist.
+      const priority=[...examples,'cj-mobility','blue-moon-sun','ezebike-day','ezebike-trial','carvelle-st','big-cat-pair','cloud-manual','cloud-seated']
+      const rank=r=>priority.includes(r.id)?priority.indexOf(r.id):priority.length
+      result.sort((a,b)=>rank(a)-rank(b))
+    }
     const count = new Set(result.map(r => r.vendor)).size
     el('count').textContent = `${result.length} of ${rows.length} records · ${count} ${count === 1 ? 'provider or access point' : 'providers or access points'}`
     if(curated) el('count').textContent='Six examples · '+rows.length+' searchable records'
     const mode = filters.mode
-    el('modeLink').innerHTML = single ? ' · <a href="?list=all">All offers</a>' :
-      mode && !comparing ? ` · <a href="../#${['mini-boat','paddle'].includes(mode)?'other-water':'opt-'+(related[mode]||mode)}">Related guide</a>` : ''
+    el('modeLink').innerHTML = single ? ` · <a href="?mode=${result[0].modes[0]}">Similar offers</a> · <a href="../#${guideTarget(result[0].modes[0])}">Mode guide</a> · <a href="?list=all">All offers</a>` :
+      mode && !comparing ? ` · <a href="../#${guideTarget(mode)}">Related guide</a>` : ''
     el('results').classList.toggle('compare', comparing)
     el('results').innerHTML = !result.length ? '<p>No matches. Clear a filter or reset to see the starting examples.</p>' :
       comparing ? comparison(result) : result.map(r => card(r,selected)).join('')

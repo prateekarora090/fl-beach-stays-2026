@@ -1,17 +1,18 @@
-import { today } from './today.js'
-import { waterMap } from './water-map.js'
-import { routeMap } from './beach-route.js'
+import { modes, guideTarget } from './vendors/registry.js?v=weekend4'
+import { today } from './today.js?v=weekend4'
+import { waterMap } from './water-map.js?v=weekend4'
+import { routeMap } from './beach-route.js?v=weekend4'
 
 // Keep the original photos, individual mode links and voting IDs. The longer
 // research and superseded estimates stay in the repository, outside the trip advice.
 export const notes = {
   'walking-mango-key': 'Use Holiday Drive for sand or the park farther north for facilities. The Surf Club entrance is private.',
   'laudergo-transit': 'Route 40 crosses the bridge to Harbor Shops. The nearest free Beach Link stops on the tracker are at Bahia Mar. Circuit’s published zone excludes the house.',
-  'water-taxi-f5': 'F5 serves Pier Sixty-Six. The Haskins sidewalk link and the route to the dock are unverified. Allow for boarding and waiting.',
+  'water-taxi-f5': 'From Pier Sixty-Six, F5 connects to Marina Village, Las Olas and GalleryONE (F8). The Haskins sidewalk link and the route to the dock are unverified. Allow for boarding and waiting.',
   'uber-baby-delivery': 'Use a cab or rideshare for heavier loads. A ride category alone cannot guarantee an appropriate child seat.',
-  'kick-scooter': 'WOW requires a car license. Greetwell uses the same supplier. Cloud lists an electric model without confirmed ID terms or two-unit pricing.',
+  'kick-scooter': 'SOBE accepted passports for Miami Beach pickup only. WOW requires a car license. Cloud has no confirmed local pair.',
   'seated-scooter': 'A seat alone does not establish the vehicle class or who may rent it. An eligible local model has not been established.',
-  'stepthrough-ebike': 'Big Cat accepts passports at the shop. EzeBike advertises delivery to Harbor Beach. Check the model and ID policy. Compare Big Cat and Baby Borrow pedal bikes for short trips.',
+  'stepthrough-ebike': 'Big Cat accepts passports at the shop. EzeBike advertises delivery to Harbor Beach. Check the model and ID policy. For short beach trips a lighter pedal bike is easier to push at crossings.',
   'moped-ebike': 'Working pedals, motor power and class matter. An electric moped can have different licensing requirements.',
   'cargo-ebike': 'No specific rental with an appropriate child seat and weight limits has been verified. Prefer walking with the stroller.',
   'electric-trike': 'Availability, width and the turning space needed on the return are unresolved. Three wheels do not provide traffic separation.',
@@ -21,7 +22,7 @@ export const notes = {
   'seadoo-switch': 'This is a boat. Capacity and operator requirements depend on the actual model and the rental agreement.',
   'self-drive-pontoon': 'Confirm capacity including the child, the allowed route and boating credentials. A captained charter is another option.',
   'jet-car': 'Exotic Watersport in Hollywood allows an adult without a road license. Two or four riders. Stay aboard and return to the dock. See the jet car price and trip details under jet skis.',
-  'golf-cart-6seat': 'A street-legal low-speed vehicle requires a licensed driver. Six seats split the group. The Prime agreement excludes state roads.',
+  'golf-cart-6seat': 'A street-legal low-speed vehicle requires a licensed driver. Six seats split the group. Journee excludes state roads including A1A outside the house.',
   'blue-moke-4seat': 'Requires a qualified driver. Check vehicle class and route restrictions. Four seats limit its value for this group.',
   'minivan-7seat': 'Seven seats leave three people needing other transport. Compare a larger self-drive van if there is a qualified driver.',
   'vip-sprinter-13seat': 'A chauffeured alternative for all ten. Luggage room, a suitable rear-facing seat and total waiting costs remain open.',
@@ -98,11 +99,38 @@ const rates = `
     <p class="rate-foot">USD for the full rental shown. No bookings or holds. <a href="#top">Back to summary ↑</a></p>
   </details>`
 
+export const modeNotes = {
+  ...notes,
+  'pedal-bike':'Choose a light step-through for repeated beach trips. Carvelle’s week beats four day rentals. Big Cat accepts passports for a short trial.',
+  'group-charter':'A captain lets the whole family go without a family operator. Verify capacity including the child, boarding and life jackets.',
+  'group-van':'Check for a licensed driver, a suitable rear-facing seat and enough luggage room.',
+  'airport-van':'Some airport fares cover hotels only. Verify both endpoints and the child seat.',
+  dock:'Marina Village sells visiting dock space. We found no nearby berth paired with permission to take a rental ski there.',
+  paddle:'Birch’s lagoon is separated from the Intracoastal. Other launches may have passing motorboats.',
+  'mini-boat':'Las Olas Boat & Paddle limits trips to sightseeing with no passenger stops.'
+}
+const modeFinder = `<div class="mode-finder">
+  <select id="mode-finder" aria-label="Explore all transport modes and services">
+    <option value="">All ${Object.keys(modes).length} modes &amp; services</option>
+    ${Object.entries(modes).map(([id,title])=>`<option value="${id}">${title}</option>`).join('')}
+  </select>
+  <div aria-live="polite">${Object.keys(modes).map(id=>`<div data-mode-guide="${id}" hidden>
+    <p>${modeNotes[id]}</p>
+    <a href="#${guideTarget(id)}">Open guide</a> · <a href="vendors/?mode=${id}">See all vendors &amp; evidence</a>
+  </div>`).join('')}</div>
+</div>`
+
 export const answers = `
   <header class="intro" id="top">
-    <p>Dec 26–27, 2026 · ET · No bookings</p>
-    <h1>Harbor Beach picks</h1>
+    <div><p>Dec 26 – Jan 2 · Eastern time · No rentals booked</p>
+    <h1>Harbor Beach without a car</h1></div>
+    ${modeFinder}
   </header>
+  <aside data-clock><small></small><div><strong></strong><span></span></div><a href="#pick-jet">Ride &amp; costs</a></aside>
+  <div class="beach-brief">
+    <div><b>Beach Park</b> · Light pedal bikes beat e-bikes at crossings. <strong>No protected bike path end to end.</strong></div>
+    <nav aria-label="Beach route"><a href="#directions">Both directions</a><a href="#dividers">Road photos</a><a href="../commute-map/?to=beach_south&amp;mode=bike">Bike map ↗</a></nav>
+  </div>
   ${today}
   <details class="recap"><summary>Non-driver options, beach safety and nearby docks</summary>
   <div class="answers">
@@ -126,8 +154,9 @@ export const answers = `
     </section>
   </div>
   </details>
-  <aside class="arrival-alert"><b>Dec 26–27 · Skip swimming and wading.</b> Rip currents can pull people offshore. Plan for time on the sand. <a href="#conditions">Swimming forecast →</a></aside>
-  <p class="as-of">Tap a photo for details. Times and availability can change. Photos show examples.</p>
+  <aside class="arrival-alert" data-until="weekend"><b>Dec 26–27 · Skip swimming and wading.</b> Rip currents can pull people offshore. Plan for time on the sand. <a href="#conditions">Swimming forecast →</a></aside>
+  <p class="as-of">Open a photo for actions and terms. USD totals cover the quantity and period shown. Estimates and checkouts do not reserve stock.</p>
+  <h2 id="guide">Compare costs, routes &amp; restrictions</h2>
   <div class="guide">
     ${rates}
     <details id="rentals">
@@ -337,7 +366,7 @@ export const answers = `
     <details id="other-places">
       <summary>Other beaches, coffee and groceries</summary>
       <div class="inside">
-        <details><summary>Holiday Drive · shortest approach to sand</summary><h3><a href="../commute-map/?to=holiday_beach&amp;mode=walk">Holiday Drive</a> · 0.56 mi</h3><p><b>Shortest mapped public approach.</b> Cross at the Holiday signal, head east, then left to the ${offer('holiday-walk','public street end')}. The club is private. The <a href="https://latitudekey.com/rentals/MangoKey/">house lists a beach cart, cooler and four beach chairs</a>. Sidewalk continuity is unverified in both directions. No confirmed rack or restroom. For a bike trip, stay on Seabreeze to Beach Park and use the south rack. Push farther north inside the park for the playground and restrooms.</p></details>
+        <details><summary>Holiday Drive · shortest approach to sand</summary><h3><a href="../commute-map/?to=holiday_beach&amp;mode=walk">Holiday Drive</a> · 0.56 mi</h3><p><b>Shortest mapped public approach.</b> About 12–15 minutes on foot each way before delays. Cross at the Holiday signal, head east, then left to the ${offer('holiday-walk','public street end')}. The club is private. The <a href="https://latitudekey.com/rentals/MangoKey/">house lists a beach cart, cooler and four beach chairs</a>. Sidewalk continuity is unverified in both directions. No confirmed rack or restroom. For a bike trip, stay on Seabreeze to Beach Park and use the south rack. Push farther north inside the park for the playground and restrooms.</p></details>
         <details><summary>Anchor Drive · skip the A1A bike lanes</summary><h3><a href="../commute-map/?to=anchor_beach&amp;mode=bike">Anchor Drive</a> · 0.67 mi</h3><p><b>Avoid riding on A1A.</b> Push southwest about 130 m to the Mayan light. Use the marked crossings and islands to the south side of Mayan. Watch for turns. Ride east on Mayan, right on S Ocean <b>Drive</b> over the canal, follow the slight bend east at Barbara, then turn left toward the ocean at SE 20th / Anchor. Stop at S Ocean <b>Lane</b>. Reverse to return.</p><p>Shared streets with cars and incomplete sidewalks. ${offer('anchor-gate','Public entrance FL2263')} leads to another ~220 m on foot to open sand. ${street('GywB2EUYnTcBa6T-NmTDWA',112,-3,40,'Entrance')} shows loops, but their use for bikes is uncertain. No confirmed lock-up, bike passage or restroom. Avoid private lots.</p></details>
         <details><summary>Coffee near the beach rack</summary><h3>${offer('clipper-coffee','Coffee by Beach Park')}</h3><p>From the south rack, head back on foot toward B Ocean. Clipper Express in the Clipper lobby is on the ocean side of A1A and lists daily hours of 6 am–3 pm. Non-guest entry is unconfirmed. Elate explicitly welcomes visitors.</p></details>
         <details><summary>Breakfast and supplies at Bahia Mar</summary><h3>${offer('market-deli','Bahia Mar Market Deli')}</h3><p><b>Breakfast, fruit and supplies from 7 am</b> at 801 Seabreeze. From the south rack, follow the wave wall north ~430 m, head west ~60 m across active parking aisles, then use the south crosswalk at Bahia Mar Road. Return the same way. Allow 7–8 minutes on foot plus crossing time. Published close 8 pm Sun–Thu, 9 pm Fri–Sat. Holiday hours uncertain.</p></details>
@@ -349,7 +378,7 @@ export const answers = `
         </details>
         <details><summary>Speedway · closest small errand here</summary><h3>${offer('speedway-store','Speedway · 0.39 mi')}</h3><p>For a small errand without crossing the big bridge, push to the Mayan light and across all three marked links via two islands. Go west on the south sidewalk over the short bridge. Watch turns at unsignalized SE 25th. Stay on foot through the forecourt before SE 23rd. Reverse to return. No rack confirmed.</p></details>
         <details><summary>Elate · café before the main bridge</summary><h3>${offer('pier66-walk','Elate at Pier Sixty-Six')}</h3><p><a href="https://piersixtysix.com/faq">Elate</a> serves visitors in the cashless resort lobby, normally 6 am–3 pm. Push bikes throughout. Use the Mayan islands and the south sidewalk past Speedway to avoid the uncertain link at Haskins. Cross north on the east leg at SE 23rd / Harbor Inlet. Return south at that light and east on the same sidewalk to the Mayan islands. No verified bike storage.</p></details>
-        <details><summary>Publix and Walgreens · groceries and pharmacy</summary><h3><a href="report/?to=publix">Publix at Harbor Shops</a></h3><p>The drawbridge, high-traffic approach and Cordova crossing make this a poor first loaded ride. No continuous protected connection or verified rack. ${offer('route-40','Route 40')} costs $8 round trip for two. Space for two bikes isn’t guaranteed. <a href="https://www.fortlauderdale.gov/Residents/City-News/Sanitary-Sewer-Force-Main-Rehabilitation-and-Replacement-Project">Detour traffic</a> may affect Cordova and SE 17th.</p><p><b>Pharmacy switch.</b> On Sun Dec 27, <a href="https://www.publix.com/locations/1097-the-harbor-shops">Publix pharmacy</a> lists 11 am–6 pm while Walgreens pharmacy is closed. On Fri Jan 1, Publix pharmacy is closed. <a href="https://www.walgreens.com/locator/walgreens-1680%2Bse%2B17th%2Bst-ft%2Blauderdale-fl-33316/id%3D7125">Walgreens pharmacy</a> at 1680 SE 17th St lists 9 am–5 pm, with a 1:30–2 pm break. Stores and pharmacies differ. Publix groceries close at 9 pm Dec 31 and 7 pm Jan 1. Walgreens store closes at 6 pm Jan 1.</p></details>
+        <details><summary>Publix and Walgreens · groceries and pharmacy</summary><h3><a href="report/?to=publix">Publix at Harbor Shops</a></h3><p>The drawbridge, high-traffic approach and Cordova crossing make this a poor first loaded ride. No continuous protected connection or verified rack. ${offer('route-40','Route 40')} costs $8 round trip for two. Outbound #2498 to #1900 at Cordova. Return #1887 to #3054 at Mayan. Space for two bikes isn’t guaranteed. <a href="https://www.fortlauderdale.gov/Residents/City-News/Sanitary-Sewer-Force-Main-Rehabilitation-and-Replacement-Project">Detour traffic</a> may affect Cordova and SE 17th.</p><p><b>Pharmacy switch.</b> On Sun Dec 27, <a href="https://www.publix.com/locations/1097-the-harbor-shops">Publix pharmacy</a> lists 11 am–6 pm while Walgreens pharmacy is closed. On Fri Jan 1, Publix pharmacy is closed. <a href="https://www.walgreens.com/locator/walgreens-1680%2Bse%2B17th%2Bst-ft%2Blauderdale-fl-33316/id%3D7125">Walgreens pharmacy</a> at 1680 SE 17th St lists 9 am–5 pm, with a 1:30–2 pm break. Stores and pharmacies differ. Publix groceries close at 9 pm Dec 31 and 7 pm Jan 1. Walgreens store closes at 6 pm Jan 1.</p></details>
         <p class="proof"><a href="#directions">Beach Park directions</a> · <a href="#top">Back to top ↑</a></p>
       </div>
     </details>
@@ -559,7 +588,7 @@ export const answers = `
           <p>On <a href="https://webapps.broward.org/NewsRelease/View.aspx?intMessageID=16082">Jan 1, Sunday service</a> puts those beach stops’ final returns around 7:37–7:40 pm and Pier at 8:19 pm. <a href="https://www.parks.fortlauderdale.gov/special-events/special-events/downtown-countdown">Downtown Countdown</a> affects some streets west of Andrews from Dec 30.</p>
         </details>
         <details><summary>Which backups reach the house?</summary>
-          <p>${offer('circuit','Circuit’s service boundary')} excludes home, both Parkway stops, Pier Sixty-Six and Harbor Shops. Holiday Drive, Beach Park, Bahia Mar and Las Olas are inside. No dispatch guarantee. The free ${offer('laudergo-beach','Beach Link tracker')} shows its nearest stops at Bahia Mar. The paid ${offer('route-40','BCT 40')} has Parkway stops. <a href="report/?to=publix#bus">See the timetable</a></p>
+          <p>${offer('circuit','Circuit’s service boundary')} excludes home, both Parkway stops, Pier Sixty-Six and Harbor Shops. Holiday Drive, Beach Park, Bahia Mar and Las Olas are inside. No dispatch guarantee. <a href="https://watertaxi.com/route-map/">Water Taxi F5 to F8</a> connects Pier Sixty-Six and GalleryONE, but access to the starting dock is unresolved. Avoid relying on it for a timed rental. The free ${offer('laudergo-beach','Beach Link tracker')} shows its nearest stops at Bahia Mar. The paid ${offer('route-40','BCT 40')} has Parkway stops. <a href="report/?to=publix#bus">See the timetable</a></p>
         </details>
         <p class="proof"><a href="#top">Back to top ↑</a></p>
       </div>

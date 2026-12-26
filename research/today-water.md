@@ -1,6 +1,6 @@
 # Weekend jet skis · Fort Lauderdale
 
-Checked Saturday Dec 26, 2026 around 11 am Eastern. Repriced the Sunday 1:40 pm pair at 12:03 pm ET. Two adult drivers, one ski each. No reservation or hold. The [registry](../public/commute/data/vendors/watercraft.json) contains eight dated offers with direct links, totals, limits and UTC timestamps.
+Checked Saturday Dec 26, 2026 around 11 am Eastern. Repriced the Sunday 1:40 pm pair at 12:03 and 12:28 pm ET. Two adult drivers, one ski each. No reservation or hold. The [registry](../public/commute/data/vendors/watercraft.json) contains eight dated offers with direct links, totals, limits and UTC timestamps.
 
 ## Arrange Saturday for Sunday
 

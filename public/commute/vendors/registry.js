@@ -40,6 +40,18 @@ export const related = {
   paddle: 'ecoboats-captained',
   dock: 'standard-jetski'
 }
+// These anchors lead to the recommendation, independent of the original 22 vote targets.
+export function guideTarget(id){
+  const destinations={
+    'pedal-bike':'pick-pedal','stepthrough-ebike':'pick-assist',
+    'kick-scooter':'pick-kick','seated-scooter':'pick-kick',
+    'ada-mobility-scooter':'pick-mobility','standard-jetski':'pick-jet',
+    dock:'docks','mini-boat':'other-water',paddle:'other-water','jet-car':'jetcar',
+    'golf-cart-6seat':'scooters','group-charter':'family','group-van':'family',
+    'airport-van':'family','walking-mango-key':'other-places'
+  }
+  return destinations[id] || 'opt-'+id
+}
 export const statuses = {
   review: 'Recheck before booking',
   quote: 'Quote needed',
@@ -112,7 +124,7 @@ export function offerPhoto(id) {
 
 export async function loadRows() {
   const blocks = await Promise.all(files.map(async file => {
-    const res = await fetch(new URL('../data/vendors/' + file + '.json', import.meta.url))
+    const res = await fetch(new URL('../data/vendors/' + file + '.json?v=weekend4', import.meta.url))
     if (!res.ok) throw new Error(file + ' returned HTTP ' + res.status)
     return res.json()
   }))

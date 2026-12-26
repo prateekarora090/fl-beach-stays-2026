@@ -1,5 +1,5 @@
-import {offerPhoto, loadRows, checkedAt, money, kinds, statuses, priceLabel, modes, related} from '../vendors/registry.js'
-import {alternateBoarding, alternateStop, boardingBarriers, routeMode, decision, comparisonFor, lanes, chooseLane, doubleTime, schedule, fmt, costGap, perOuting} from './model.js'
+import {offerPhoto, loadRows, checkedAt, money, kinds, statuses, priceLabel, modes, guideTarget} from '../vendors/registry.js?v=weekend4'
+import {alternateBoarding, alternateStop, boardingBarriers, routeMode, decision, comparisonFor, lanes, chooseLane, doubleTime, schedule, fmt, costGap, perOuting} from './model.js?v=weekend4'
 
 const el = id=>document.getElementById(id)
 const query = new URLSearchParams(location.search)
@@ -79,7 +79,7 @@ function launch([rows,grocery,beach,local]) {
     const labels=[['walk',who==='stroller'||who==='group'?'With stroller':'Walking',clock],['ada','Mobility scooter',p.adaTime],['bike','Pedal bike',p.bikeTime],['ebike','E-bike / trike',p.ebikeTime]]
     const errands=p.id==='publix'||p.id==='walgreens'
     const alerts={
-      '2026-12-26':'4 pm check-in. NWS warned of dangerous rip currents through 7 pm and forecast gusts to 24 mph. Skip swimming and the first ride.',
+      '2026-12-26':'4 pm check-in. NWS warned of dangerous rip currents through 7 pm and forecast gusts to 24 mph. Skip swimming and exposed cycling. Prefer a sheltered fitting in calm, dry conditions.',
       '2026-12-27':'High rip current risk forecast. Stay on dry sand. High tide around 10:45 am. Possible showers after 10 am.',
       '2026-12-28':cycling?'Dec 26 forecast showed possible gusts to 21 mph. Avoid an exposed first ride in strong wind.':'',
       '2026-12-31':'No midnight return on Route 40. Beach stops have last trips around 10:30 pm. Allow for New Year’s Eve closures.',
@@ -199,7 +199,7 @@ function launch([rows,grocery,beach,local]) {
         <p class="constraint">${esc(r.con)}</p>
         <details><summary>Benefit and next check</summary><p>${esc(r.pro)}</p><p>${esc(r.next)}</p><a href="${evidence(r.id)}">View all evidence ↗</a></details>
       </article>`).join('')}</div>
-      <div class="links"><a class="button" href="../vendors/?${ids.length===1?'offer':'compare'}=${ids.join(',')}">${ids.length===1?'See offer':'Compare full terms'} ↗</a>${groupModes.map(m=>`<a href="../vendors/?mode=${m}">All ${esc(modes[m].toLowerCase())} ↗</a>`).join('')}<a href="../#${['mini-boat','paddle'].includes(groupModes[0])?'other-water':'opt-'+(related[groupModes[0]]||groupModes[0])}">Mode guide ↗</a></div>
+      <div class="links"><a class="button" href="../vendors/?${ids.length===1?'offer':'compare'}=${ids.join(',')}">${ids.length===1?'See offer':'Compare full terms'} ↗</a>${groupModes.map(m=>`<a href="../vendors/?mode=${m}">All ${esc(modes[m].toLowerCase())} ↗</a>`).join('')}<a href="../#${guideTarget(groupModes[0])}">Mode guide ↗</a></div>
       <p class="fine">Selected examples for comparison. The date changes the timetable, while each offer keeps its own dates and quantity. Missing charges and holds are unknown. No inventory is reserved.</p>
       ${['pedal','electric','mobility'].includes(lane)?`<div class="controls usage"><label>Planned outings during the rental<select id="outings">${[1,2,3,4,5,6].map(n=>`<option value="${n}" ${outings===n?'selected':''}>${n} ${n===1?'outing':'outings'}</option>`).join('')}</select></label>
         <div><h3>Cost per outing for two people</h3><p id="usage" aria-live="polite"></p><p class="fine">Shown price divided by outings. Excludes unknown fees and refundable holds. <a href="${notes}ride.md">See short and weekly rates ↗</a></p></div></div>`:''}`
