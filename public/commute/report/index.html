@@ -5,14 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <title>Round trips from Mango Key · Fort Lauderdale</title>
-  <link rel="stylesheet" href="report.css">
+  <link rel="stylesheet" href="report.css?v=weekend4">
   <script src="../../commute-map/places.js"></script>
-  <script type="module" src="report.js"></script>
+  <script type="module" src="report.js?v=weekend4"></script>
 </head>
 <body>
 <header><div class="wrap top">
   <a class="brand" href="../">Mango Key <span>/ Commute</span></a>
-  <nav aria-label="Commute"><a aria-current="page" href="./">Trip report</a><a href="../">Three answers</a><a href="../../commute-map/">Route map</a><a href="../vendors/">Vendors</a></nav>
+  <nav aria-label="Commute"><a aria-current="page" href="./">Trip planner</a><a href="../">Transport guide</a><a href="../../commute-map/">Route map</a><a href="../vendors/">Vendors</a></nav>
 </div></header>
 <main class="wrap">
   <div class="title"><div><p class="label">Fort Lauderdale &nbsp; / &nbsp; Dec 26 – Jan 2</p><h1>Round trips from Mango Key</h1></div>
@@ -20,7 +20,7 @@
   </div>
   <form id="planner" aria-label="Trip settings">
     <label>Destination<select id="to"></select></label>
-    <label>Traveling with<select id="profile"><option value="pair">Two adults, no driver</option><option value="stroller">A stroller</option><option value="mobility">A mobility aid</option><option value="group">All ten together</option></select></label>
+    <label>Travelers and mode<select id="profile"><option value="pair">Two adults · pedal bikes</option><option value="ebike">Two adults · e-bikes</option><option value="walk">Two adults · walking</option><option value="stroller">A stroller</option><option value="mobility">A mobility aid</option><option value="group">All ten together</option></select></label>
     <label>Trip date<select id="date"></select></label>
   </form>
   <p id="loading" role="status">Loading the local routes, timetables and offers…</p>
@@ -30,8 +30,7 @@
   <section id="road"></section>
   <details class="vendors" id="comparisons">
     <summary>Compare transport and prices</summary>
-    <div class="section-head"><div><p class="label">Vendor comparison</p><h2>Which offers are worth a closer look?</h2></div><a href="../vendors/">All offers ↗</a></div>
-    <label class="choose-lane">Show offers for <select id="lanes"></select></label>
+    <div class="section-head"><label class="choose-lane">Compare <select id="lanes"></select></label><a href="../vendors/">All offers ↗</a></div>
     <div id="offers" aria-live="polite"></div>
   </details>
   <details id="checks"><summary>Sources and open questions</summary><section id="review"></section></details>

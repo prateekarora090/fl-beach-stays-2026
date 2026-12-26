@@ -7,6 +7,12 @@ import { runInNewContext } from 'node:vm'
 const file = 'public/commute-map/index.html'
 const html = readFileSync(file, 'utf8')
 assert.ok(html.includes('src="places.js"'))
+assert.doesNotMatch(html, />Road only<|>Sidewalks<|>No sidewalk cycling</i)
+const infra = JSON.parse(readFileSync('public/commute-map/places.js','utf8').match(/^const GEO = (.+);/)[1]).bikeInfra
+assert.ok(infra.painted.includes('L482,468L493,466L508,462L521,457L529,451L536,444L543,436'))
+assert.equal(infra.shared.split(' ')[0],'M516,459L521,457')
+assert.ok(infra.shared.includes('M619,257'))
+assert.ok(html.includes('Shared on one or both sides'))
 const script = readFileSync('public/commute-map/places.js','utf8') + '\n' + html.match(/<script>([\s\S]*?)<\/script>/)?.[1]
 assert.ok(script, 'Missing inline map script')
 assert.ok(!html.includes('**'), 'Raw markdown ** found inside commute-map HTML')
@@ -81,6 +87,15 @@ for (const p of PLACES) {
 
 const rows = () => Array.from(get('tableBody').innerHTML.matchAll(/<tr [^>]*data-id="([^"]+)"/g), m => m[1])
 assert.ok(ids.includes('holiday_beach') && ids.includes('beach_south'))
+assert.ok(ids.includes('anchor_beach'))
+for (const id of ['beach_south','beach_park','holiday_beach','bocean','marriott','sealevel']) {
+  const d=GEO.routes[id+'_bike']
+  assert.ok(d.includes('L556,388L562,388') && d.endsWith('L'+GEO.ends[id].join(',')))
+}
+assert.ok(GEO.routes.beach_park_bike.startsWith(GEO.routes.beach_south_bike))
+assert.ok(GEO.routes.bocean_bike.startsWith(GEO.routes.beach_south_bike), 'Coffee route reaches the rack first')
+assert.equal(GEO.routes.las_olas_bike,GEO.routes.beach_south_bike + GEO.bikeInfra.promenadeLasOlasOnly.slice('M622,273'.length))
+assert.ok(GEO.routes.las_olas_bike.endsWith('L'+GEO.ends.las_olas.join(',')))
 assert.match(html,/FDOT lane records/)
 assert.doesNotMatch(html+JSON.stringify(PLACES),/ZERO Physical Dividers|0 SB [Ll]ane|ZERO SB|ZERO lane|100% ADA legal|Ocean Jet Skis \(P1\)|Closest guaranteed public|NO physical divider on ANY/i)
 assert.deepEqual(rows(), ids)
@@ -95,8 +110,12 @@ for (const mode of ['modeWalk', 'modeAda', 'modeEbike', 'modeBike']) {
     for (const value of [p.name, p.walkTime, p.adaTime, p.ebikeTime, p.bikeTime, p.stroller, p.bikeLabel]) {
       assert.ok(value && detail.includes(value), `Incomplete details: ${mode} / ${p.id}`)
     }
-    const expectedPrimary = (p.id === 'beach_park' && (mode === 'modeEbike' || mode === 'modeBike'))
-      ? GEO.routes.beach_park_road
+    const cycling = mode === 'modeEbike' || mode === 'modeBike'
+    if(cycling) {
+      assert.ok(p.cyclePath && p.cycleBack && detail.includes(p.cyclePath) && detail.includes(p.cycleBack))
+    }
+    const expectedPrimary = cycling && ['beach_south','beach_park','holiday_beach','bocean','marriott','sealevel','las_olas'].includes(p.id)
+      ? GEO.routes[p.id + '_bike']
       : GEO.routes[p.id]
     assert.ok(get('activeRouteLayer').children.some(n => n.attrs.d === expectedPrimary),
       `Missing highlighted route: ${mode} / ${p.id}`)

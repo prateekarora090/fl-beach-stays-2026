@@ -267,9 +267,16 @@
       "hold": 300
     },
     "pro": "Unlimited miles advertised.",
-    "con": "Cart section says over 25. General conditions mention over 21. Hotel delivery may exclude houses.",
+    "con": "Same page shows $179/day and $395 for 24 hours. Driver age language also differs. No verified house delivery or terms for A1A.",
     "next": "Confirm operator age, insurance, A1A permission, delivery and holiday total.",
     "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.oceandrivejeeps.com/golf-cart-rentals/",
+        "note": "Two incompatible published day rates. Do not rely on the lower headline.",
+        "review": "repeat"
+      },
       {
         "kind": "source",
         "checkedAt": "2026-12-25T05:09:29Z",
@@ -689,7 +696,7 @@
     "price": {
       "currency": "USD",
       "amount": 1580,
-      "unit": "Dec 26, 4 pm – Jan 2, 10 am · near FLL · before tax",
+      "unit": "1 van · 7 billed days · Dec 26 4 pm – Jan 2 10 am · near FLL before tax",
       "parts": {
         "7 peak days × $210": 1470,
         "Cleaning": 45,
@@ -697,7 +704,7 @@
       }
     },
     "pro": "One vehicle can carry ten with spare seats. Includes 700 miles across seven days.",
-    "con": "All seven days priced at peak rate. Availability, taxes, insurance, exact seating and bag space still open. Pickup and return times overlap the house handoffs.",
+    "con": "All seven days priced at peak rate. Availability, taxes, insurance, exact seating and bag space still open. Pickup and return times overlap the house handoffs. Doorstep rental requires at least 24 hours’ notice. Same-day Dec 26 delivery excluded by standard form.",
     "next": "Allow time between FLL and the house. Reprice the real travel window, check approved drivers, restraint, luggage, security and cancellation.",
     "checks": [
       {
@@ -729,6 +736,13 @@
         "checkedAt": "2026-12-25T16:20:59Z",
         "url": "https://www.nhtsa.gov/road-safety/15-passenger-vans",
         "note": "NHTSA recommends drivers experienced with 15-seat vans and checking tires, seat belts and load distribution."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://nationvanrentals.com/faq/",
+        "note": "Doorstep rental requires at least 24 hours’ notice. Same-day Dec 26 delivery excluded by standard form.",
+        "review": "repeat"
       }
     ]
   },
@@ -743,10 +757,10 @@
     "price": {
       "currency": "USD",
       "amount": 1250,
-      "unit": "1 week · standard model before delivery and extras"
+      "unit": "1 standard van · 1 week before delivery and extras"
     },
     "pro": "Delivery and collection available. A single vehicle can seat the party.",
-    "con": "Experienced van driver needed. Delivery is distance-based. Insurance must be verified.",
+    "con": "Experienced van driver needed. Delivery is distance-based. Insurance must be verified. Driver 25+, current US license and existing insurance extending to a 15-passenger van.",
     "next": "Check Dec 26 to Jan 2 availability, taxes, collection cost, driver experience, seat and luggage capacity.",
     "checks": [
       {
@@ -766,6 +780,13 @@
         "checkedAt": "2026-12-25T16:20:59Z",
         "url": "https://www.nhtsa.gov/road-safety/15-passenger-vans",
         "note": "NHTSA recommends drivers experienced with 15-seat vans and checking tires, seat belts and load distribution."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.tigertailrentals.com/requirements",
+        "note": "Driver 25+, current US license and existing insurance extending to a 15-passenger van.",
+        "review": "repeat"
       }
     ]
   },
@@ -851,7 +872,7 @@
       "unit": "one vehicle · one way · from, off-peak"
     },
     "pro": "Up to 14 passengers, 15 mixed bags with at most ten large, 60 minutes airport wait and first child seat included.",
-    "con": "Holiday availability and exact-address pricing unconfirmed. The lower advertised Sienna rate is limited to six passengers.",
+    "con": "Holiday availability and exact-address pricing unconfirmed. The lower advertised Sienna rate is limited to six passengers. Rear-facing infant seat listed but exact height and weight fit unresolved.",
     "next": "If FLL applies, verify route, date premium, seat type, wait start time, stroller or equipment space and final quote.",
     "checks": [
       {
@@ -860,6 +881,13 @@
         "url": "https://www.diamonddrivecrvip.com/routes/fort-lauderdale-airport-to-fort-lauderdale-beach",
         "note": "Independent review · VIP van starts at $335. The $318 Smart offer has only a short curbside grace period. The trip dates were not quoted.",
         "review": "challenger"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.diamonddrivecrvip.com/services/vip-families",
+        "note": "Rear-facing infant seat listed but exact height and weight fit unresolved.",
+        "review": "repeat"
       }
     ]
   },
@@ -874,7 +902,7 @@
     "status": "quote",
     "price": null,
     "pro": "Up to 14 passengers, stroller and baggage space, child seats on request. Also markets local group rides.",
-    "con": "Price, minimum charge, residential pickup and exact seat configuration unresolved.",
+    "con": "Price, minimum charge, residential pickup and exact seat configuration unresolved. Rear-facing option through 22 lb. Do not substitute the forward-facing toddler seat based on age alone.",
     "next": "Compare a ten-person return outing and an airport transfer separately. Require the right rear-facing seat, practical luggage count and firm pickup windows.",
     "checks": [
       {
@@ -889,7 +917,255 @@
         "checkedAt": "2026-12-25T16:20:21Z",
         "url": "https://therightwaytransportation.com/airport-shuttle-fort-lauderdale/",
         "note": "Independent review · Reservation page mentions holiday operations and child seats on request. No slot or route-specific cost confirmed."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://therightwaytransportation.com/fort-lauderdale-car-service-with-childseats/",
+        "note": "Rear-facing option through 22 lb. Do not substitute the forward-facing toddler seat based on age alone.",
+        "review": "repeat"
       }
     ]
+  },
+  {
+    "id": "kidmoto-twelve",
+    "vendor": "Kidmoto",
+    "modes": [
+      "vip-sprinter-13seat",
+      "airport-van"
+    ],
+    "product": "Family Sprinter · 12 seats",
+    "status": "quote",
+    "price": null,
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://help.kidmoto.taxi/en/articles/13836356-our-sprinter-van-is-available-in-which-cities",
+        "note": "South Florida Sprinter coverage explicitly includes Fort Lauderdale.",
+        "review": "challenger"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://help.kidmoto.taxi/en/articles/13836432-what-vehicles-do-you-provide",
+        "note": "Sprinter published capacity."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://help.kidmoto.taxi/en/articles/13836391-what-are-the-sizes-of-your-car-seats",
+        "note": "Rear-facing settings 5–15 and 15–40 lb. Height and installed directions matter."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://help.kidmoto.taxi/en/articles/15820035-kidmoto-pricing-fees-surcharges-what-you-ll-pay",
+        "note": "Holiday and close-in fees."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://help.kidmoto.taxi/en/articles/13836428-am-i-charged-for-cancelling-my-kidmoto-reservation",
+        "note": "Check 12-hour cancellation threshold and flight exception."
+      }
+    ],
+    "pro": "Advertises Fort Lauderdale, 12 passengers, ten bags and up to five car seats. Rear-facing infant and toddler settings available.",
+    "con": "Price, holiday dispatch, folded stroller space and exact restraint unresolved. Under 24 hours adds $30. Jan 1 adds $25.",
+    "next": "Match child height and weight to the seat. Confirm service type, return and cancellation. No fit assumed from age."
+  },
+  {
+    "id": "miami-limo-local",
+    "vendor": "Miami Limo Service",
+    "modes": [
+      "vip-sprinter-13seat"
+    ],
+    "product": "14 seats · continuous local outing",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 720,
+      "unit": "1 vehicle · 4 hours with seat · tip and holiday increases extra",
+      "parts": {
+        "Four hours": 700,
+        "Child seat": 20
+      }
+    },
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T08:53:55Z",
+        "url": "https://www.limoservice.miami/rates/",
+        "note": "Four-hour rate before optional tip. Special-event premiums can change the total.",
+        "review": "challenger"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.limoservice.miami/booking/",
+        "note": "Seat add-on and installation terms."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.limoservice.miami/fleet/",
+        "note": "Installation description differs."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.limoservice.miami/booking/",
+        "note": "Booking tool describes $20 infant add-on as rear-facing under one year, up to about 22 lb. Toddler add-on faces forward. Parents install and verify fit.",
+        "review": "challenger"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.limoservice.miami/destinations/",
+        "note": "Broward neighborhoods included. Does not establish a specific date, restraint or pickup fee."
+      }
+    ],
+    "pro": "$175 per hour, two-hour minimum. Two hours and one seat model to $370.",
+    "con": "Rear-facing add-on is listed for under one year and up to about 22 lb. Cannot count that as a fit here. Parent installs. Dec 31 after 6 pm modeled $1,070 with one seat. No home quote.",
+    "next": "Require an appropriate rear-facing restraint, installation and confirmed vehicle. Estimate before gratuity and holiday premiums. Do not select by age alone."
+  },
+  {
+    "id": "executive-local",
+    "vendor": "Executive VIP Corp",
+    "modes": [
+      "vip-sprinter-13seat"
+    ],
+    "product": "14 seats · continuous local outing",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 780,
+      "unit": "1 vehicle · 4-hour minimum · advertised inclusions"
+    },
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T08:53:49Z",
+        "url": "https://executivevipcars.com/hourly-chauffeur-service/",
+        "note": "Four-hour minimum.",
+        "review": "challenger"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://executivevipcars.com/rates/",
+        "note": "Published inclusions, waiting and stop charges."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://executivevipcars.com/fleet/",
+        "note": "Passenger configuration."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://executivevipcars.com/faq/",
+        "note": "Special events may have a seven-day deadline."
+      }
+    ],
+    "pro": "Passenger Sprinter at $195/hour. Child seat by request. Published rates include gratuity, tolls and tax.",
+    "con": "Seat size and inventory unverified. Additional stops and waiting may cost extra. Cancellation exposure inside 24 hours or event window.",
+    "next": "Confirm applicable rate, seat, stops, waiting and event exclusions."
+  },
+  {
+    "id": "latitude-sprinter-four",
+    "vendor": "Latitude Key",
+    "modes": [
+      "vip-sprinter-13seat"
+    ],
+    "product": "Host Sprinter · continuous local outing",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 1045,
+      "unit": "1 van · 4 hours before extras",
+      "parts": {
+        "First hour": 295,
+        "Three additional hours": 750
+      }
+    },
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://latitudekey.com/amenities/13-passenger-vip-mercedes/",
+        "note": "$295 first hour, then $250 per hour applied to a continuous local outing."
+      }
+    ],
+    "pro": "Host option, 13 passenger rating. Two hours model to $545.",
+    "con": "Seat fit, actual restraint, surcharges, pricing for separate return trips and holiday availability unconfirmed.",
+    "next": "Match service window, luggage, seat and route to the fare."
+  },
+  {
+    "id": "latitude-cart-day",
+    "vendor": "Latitude Key",
+    "modes": [
+      "golf-cart-6seat"
+    ],
+    "product": "One-day trial · six seats",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 195,
+      "unit": "1 cart · 1 day before fees and taxes",
+      "hold": 250
+    },
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://latitudekey.com/amenities/street-legal-golf-cart/",
+        "note": "Six-seat short rates. State route advertising is not a contract or a sign audit."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.flsenate.gov/Laws/Statutes/2026/316.2122",
+        "note": "Driver license and street limits."
+      }
+    ],
+    "pro": "Shorter plans at $370 for two days, $525 for three or $660 for four.",
+    "con": "Licensed driver only. Select properties. Nonrefundable payment. No verified signed route, parking or child restraint. Splits ten.",
+    "next": "Obtain route, driver, charging, delivery and date clearance."
+  },
+  {
+    "id": "art-family",
+    "vendor": "ART Executive Services",
+    "modes": [
+      "vip-sprinter-13seat",
+      "airport-van"
+    ],
+    "product": "Family transfer · rear-facing restraint by request",
+    "status": "quote",
+    "price": null,
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://artexecutiveservices.com/family-transportation/",
+        "note": "Rear-facing option specifically lists young toddlers. $20 per seat per transfer, plus 20% gratuity on fare."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://artexecutiveservices.com/fleet/",
+        "note": "Seats up to 14 in the larger vehicles. Capacity and luggage space subject to confirmation."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://artexecutiveservices.com/accessible-transportation/",
+        "note": "Separate accessibility arrangements. No ten-seat accessible vehicle confirmed."
+      }
+    ],
+    "pro": "Executive Sprinter or passenger van up to 14. Seats available for young toddlers still rear-facing. Request in advance by age and weight. Tolls included.",
+    "con": "Seat costs $20 per transfer, so $40 on two transfers, plus fare and 20% gratuity. No trip-specific fare, vehicle, rear-facing fit or time confirmed. Lift service needs separate arrangement.",
+    "next": "Check the quoted vehicle, assigned seat, limits, installation and bags for both legs. Do not assume ten passengers plus a wheelchair in one van."
   }
 ]
