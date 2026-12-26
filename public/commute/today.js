@@ -3,15 +3,20 @@
 const cases = [
   {
     id:'mobility', label:'Mobility scooter', photo:'gear/pride.jpg', alt:'CJ’s red Pride Go-Go Sport with armrests, basket and four wheels',
-    name:'CJ · aim for 4 pm', price:'$208 · 1 scooter · 7 billed days', offer:'cj-sport-week',
-    status:'Form estimate · dispatch pending',
-    actions:[['Call CJ','tel:+15615526639'],['Choose dates','https://cjmobilityscooters.com/products/pride-go-go-sport-4-wheel']],
-    body:`<p><b>Sat 4 pm → Fri Jan 1, 8 pm.</b> $149 rental + $59 doorstep option before tax. Optional damage coverage adds $23.95. Verify the Harbor Beach fee. Evening pickup avoids the 10 am checkout conflict.</p>
-      <p><b>561-552-6639</b> · form checked Sat 11:58 am ET · <a href="https://cjmobilityscooters.com/pages/faq">Home service in Broward</a>. Ask for a charged Go-Go Sport, charger and demo. The form also lists 6 and 8 pm starts. After dark, do the demo indoors with permission. Require a confirmed driver and <a href="#rentals">property clearance</a> before paying.</p>
-      <p><b>Check fit.</b> 325 lb limit. Try turning, braking, reversing and the threshold on dry, level pavement with another adult. Charge in a dry, ventilated space. Keep off sand and out of standing water. The beach route has no verified continuous step-free path.</p>
-      <p><b>Backup · <a href="tel:+18884417575">Scootaround</a>.</b> One scooter costs <a href="vendors/?offer=scootaround-single-short">$114 for 1–3 days</a> or <a href="vendors/?offer=scootaround">$186 for 7 days</a> before delivery. The week beats CJ only if added charges stay under $22 on equivalent terms. Confirm four wheels.</p>
+    name:'CJ · aim for 4 pm', price:'$186–208 · 1 scooter · 7 days', offer:'cj-sport-week',alternative:'cj-mobility',
+    status:'Estimates · dispatch pending',
+    actions:[['Call CJ','tel:+15615526639'],['Compare models','report/?lane=singlemobility&amp;date=2026-12-26#comparisons']],
+    body:`<p><b>Sat 4 pm → Fri Jan 1, 8 pm.</b> Seven billed days with doorstep service. Pickup before checkout. Two form estimates before tax or local adjustments. No dispatch yet.</p>
+      <div class="scooter-pair">
+        <figure><img loading="lazy" src="gear/elite.jpg" alt="CJ’s compact four-wheel Go-Go Elite Traveller"><figcaption><a href="https://cjmobilityscooters.com/products/go-go-elite-traveller%C2%AE-4-wheel">Elite · $186</a><br>$127 + $59 service<br>300 lb limit · 44 in turn<br>Up to 6 mi</figcaption></figure>
+        <figure><img loading="lazy" src="gear/pride.jpg" alt="CJ’s longer-range Go-Go Sport with four wheels"><figcaption><a href="https://cjmobilityscooters.com/products/pride-go-go-sport-4-wheel">Sport · $208</a><br>$149 + $59 service<br>325 lb limit · 52 in turn<br>Up to 12 mi at 150 lb</figcaption></figure>
+      </div>
+      <p><b>Prefer the Sport if it fits.</b> The extra $22 buys more battery range. Choose the Elite for tight turns and short outings if its lower capacity and clearance work. Both quotes exclude optional $23.95 damage coverage.</p>
+      <p><b>561-552-6639</b> · forms checked Sat 11:58 am–12:13 pm ET · <a href="https://cjmobilityscooters.com/pages/faq">Home service in Broward</a>. Request a charged unit, charger and demo. The form also lists 6 and 8 pm starts. After dark, do the demo indoors with permission. Wait for dispatch confirmation and <a href="#rentals">property clearance</a> before paying.</p>
+      <p><b>Check fit.</b> Try turning, braking, reversing and the threshold on dry, level pavement with another adult. Charge in a dry, ventilated space. Keep off sand and out of standing water. The beach route has no verified continuous step-free path.</p>
+      <p><b>Backup · <a href="tel:+18884417575">Scootaround</a>.</b> One scooter costs <a href="vendors/?offer=scootaround-single-short">$114 for 1–3 days</a> or <a href="vendors/?offer=scootaround">$186 for 7 days</a> before delivery. CJ’s Elite includes a doorstep fee at the same weekly price. Confirm four wheels at Scootaround.</p>
       <figure><img loading="lazy" src="gear/portable.webp" alt="MobiMed’s four-wheel portable scooter"><figcaption><a href="vendors/?offer=mobimed-portable">MobiMed</a> · its calendar blocked Dec 26 and 27. Disregard the older cart unless dispatch makes an exception. <a href="https://wa.me/13214055445">WhatsApp</a></figcaption></figure>
-      <a href="report/?lane=singlemobility&amp;date=2026-12-26#comparisons">Compare one scooter</a> · <a href="vendors/?offer=beach-chair">Beach wheelchair</a>`
+      <a href="vendors/?offer=beach-chair">Beach wheelchair</a>`
   },
   {
     id:'jet',label:'Jet skis',photo:'photos/jetski_ftl_1.jpg',alt:'Jet Ski FL rental fleet behind the GalleryONE hotel',cover:true,
@@ -81,7 +86,8 @@ export const today = `<div class="today" aria-label="Weekend choices">
     <div class="pick-body">
       <div class="pick-links">${c.actions.map(([title,url])=>`<a href="${url}">${title}</a>`).join('')}</div>
       ${c.body}
-      ${c.offer?`<a class="pick-source" href="vendors/?offer=${c.offer}">Price breakdown &amp; source →</a>`:''}
+      ${c.alternative?`<a class="pick-source" href="vendors/?offer=${c.alternative}">Elite price details →</a>`:''}
+      ${c.offer?`<a class="pick-source" href="vendors/?offer=${c.offer}">${c.alternative?"Sport price details":"Price breakdown &amp; source"} →</a>`:''}
     </div>
   </details>`).join('')}
 </div>`

@@ -1006,6 +1006,9 @@ dialog::backdrop { background: rgba(10, 22, 28, 0.82); backdrop-filter: blur(4px
 .today>details:first-child summary small,.today>details:nth-child(2) summary small {color:var(--ochre)}
 .today>details[open]>summary {grid-template-columns:1fr 15px}
 .today>details[open]>summary img {grid-column:1/-1;height:174px;object-fit:contain}
+#pick-mobility[open]>summary>img {display:none}
+#pick-mobility .scooter-pair img {height:118px}
+#pick-mobility .scooter-pair figure {margin:0}
 .pick-body {font-size:14.5px;padding:0 15px 15px;overflow-wrap:anywhere}
 .pick-body p,.pick-body details {margin:12px 0}
 .pick-body summary {cursor:pointer;font-weight:700;color:var(--teal)}

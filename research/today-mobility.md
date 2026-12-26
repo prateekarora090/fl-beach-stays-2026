@@ -8,8 +8,12 @@
 - [Property access](three-answers.md#what-changes-a-delivery-decision) needs approval. Confirm insurance paperwork. Never leave equipment unattended. If vendor entry is refused, an accessible handoff elsewhere needs explicit agreement, enough cargo space, lifting help and a return plan.
 - Try brakes, turns, reversing, getting on and off and the threshold with another adult on dry level pavement. After dark, use a permitted indoor space. Charge as instructed in a dry ventilated area. No water or sand. The beach approach has unverified transitions. A regular mobility scooter cannot double as a beach wheelchair. See the [access comparisons](../public/commute/data/vendors/mobility.json).
 
+## Same dates, different turning space
+
+The [Elite Traveller](https://cjmobilityscooters.com/products/go-go-elite-traveller%C2%AE-4-wheel) selector at 12:13 pm ET priced **one at $127 plus $59 doorstep service, $186** for the same seven billed days. It saves $22, has a 44-inch turning radius, a 300 lb limit and up to six miles on the 12 Ah pack. A low anti-tip clearance of 0.75 inches makes threshold checks important. The Sport’s 52-inch turning radius requires more room. Its table lists up to 12 miles for a 150 lb rider. Prefer the Sport if turning space permits and longer outdoor outings matter. Try before relying on either model. Figures exclude optional insurance and any local adjustments.
+
 ## Alternatives
 
-- [Scootaround](https://scootaround.com/en/fort-lauderdale/) · 888-441-7575. Residential base per unit $114 for 1–3 days or $186 for seven, before delivery. Compare the same four-wheel specification. The $22 difference for a week can disappear in service charges. Short hire may help if the fit is uncertain.
+- [Scootaround](https://scootaround.com/en/fort-lauderdale/) · 888-441-7575. Residential base per unit $114 for 1–3 days or $186 for seven, before delivery. Compare the same four-wheel specification. The $22 difference vs the Sport can disappear in service charges. The Elite is already $186 including a doorstep option. Short hire may help if the fit is uncertain.
 - [MobiMed](https://www.mobimedrentals.com/product/portable-4-wheel-scooter-rental-fort-lauderdale/) · 321-405-5445. Rechecked 11:56 am ET. The calendar disabled both Dec 26 and 27. The prior $474 was for two scooters for Dec 26–Jan 2. It is obsolete for an immediate checkout.
 - [Mobility Plus](https://www.mobilityplus.com/florida/pembroke-pines/specials/mobility-scooters/) · 754-210-6920. Showroom at 5735 S University Drive, Davie, closes at 2 pm Saturday by its regular schedule. The in-person trial conflicts with a 4 pm arrival. Separate delivery capacity unknown.

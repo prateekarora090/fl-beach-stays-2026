@@ -89,6 +89,7 @@ export function ordered(rows) {
 }
 // Named offers only. Generic examples must never imply a guaranteed unit.
 const pictureGroups = [
+  [['cj-mobility'],'gear/elite.jpg','CJ · Go-Go Elite Traveller'],
   [['cj-sport-week'],'gear/pride.jpg','CJ · Pride Go-Go Sport'],
   [['mobimed-portable'],'gear/portable.webp','MobiMed · portable model shown'],
   [['carvelle-st','carvelle-st-week'],'gear/beaumont.webp','Carvelle · Beaumont ST'],

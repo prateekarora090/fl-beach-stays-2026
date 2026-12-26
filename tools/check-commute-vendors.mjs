@@ -96,5 +96,5 @@ for (const row of rows) {
   assert.ok(answers.includes('src="'+file+'"'),'Portable guide omits '+file)
   assert.ok(card(row,new Set()).includes(html) && comparison([row]).includes(html),row.id)
 }
-for(const id of ['cj-sport-week','carvelle-st-week','big-cat-hour','sobe-kick','cloud-seated','cloud-manual','jetskifl-sun','doctor-sun','blue-moon-sun'])assert.ok(offerPhoto(id),id)
+for(const id of ['cj-mobility','cj-sport-week','carvelle-st-week','big-cat-hour','sobe-kick','cloud-seated','cloud-manual','jetskifl-sun','doctor-sun','blue-moon-sun'])assert.ok(offerPhoto(id),id)
 assert.match(offerPhoto('sobe-kick'),/example/)

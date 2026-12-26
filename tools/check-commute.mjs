@@ -70,7 +70,9 @@ const quoteList=[...quick.matchAll(/data-quote="([^"]+)">([^<]+)/g)]
 assert.equal(quoteList.length,5)
 for(const [,id,val] of quoteList){
   const price=offer(id).price.amount
-  assert.ok(val.startsWith('$'+(Number.isInteger(price)?price:price.toFixed(2))+' · '),id)
+  const label=id==='cj-sport-week'?offer('cj-mobility').price.amount+'–'+price:(Number.isInteger(price)?price:price.toFixed(2))
+  assert.ok(val.startsWith('$'+label+' · '),id)
+  if(id==='cj-sport-week')assert.equal(price-offer('cj-mobility').price.amount,22)
   assert.match(val,/hour|week|days/)
 }
 for(const [,path,alt] of quick.matchAll(/<img [^>]*src="([^"]+)" alt="([^"]+)"/g)){

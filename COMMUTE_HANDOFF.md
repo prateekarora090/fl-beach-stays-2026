@@ -4,12 +4,12 @@
 
 **What matters** — People should be able to get coffee, reach a public beach, have a meal, pick up groceries or take a short break on the water while others work or stay home. For each trip, ask who can go independently, what changes with a stroller or mobility aid, and how they get back. A quick solo ride and a trip with the whole group answer different questions.
 
-## Weekend handoff · Dec 26, 2026 at noon ET
+## Weekend handoff · Dec 26, 2026 at 12:13 pm ET
 
 [Decision requirements](COMMUTE_TODAY.md) · [One mobility scooter](research/today-mobility.md) · [Pedal, electric and recreational](research/today-land.md) · [Timed water rides](research/today-water.md) · [Photo credits](research/transport-photos.md). These findings supersede earlier estimates for the same dates.
 
 - Start at [today.js](public/commute/today.js). Six photo cards put the action, quantity, duration and blocker together. The [registry](public/commute/vendors/registry.js) links offer IDs to equipment photos in comparisons. Keep captions specific about examples. Verify price scope in both places.
-- CJ’s form priced one four-wheel scooter with doorstep service at $208 before possible extras. No dispatch or vendor clearance. MobiMed blocks Dec 26 and 27 online. Bike Dude reported full. Carvelle for multiple days, Big Cat for a short trial. SOBE offered pickup in Miami Beach only.
+- CJ’s form priced one four-wheel scooter for seven billed days including doorstep service at $186 for the Elite or $208 for the Sport before extras. No dispatch or vendor clearance. MobiMed blocks Dec 26 and 27 online. Bike Dude reported full. Carvelle for multiple days, Big Cat for a short trial. SOBE offered pickup in Miami Beach only.
 - GalleryONE, Sunday 1:40 pm. Passport eligibility with boating proof confirmed for the inquiry. Repriced at 12:03 pm. The $322.50 pair plus two $10 tests and $10 bus fares totals $352.50, plus $600 security. This is a closed-area outing. No closer matched launch. No reservations or payments.
 - Run `node tools/build-commute-guide.mjs ../commute-review.html` with Node 22 for a standalone read-only copy without voting. Keep private details and outreach logs outside Git.
 

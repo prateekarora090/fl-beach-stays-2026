@@ -289,12 +289,26 @@
       "ada-mobility-scooter"
     ],
     "product": "Go-Go Elite Traveller four-wheel",
-    "status": "quote",
-    "price": null,
-    "pro": "300 lb capacity. 39.5 × 19.5 inches and 34 lb heaviest section. Broward delivery advertised around the clock.",
-    "con": "Up to six miles on 12 Ah battery. Tight clearance, 44-inch turning radius. Published per-day teaser is a monthly rate.",
-    "next": "Verify two units, fresh batteries, slope and threshold suitability, exact home timing and all-in charge. Test advertised price-beat terms.",
+    "status": "review",
+    "price": {
+      "currency": "USD",
+      "amount": 186,
+      "unit": "1 scooter · Dec 26 at 4 pm to Jan 1 at 8 pm · 7 billed days plus doorstep option, before tax",
+      "parts": {
+        "Rental": 127,
+        "Doorstep pickup / delivery": 59
+      }
+    },
+    "pro": "300 lb limit. Compact 39.5 × 19.5 in, 44 in turning radius. Heaviest section 34 lb. Costs $22 less than the Sport on identical form dates.",
+    "con": "Up to 6 miles on 12 Ah battery. Only 0.75 in anti-tip clearance. Dispatch, fit, thresholds, tax, holiday pickup and final location charge unconfirmed. Optional damage coverage $23.95.",
+    "next": "561-552-6639. Confirm indoor turning space, exact battery, model and handoff. Request fitting and demo after property clearance. Compare the Sport for more range or a 325 lb limit.",
     "checks": [
+      {
+        "kind": "calendar",
+        "checkedAt": "2026-12-26T17:13:00Z",
+        "url": "https://cjmobilityscooters.com/products/go-go-elite-traveller%C2%AE-4-wheel",
+        "note": "One unit selected Dec 26 at 16:00 to Jan 1 at 20:00. Seven billed days $127. Doorstep pickup / delivery +$59. Sum $186 before any tax, adjustments or optional insurance. No appointment or hold."
+      },
       {
         "kind": "source",
         "checkedAt": "2026-12-25T16:23:48Z",
@@ -741,7 +755,7 @@
         "Doorstep pickup / delivery": 59
       }
     },
-    "pro": "Evening pickup avoids the checkout deadline. Published 325 lb capacity. Advertises home service across Broward including holidays.",
+    "pro": "325 lb capacity. Up to 12 miles with a 150 lb rider per the table. Evening pickup avoids checkout. Compare the 52 in turning radius against 44 in for the Elite.",
     "con": "Price from the selector plus its doorstep option. No dispatch guarantee. Location fees may vary. Optional damage insurance $23.95 per rental. Without coverage the terms assign repair costs beyond normal wear to the renter.",
     "next": "561-552-6639. Verify local fee, stock and holiday pickup. Arrange a charged scooter, charger and hands-on demo with prior property clearance. Test stopping, turning, reversing and the dry threshold. No sand or water.",
     "checks": [
@@ -756,6 +770,12 @@
         "checkedAt": "2026-12-26T16:56:00Z",
         "url": "https://cjmobilityscooters.com/pages/faq",
         "note": "Broward home delivery. Confirm timing, distance fee and fit directly. Published delivery service does not verify a dispatch slot."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T17:13:00Z",
+        "url": "https://cjmobilityscooters.com/products/pride-go-go-sport-4-wheel",
+        "note": "Sport 43 × 20 in. The specifications table quotes 12 miles with a 150 lb rider, the introductory copy up to 12.75. Use the lower figure for comparison only. Actual range varies."
       }
     ]
   },
