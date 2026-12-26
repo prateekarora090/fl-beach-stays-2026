@@ -110,7 +110,7 @@ const pictureGroups = [
   [['ezebike-trial','ezebike-monday','ezebike-monday-four','ezebike-four','ezebike-day','ezebike-tuesday','ezebike-tuesday-four','ezebike-sun-pair','ezebike-sun-four','ezebike-mid-pair','ezebike-mid-four'],'photos/ebike_ezebike_ftl.jpg','EzeBike · example from vendor'],
   [['sobe-kick','cloud-kick'],'photos/kick_segway_max.jpg','Standing scooter example · model unknown'],
   [['cloud-manual'],'gear/manual.webp','Cloud #355 · manual model shown'],
-  [['cloud-seated'],'gear/seated.webp','Cloud #433 · seated model shown'],
+  [['cloud-seated','cloud-four-dec31','cloud-five-dec31'],'gear/seated.webp','Cloud #433 · seated model shown'],
   [['jetskifl-sun','jetskifl-sun-am','jetskifl-sat','jetskifl-pair','jetskifl-tue','jetskifl-tue-double','jetskifl-tue-four'],'photos/jetski_ftl_1.jpg','Jet Ski FL · GalleryONE rear dock'],
   [['blue-moon-sun','blue-moon-tue','blue-moon-hour','blue-moon-90'],'gear/blue.jpg','Blue Moon · tour example, route varies'],
   [['doctor-sun','doctor-sun-noon','doctor-sun-half','doctor-sun-noon-half','doctor-tue','doctor-ocean','doctor-tue-four'],'gear/ocean.jpg','Doctor Jetski · promotional image']
@@ -125,7 +125,7 @@ export function offerPhoto(id) {
 
 export async function loadRows() {
   const blocks = await Promise.all(files.map(async file => {
-    const res = await fetch(new URL('../data/vendors/' + file + '.json?v=mobility5', import.meta.url))
+    const res = await fetch(new URL('../data/vendors/' + file + '.json?v=pickup6', import.meta.url))
     if (!res.ok) throw new Error(file + ' returned HTTP ' + res.status)
     return res.json()
   }))

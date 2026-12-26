@@ -4545,13 +4545,157 @@
     "modes": [
       "seated-scooter"
     ],
-    "product": "Seated folding scooter with basket · item 433",
-    "status": "quote",
-    "price": null,
-    "pro": "Adjustable seat, rear basket and folding frame. Advertised 450 W, 15.5 mph and 265 lb rider limit. Basket helps with small errands.",
-    "con": "Advertised as a scooter, moped and e-bike. The actual device, road classification and non-driver terms are unconfirmed. No local price or timing. This recreational model is not an elder mobility aid.",
-    "next": "Call 407-545-3103 for two for 24 hours or until Thursday. Request the actual model, wheels, maximum level speed, ID rules, helmet, lock, charger, all fees, delivery and return before ordering.",
+    "product": "Seated Scooter Bike #433 · 4 through Jan 1",
+    "status": "review",
+    "price": {
+      "currency": "USD",
+      "amount": 781.99,
+      "unit": "4 single-rider scooters · Sat Dec 26, 4–6 pm to Fri Jan 1, 8–10 am ET · 6 nights · entire order",
+      "parts": {
+        "Equipment": 760,
+        "Drop-off": 5,
+        "Pickup": 5,
+        "Platform fee": 11.99
+      }
+    },
+    "pro": "Keeps all four overnight on New Year’s Eve. Folding two-wheeler with a basket. Requires balance.",
+    "con": "Collection could run late on departure morning. Local stock, exact vehicle class, driver ID rules and both appointments are unconfirmed. Recreational scooter, separate from a mobility aid.",
+    "next": "Cloud · 407-545-3103. Verify 4 single-rider units, non-driver eligibility, chargers, locks, helmets, handoff location and both windows. Check same-day cancellation terms before payment.",
     "checks": [
+      {
+        "kind": "checkout",
+        "checkedAt": "2026-12-26T19:12:00Z",
+        "url": "https://www.cloudofgoods.com/ft-lauderdale-fl/mobility-rentals/scooter-bike-433",
+        "note": "Payment screen · 4 single-rider scooters · Sat Dec 26, 4–6 pm to Fri Jan 1, 8–10 am ET · 6 nights · entire order. $781.99 total with delivery, pickup and fee. No reservation or partner acceptance."
+      },
+      {
+        "kind": "calendar",
+        "checkedAt": "2026-12-26T19:12:00Z",
+        "url": "https://prateekarora090.github.io/fl-beach-stays-2026/commute/gear/cloud-four-checkout.png",
+        "note": "Original screen excerpt shows four and the requested times. The amount comes from the payment screen."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T15:54:45Z",
+        "url": "https://www.cloudofgoods.com/ft-lauderdale-fl/mobility-rentals/scooter-bike-433",
+        "note": "Local item page lists 450 W, 15.5 mph, adjustable seat with basket, 34.5 lb folding weight, up to 265 lb rider. Price depends on location and dates. Models can vary."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T15:54:45Z",
+        "url": "https://www.cloudofgoods.com/mobility-rentals/scooter-bike-433",
+        "note": "National page repeats specifications. No local stock inferred."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T15:54:04Z",
+        "url": "https://www.flsenate.gov/Laws/Statutes/2026/316.003",
+        "note": "Section 316.003(48) covers qualifying powered devices with or without seats, at most three wheels, maximum level speed at most 20 mph, excluding electric bicycles."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T15:54:04Z",
+        "url": "https://www.flsenate.gov/Laws/Statutes/2026/316.2128",
+        "note": "Florida does not require a driver license for qualifying motorized scooters. Local operation rules and vendor requirements still matter."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T15:54:04Z",
+        "url": "https://www.cloudofgoods.com/cancellation_policy",
+        "note": "407-545-3103. Standard same-day orders have a one-hour full refund window. Expedited same-day orders allow ten minutes before fulfillment acceptance. No availability inferred."
+      }
+    ]
+  },
+  {
+    "id": "cloud-four-dec31",
+    "vendor": "Cloud of Goods",
+    "modes": [
+      "seated-scooter"
+    ],
+    "product": "Seated Scooter Bike #433 · 4 through Dec 31",
+    "status": "review",
+    "price": {
+      "currency": "USD",
+      "amount": 681.99,
+      "unit": "4 single-rider scooters · Sat Dec 26, 4–6 pm to Thu Dec 31, 4–6 pm ET · 5 nights · entire order",
+      "parts": {
+        "Equipment": 660,
+        "Drop-off": 5,
+        "Pickup": 5,
+        "Platform fee": 11.99
+      }
+    },
+    "pro": "Lowest total. Saves $100 and avoids a pickup on departure morning. Folding two-wheeler with a basket. Requires balance.",
+    "con": "Collection cuts into Dec 31 evening. Local stock, exact vehicle class, driver ID rules and both appointments are unconfirmed. Recreational scooter, separate from a mobility aid.",
+    "next": "Cloud · 407-545-3103. Verify 4 single-rider units, non-driver eligibility, chargers, locks, helmets, handoff location and both windows. Check same-day cancellation terms before payment.",
+    "checks": [
+      {
+        "kind": "checkout",
+        "checkedAt": "2026-12-26T19:20:00Z",
+        "url": "https://www.cloudofgoods.com/ft-lauderdale-fl/mobility-rentals/scooter-bike-433",
+        "note": "Payment screen · 4 single-rider scooters · Sat Dec 26, 4–6 pm to Thu Dec 31, 4–6 pm ET · 5 nights · entire order. $681.99 total with delivery, pickup and fee. No reservation or partner acceptance."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T15:54:45Z",
+        "url": "https://www.cloudofgoods.com/ft-lauderdale-fl/mobility-rentals/scooter-bike-433",
+        "note": "Local item page lists 450 W, 15.5 mph, adjustable seat with basket, 34.5 lb folding weight, up to 265 lb rider. Price depends on location and dates. Models can vary."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T15:54:45Z",
+        "url": "https://www.cloudofgoods.com/mobility-rentals/scooter-bike-433",
+        "note": "National page repeats specifications. No local stock inferred."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T15:54:04Z",
+        "url": "https://www.flsenate.gov/Laws/Statutes/2026/316.003",
+        "note": "Section 316.003(48) covers qualifying powered devices with or without seats, at most three wheels, maximum level speed at most 20 mph, excluding electric bicycles."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T15:54:04Z",
+        "url": "https://www.flsenate.gov/Laws/Statutes/2026/316.2128",
+        "note": "Florida does not require a driver license for qualifying motorized scooters. Local operation rules and vendor requirements still matter."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T15:54:04Z",
+        "url": "https://www.cloudofgoods.com/cancellation_policy",
+        "note": "407-545-3103. Standard same-day orders have a one-hour full refund window. Expedited same-day orders allow ten minutes before fulfillment acceptance. No availability inferred."
+      }
+    ]
+  },
+  {
+    "id": "cloud-five-dec31",
+    "vendor": "Cloud of Goods",
+    "modes": [
+      "seated-scooter"
+    ],
+    "product": "Seated Scooter Bike #433 · 5 through Dec 31",
+    "status": "review",
+    "price": {
+      "currency": "USD",
+      "amount": 846.99,
+      "unit": "5 single-rider scooters · Sat Dec 26, 4–6 pm to Thu Dec 31, 4–6 pm ET · 5 nights · entire order",
+      "parts": {
+        "Equipment": 825,
+        "Drop-off": 5,
+        "Pickup": 5,
+        "Platform fee": 11.99
+      }
+    },
+    "pro": "A fifth rider for $65 above the four-scooter Jan 1 plan. No departure-day pickup. Folding two-wheeler with a basket. Requires balance.",
+    "con": "Collection cuts into Dec 31 evening. Local stock, exact vehicle class, driver ID rules and both appointments are unconfirmed. Recreational scooter, separate from a mobility aid.",
+    "next": "Cloud · 407-545-3103. Verify 5 single-rider units, non-driver eligibility, chargers, locks, helmets, handoff location and both windows. Check same-day cancellation terms before payment.",
+    "checks": [
+      {
+        "kind": "checkout",
+        "checkedAt": "2026-12-26T19:21:00Z",
+        "url": "https://www.cloudofgoods.com/ft-lauderdale-fl/mobility-rentals/scooter-bike-433",
+        "note": "Payment screen · 5 single-rider scooters · Sat Dec 26, 4–6 pm to Thu Dec 31, 4–6 pm ET · 5 nights · entire order. $846.99 total with delivery, pickup and fee. No reservation or partner acceptance."
+      },
       {
         "kind": "source",
         "checkedAt": "2026-12-26T15:54:45Z",

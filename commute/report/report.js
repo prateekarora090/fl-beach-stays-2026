@@ -1,5 +1,5 @@
-import {offerPhoto, loadRows, checkedAt, money, kinds, statuses, priceLabel, modes, guideTarget} from '../vendors/registry.js?v=mobility5'
-import {alternateBoarding, alternateStop, boardingBarriers, routeMode, decision, comparisonFor, lanes, chooseLane, doubleTime, schedule, fmt, costGap, perOuting} from './model.js?v=mobility5'
+import {offerPhoto, loadRows, checkedAt, money, kinds, statuses, priceLabel, modes, guideTarget} from '../vendors/registry.js?v=pickup6'
+import {alternateBoarding, alternateStop, boardingBarriers, routeMode, decision, comparisonFor, lanes, chooseLane, doubleTime, schedule, fmt, costGap, perOuting} from './model.js?v=pickup6'
 
 const el = id=>document.getElementById(id)
 const query = new URLSearchParams(location.search)

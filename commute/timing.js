@@ -38,6 +38,7 @@ export function decisionTime(at=Date.now()){
   return {alert,upcoming,jet,day,closed,
     status:{
       mobility:before('pickup')?'Sat 4 pm target · no dispatch':before('lastDelivery')?'Evening delivery unconfirmed':before('secondScooter')?'Sun 8 am not guaranteed':'Past estimate · recheck dates',
+      seated:before('pickup')?'4–6 pm requested · stock unknown':before('evening')?'Delivery window open · unconfirmed':'Dec 26 window passed · past quotes',
       jet:jet?'Passport + boating rules · $600 hold':'Dec 27 ride passed · past quote',
       pedal:before('evening')?'Sat close 6 pm · stock unknown':'Listed rate · recheck stock',
       assist:before('trial')?'Shop trial · verify model & stock':'Shop rate · verify model & stock',
