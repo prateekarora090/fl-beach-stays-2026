@@ -1,7 +1,7 @@
-import { modes, guideTarget } from './vendors/registry.js?v=weekend4'
-import { today } from './today.js?v=weekend4'
-import { waterMap } from './water-map.js?v=weekend4'
-import { routeMap } from './beach-route.js?v=weekend4'
+import { modes, guideTarget } from './vendors/registry.js?v=mobility5'
+import { today } from './today.js?v=mobility5'
+import { waterMap } from './water-map.js?v=mobility5'
+import { routeMap } from './beach-route.js?v=mobility5'
 
 // Keep the original photos, individual mode links and voting IDs. The longer
 // research and superseded estimates stay in the repository, outside the trip advice.
@@ -11,13 +11,13 @@ export const notes = {
   'water-taxi-f5': 'From Pier Sixty-Six, F5 connects to Marina Village, Las Olas and GalleryONE (F8). The Haskins sidewalk link and the route to the dock are unverified. Allow for boarding and waiting.',
   'uber-baby-delivery': 'Use a cab or rideshare for heavier loads. A ride category alone cannot guarantee an appropriate child seat.',
   'kick-scooter': 'SOBE accepted passports for Miami Beach pickup only. WOW requires a car license. Cloud has no confirmed local pair.',
-  'seated-scooter': 'A seat alone does not establish the vehicle class or who may rent it. An eligible local model has not been established.',
-  'stepthrough-ebike': 'Big Cat accepts passports at the shop. EzeBike offered delivery from 5 pm Sat on a 24-hour rental. Verify motor labels and property access. For short beach trips a lighter pedal bike is easier to push at crossings.',
+  'seated-scooter': 'Cloud #433 is a seated two-wheel scooter for one rider. Requires balance. Local stock, total price and legal class remain unverified.',
+  'stepthrough-ebike': 'Two-wheel bikes with saddles and pedals require balance. Big Cat accepts passports at the shop. EzeBike offered delivery from 5 pm Sat on a 24-hour rental. Verify motor labels and property access. For short beach trips a lighter pedal bike is easier to push at crossings.',
   'moped-ebike': 'Working pedals, motor power and class matter. An electric moped can have different licensing requirements.',
   'cargo-ebike': 'No specific rental with an appropriate child seat and weight limits has been verified. Prefer walking with the stroller.',
   'electric-trike': 'Availability, width and the turning space needed on the return are unresolved. Three wheels do not provide traffic separation.',
   'surrey-3rider': 'Treat this as an outing within a rental area. Road access from the house has not been established.',
-  'ada-mobility-scooter': 'For paved travel, match the device to the rider and route. A beach wheelchair is a separate service at Sebastian Street.',
+  'ada-mobility-scooter': 'A four-wheel mobility aid for limited walking. No pedaling. Check transfers, seated stability and tiller control. Compare the joystick chair if steering is difficult. Beach wheelchairs are separate.',
   'standard-jetski': 'GalleryONE limits self-directed riding to the Intracoastal. Doctor Jetski offers bounded Atlantic riding farther north. Blue Moon has a guided ocean option in suitable conditions. No house-side launch verified.',
   'seadoo-switch': 'This is a boat. Capacity and operator requirements depend on the actual model and the rental agreement.',
   'self-drive-pontoon': 'Confirm capacity including the child, the allowed route and boating credentials. A captained charter is another option.',
@@ -581,7 +581,7 @@ export const answers = `
         </details>
         <details><summary>Accessible sand and paved routes</summary>
           <p>Beach Park South has accessible facilities. The city’s ${offer('beach-chair','beach wheelchair service')} is farther north at Sebastian Street by A1A, Ocean Rescue, 10 am–4:30 pm by reservation. ${offer('birch-chair','Birch ranger station')} is a separate lead. No confirmed chair, transfer help or continuous step-free connection from home.</p>
-          <p><a href="#pick-mobility">One four-wheel scooter · compare CJ and Scootaround</a></p>
+          <p><a href="#pick-mobility">Four-wheel mobility aids · one or two, fittings and delivery</a></p>
           <p>${offer('scootaround-short','Two mobility scooters')} from $228 for 1–3 days at published rates. Use on permitted dry paved surfaces only. No child passengers. A ${offer('mobimed-beach','dedicated sand chair')} starts at $217.35 for three days. Home handoff and equipment fit remain open. <a href="report/?profile=mobility&amp;to=beach_park#bus">Review accessible approach</a></p>
         </details>
         <details><summary>New Year’s Eve · no midnight bus home</summary>
