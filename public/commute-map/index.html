@@ -269,7 +269,7 @@
     }
     .svm-head h3 { margin: 0; font-size: 0.96rem; }
     .svm-body { padding: 14px 16px 16px; display: grid; gap: 12px; overflow-y: auto; max-height: 78vh; }
-    .svm-photos { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 10px; }
+    .svm-photos { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 10px; }
     .svm-photos figure { margin: 0; display: grid; gap: 5px; }
     .svm-photos img { width: 100%; border-radius: 9px; border: 1px solid var(--border); display: block; }
     .svm-photos figcaption { font-size: 0.75rem; color: var(--muted); }
@@ -303,7 +303,7 @@
     <header>
       <div class="title-block">
         <h1>Routes from Mango Key</h1>
-        <p>Estimated times each way. Route lines do not indicate protection. Select a road to see the dated image.</p>
+        <p>Lines show approximate routes. Times exclude stops. Beach Park includes pushing. Other bike times are riding estimates unless marked.</p>
       </div>
       <div class="nav-links">
         <a class="btn btn-sm" id="reportLink" href="../commute/report/">Trip report</a>
@@ -317,13 +317,13 @@
     <div class="controls">
       <div class="btn-group">
         <div class="mode-switch" role="tablist" aria-label="Travel mode">
-          <button id="modeWalk" class="active" type="button">Walk</button>
+          <button id="modeWalk" type="button">Walk</button>
           <button id="modeAda" type="button">ADA Scooter</button>
           <button id="modeEbike" type="button">E-Bike / E-Trike</button>
-          <button id="modeBike" type="button">Pedal Bike</button>
+          <button id="modeBike" class="active" type="button">Pedal Bike</button>
         </div>
         <div class="btn-group" id="filterBar">
-          <button data-cat="all" class="btn btn-pill active" type="button">All (21)</button>
+          <button data-cat="all" class="btn btn-pill active" type="button">All (22)</button>
           <button data-cat="beach" class="btn btn-pill" type="button">Beach &amp; Parks</button>
           <button data-cat="food" class="btn btn-pill" type="button">Food &amp; Coffee</button>
           <button data-cat="taxi" class="btn btn-pill" type="button">Water Taxi</button>
@@ -331,8 +331,8 @@
         </div>
       </div>
       <div class="btn-group">
-        <button id="zoomFull" class="btn btn-sm active" type="button">Full Area</button>
-        <button id="zoomClose" class="btn btn-sm" type="button">Close-Up (&le;17m walk)</button>
+        <button id="zoomClose" class="btn btn-sm active" type="button">Fit route</button>
+        <button id="zoomFull" class="btn btn-sm" type="button">Full area</button>
       </div>
     </div>
 
@@ -432,8 +432,8 @@
 
     <details id="street-evidence">
       <summary class="fold">Which dividers protect riders? See street photos</summary>
-      <p>The house-to-beach road has striped lanes both ways. Separate curbs, fencing and medians are visible in several places. None establishes a continuous protected bike route. The photos are historical, from 2021 to 2025.</p>
-      <p><a href="https://services1.arcgis.com/O1JpcwDW8sjYuddV/ArcGIS/rest/services/Bike_Lane_TDA/FeatureServer/0/query?where=ROADWAY%3D%2786180000%27%20AND%20BEGIN_POST%3C2.45%20AND%20END_POST%3E1.65&amp;returnGeometry=false&amp;geometryType=esriGeometryEnvelope&amp;inSR=4326&amp;spatialRel=esriSpatialRelIntersects&amp;outFields=*&amp;outSR=4326&amp;geometryPrecision=6&amp;f=pjson">FDOT lane records</a> · <a href="https://ftp.fdot.gov/public/file/FEpK78STbEepvxkCCln3Dw/FDOT_RCI_Handbook_F216.pdf#page=2">Lane definitions</a> · <a href="https://www.arcgis.com/home/item.html?id=8da3a348bce44bf3b27df75015faff4a">January 2026 aerials</a> · <a href="https://github.com/prateekarora090/fl-beach-stays-2026/blob/main/research/three-answers.md">Route checks</a></p>
+      <p>On Seabreeze, the bike lanes sit between traffic and the sidewalk curb. Median dividers where present separate opposing cars. The South Ocean Drive alternative uses shared streets. Neither route has continuous protection. The photos are historical, from 2021 to 2025.</p>
+      <p><a href="https://services1.arcgis.com/O1JpcwDW8sjYuddV/ArcGIS/rest/services/Bike_Lane_TDA/FeatureServer/0/query?where=ROADWAY%3D%2786180000%27%20AND%20BEGIN_POST%3C2.45%20AND%20END_POST%3E1.38&amp;returnGeometry=false&amp;geometryType=esriGeometryEnvelope&amp;inSR=4326&amp;spatialRel=esriSpatialRelIntersects&amp;outFields=*&amp;outSR=4326&amp;geometryPrecision=6&amp;f=pjson">FDOT lane records</a> · <a href="https://ftp.fdot.gov/public/file/FEpK78STbEepvxkCCln3Dw/FDOT_RCI_Handbook_F216.pdf#page=2">Lane definitions</a> · <a href="https://www.arcgis.com/home/item.html?id=8da3a348bce44bf3b27df75015faff4a">January 2026 aerials</a> · <a href="https://github.com/prateekarora090/fl-beach-stays-2026/blob/main/research/three-answers.md">Route checks</a></p>
 
     <div id="svGallery" class="sv-grid"></div>
     </details>
@@ -458,7 +458,7 @@
     </details>
     <footer>
       <a href="../family/">Family Stays</a> ·
-      Fort Lauderdale · Schematic paths based on OpenStreetMap (ODbL). Google Street View dates are shown with each photo. Route review Dec 25, 2026.
+      Fort Lauderdale · Schematic paths based on OpenStreetMap (ODbL). Google Street View dates are shown with each photo. Route review Dec 26, 2026.
     </footer>
   </div>
 
@@ -562,7 +562,7 @@
         svUrl: 'https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=26.107888,-80.1064925&heading=105&pitch=-6&fov=95',
         path: 'M591,299L620,304L610,325L622,333L630,365',
         pos: 'left',
-        desc: 'Facing east, the sidewalk is on the right. Go left at the bend for the public beach access and right for the Marriott. Watch for turning vehicles.',
+        desc: 'A sidewalk is visible here on the right. City records mark other sections as future work. Continuity is unverified. Go left at the bend for the public beach access and right for the Marriott. Watch for turning vehicles.',
         photos: [
           { img: 'streetview/sv_holiday_dr.jpg', cap: 'Holiday Drive at the bend · Jul 2024 · Sidewalk and planting strip' }
         ]
@@ -631,19 +631,19 @@
     ];
 
     if (window.location?.hash === '#street-evidence') document.getElementById('street-evidence').open=true;
-    const QUICK_IDS = ['holiday_beach', 'beach_south', 'beach_park', 'pier66_dining', 'marriott', 'marina_village', 'walgreens', 'las_olas', 'publix'];
+    const QUICK_IDS = ['beach_south', 'holiday_beach', 'anchor_beach', 'beach_park', 'bocean', 'pier66_dining', 'marriott', 'marina_village', 'walgreens', 'las_olas', 'publix'];
 
-    let travelMode = 'walk'; // 'walk' | 'ada' | 'ebike' | 'bike'
+    let travelMode = 'bike'; // 'walk' | 'ada' | 'ebike' | 'bike'
     let activeCat = 'all';
-    let zoomMode = 'full';
-    let selectedId = 'holiday_beach';
+    let zoomMode = 'close';
+    let selectedId = 'beach_south';
     let reportContext = '';
     if (window.location) {
       const query = new URLSearchParams(window.location.search);
       if (PLACES.some(p => p.id === query.get('to'))) selectedId = query.get('to');
       if (['walk','bike','ebike','ada'].includes(query.get('mode'))) travelMode = query.get('mode');
       const trip = new URLSearchParams();
-      if (['pair','group','stroller','mobility'].includes(query.get('profile'))) trip.set('profile', query.get('profile'));
+      if (['group','stroller'].includes(query.get('profile'))) trip.set('profile', query.get('profile'));
       if (/^\d{4}-\d{2}-\d{2}$/.test(query.get('date'))) trip.set('date',query.get('date'));
       for (const key of ['out','back']) if (/^\d{2}:\d{2}$/.test(query.get(key))) trip.set(key,query.get(key));
       if (trip.size) reportContext = '&'+trip.toString();
@@ -681,6 +681,10 @@
     }
 
     function getShortLabel(p) {
+      if (travelMode==='bike' || travelMode==='ebike') {
+        const labels = {bocean:'Clipper café',pier66_main:'Pier 66',pier66_dining:'Elate · coffee',pelican_wt5:'Pelican / F5',speedway:'Speedway',wt6:'Bahia Mar / F6',marina_village:'Marina Village',bos_starbucks:'Bo’s / Starbucks',dc_alexander:'DC Alexander',coconuts:'Coconuts',las_olas:'Las Olas Beach',walgreens:'Walgreens',boatyard:'Boatyard',hilton_wt4:'Hilton / F4',southport:'Southport',publix:'Publix'};
+        if (labels[p.id]) return labels[p.id];
+      }
       if (travelMode === 'ada') return p.shortAda;
       if (travelMode === 'ebike') return p.shortEbike;
       if (travelMode === 'bike') return p.shortBike;
@@ -688,8 +692,8 @@
     }
 
     function getPrimaryRoutePath(p) {
-      if (p.id === 'beach_park' && (travelMode === 'ebike' || travelMode === 'bike')) {
-        return GEO.routes.beach_park_road;
+      if (travelMode === 'ebike' || travelMode === 'bike') {
+        return GEO.routes[p.id + '_bike'] || GEO.routes[p.id];
       }
       return GEO.routes[p.id];
     }
@@ -877,7 +881,7 @@
       const p = PLACES.find(x => x.id === selectedId);
       if (!p) return;
       const d = getPrimaryRoutePath(p);
-      const c = COLORS[p.corridor];
+      const c = ['bike','ebike'].includes(travelMode) ? '#205bc1' : COLORS[p.corridor];
       const dark = document.documentElement.classList.contains('dark');
 
       activeRouteLayer.appendChild(el('path', {
@@ -916,9 +920,16 @@
         const labelText = getShortLabel(p);
 
         const g = el('g', { class: 'pin-group', opacity: inCat || isSel ? '1' : '0.2' });
-        g.addEventListener('click', () => { selectedId = p.id; render(); });
+        const pick = () => { selectedId = p.id; if(!inCat)activeCat='all'; syncControls(); render(); };
+        g.addEventListener('click', pick);
+        g.setAttribute('role','button');
+        g.setAttribute('aria-label',p.name);
+        g.setAttribute('tabindex',inCat?'0':'-1');
+        g.addEventListener('keydown',event=>{
+          if(event.key==='Enter'||event.key===' ') {event.preventDefault(); pick();}
+        });
 
-        const showPill = isSel || (inCat && (zoomMode === 'close' ? p.pill.showClose : p.pill.showFull));
+        const showPill = isSel || (inCat && (zoomMode === 'close' && selectedId ? p.cats.includes('beach') && p.pill.showClose : p.pill.showFull));
         if (showPill) {
           const px = p.pill.x, py = p.pill.y, w = p.pill.w, h = 21;
           let rx = p.pill.anchor === 'middle' ? px - w / 2 : (p.pill.anchor === 'end' ? px - w : px);
@@ -987,11 +998,11 @@
       }
       if (travelMode === 'ebike') {
         bikeBanner.className = 'bike-banner visible danger';
-        bikeBanner.innerHTML = 'Seabreeze has striped lanes both ways near the house, then shared markings near Harbor Drive. Walk e-bikes on park paths. Follow local signs.';
+        bikeBanner.innerHTML = 'Blue traces your route. Seabreeze has striped lanes both ways, then shared markings near Harbor Drive. Push at crossings and in the park. Trike width unverified.';
         return;
       }
       bikeBanner.className = 'bike-banner visible';
-      bikeBanner.innerHTML = 'The curb protects the sidewalk. The striped bike lanes on Seabreeze change to shared markings near Harbor Drive. For a family beach trip, walk.';
+      bikeBanner.innerHTML = 'Blue shows the selected route. Curbs separate the sidewalk from traffic. Bike lanes on Seabreeze have paint. Push at crossings.';
     }
 
     function renderLegend() {
@@ -999,38 +1010,38 @@
         mapLegend.innerHTML = `
           <div class="legend-items">
             <span class="leg-item"><span class="swatch" style="background:#7c3aed;"></span>Beach path or bridge sidewalk · access unverified</span>
-            <span class="leg-item"><span class="swatch-dot" style="background:#2563eb;"></span>SW Pier 66 (~5–8m)</span>
+            <span class="leg-item"><span class="swatch-dot" style="background:#2563eb;"></span>Pier 66 · check access</span>
             <span class="leg-item"><span class="swatch-dot" style="background:#059669;"></span>North Strip (~8–20m)</span>
           </div>
           <span>Hover roads for Google Street View</span>`;
       } else if (travelMode === 'ebike') {
         mapLegend.innerHTML = `
           <div class="legend-items">
-            <span class="leg-item"><span class="swatch" style="background:#16a34a;"></span>Striped lane or shoulder</span>
-            <span class="leg-item"><span class="swatch" style="background:#d97706;"></span>Shared traffic</span>
+            <span class="leg-item"><span class="swatch" style="background:#16a34a;"></span>Paint only · no barrier</span>
+            <span class="leg-item"><span class="swatch" style="background:#d97706;"></span>Shared on one or both sides</span>
             <span class="leg-item"><span class="swatch" style="background:#e11d48;"></span>Park path · dismount</span>
             <span class="leg-item"><span class="swatch" style="background:#7c3aed;"></span>Bridge sidewalk</span>
             <span class="leg-item"><span class="swatch" style="background:#94a3b8;"></span>No verified lane</span>
           </div>
-          <span>Hover roads for Street View</span>`;
+          <span>Tap a street for photos</span>`;
       } else if (travelMode === 'bike') {
         mapLegend.innerHTML = `
           <div class="legend-items">
-            <span class="leg-item"><span class="swatch" style="background:#16a34a;"></span>Striped lane or shoulder</span>
-            <span class="leg-item"><span class="swatch" style="background:#d97706;"></span>Shared traffic</span>
+            <span class="leg-item"><span class="swatch" style="background:#16a34a;"></span>Paint only · no barrier</span>
+            <span class="leg-item"><span class="swatch" style="background:#d97706;"></span>Shared on one or both sides</span>
             <span class="leg-item"><span class="swatch" style="background:#7c3aed;"></span>Pedestrian route · walk bikes</span>
             <span class="leg-item"><span class="swatch" style="background:#94a3b8;"></span>No verified lane</span>
           </div>
-          <span>Hover roads for Street View</span>`;
+          <span>Tap a street for photos</span>`;
       } else {
         mapLegend.innerHTML = `
           <div class="legend-items">
-            <span class="leg-item"><span class="swatch-dot" style="background:#2563eb;"></span>SW Pier 66 (7–12m)</span>
+            <span class="leg-item"><span class="swatch-dot" style="background:#2563eb;"></span>Pier 66 via Mayan (~10–12m)</span>
             <span class="leg-item"><span class="swatch-dot" style="background:#059669;"></span>North Beach/Strip (11–27m)</span>
-            <span class="leg-item"><span class="swatch-dot" style="background:#d97706;"></span>Holiday Dr (12–16m)</span>
+            <span class="leg-item"><span class="swatch-dot" style="background:#d97706;"></span>Holiday / Anchor</span>
             <span class="leg-item"><span class="swatch-dot" style="background:#e11d48;"></span>Over Drawbridge (22–34m)</span>
           </div>
-          <span>Hover roads for Street View · Click stop to trace</span>`;
+          <span>Tap a street for photos · Click stop to trace</span>`;
       }
     }
 
@@ -1039,7 +1050,7 @@
         detailContent.innerHTML = `
           <div>
           <strong>Pick a destination</strong>
-          <p>Walk to Holiday Drive for public sand, Beach Park for facilities or Pier 66 for coffee. For groceries, Route 40 crosses the drawbridge.</p>
+          <p>Select Beach Park south for the bike route, Holiday Drive for the shortest public beach approach or Anchor for the shared-street alternative.</p>
           <a href="../commute/">See the three answers →</a>
         </div>`;
         return;
@@ -1066,6 +1077,7 @@
         altHtml = '';
       }
 
+      const cycling = travelMode === 'bike' || travelMode === 'ebike';
       const modeNoteBody = travelMode === 'ada' ? p.adaDetail : (travelMode === 'ebike' ? p.ebikeDetail : p.bikeDetail);
 
       detailContent.innerHTML = `
@@ -1105,7 +1117,11 @@
         <div class="detail-block"><span class="lbl">What it is:</span> ${p.what}</div>
         <div class="detail-block detail-muted">${travelMode==='walk' ? p.crossing : modeNoteBody}</div>
         ${altHtml}
-        <div class="detail-block detail-muted">${p.path}</div>
+        ${cycling && p.cyclePath ? `
+          <div class="detail-block"><b>Out</b> · ${p.cyclePath}</div>
+          <div class="detail-block"><b>Back</b> · ${p.cycleBack}</div>
+          <a class="btn btn-sm" href="../commute/#${['marriott','sealevel'].includes(p.id)?'water':p.id.startsWith('beach_')?'directions':'other-places'}">${['marriott','sealevel'].includes(p.id)?'Why no jet-ski pickup':p.id.startsWith('beach_')?'See crossings and rack photos':'See route evidence'} →</a>
+        ` : `<div class="detail-block detail-muted">${cycling ? 'Area reference only · ' : ''}${p.path}</div>`}
       `;
     }
 
@@ -1142,11 +1158,11 @@
             </td>
             <td>
               <div class="mono">${p.adaTime}</div>
-              <div style="font-size:0.72rem;color:var(--muted);">Sidewalks</div>
+              <div style="font-size:0.72rem;color:var(--muted);">Check access</div>
             </td>
             <td>
               <div class="mono">${p.ebikeTime}</div>
-              <div style="font-size:0.72rem;color:var(--muted);">Road only</div>
+              <div style="font-size:0.72rem;color:var(--muted);">${p.bikeDist}</div>
             </td>
             <td>
               <div class="mono">${p.bikeTime}</div>
@@ -1183,13 +1199,33 @@
       });
       document.getElementById('zoomFull').classList.toggle('active', zoomMode === 'full');
       document.getElementById('zoomClose').classList.toggle('active', zoomMode === 'close');
-      svg.setAttribute('viewBox', zoomMode === 'close' ? '260 175 565 348' : '25 12 805 574');
+    }
+
+    function fitRoute() {
+      const p = PLACES.find(x=>x.id===selectedId);
+      if (!p || zoomMode === 'full') {
+        svg.setAttribute('viewBox','25 12 805 574');
+        return;
+      }
+      // Include both ends, bends and the label. A fixed crop hid selected
+      // destinations when moving between the shore and Harbor Shops.
+      const vertices = [...getPrimaryRoutePath(p).matchAll(/(-?\d+),(-?\d+)/g)];
+      const {x,y,w,anchor} = p.pill;
+      const left = anchor === 'start' ? x : anchor === 'end' ? x-w : x-w/2;
+      const xx = [GEO.home[0]-40,665, left-10, left+w+10, ...vertices.map(v=>Number(v[1]))];
+      const yy = [GEO.home[1]+24,y,...vertices.map(v=>Number(v[2]))];
+      const loX = Math.min(...xx)-18, hiX = Math.max(...xx)+18;
+      const loY = Math.min(...yy)-32, hiY = Math.max(...yy)+24;
+      const width = Math.max(342, hiX-loX);
+      const height = Math.max(205,hiY-loY);
+      svg.setAttribute('viewBox',[(hiX+loX-width)/2,(hiY+loY-height)/2,width,height].join(' '));
     }
 
     function render() {
       const query = selectedId ? '?to=' + selectedId + '&mode=' + travelMode + reportContext : reportContext.replace(/^&/,'?');
       document.getElementById('reportLink').href = '../commute/report/' + query;
-      if (window.history && window.location) window.history.replaceState(null, '', window.location.pathname + query);
+      if (window.history && window.location) window.history.replaceState(null, '', window.location.pathname + query + window.location.hash);
+      fitRoute();
       renderCorridors();
       renderBikeInfra();
       renderActiveRoute();
@@ -1215,7 +1251,7 @@
     });
     document.getElementById('zoomFull').addEventListener('click', () => { zoomMode = 'full'; syncControls(); render(); });
     document.getElementById('zoomClose').addEventListener('click', () => { zoomMode = 'close'; syncControls(); render(); });
-    document.getElementById('resetBtn').addEventListener('click', () => { selectedId = null; activeCat = 'all'; syncControls(); render(); });
+    document.getElementById('resetBtn').addEventListener('click', () => { selectedId = null; activeCat = 'all'; zoomMode = 'full'; syncControls(); render(); });
     document.getElementById('homeMarker').addEventListener('click', () => { selectedId = null; syncControls(); render(); });
     document.getElementById('prevBtn').addEventListener('click', () => {
       const vis = visiblePlaces();

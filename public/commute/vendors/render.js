@@ -1,10 +1,10 @@
-import { modes, statuses, kinds, money, checkedAt, priceLabel, evidenceCount } from './registry.js'
+import { offerPhoto, modes, statuses, kinds, money, checkedAt, priceLabel, evidenceCount } from './registry.js'
 
 const esc = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'}[c]))
 
 function cost(p) {
   return `<strong class="amount">${esc(priceLabel(p))}</strong>
-    <span>${esc(p?.unit ?? 'No comparable price yet')}</span>
+    <span class="basis">${esc(p?.unit ?? 'No comparable price yet')}</span>
     ${p?.hold != null ? `<b class="hold">${p.hold ? `+ ${money(p.hold)} refundable security` : 'No deposit listed by provider'}</b>` : ''}`
 }
 function evidence(row) {
@@ -15,7 +15,7 @@ function evidence(row) {
     ${price?.parts ? `<dl class="parts">${Object.entries(price.parts).map(([name,amount]) =>
       `<div><dt>${esc(name)}</dt><dd>${money(amount)}</dd></div>`).join('')}</dl>` : ''}
     ${checks.map(c => `<div class="check"><a href="${esc(c.url)}" target="_blank" rel="noopener noreferrer">${kinds[c.kind]} · ${esc(new URL(c.url).hostname.replace(/^www\./,''))} ↗</a>
-      <small>${checkedAt(c.checkedAt)}${c.review==='challenger'?' · Found by independent reviewer':''}</small><p>${esc(c.note)}</p></div>`).join('')}
+      <small>${checkedAt(c.checkedAt)}${c.review==='challenger'?' · Found by independent reviewer':c.review==='repeat'?' · Rechecked':''}</small><p>${esc(c.note)}</p></div>`).join('')}
     </details>`
 }
 function badge(row) {
@@ -30,20 +30,23 @@ function card(row, selected) {
     <div class="card-head">${badge(row)}<label class="pick"><input type="checkbox" data-pick="${row.id}" ${selected.has(row.id) ? 'checked' : selected.size >= 3 ? 'disabled' : ''} aria-label="Compare ${esc(row.vendor)} ${esc(row.product)}">Compare</label></div>
     <h2>${esc(row.vendor)}</h2><p class="product">${esc(row.product)}</p>
     <div class="mode">${modeLinks(row)}</div>
+    ${offerPhoto(row.id)}
     <div class="price">${cost(row.price)}</div>
-    <div class="stamp">${kinds[first.kind]} · ${checkedAt(first.checkedAt)}</div>
+    <p class="limit">${esc(row.con)}</p>
+    <details class="terms"><summary>Benefits and open questions</summary>
+    <div class="stamp">Primary · ${kinds[first.kind]} · ${checkedAt(first.checkedAt)}</div>
     ${row.checks.some(c=>c.review==='repeat')?'<small>Independent recheck · see scope below</small>':row.checks.some(c=>c.review==='challenger')?'<small>Independent reviewer’s alternative</small>':''}
     <dl class="trade">
       <dt>Benefit</dt><dd>${esc(row.pro)}</dd>
-      <dt>Constraint</dt><dd>${esc(row.con)}</dd>
       <dt>Next check</dt><dd>${esc(row.next)}</dd>
-    </dl>
+    </dl></details>
     ${evidence(row)}
     <a class="record" href="?offer=${row.id}">Link to this offer ↗</a>
   </article>`
 }
 function comparison(rows) {
   const lines = [
+    ...(rows.some(r=>offerPhoto(r.id))?[['Photo', r=>offerPhoto(r.id)||'No matched photo']]:[]),
     ['Mode', modeLinks],
     ['Scope and cost', r => cost(r.price)],
     ['Status', badge],

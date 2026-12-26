@@ -2,9 +2,24 @@
 
 Start with [the trip handoff](COMMUTE_HANDOFF.md) and the [mode guide](https://prateekarora090.github.io/fl-beach-stays-2026/commute/). Check the [route map](https://prateekarora090.github.io/fl-beach-stays-2026/commute-map/) and [offer registry](https://prateekarora090.github.io/fl-beach-stays-2026/commute/vendors/) together. The stay is Dec 26, 2026 at 4 pm to Jan 2, 2027 at 10 am Eastern. Price the actual usable period, including handoff at both ends.
 
-## Start with the three answers
+## Start with the weekend guide
 
-[Current evidence and corrections](research/three-answers.md) supersede the earlier beach and jet-ski assumptions. Holiday Drive is a public access point. Both directions have designated bike lanes by the house. Marriott showed no jet-ski slots. GalleryONE totals include checkout fuel. The map now has 21 destinations and the report has 17 comparison groups.
+Read the [requirements](COMMUTE_TODAY.md) first. Check [mobility](research/today-mobility.md), [land](research/today-land.md) and [water](research/today-water.md) for superseded quotes. Compare `cj-sport-week`, `scootaround`, `scootaround-single-short` for one scooter and `jetskifl-sun`, `doctor-sun`, `blue-moon-sun` for two skis. Keep dispatch, a priced form, an eligibility response and a reservation distinct. Report specific outcomes without publishing private correspondence.
+
+[Current evidence and corrections](research/three-answers.md) supersede the earlier beach and jet-ski assumptions. The Dec 26 guide covers 22 destinations, 52 comparisons and 364 records in 29 categories. A provider can have several products or party sizes. The directory starts with six examples. Open all records or search by name for alternatives.
+
+| What to reproduce | Starting records | Evidence that would change the decision |
+| --- | --- | --- |
+| Bikes for two or four | `big-cat-pair`, `carvelle-st`, `ezebike-monday-four`, `ezebike-mid-pair`, `ezebike-mid-four`, `prime-ebike-4h`, `prime-ebike-3d`, `baby-borrow-weekdays`, `baby-borrow-four`, `bike-dude-mon-3`, `abc-pair`, `abc-four`, `house-delivery`, `bahia-pass`, `birch-cruisers` | One vendor confirming holiday inventory, total, acceptable ID for each adult, exact model, accessories and house handoff together. |
+| Moving the bikes | `carvelle-st`, `bike-dude-transfer`, `lugg-local`, `depot-transfer`, `five-points-van`, `go-oversize` | Confirm dates, storage, loaded-bike dimensions, licensed helper if needed, payment authorization, property entry and driver coverage for both trips. |
+| Scooters and golf carts | `cloud-kick`, `wow-kick`, `buy-two-kick`, `cloud-manual`, `dicks-hex`, `sprite-pair`, `sobe-kick`, `us1-kick`, `trikke-aria` | Confirm an adult pair, model, permitted route and license policy. Record any local pickup proof separately from online product stock. An LSV needs a driver. |
+| Beach, coffee and return | `park-bike`, `holiday-walk`, `anchor-gate`, `clipper-coffee`, `pier66-walk`, `speedway-store`, `market-deli`, `marina-bike`, `las-olas-market` | Current signs and curb ramps at Parkway and Holiday, usable rack space and final property access. Keep the two directions distinct. |
+| Standalone jet skis | `bouyah-marriott`, `jetskifl-tue`, `jetskifl-tue-double`, `jetskifl-tue-four`, `doctor-tue`, `doctor-tue-four`, `blue-moon-tue`, `american-hour`, `localbird-pair`, `ski-bus-36`, `ski-bus-11`, `rent-ski-1`, `rent-ski-6`, `take-boat-test` | A closer named handoff with timed inventory and rules, operator ID clearance, charted ride limits or written stop permissions. Separate refundable security from rental cost. |
+| Nearby dock and ski | `dockskipper`, `marina-village-pwc`, `cox-ramp`, `lago-key`, `dockwa-bahia-mar`, `jetskifl-delivery`, `pelican-dock-a` | Match the same boats, legal site, handoff, gate use, insurance, return and storage. Check district and authority before inferring availability from a tariff. |
+| Other self-drive water trips | `exotic-pair`, `exotic-four`, `las-olas-mini`, `blue-pedal-pair`, `birch-kayak`, `lamboat-hour`, `sff-dine-4`, `boatyard-dining` | South Florida Fun advertises stops on its self-drive boat. Verify a permitted launch, ID, named destination, actual berth and round-trip time for that particular boat. No such stop on the timed ski offers. |
+| Boat and restaurant match | `sun-bare`, `sun-dania-6`, `dania-boat`, `fisheries-stop`, `sun-river-4`, `coconuts-stop`, `coastal-24`, `mia-passport` | Named operator guide and restaurant access are distinct from actual loading authorization, ID, insurance, a vacant berth and return time. Keep the two Sun branches and the Miami passport comparison separate. |
+| Group and beach access | `jungle-ten`, `bay-one`, `bay-express`, `bay-evening`, `kidmoto-twelve`, `art-family`, `scootaround-short`, `beach-chair` | Infant life jacket or seat fit, step-free return, capacity, cancellation, actual holiday schedule and total. |
+| Crewed options | `ferretti-pier`, `galeon-bahia`, `monterey-extra` | A dated price including all fees, permitted release point, passenger limits including baby and safety provisions. |
 
 ## Earlier P0 review • Dec 25, 2026
 
@@ -20,9 +35,9 @@ The counts and comparisons in this section describe [the previous release](https
 | [Mobility](https://prateekarora090.github.io/fl-beach-stays-2026/commute/report/?profile=mobility) | Get a comparable delivered amount for Scootaround against MobiMed’s earlier $474 checkout for two. | $372 base plus optional $84 equipment and $20 cancellation protection reaches $476 before delivery. Coverage, device type and return conditions differ. [Independent review](research/p0/review.md) |
 | [Group](https://prateekarora090.github.io/fl-beach-stays-2026/commute/report/?to=publix&profile=group) | Check a chauffeured van for a single outing. Compare a self-drive van for repeated use if a qualified driver is available. | Nation’s FLL scenario reached $1,580 before tax. The $120–180 residential shuttle tier is one way, route unconfirmed. Verify restraints and bags. The bridge is 35 mph in the inventory. Prime’s contract excludes state roads. [Road evidence](research/p0/road.md) |
 
-### Coverage after reconciliation
+### Historical coverage on Dec 25
 
-The first registry at [a951d31](https://github.com/prateekarora090/fl-beach-stays-2026/tree/a951d31) contained 105 records. The combined registry has 136 records, 101 distinct provider or access labels and 27 filter categories. Only the original 22 options are voting targets. Of 98 records in cycles, mobility, transit and road, all have a dated primary observation. At this checkpoint, 59 include a number, 66 need quotes, 11 warrant a fresh check, 10 have conflicts and 11 fail the stated use. The remaining 38 watercraft and dock records retain their earlier status.
+The first registry at [a951d31](https://github.com/prateekarora090/fl-beach-stays-2026/tree/a951d31) contained 105 records. That day’s combined registry had 136 records, 101 distinct provider or access labels and 27 filter categories. Only the original 22 options are voting targets. Of 98 records in cycles, mobility, transit and road, all have a dated primary observation. At this checkpoint, 59 include a number, 66 need quotes, 11 warrant a fresh check, 10 have conflicts and 11 fail the stated use. The remaining 38 watercraft and dock records retain their earlier status.
 
 | Primary evidence, all categories | Records | Meaning |
 | --- | ---: | --- |

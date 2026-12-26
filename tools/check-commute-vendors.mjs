@@ -70,6 +70,12 @@ assert.ok(groups[2].every(r=>r.checks.filter(c=>c.checkedAt).length > 1))
 const twoChecks = {...rows[0],status:'conflict',checks:[{checkedAt:'2026-12-24'},{checkedAt:'2026-12-25'}]}
 assert.deepEqual(filterRows([twoChecks],{depth:'multiple',status:'conflict'}),[twoChecks])
 assert.ok(filterRows(rows,{q:'lustre'}).length)
+for (const [,group] of read('vendors/index.html').matchAll(/href="\?compare=([\w,-]+)"/g)) {
+  const groupIds=group.split(',')
+  assert.equal(new Set(groupIds).size,3)
+  assert.ok(groupIds.every(id=>ids.has(id)), 'Unknown offer shortcut '+group)
+}
+assert.equal(priceLabel({amount:154,minimum:true}),'From $154')
 assert.equal(priceLabel(null),'Price unknown')
 assert.equal(priceLabel({amount:0}),'$0')
 assert.match(checkedAt('2026-12-25T01:30:00Z'),/Dec 24, 2026/)
@@ -78,3 +84,17 @@ assert.ok(card({...rows[0],product:'<img src=x>'},new Set()).includes('&lt;img s
 assert.ok(read('index.html').includes('href="vendors/"') && read('../commute-map/index.html').includes('../commute/vendors/'))
 assert.ok(read('vendors/index.html').includes('href="../../commute-map/"'))
 console.log(`Vendor checks passed for ${ids.size} records, ${names.size} providers or access points and ${Object.keys(modes).length} categories.`)
+
+// The same pictures must work in list, compare and portable views.
+const {offerPhoto}=await import('../public/commute/vendors/registry.js')
+const {answers}=await import('../public/commute/answers.js')
+for (const row of rows) {
+  const html=offerPhoto(row.id)
+  if(!html)continue
+  const file=html.match(/src="\.\.\/([^"]+)"/)?.[1]
+  assert.ok(file && readFileSync(root+'/'+file).length>4096,'Invalid photo '+row.id)
+  assert.ok(answers.includes('src="'+file+'"'),'Portable guide omits '+file)
+  assert.ok(card(row,new Set()).includes(html) && comparison([row]).includes(html),row.id)
+}
+for(const id of ['cj-sport-week','carvelle-st-week','big-cat-hour','sobe-kick','cloud-seated','cloud-manual','jetskifl-sun','doctor-sun','blue-moon-sun'])assert.ok(offerPhoto(id),id)
+assert.match(offerPhoto('sobe-kick'),/example/)

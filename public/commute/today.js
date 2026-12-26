@@ -1,0 +1,87 @@
+// The action list is dated. Keep conclusions separate from private correspondence.
+// Every primary price is verified against its registry entry in check-commute.mjs.
+const cases = [
+  {
+    id:'mobility', label:'Mobility scooter', photo:'gear/pride.jpg', alt:'CJ’s red Pride Go-Go Sport with armrests, basket and four wheels',
+    name:'CJ · aim for 4 pm', price:'$208 · 1 scooter · 7 billed days', offer:'cj-sport-week',
+    status:'Form estimate · dispatch pending',
+    actions:[['Call CJ','tel:+15615526639'],['Choose dates','https://cjmobilityscooters.com/products/pride-go-go-sport-4-wheel']],
+    body:`<p><b>Sat 4 pm → Fri Jan 1, 8 pm.</b> $149 rental + $59 doorstep option before tax. Optional damage coverage adds $23.95. Verify the Harbor Beach fee. Evening pickup avoids the 10 am checkout conflict.</p>
+      <p><b>561-552-6639</b> · form checked Sat 11:58 am ET · <a href="https://cjmobilityscooters.com/pages/faq">Home service in Broward</a>. Ask for a charged Go-Go Sport, charger and demo. The form also lists 6 and 8 pm starts. After dark, do the demo indoors with permission. Require a confirmed driver and <a href="#rentals">property clearance</a> before paying.</p>
+      <p><b>Check fit.</b> 325 lb limit. Try turning, braking, reversing and the threshold on dry, level pavement with another adult. Charge in a dry, ventilated space. Keep off sand and out of standing water. The beach route has no verified continuous step-free path.</p>
+      <p><b>Backup · <a href="tel:+18884417575">Scootaround</a>.</b> One scooter costs <a href="vendors/?offer=scootaround-single-short">$114 for 1–3 days</a> or <a href="vendors/?offer=scootaround">$186 for 7 days</a> before delivery. The week beats CJ only if added charges stay under $22 on equivalent terms. Confirm four wheels.</p>
+      <figure><img loading="lazy" src="gear/portable.webp" alt="MobiMed’s four-wheel portable scooter"><figcaption><a href="vendors/?offer=mobimed-portable">MobiMed</a> · its calendar blocked Dec 26 and 27. Disregard the older cart unless dispatch makes an exception. <a href="https://wa.me/13214055445">WhatsApp</a></figcaption></figure>
+      <a href="report/?lane=singlemobility&amp;date=2026-12-26#comparisons">Compare one scooter</a> · <a href="vendors/?offer=beach-chair">Beach wheelchair</a>`
+  },
+  {
+    id:'jet',label:'Jet skis',photo:'photos/jetski_ftl_1.jpg',alt:'Jet Ski FL rental fleet behind the GalleryONE hotel',cover:true,
+    name:'GalleryONE · Sun 1:40 pm', price:'$322.50 · 2 skis · 1 hour',offer:'jetskifl-sun',
+    status:'Passports accepted · $600 hold',
+    actions:[['Sunday checkout','https://fareharbor.com/embeds/book/jetskifl/items/318903/availability/-90368117/book/?flow=597819&amp;full-items=yes'],['Call dock','tel:+19543838724']],
+    body:`<p><b>Sun Dec 27, 1:40–2:40 pm.</b> Cancel at least 24 hours ahead for a voluntary refund. Cutoff Sat 1:40 pm ET. Operator weather cancellations get a refund or credit. <a href="vendors/?offer=jetskifl-sat">Sat 4:15 pm</a> conflicts with arrival and <a href="https://marine.weather.gov/MapClick.php?zoneid=AMZ651">rough exposed water</a>. Sunday depends on launch conditions.</p>
+      <p><b>Two solo riders.</b> Rechecked Sat at 12:03 pm ET. $250 + $17.50 tax + $40 fuel + $15 fees. The operator accepted foreign passports without road licenses for this inquiry. Ages 18+, max 290 lb each. Bring original payment card, IDs and a phone at 80%+. Wear flotation and attach the cutoff lanyard.</p>
+      <p><b>Born Jan 1, 1988 or later?</b> Bring <a href="#water-id">accepted boating proof</a> or complete the operator’s $10 online test per person after booking, before arrival. With two tests and two $5 bus passes, budget <b>$352.50 total</b> plus $600 refundable security. Allow $952.50 including security.</p>
+      <p><b><a href="https://www.google.com/maps/search/?api=1&amp;query=GalleryONE+2670+E+Sunrise+Blvd+Fort+Lauderdale">2670 E Sunrise Blvd</a></b> · through the hotel lobby to the rear dock. Closest timed rental found, 2.4 mi straight-line. Aim for 1:10 pm, allowing 30 minutes. Confirm arrival instructions and parking with <a href="https://www.jetskifl.com/">Jet Ski FL</a>.</p>
+      <p><b>Ride past yachts and homes.</b> Intracoastal only, advertised 2.5-mile area. Follow the briefing and slow zones. Return here. No stops or ocean. <a href="#docks">Marina Village</a> is closer at 0.8 mi, but $15 per ski for two hours only buys visitor dockage.</p>
+      <details><summary>Sunday transport and alternatives</summary>
+        <p>Route 40 from #3055 at 12:11 pm to #3896 at 12:21. Change to westbound 36 at 12:43 for #1820 at 12:45. Cross at NE 26th and head east. Back on 40 from #1635 at 3:24 to #2498 at 3:37, or 4:05–4:21. Allow for access, bridge delays and the walk home. <a href="https://www.broward.org/BCT/Schedules">Schedules</a></p>
+        <div class="scooter-pair"><figure><img loading="lazy" src="gear/blue.jpg" alt="Blue Moon tour example with three skis"><figcaption>Blue Moon · tour example</figcaption></figure>
+        <figure><img loading="lazy" src="gear/ocean.jpg" alt="Doctor Jetski promotional photo of a yellow jet ski"><figcaption>Doctor Jetski · promotional photo</figcaption></figure></div>
+        <p><a href="vendors/?offer=blue-moon-sun">Blue Moon</a> · two skis guided inland 1–2 pm for $341.26 before tip. $18.76 more, no security hold, conflicting ID rules. <a href="vendors/?offer=doctor-sun">Ocean Sky</a> · two skis at 11:30 am for $372.90 per hour or <a href="vendors/?offer=doctor-sun-half">$223.74 per half hour</a>. Farther away, exposed Atlantic, stricter ID.</p>
+      </details>
+      <a href="report/?lane=jetski&amp;date=2026-12-27#comparisons">Compare Sunday</a> · <a href="#launch-map">Launch map</a>`
+  },
+  {
+    id:'pedal', label:'Pedal bikes',photo:'gear/beaumont.webp',alt:'Carvelle’s low-step blue Beaumont ST with rear rack',
+    name:'Carvelle · 4+ days', price:'$280 · 2 bikes · 1 week',offer:'carvelle-st-week',
+    status:'Passport on form · stock unknown',
+    actions:[['Call Carvelle','tel:+19544061568'],['Request bikes','https://www.carvellebikes.com/rentals']],
+    body:`<p><b>Best for repeat beach trips.</b> Low-step frame, easier to push than an e-bike. $80 per pair per day. The weekly rate saves $40 vs four days. Bike Dude reported full for Saturday. Ignore its earlier carts for this request.</p>
+      <p><b>Saturday before 6 pm</b> · <a href="https://www.google.com/maps/search/?api=1&amp;query=2917+NE+6th+Ave+Wilton+Manors+FL">2917 NE 6th Ave, Wilton Manors</a>. Ask for two Beaumont ST bikes, helmets, locks and lights. Confirm both passports, sizes, holiday hours, transport home, secure storage and early return Thursday before committing to a week.</p>
+      <p><b>Only want a trial?</b> <a href="vendors/?offer=big-cat-pair">Big Cat</a> accepts passports, includes helmets and locks, $70 for two pedal bikes until close. Very little riding time after 4 pm. Avoid paying a day rate just for a fitting.</p>
+      <a href="#directions">Beach directions</a> · <a href="#collect-pair">Moving two bikes</a>`
+  },
+  {
+    id:'assist',label:'E-bikes',photo:'gear/bigcat.webp',alt:'Rental e-bikes outside Big Cat in Lauderdale-by-the-Sea',cover:true,
+    name:'Big Cat · short trial', price:'$50 · 2 e-bikes · 1 hour',offer:'big-cat-hour',
+    status:'Passport OK · check stock',
+    actions:[['Call Big Cat','tel:+17542063646'],['Text shop','sms:+16313162999'],['Call EzeBike','tel:+19546984433']],
+    body:`<p><b>Try near <a href="https://www.bigcatbikes.com/pages/fl-rentals">the shop</a>.</b> 262 E Commercial Blvd, Lauderdale-by-the-Sea. Aim for 4:15 pm Saturday. Allow time for fitting. Start by 4:30, finish by 5:30 and return before 6. <a href="https://api.weather.gov/products/9a979661-1f4e-43f7-b9d8-9c0dca3142f0">Sunset 5:37 pm</a>. If late, skip the full hour. Sunday opens at 10 am. Both adults sign. Helmets and locks included, no deposit. Four hours cost $150 for two.</p>
+      <figure><img loading="lazy" src="photos/ebike_ezebike_ftl.jpg" alt="EzeBike’s rental bikes on the beach promenade"><figcaption><a href="https://ezebike.us/hotel-ebike-delivery">EzeBike</a> · free Harbor Beach drop-off, fitting and pickup advertised.</figcaption></figure>
+      <p><b>Prefer delivery?</b> Request <a href="vendors/?offer=ezebike-day">two for 24 hours, $216</a> before extras, Sat evening to Sun evening. No appointment yet. Sunday’s four-hour option was offered for two or four. <a href="https://book.peek.com/s/729aa2a2-65f0-4fe9-9ab9-92e8ee789b25/eB8A7">Two $130</a> or <a href="https://book.peek.com/s/729aa2a2-65f0-4fe9-9ab9-92e8ee789b25/63xKY">one bundle of four $195</a> before extras.</p>
+      <p>Sunday 9–1 overlaps <a href="https://www.fortlauderdale.gov/Residents/City-News/Higher-Tides-Expected-Dec-20-27">high tide</a> and the jet ski departure. Choose one outing unless someone else handles pickup. Verify passports, property access, exact times, storage and the bike’s <a href="#scooters">motor rating and class</a> before paying. Assist helps on longer rides, adds weight at crossings.</p>`
+  },
+  {
+    id:'kick',label:'Recreational scooters',photo:'photos/kick_segway_max.jpg',alt:'Example Segway standing scooter, actual Bike Ride SOBE model unknown',
+    name:'SOBE · Miami pickup', price:'$170 · 2 electric · 24 hours',offer:'sobe-kick',
+    status:'4 pm pickup · example photo',
+    actions:[['Text SOBE','sms:+17863571518'],['Rates','https://bikeridesobe.com/rentals'],['Call Cloud','tel:+14075453103']],
+    body:`<p><b>Skip unless already in Miami Beach.</b> Passports accepted for a 4 pm Saturday pickup at 556 Euclid Ave, Unit 1. No delivery here today. Standing model pictured is an example. $170 is the listed pair rate with chargers. One hour for two is $30, subject to hours. Confirm deposit, top speed, exact model, legal route and Sunday return appointment first.</p>
+      <div class="scooter-pair"><figure><img loading="lazy" src="gear/manual.webp" alt="Cloud’s folding foot-powered scooter"><figcaption><a href="vendors/?offer=cloud-manual">Manual #355</a><br>Folds, no battery. Foot brake, 200 lb limit.</figcaption></figure>
+      <figure><img loading="lazy" src="gear/seated.webp" alt="Cloud’s seated two-wheel scooter with rear basket"><figcaption><a href="vendors/?offer=cloud-seated">Seated #433</a><br>Basket, 15.5 mph, 265 lb limit. Needs balance.</figcaption></figure></div>
+      <p><b>Cloud of Goods</b> has no confirmed local pair or price for these models. Check the exact vehicle class. The seated version is for one rider and cannot replace a mobility aid. WOW requires a road license. A street-legal golf cart needs a licensed driver and an approved route.</p>
+      <a href="report/?lane=recscooter&amp;date=2026-12-26#comparisons">Compare types</a> · <a href="#scooters">Rules</a>`
+  },
+  {
+    id:'beach',label:'Beach by bike',photo:'../commute-map/streetview/sv_seabreeze_nb.jpg',alt:'A driveway cuts across both the bike lane and sidewalk on Seabreeze',cover:true,
+    name:'Beach Park · daylight',price:'0.6 mi each way · push about ⅓',status:'Paint only in bike lanes',
+    actions:[['Route out &amp; back','#directions'],['Road photos','#dividers']],
+    body:`<p><b>Only for confident adults.</b> The curb protects the sidewalk from the roadway. The bike lanes have paint. Driveways cross both. No child trailer. Try brakes on level, dry ground first. Skip the route in darkness, standing water or poor visibility.</p>
+      <p><b>Out via Parkway, back via Holiday.</b> Push across each signal. Ride slowly on clear, permitted portions only. The rack at Beach Park appears in older photos. Holiday Drive is closer for sand but has no verified rack. Photo above from Nov 2024.</p>
+      <p><b>Dec 26–27</b> · High rip-current risk means water can pull swimmers offshore. Stay out of the surf. This swimming warning is separate from the inland marine forecast.</p>
+      <a href="#conditions">Beach forecast</a> · <a href="../commute-map/?to=beach_south&amp;mode=bike">Bike map</a>`
+  }
+]
+
+export const today = `<div class="today" aria-label="Weekend choices">
+  ${cases.map(c=>`<details id="pick-${c.id}">
+    <summary><img class="${c.cover?'scene':'product'}" src="${c.photo}" alt="${c.alt}">
+      <span><b>${c.label}</b><strong>${c.name}</strong><span${c.offer?' data-quote="'+c.offer+'"':''}>${c.price}</span><small>${c.status}</small></span>
+    </summary>
+    <div class="pick-body">
+      <div class="pick-links">${c.actions.map(([title,url])=>`<a href="${url}">${title}</a>`).join('')}</div>
+      ${c.body}
+      ${c.offer?`<a class="pick-source" href="vendors/?offer=${c.offer}">Price breakdown &amp; source →</a>`:''}
+    </div>
+  </details>`).join('')}
+</div>`
