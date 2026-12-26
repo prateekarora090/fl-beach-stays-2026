@@ -10,6 +10,8 @@ export const TRIP_META = {
   houseName: 'Mango Key',
   address: '1611 Seabreeze Blvd, Harbor Beach, Fort Lauderdale, FL 33316',
   dates: 'Dec 26, 2026 – Jan 2, 2027 (7 nights)',
+  // Owner-reported departure. Rental collection must precede the airport transfer.
+  returnDepartureET: '2027-01-01T12:54:00-05:00',
   checkInOut: 'Check-in Sat Dec 26 at 4:00 PM · Check-out Sat Jan 2 at 10:00 AM',
   party: '9 adults + 1 baby (age 1)',
   comparisonHouse: 'The Broadwalk House (320 Polk St, Hollywood Beach, FL 33019)',

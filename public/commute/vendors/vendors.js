@@ -1,5 +1,5 @@
-import { modes, statuses, kinds, guideTarget, loadRows, filterRows } from './registry.js?v=mobility5'
-import { card, comparison } from './render.js?v=mobility5'
+import { modes, statuses, kinds, guideTarget, loadRows, filterRows } from './registry.js?v=pickup6'
+import { card, comparison } from './render.js?v=pickup6'
 
 const el = id => document.getElementById(id)
 const fields = ['mode', 'q', 'status', 'kind', 'depth', 'review']

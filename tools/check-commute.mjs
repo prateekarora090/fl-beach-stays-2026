@@ -92,21 +92,36 @@ for(const [kind,one] of [['elite','cj-mobility'],['sport','cj-sport-week']]){
 assert.equal(guideTarget('seated-scooter'),'seated-433')
 assert.equal(decisionTime(Date.parse('2026-12-27T13:00:00Z')).elapsed.secondScooter,true)
 assert.ok(intro.includes('Limited walking · no pedals')&&intro.includes('Two wheels, saddle and pedals'))
+assert.equal(TRIP_META.returnDepartureET,'2027-01-01T12:54:00-05:00')
+assert.match(intro,/Fri Jan 1 at 12:54 pm ET/)
+const [late,early,five]=['cloud-seated','cloud-four-dec31','cloud-five-dec31'].map(offer)
+assert.equal(late.price.amount-early.price.amount,100)
+assert.equal(five.price.amount-late.price.amount,65)
+for (const r of [late,early,five]) {
+  assert.equal(r.checks[0].kind,'checkout')
+  assert.ok(intro.includes('vendors/?offer='+r.id+'">$'+r.price.amount))
+  assert.ok(r.price.unit.includes(r===late?'Jan 1, 8–10 am':'Dec 31, 4–6 pm'))
+}
+assert.equal(offer('cj-mobility').price.unit.includes('6 billed days'),true)
+assert.ok(offer('cj-elite-split').price.unit.includes('5 billed days'))
+const excerpt=readFileSync('public/commute/gear/cloud-four-checkout.png')
+assert.equal(excerpt.readUInt32BE(20),692,'Only the form above the contact fields is public')
+assert.ok(intro.includes('src="gear/cloud-four-checkout.png"'))
 const overnight=offer('ezebike-day')
 assert.equal(overnight.status,'conflict')
 assert.equal(250-overnight.price.amount,34)
 assert.ok(intro.includes('under 750 W') && intro.includes('id="ezebike"'))
 const quick = intro.split('<div class="today"')[1].split('<div class="answers">')[0]
-assert.equal((quick.match(/id="pick-/g)||[]).length,6)
-assert.equal((quick.match(/<summary><img /g)||[]).length,6)
+assert.equal((quick.match(/id="pick-/g)||[]).length,7)
+assert.equal((quick.match(/<summary><img /g)||[]).length,7)
 const quoteList=[...quick.matchAll(/data-quote="([^"]+)">([^<]+)/g)]
-assert.equal(quoteList.length,5)
+assert.equal(quoteList.length,6)
 for(const [,id,val] of quoteList){
   const price=offer(id).price.amount
   const label=id==='cj-sport-week'?offer('cj-mobility').price.amount+'–'+price:(Number.isInteger(price)?price:price.toFixed(2))
   assert.ok(val.startsWith('$'+label+' · '),id)
   if(id==='cj-sport-week')assert.equal(price-offer('cj-mobility').price.amount,22)
-  assert.match(val,/hour|week|days/)
+  assert.match(val,/hour|week|days|nights/)
 }
 for(const [,path,alt] of quick.matchAll(/<img [^>]*src="([^"]+)" alt="([^"]+)"/g)){
   assert.ok(existsSync('public/commute/'+path)&&alt.length>=18,path)

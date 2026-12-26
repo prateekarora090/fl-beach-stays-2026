@@ -4,13 +4,18 @@
 
 **What matters** — People should be able to get coffee, reach a public beach, have a meal, pick up groceries or take a short break on the water while others work or stay home. For each trip, ask who can go independently, what changes with a stroller or mobility aid, and how they get back. A quick solo ride and a trip with the whole group answer different questions.
 
-## Weekend handoff · Dec 26, 2026 at 1:02 pm ET
+## Return flight and rental deadline
+
+The owner confirmed **Friday, January 1, 2027 at 12:54 pm Eastern** as the return flight departure. Use `TRIP_META.returnDepartureET` for transport planning. The Jan 2 house checkout is a separate deadline. Arrange collection on Dec 31 evening or early Jan 1 with enough time to leave for the airport. Do not rely on a late pickup or leave equipment unattended. Older Jan 1 afternoon and evening returns are historical comparisons. Keep passenger details and travel documents private.
+
+## Weekend handoff · Dec 26, 2026
 
 [Decision requirements](COMMUTE_TODAY.md) · [Mobility aids and split deliveries](research/today-mobility.md) · [Pedal, electric and recreational](research/today-land.md) · [Timed water rides](research/today-water.md) · [Photo credits](research/transport-photos.md). These findings supersede earlier estimates for the same dates.
 
-- Start at [today.js](public/commute/today.js). Six photo cards put the action, quantity, duration and blocker together. The [registry](public/commute/vendors/registry.js) links offer IDs to equipment photos in comparisons. Keep captions specific about examples. Verify price scope in both places.
+- Start at [today.js](public/commute/today.js). Seven photo cards put the action, quantity, duration and blocker together. The [registry](public/commute/vendors/registry.js) links offer IDs to equipment photos in comparisons. Keep captions specific about examples. Verify price scope in both places.
 - Compare #scooter-prices for single or separate visits, #wheelchair-fit for transfer and control considerations, #ezebike for a bicycle with a saddle, and #seated-433 for a recreational two-wheeler. The mobility pair estimates assume one or two $59 fees. The Sunday selector accepted 8 am but only dispatch can guarantee it. CJ weekend starts are nonrefundable once paid.
-- CJ’s form priced one four-wheel scooter for seven billed days including doorstep service at $186 for the Elite or $208 for the Sport before extras. No dispatch or vendor clearance. MobiMed blocks Dec 26 and 27 online. Bike Dude reported full. Carvelle for multiple days, Big Cat for a short trial. SOBE offered pickup in Miami Beach only.
+- CJ’s form priced one four-wheel scooter for six billed days with Jan 1 morning pickup including doorstep service at $186 for the Elite or $208 for the Sport before extras. No dispatch or vendor clearance. MobiMed blocks Dec 26 and 27 online. Bike Dude reported full. Carvelle for multiple days, Big Cat for a short trial. SOBE offered pickup in Miami Beach only.
+- Cloud #433 · [three checkout totals](research/today-land.md#recreational-scooters) for Dec 26 at 4–6 pm. Dec 31 from 4–6 pm costs $681.99 for four or $846.99 for five. Jan 1 at 8–10 am costs $781.99 for four. Keep the [original selection](public/commute/gear/cloud-four-checkout.png) separate from evidence of price and stock. No partner or driver confirmed.
 - EzeBike offered Saturday delivery from 5 pm with the 24-hour rental. No passport or road license requested for that inquiry. Unclear if 750 W is rated or peak. See #ezebike and ezebike-day. Verify class labels and approved property access.
 - GalleryONE, Sunday 1:40 pm. Passport eligibility with boating proof confirmed for the inquiry. Repriced at 12:03 and 12:28 pm. The $322.50 pair plus two $10 tests and $10 bus fares totals $352.50, plus $600 security. This is a closed-area outing. No closer matched launch. No reservations or payments.
 - [Timing](public/commute/timing.js) changes the status lines and refund banner in Eastern time. Check the event times against the offer before changing them. This clock cannot recheck inventory. [Mode notes](public/commute/answers.js) and `guideTarget` in the registry connect 29 categories with the guide, planner and offer list. Preserve the original 22 voting IDs.
