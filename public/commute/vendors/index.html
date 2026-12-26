@@ -11,18 +11,38 @@
 <body>
 <header><div class="wrap bar">
   <a class="brand" href="../">Mango Key <span> / Commute</span></a>
-  <nav aria-label="Trip research"><a href="../report/">Trip report</a><a href="../">Modes</a><a href="../../commute-map/">Route map</a><a aria-current="page" href="./">Vendors</a></nav>
+  <nav aria-label="Trip research"><a href="../report/">Trip report</a><a href="../">Three answers</a><a href="../../commute-map/">Route map</a><a aria-current="page" href="./">Vendors</a></nav>
 </div></header>
 <main class="wrap">
   <div class="intro">
     <div><div class="label">Fort Lauderdale &nbsp; / &nbsp; Dec 26, 2026 – Jan 2, 2027</div>
-    <h1>Compare transport vendors</h1>
-    <p>Match the riders, dates and return trip first. Compare up to three offers, including fees and unresolved questions.</p></div>
-    <aside><strong>Research snapshots · USD</strong>
-      <p>Prices can change. No inventory is held. Each check covers only the fact shown. Independent review is pending unless noted.</p>
+    <h1>Compare rentals</h1>
+    <p>Choose up to three offers. Each price covers the quantity and time shown.</p></div>
+    <aside><strong>Quoted in USD</strong>
+      <p>No reservations. Security deposits are separate.</p>
       <a href="https://github.com/prateekarora090/fl-beach-stays-2026/blob/main/COMMUTE_RESEARCH.md">Review process and open work ↗</a>
     </aside>
   </div>
+  <nav id="shortcuts" aria-label="Common comparisons">
+    <a href="?compare=ezebike-trial,ezebike-four,big-cat-trial">4-hour e-bikes</a>
+    <a href="?compare=carvelle-st,carvelle-st-week,big-cat-pair">Pedal bikes</a>
+    <a href="?compare=jetskifl-sun,doctor-sun,blue-moon-sun">Sunday jet skis</a>
+    <a href="?compare=cj-mobility,cj-sport-week,scootaround">One mobility scooter</a>
+    <a href="?compare=sobe-kick,cloud-manual,cloud-seated">Recreational scooters</a>
+    <a href="?compare=baby-borrow-weekdays,bike-dude-mon-3,abc-pair">Dec 28 pairs</a>
+    <a href="?compare=big-cat-pair,carvelle-st,carvelle-st-week">Passport pickup</a>
+  </nav>
+  <details class="other-comparisons"><summary>More comparisons</summary>
+  <nav class="shortcut-extra" aria-label="More comparisons">
+    <a href="?compare=baby-borrow-four,abc-four,ezebike-monday-four">Four bikes</a>
+    <a href="?compare=bahia-pass,ac-room,bahia-bike">Beach hotel bikes</a>
+    <a href="?compare=birch-cruisers,birch-tandem,birch-four">Birch State Park</a>
+    <a href="?compare=marina-village-pwc,dockskipper,lago-key">Nearby docks</a>
+    <a href="?compare=jungle-ten,bay-evening,bay-cabin">Ten on the water</a>
+    <a href="?compare=jetskifl-tue-double,doctor-tue-four,jetskifl-tue-four">Four riders</a>
+  </nav></details>
+  <details id="search-panel">
+    <summary>Search all offers and filter by evidence</summary>
   <form id="filters" role="search">
     <label>Transport mode<select id="mode"><option value="">All modes</option></select></label>
     <label>Search<input type="search" id="q" placeholder="Vendor, model or condition"></label>
@@ -32,13 +52,15 @@
     <label>Independent review<select id="review"><option value="">Any review</option><option value="repeat">Rechecked</option><option value="challenger">New rival</option><option value="pending">Pending</option></select></label>
     <button type="reset">Reset</button>
   </form>
+  </details>
   <div class="actions">
     <div><strong id="count" role="status">Loading vendor records…</strong><span id="modeLink"></span></div>
     <button type="button" id="compare" disabled>Compare (0/3)</button>
   </div>
   <section id="selection" aria-label="Selected comparisons" hidden></section>
-  <p class="hint" id="hint">Ordered by review status, then provider. A missing price or security hold is unknown. A restriction may apply only to a particular use, such as carrying ten guests.</p>
+  <p class="hint" id="hint">A listed price alone does not confirm delivery or holiday stock.</p>
   <section id="results" aria-label="Offer records"></section>
+  <button id="show-more" type="button" hidden>Show all offers</button>
   <noscript>Enable JavaScript or read the registry files using the link below.</noscript>
 </main>
 <footer class="wrap"><a href="../">Transport guide</a><a href="../../commute-map/">Route map</a><a href="https://github.com/prateekarora090/fl-beach-stays-2026/tree/main/public/commute/data/vendors">Source data ↗</a><a href="#">Back to top ↑</a></footer>

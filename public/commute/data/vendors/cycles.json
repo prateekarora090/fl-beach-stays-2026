@@ -1,5 +1,103 @@
 [
   {
+    "id": "baby-borrow-weekdays",
+    "vendor": "Baby Borrow",
+    "modes": [
+      "pedal-bike"
+    ],
+    "product": "Weekdays · two beach cruisers, helmets and locks",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 154,
+      "minimum": true,
+      "unit": "2 bikes · Dec 28–31 (4 calendar dates) · minimum delivery included, tax extra",
+      "parts": {
+        "Two cruisers": 90,
+        "Two locks": 4,
+        "Minimum delivery": 60
+      }
+    },
+    "pro": "The Fort Lauderdale cart accepted two of the same adult model at once. Helmets included. Equipment subtotal $94.",
+    "con": "This skips Sunday and New Year’s Day. Holiday-week driver availability and times are unconfirmed. 7% tax and possible surcharges extra. Cart acceptance does not verify stock, fit or non-driver ID terms.",
+    "next": "Require confirmation of two suitable sizes, photo ID rules, exact delivery and pickup, final price and cancellation policy before paying.",
+    "checks": [
+      {
+        "kind": "checkout",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.babyborrow.com/choice-of-24or-26-womens-or-mens-cruiser-bikes/",
+        "note": "Dec 26 around 1:12 am ET. Fort Lauderdale, Dec 28–31. Two Woman’s Beach Cruisers at $45 with helmets and two locks at $2. Cart $94. Delivery is a published minimum added here, not a final quote. No hold."
+      },
+      {
+        "kind": "calendar",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.babyborrow.com/cobination-bike-lock/",
+        "note": "Combination locks priced at $2 each for these dates."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.babyborrow.com/terms-and-conditions/",
+        "note": "Broward 7% tax, delivery minimum $60, location and timing may add charges. Sunday costs extra. Card charged 24 hours before delivery."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T07:07:31Z",
+        "url": "https://www.babyborrow.com/",
+        "note": "At least 24 hours’ advance notice for online orders. Normal delivery Monday–Saturday. Sunday by appointment. Published hours vary by page."
+      }
+    ]
+  },
+  {
+    "id": "baby-borrow-week",
+    "vendor": "Baby Borrow",
+    "modes": [
+      "pedal-bike"
+    ],
+    "product": "Full window · two beach cruisers, helmets and locks",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 176,
+      "minimum": true,
+      "unit": "2 bikes · Dec 27–Jan 1 (6 calendar dates) · minimum delivery included, tax extra",
+      "parts": {
+        "Two cruisers": 110,
+        "Two locks": 6,
+        "Minimum delivery": 60
+      }
+    },
+    "pro": "The Fort Lauderdale cart accepted two of the same adult model at once. Helmets included. Equipment subtotal $116.",
+    "con": "Sunday delivery costs extra. New Year’s Day collection and times are unconfirmed. 7% tax and possible surcharges extra. Cart acceptance does not verify stock, fit or non-driver ID terms.",
+    "next": "Require confirmation of two suitable sizes, photo ID rules, exact delivery and pickup, final price and cancellation policy before paying.",
+    "checks": [
+      {
+        "kind": "checkout",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.babyborrow.com/choice-of-24or-26-womens-or-mens-cruiser-bikes/",
+        "note": "Dec 26 around 1:07 am ET. Fort Lauderdale, Dec 27–Jan 1. Two Woman’s Beach Cruisers at $55 with helmets and two locks at $3. Cart $116. Delivery is a published minimum added here, not a final quote. No hold."
+      },
+      {
+        "kind": "calendar",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.babyborrow.com/cobination-bike-lock/",
+        "note": "Combination locks priced at $3 each for these dates."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.babyborrow.com/terms-and-conditions/",
+        "note": "Broward 7% tax, delivery minimum $60, location and timing may add charges. Sunday costs extra. Card charged 24 hours before delivery."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T07:07:31Z",
+        "url": "https://www.babyborrow.com/",
+        "note": "At least 24 hours’ advance notice for online orders. Normal delivery Monday–Saturday. Sunday by appointment. Published hours vary by page."
+      }
+    ]
+  },
+  {
     "id": "bike-dude-pair",
     "vendor": "Bike Dude Rentals",
     "modes": [
@@ -21,7 +119,7 @@
     },
     "pro": "Two different bikes with lights, helmets and locks. Delivery included for 3+ days within ten miles.",
     "con": "Separate carts. One cruiser maximum. Standard collection at the original drop-off hour could run past 10 am Jan 2. A Dec 27 morning booking may already be nonrefundable.",
-    "next": "Confirm both units in one delivery, brake type, rider sizes, return by Jan 1 evening or before checkout Jan 2 and exact cancellation deadline.",
+    "next": "Earlier price only. Saturday request sold out. Confirm both units in one delivery, brake type, rider sizes, return by Jan 1 evening or before checkout Jan 2 and exact cancellation deadline.",
     "checks": [
       {
         "kind": "checkout",
@@ -72,6 +170,12 @@
         "url": "https://www.bikeduderentals.com/faq/",
         "note": "Independent review · Within 48 hours full charges apply. For Dec 27 morning, the cutoff has passed as of Dec 25 late morning. Collection requires advance coordination.",
         "review": "repeat"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.bikeduderentals.com/faq/",
+        "note": "Collection by prior appointment is an alternative to delivery. No walk-ins or verified appointment for this trip."
       }
     ]
   },
@@ -94,7 +198,7 @@
     },
     "pro": "Full week for one rider.",
     "con": "Only one accepted. A broad delivery window may start before check-in.",
-    "next": "Prefer a Dec 27 start unless Dec 26 handoff after 4 pm and pre-checkout collection can both be arranged.",
+    "next": "Earlier price only. Saturday request sold out. Prefer a Dec 27 start unless Dec 26 handoff after 4 pm and pre-checkout collection can both be arranged.",
     "checks": [
       {
         "kind": "checkout",
@@ -127,10 +231,11 @@
     "price": {
       "currency": "USD",
       "amount": 35,
-      "unit": "1 bike · same day"
+      "unit": "1 pedal bike · until shop closing that day",
+      "hold": 0
     },
-    "pro": "Includes helmet and lock with no deposit. Photo ID and waiver required.",
-    "con": "Lauderdale-by-the-Sea pickup. Sunday return by 4 pm.",
+    "pro": "Includes helmet and lock with no deposit. Photo ID and waiver required. Passport accepted under the Florida agreement.",
+    "con": "Lauderdale-by-the-Sea pickup. Sunday return by 4 pm. The agreement specifies shop return. No home handoff verified.",
     "next": "Confirm holiday hours, two sizes, accepted ID and residence charges. For two bikes, the same-day base is $70 before transport.",
     "checks": [
       {
@@ -144,6 +249,19 @@
         "checkedAt": "2026-12-25T16:20:10Z",
         "url": "https://www.bigcatbikes.com/pages/fl-rentals",
         "note": "Renter must be 18+ with photo ID. Each rider signs a waiver. Helmet and lock included, no deposit. Sunday 10 am–4 pm. Hotel service costs $100 each way. Confirm residential address and ID type."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T07:07:11Z",
+        "url": "https://waiver.smartwaiver.com/w/ispy4vnfyqwsmei8dmjrbu/web/",
+        "note": "Florida agreement §§7–9 and ID options allow government photo ID including passport for adults. No security deposit. Signers retain liability. Shop return by closing, Sunday 4 pm."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T09:15:00Z",
+        "url": "https://www.bigcatbikes.com/pages/fl-rentals",
+        "note": "Returns Mon–Wed by 5, Thu–Sat by 6, Sunday by 4. Hotel delivery advertised at $100 each way. No residential terms.",
+        "review": "repeat"
       }
     ]
   },
@@ -158,12 +276,18 @@
     "price": {
       "currency": "USD",
       "amount": 698,
-      "unit": "2 e-bikes · Dec 27 9 am – Jan 1 5 pm · subtotal"
+      "unit": "2 e-bikes · 6 calendar days · Dec 27 8 am – Jan 1 5 pm · subtotal"
     },
-    "pro": "Exact six-day window previously selectable. Harbor Beach in advertised free zone. Helmets, locks and phone mounts included.",
-    "con": "Contact details required for full total. Exact class, chargers, approved overnight storage and holiday stock unresolved. No protected route verified.",
+    "pro": "Six dates for two in a single selection, ending before checkout. Free Harbor Beach delivery, helmets, locks and phone mounts advertised.",
+    "con": "New Year’s Day collection and Sunday delivery unconfirmed. No stock guarantee. Contact form before final charges. Unknown ID, exact class, chargers and approved overnight storage.",
     "next": "Verify two bikes, label watts and class, throttle, brakes, fit, chargers, rider eligibility, delivery slot and full price.",
     "checks": [
+      {
+        "kind": "calendar",
+        "checkedAt": "2026-12-26T10:38:00Z",
+        "url": "https://book.peek.com/s/729aa2a2-65f0-4fe9-9ab9-92e8ee789b25/eB8A7",
+        "note": "At 05:38 ET the six-day option showed $698 for two. Next screen showed two from Dec 27, 8 am to Jan 1, 5 pm. No contact data submitted."
+      },
       {
         "kind": "calendar",
         "checkedAt": "2026-12-24",
@@ -186,7 +310,7 @@
         "kind": "source",
         "checkedAt": "2026-12-25T16:20:10Z",
         "url": "https://ezebike.us/electric-bike-rental-fort-lauderdale",
-        "note": "Advertises pedal-assist Aventon bikes and discounts for 2–6 days. This check confirms equipment only. The earlier calendar subtotal still needs a live refresh."
+        "note": "Advertises pedal-assist Aventon bikes and discounts for 2–6 days. This check confirms equipment only. See the later dated calendar observation."
       },
       {
         "kind": "source",
@@ -213,6 +337,31 @@
         "checkedAt": "2026-12-25",
         "url": "https://ftp.fdot.gov/public/file/FEpK78STbEepvxkCCln3Dw/FDOT_RCI_Handbook_F216.pdf#page=2",
         "note": "Code 1 represents designation, 5 is a shared marking and 6 is separated."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://ezebike.us/",
+        "note": "Provider lists beach drop-off. No specific lawful off-site exchange arranged. For delivery on property see house-delivery."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://ezebike.us/ebike-store",
+        "note": "Sales catalog includes a 750 W model. Do not infer an assigned rental is below the Florida threshold from the brand or frame."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://ezebike.us/rentals",
+        "note": "Rental images name Aventon Sinch. A caption cannot establish the exact variant for this reservation."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.aventon.com/blogs/aventon_bikes/introducing-aventon-s-foldable-step-through-ebike-sinch-st",
+        "note": "Manufacturer describes Sinch ST as 500 W, 750 W peak and 20 mph. Peak and rated power are different. Check the assigned label, class and operation.",
+        "review": "challenger"
       }
     ]
   },
@@ -227,7 +376,7 @@
     "price": {
       "currency": "USD",
       "amount": 195,
-      "unit": "4 e-bikes · 4 hours from Dec 27 9 am · subtotal"
+      "unit": "4 e-bikes · 4 hours · Dec 27, 9 am–1 pm · bundle subtotal"
     },
     "pro": "$48.75 per rider for four over four hours before extras. Operator confirms short bundle and support van.",
     "con": "The four-hour package is priced for four bikes. Earlier multi-day advertised prices and calendar diverged.",
@@ -261,17 +410,36 @@
       "moped-ebike"
     ],
     "product": "Electric pair promotion · model unknown",
-    "status": "conflict",
+    "status": "blocked",
     "price": {
       "currency": "USD",
       "amount": 600,
-      "unit": "2 e-bikes · Dec 30 8 am – Jan 1 8 am · displayed",
+      "unit": "2 e-bikes · 48 hours · Dec 30 8 am – Jan 1 8 am · displayed",
       "hold": 10
     },
     "pro": "Beach pickup listed and the brand advertises Pier Sixty-Six service.",
-    "con": "Promotion claims $50 per day for two, but the two-day screen showed $600 and the next page failed.",
-    "next": "Obtain corrected total and actual model. Confirm Pier Sixty-Six versus the generic beach pickup.",
+    "con": "Advertised 750 W motor misses the under-750 W Florida e-bike definition. Promotion claims $50 per day for two, but the two-day screen showed $600 and the next page failed.",
+    "next": "Exclude for unlicensed riders as described. Helmet terms conflict. No confirmed qualifying substitute.",
     "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T09:15:00Z",
+        "url": "https://funeride.com/bikes?view=cardetails&carid=15",
+        "note": "750 W rear hub. Selector limited to Lauderdale Beach and Riverwalk. No pickup or return 10 am–4 pm.",
+        "review": "repeat"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.flsenate.gov/Laws/Statutes/2026/316.003",
+        "note": "Section (23) requires less than 750 watts."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://funeride.com/terms-of-service",
+        "note": "Helmet disclaimer conflicts with product copy."
+      },
       {
         "kind": "calendar",
         "checkedAt": "2026-12-24",
@@ -310,10 +478,11 @@
     "price": {
       "currency": "USD",
       "amount": 425,
-      "unit": "1 e-bike · week before delivery"
+      "unit": "1 e-bike · 1 week before delivery",
+      "hold": 0
     },
-    "pro": "Pedal-assist and throttle models listed.",
-    "con": "Hotel round trip adds $200. Residential service and trikes unverified.",
+    "pro": "Pedal-assist and throttle models listed. Passport accepted under the Florida agreement.",
+    "con": "Hotel round trip adds $200. Residential service and trikes unverified. The agreement specifies shop return. No home handoff verified.",
     "next": "Request pedal-only assist if preferred. Confirm class labels, allowed ID, two bikes, home delivery and total.",
     "checks": [
       {
@@ -327,6 +496,12 @@
         "checkedAt": "2026-12-25T16:20:10Z",
         "url": "https://www.bigcatbikes.com/pages/fl-rentals",
         "note": "Renter must be 18+ with photo ID. Each rider signs a waiver. Helmet and lock included, no deposit. Sunday 10 am–4 pm. Hotel service costs $100 each way. Confirm residential address and ID type."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T07:07:11Z",
+        "url": "https://waiver.smartwaiver.com/w/ispy4vnfyqwsmei8dmjrbu/web/",
+        "note": "Florida agreement §§7–9 and ID options allow government photo ID including passport for adults. No security deposit. Signers retain liability. Shop return by closing, Sunday 4 pm."
       }
     ]
   },
@@ -550,7 +725,7 @@
     "status": "quote",
     "price": null,
     "pro": "Owner inventory may include specialty frames.",
-    "con": "A two-person electric trike in the statewide search was in Saint Johns. Fort Lauderdale listings for two-wheel models do not establish a local trike.",
+    "con": "A two-person electric trike in the statewide search was in Saint Johns. Fort Lauderdale listings for two-wheel models do not establish a local trike. Platform eligibility must be met, including US residency.",
     "next": "Find dated local listings with proof of model and delivery.",
     "checks": [
       {
@@ -564,6 +739,12 @@
         "checkedAt": null,
         "url": "https://friendwitha.com/",
         "note": "Earlier research lead. Current service, price and dates need direct verification."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T07:11:39Z",
+        "url": "https://friendwitha.com/terms/",
+        "note": "Eligibility is separate from the host and vehicle terms. Check residency and age."
       }
     ]
   },
@@ -652,12 +833,18 @@
       "kick-scooter"
     ],
     "product": "Dockless scooter app",
-    "status": "quote",
+    "status": "blocked",
     "price": null,
-    "pro": "Potential short trips.",
-    "con": "The public map link redirects to general product information. No Harbor Beach return area or stock was established.",
-    "next": "Check the current service map, parking zones and age rules.",
+    "pro": "Short trips in eligible service areas.",
+    "con": "Harbor Beach is east of the Intracoastal. The city excludes shared point-to-point devices here. The garage corral exception does not provide neighborhood access.",
+    "next": "Revisit only if city rules and the operator zone both change.",
     "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T07:11:39Z",
+        "url": "https://library.municode.com/fl/fort_lauderdale/codes/code_of_ordinances?nodeId=COOR_CH27VEHI_ARTVIINOVESEPR_DIV2MIPR",
+        "note": "§27-266(11)–(12) city program limits. Distinguish shared fleets from a privately kept rental."
+      },
       {
         "kind": "source",
         "checkedAt": "2026-12-25T16:25:42Z",
@@ -812,7 +999,7 @@
     },
     "pro": "Try the same mix of bikes before committing to multi-day use. Lock, lights and helmet included.",
     "con": "The $20–$30 delivery charge could apply more than once for separate orders. No Dec 27 stock check.",
-    "next": "Confirm combined delivery fee and timing, first-day collection and both sizes.",
+    "next": "Earlier price only. Saturday request sold out. Confirm combined delivery fee and timing, first-day collection and both sizes.",
     "checks": [
       {
         "kind": "source",
@@ -825,6 +1012,12 @@
         "checkedAt": "2026-12-25T16:19:53Z",
         "url": "https://www.bikeduderentals.com/faq/",
         "note": "Delivery fee on one- and two-day rentals. Pickup arrangement needed in advance."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T15:51:30Z",
+        "url": "https://www.bikeduderentals.com/faq/",
+        "note": "Call or text 305-889-4520 daily 9 am–5 pm. Same-day rental may be possible by text. Fort Lauderdale Beach is in the service area. Delivery and pickup included within ten miles from three days. Shop appointments only. Inside 48 hours the reservation is nonrefundable."
       }
     ]
   },
@@ -839,16 +1032,22 @@
     "price": {
       "currency": "USD",
       "amount": 130,
-      "unit": "2 e-bikes · up to 4 hours · base",
+      "unit": "2 e-bikes · 4 hours · Dec 27, 9 am–1 pm · subtotal",
       "parts": {
         "Unit one": 65,
         "Unit two": 65
       }
     },
     "pro": "Short trial with helmets, locks, delivery and pickup in the advertised Harbor Beach zone.",
-    "con": "A step-through frame is unconfirmed. No date-specific quote, route permission or guaranteed model.",
+    "con": "The booking form priced two for Dec 27 from 9 am to 1 pm. No final fees, model, rider ID acceptance or confirmed handoff.",
     "next": "Confirm two step-through bikes and labels, approved riders, exact Dec 27 slot, sales tax and cancellation terms.",
     "checks": [
+      {
+        "kind": "calendar",
+        "checkedAt": "2026-12-26",
+        "url": "https://ezebike.us/rentals",
+        "note": "Dec 27, 9 am–1 pm. Earlier booking form check showed $130 for two. Price evidence only."
+      },
       {
         "kind": "source",
         "checkedAt": "2026-12-25T16:20:10Z",
@@ -860,6 +1059,42 @@
         "checkedAt": "2026-12-25T16:20:55Z",
         "url": "https://ezebike.us/hotel-ebike-delivery",
         "note": "Harbor Beach named in free service area. Setup, pickup, phone mount, lock, helmet and a support van are advertised. Verify the address and the 24-hour cancellation deadline for this rate."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://ezebike.us/hotel-ebike-delivery",
+        "note": "Names Harbor Beach for free delivery and pickup, helmet and lock included. Four hours from $65 each."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://ezebike.us/hotel-ebike-delivery",
+        "note": "Operator names Aventon pedal assist, fitting, helmet, heavy-duty lock and phone mount. Airbnbs and Harbor Beach are listed. No specific wattage or model assigned."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.viator.com/tours/Fort-Lauderdale/Electric-Bike-Rentals/d660-383300P3",
+        "note": "Independent reseller lists EzeBike as supplier and a step-through frame. Does not assign a particular bike or establish acceptable ID."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://ezebike.us/",
+        "note": "Provider lists beach drop-off. No specific lawful off-site exchange arranged. For delivery on property see house-delivery."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://ezebike.us/ebike-store",
+        "note": "Sales catalog includes a 750 W model. Do not infer an assigned rental is below the Florida threshold from the brand or frame."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T15:52:30Z",
+        "url": "https://ezebike.us/hotel-ebike-delivery",
+        "note": "954-698-4433, open daily 7:30 am–7:30 pm. Harbor Beach in advertised free delivery and pickup area. Aventon, helmet, heavy-duty lock and phone mount. Per bike $65 for up to four hours, $108 for 24 hours. No site permission or holiday inventory."
       }
     ]
   },
@@ -993,7 +1228,7 @@
       "unit": "1 e-bike · posted week before fees"
     },
     "pro": "Local owner lists pedal assist up to 20 mph and a 20-mile range.",
-    "con": "Single unit, no guaranteed transfer. ID verification and owner approval required. Platform fees and coverage may add cost.",
+    "con": "Single unit, no guaranteed transfer. ID verification and owner approval required. Platform fees and coverage may add cost. Platform eligibility must be met, including US residency.",
     "next": "Confirm owner availability, delivery, motor label, fit, charger, lock, deposit and current cancellation policy.",
     "checks": [
       {
@@ -1001,6 +1236,12 @@
         "checkedAt": "2026-12-25T16:20:10Z",
         "url": "https://friendwitha.com/rentals/all/fort-lauderdale-fl/hurley-hydrous-e-bike-fort-lauderdale/",
         "note": "Listing shows $65/day and $227.50/week with a rounded $228 elsewhere. Up to 48 hours before pickup for penalty-free cancellation."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T07:11:39Z",
+        "url": "https://friendwitha.com/terms/",
+        "note": "Eligibility is separate from the host and vehicle terms. Check residency and age."
       }
     ]
   },
@@ -1043,7 +1284,7 @@
       "unit": "1 e-bike · advertised week · fees and delivery extra"
     },
     "pro": "Listing also offers $40 for 24 hours. Delivery starts at $10. A potentially cheaper single-rider option.",
-    "con": "One listing cannot establish paired supply. Exact pickup follows acceptance. Identity check, fees, gear and security hold unresolved.",
+    "con": "One listing cannot establish paired supply. Exact pickup follows acceptance. Identity check, fees, gear and security hold unresolved. Platform eligibility must be met, including US residency.",
     "next": "Reprice the Dec 27–Jan 1 window, confirm a second matching bike, frame fit, throttle class, helmets, lights, locks, charger and ID for non-drivers.",
     "checks": [
       {
@@ -1052,6 +1293,12 @@
         "url": "https://friendwitha.com/rentals/all/fort-lauderdale-fl/ft-lauderdale-e-bike-rental-beach-park-picnic-ready-fort-lauderdale/",
         "note": "Independent review · Local listing displays $200/week and $40/day. Its $29 daily figure for a week appears rounded. Confirm exact dates before relying on either figure.",
         "review": "challenger"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T07:11:39Z",
+        "url": "https://friendwitha.com/terms/",
+        "note": "Eligibility is separate from the host and vehicle terms. Check residency and age."
       }
     ]
   },
@@ -1078,6 +1325,3225 @@
         "url": "https://fortlauderdalebeachgolfcart.com/wp/ebike-rental/",
         "note": "Independent review · Step-through rate $59 for four hours or $249 for a week, per bike. Two weekly bases total $498. No dated inventory.",
         "review": "challenger"
+      }
+    ]
+  },
+  {
+    "id": "cloud-kick",
+    "vendor": "Cloud of Goods",
+    "modes": [
+      "kick-scooter"
+    ],
+    "product": "Electric kick scooter · item 113",
+    "status": "conflict",
+    "price": null,
+    "pro": "Public listing describes a 250 W motor. General local delivery information accepts a passport.",
+    "con": "Product warns a deposit may apply. General FAQ differs. Assigned speed, rider terms, two-unit supply, helmets and total unresolved.",
+    "next": "Verify rider and renter eligibility, operating area, device specifications, deposit and service address.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.cloudofgoods.com/ft-lauderdale-fl/mobility-rentals/electric-kick-scooter-113",
+        "note": "Electric kick scooter with a 250 W nominal motor. Verify actual model and speed before applying Florida rules."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.cloudofgoods.com/ft-lauderdale-fl/experience/tropical-sailing-ft-lauderdale-fl-rental",
+        "note": "Passport at delivery is distinct from the operator permitting a specific person to ride."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T07:07:31Z",
+        "url": "https://www.cloudofgoods.com/ft-lauderdale-fl/mobility-rentals/electric-kick-scooter-113",
+        "note": "Fort Lauderdale listing. Listing presence does not establish that a local supplier accepted the trip."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T15:54:04Z",
+        "url": "https://www.cloudofgoods.com/cancellation_policy",
+        "note": "407-545-3103. Standard same-day orders have a one-hour full refund window. Expedited same-day orders allow ten minutes before fulfillment acceptance. No availability inferred."
+      }
+    ]
+  },
+  {
+    "id": "schwinn-pair",
+    "vendor": "FriendWithA",
+    "modes": [
+      "stepthrough-ebike"
+    ],
+    "product": "Wilton Manors · two Schwinn Regent hybrids advertised",
+    "status": "quote",
+    "price": {
+      "amount": 100,
+      "currency": "USD",
+      "unit": "2 bikes · 24 hours each · listed rate before fees",
+      "parts": {
+        "First rider": 50,
+        "Second rider": 50
+      }
+    },
+    "pro": "One local owner advertises two matching bikes. 350 W assist, throttle and 20 mph advertised.",
+    "con": "Frame fit, Florida class labels, photo ID, availability together, delivery and variable deposit unconfirmed. Duplicate listings for this host are one lead. Platform eligibility must be met, including US residency.",
+    "next": "Compare checkout including both units, accessories, deposit and a timed home return.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T07:07:31Z",
+        "url": "https://friendwitha.com/rentals/electric-bikes/wilton-manors-fl/schwinn-regent-275-adult-hybrid-electric-bike-dark-red-two-available-wilton-manors/",
+        "note": "One listing says two available, $50 each for 24 hours. Pair total calculated, not a dated quote. Step-through frame not established."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T07:11:39Z",
+        "url": "https://friendwitha.com/terms/",
+        "note": "Eligibility is separate from the host and vehicle terms. Check residency and age."
+      }
+    ]
+  },
+  {
+    "id": "downtown-bikes",
+    "vendor": "Downtown Bicycles",
+    "modes": [
+      "pedal-bike"
+    ],
+    "product": "Electra Townie · two cruisers at unit rate",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 331.7,
+      "unit": "2 bikes · Dec 27 noon–Dec 31 2:30 pm · tax included, delivery extra",
+      "parts": {
+        "Two base rates": 310,
+        "Tax": 21.7
+      }
+    },
+    "pro": "Several options showed the same price, including Jamis Boss and Townie.",
+    "con": "Jan 1 return was disabled. Two-unit stock, fit, ID and delivery times unconfirmed.",
+    "next": "Check the rental form for delivery charges, two frames and return times.",
+    "checks": [
+      {
+        "kind": "calendar",
+        "checkedAt": "2026-12-26T07:09:09Z",
+        "url": "https://us.booking.bike.rent/book?store=downtownbicycles",
+        "note": "Shop calendar for Dec 27 noon through Dec 31 2:30 pm. Displayed $155 plus $10.85 tax per bike, doubled here. No order."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T07:07:31Z",
+        "url": "https://www.downtownbicycles.com/about/book-your-rental-pg130.htm",
+        "note": "Pickup location 518 E Oakland Park Blvd. Driver-dependent delivery timing."
+      }
+    ]
+  },
+  {
+    "id": "downtown-electric",
+    "vendor": "Downtown Bicycles",
+    "modes": [
+      "stepthrough-ebike"
+    ],
+    "product": "Electra Vale · two e-bikes at unit rate",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 535,
+      "unit": "2 bikes · Dec 27 noon–Dec 31 2:30 pm · tax included, delivery extra",
+      "parts": {
+        "Two base rates": 500,
+        "Tax": 35
+      }
+    },
+    "pro": "Pedal assist up to 28 mph advertised. Townie Go and Denago had the same displayed rate.",
+    "con": "Jan 1 return was disabled. Two-unit stock, fit, ID and delivery times unconfirmed. Frame style not guaranteed.",
+    "next": "Check the rental form for delivery charges, two frames and return times.",
+    "checks": [
+      {
+        "kind": "calendar",
+        "checkedAt": "2026-12-26T07:09:09Z",
+        "url": "https://us.booking.bike.rent/book?store=downtownbicycles",
+        "note": "Shop calendar for Dec 27 noon through Dec 31 2:30 pm. Displayed $250 plus $17.50 tax per bike, doubled here. No order."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T07:07:31Z",
+        "url": "https://www.downtownbicycles.com/about/book-your-rental-pg130.htm",
+        "note": "Pickup location 518 E Oakland Park Blvd. Driver-dependent delivery timing."
+      }
+    ]
+  },
+  {
+    "id": "big-cat-trial",
+    "vendor": "Big Cat Bikes",
+    "modes": [
+      "stepthrough-ebike"
+    ],
+    "product": "Two e-bikes for four hours at the rental shop",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 150,
+      "unit": "Two e-bikes · 4 hours, shop pickup",
+      "parts": {
+        "First bike": 75,
+        "Second bike": 75
+      },
+      "hold": 0
+    },
+    "pro": "Pedal-assist and throttle models listed. Passport accepted under the Florida agreement.",
+    "con": "Hotel round trip adds $200. Residential service and trikes unverified. The agreement specifies shop return. No home handoff verified.",
+    "next": "Allow time to return at this location. Stock and hours over the holidays are unconfirmed.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.bigcatbikes.com/pages/fl-rentals",
+        "note": "Four hours at $75 per e-bike. No deposit. Helmet and lock included."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T07:07:11Z",
+        "url": "https://waiver.smartwaiver.com/w/ispy4vnfyqwsmei8dmjrbu/web/",
+        "note": "Florida agreement §§7–9 and ID options allow government photo ID including passport for adults. No security deposit. Signers retain liability. Shop return by closing, Sunday 4 pm."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T15:51:30Z",
+        "url": "https://www.bigcatbikes.com/pages/fl-rentals",
+        "note": "262 E Commercial Blvd. Call 754-206-3646 or text 631-316-2999. Regular hours Saturday 10 am–6 pm, Sunday 10 am–4 pm. Pedal bikes return at closing. Electric $25 per hour, $75 for four hours, $125 for 24 hours per bike. Gear included. Hotel service costs $100 each way."
+      }
+    ]
+  },
+  {
+    "id": "birch-cruisers",
+    "vendor": "The Grove at Hugh Taylor Birch",
+    "modes": [
+      "pedal-bike"
+    ],
+    "product": "Two beach cruisers",
+    "status": "review",
+    "price": {
+      "currency": "USD",
+      "amount": 56.5,
+      "unit": "2 cruisers · 1 hour · Dec 30, 10:30–11:30 am · equipment only",
+      "parts": {
+        "Bike rental": 50,
+        "Tax and fees": 6.5
+      }
+    },
+    "pro": "Ride in the state park. Government photo ID held during rental, credit card and waiver. Helmets included.",
+    "con": "Park outing only. Shared loop can close for high tides. Park entry and getting there for 2 adults by local bus add $12. No reservation.",
+    "next": "Check loop conditions and use the operator’s on-site desk instructions. Full charge within 24 hours, staff decides weather cancellations.",
+    "checks": [
+      {
+        "kind": "checkout",
+        "checkedAt": "2026-12-26T07:20:00Z",
+        "url": "https://fareharbor.com/embeds/book/thegrove_hughtaylorbirch/items/514861/availability/1970722138/book/?flow=1101585&full-items=yes",
+        "note": "Two beach cruisers selected for one hour including fees. No customer details entered. Time recorded to the minute."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://thegrovehughtaylorbirch.com/rentals/",
+        "note": "Government photo ID held, credit card and waiver. Walk-ups accepted at Marina Building."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.floridastateparks.org/HughTaylorBirch",
+        "note": "Park reports intermittent loop closures for flooding."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.floridastateparks.org/parks-and-trails/hugh-taylor-birch-state-park/hours-fees",
+        "note": "Pedestrian admission $2 per person."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.broward.org/BCT/Fares",
+        "note": "Two $2 cash fares per person for Route 40 each way."
+      }
+    ]
+  },
+  {
+    "id": "birch-four",
+    "vendor": "The Grove at Hugh Taylor Birch",
+    "modes": [
+      "pedal-bike"
+    ],
+    "product": "Four beach cruisers",
+    "status": "review",
+    "price": {
+      "currency": "USD",
+      "amount": 113,
+      "unit": "4 cruisers · 1 hour · Dec 30, 10:30–11:30 am · equipment only",
+      "parts": {
+        "Bike rental": 100,
+        "Tax and fees": 13
+      }
+    },
+    "pro": "Ride in the state park. Government photo ID held during rental, credit card and waiver. Helmets included.",
+    "con": "Park outing only. Shared loop can close for high tides. Park entry and getting there for 4 adults by local bus add $24. No reservation.",
+    "next": "Check loop conditions and use the operator’s on-site desk instructions. Full charge within 24 hours, staff decides weather cancellations.",
+    "checks": [
+      {
+        "kind": "checkout",
+        "checkedAt": "2026-12-26T07:20:00Z",
+        "url": "https://fareharbor.com/embeds/book/thegrove_hughtaylorbirch/items/514861/availability/1970722138/book/?flow=1101585&full-items=yes",
+        "note": "Four beach cruisers selected for one hour including fees. No customer details entered. Time recorded to the minute."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://thegrovehughtaylorbirch.com/rentals/",
+        "note": "Government photo ID held, credit card and waiver. Walk-ups accepted at Marina Building."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.floridastateparks.org/HughTaylorBirch",
+        "note": "Park reports intermittent loop closures for flooding."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.floridastateparks.org/parks-and-trails/hugh-taylor-birch-state-park/hours-fees",
+        "note": "Pedestrian admission $2 per person."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.broward.org/BCT/Fares",
+        "note": "Two $2 cash fares per person for Route 40 each way."
+      }
+    ]
+  },
+  {
+    "id": "birch-tandem",
+    "vendor": "The Grove at Hugh Taylor Birch",
+    "modes": [
+      "pedal-bike"
+    ],
+    "product": "One tandem bike",
+    "status": "review",
+    "price": {
+      "currency": "USD",
+      "amount": 33.9,
+      "unit": "1 tandem · 1 hour · Dec 30, 10:30–11:30 am · equipment only",
+      "parts": {
+        "Bike rental": 30,
+        "Tax and fees": 3.9
+      }
+    },
+    "pro": "Ride in the state park. Government photo ID held during rental, credit card and waiver. Helmets included.",
+    "con": "Park outing only. Shared loop can close for high tides. Park entry and getting there for 2 adults by local bus add $12. No reservation.",
+    "next": "Check loop conditions and use the operator’s on-site desk instructions. Full charge within 24 hours, staff decides weather cancellations.",
+    "checks": [
+      {
+        "kind": "checkout",
+        "checkedAt": "2026-12-26T07:20:00Z",
+        "url": "https://fareharbor.com/embeds/book/thegrove_hughtaylorbirch/items/514861/availability/1970722138/book/?flow=1101585&full-items=yes",
+        "note": "One tandem bike selected for one hour including fees. No customer details entered. Time recorded to the minute."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://thegrovehughtaylorbirch.com/rentals/",
+        "note": "Government photo ID held, credit card and waiver. Walk-ups accepted at Marina Building."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.floridastateparks.org/HughTaylorBirch",
+        "note": "Park reports intermittent loop closures for flooding."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.floridastateparks.org/parks-and-trails/hugh-taylor-birch-state-park/hours-fees",
+        "note": "Pedestrian admission $2 per person."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.broward.org/BCT/Fares",
+        "note": "Two $2 cash fares per person for Route 40 each way."
+      }
+    ]
+  },
+  {
+    "id": "ezebike-tuesday-four",
+    "vendor": "EzeBike",
+    "modes": [
+      "stepthrough-ebike"
+    ],
+    "product": "Tuesday four-hour bundle for four",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 195,
+      "unit": "4 e-bikes · 4 hours · Dec 29, 10 am–2 pm · bundle subtotal"
+    },
+    "pro": "One bundle priced for four riders. Harbor Beach is in the advertised free delivery zone. This time is outside the Dec 27 high-tide advisory.",
+    "con": "Fat tire step-through description does not give rated power or class. No verified ID, stock, delivery time or final fees.",
+    "next": "Need model, rental eligibility and final total before relying on delivery.",
+    "checks": [
+      {
+        "kind": "calendar",
+        "checkedAt": "2026-12-26T07:22:00Z",
+        "url": "https://book.peek.com/s/729aa2a2-65f0-4fe9-9ab9-92e8ee789b25/63xKY",
+        "note": "Selected one four-bike bundle at $195 for four hours. Date, start and return displayed. Stopped before contact fields."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://ezebike.us/hotel-ebike-delivery",
+        "note": "Names Harbor Beach for free delivery and pickup, helmet and lock included. Four hours from $65 each."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://ezebike.us/hotel-ebike-delivery",
+        "note": "Operator names Aventon pedal assist, fitting, helmet, heavy-duty lock and phone mount. Airbnbs and Harbor Beach are listed. No specific wattage or model assigned."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.viator.com/tours/Fort-Lauderdale/Electric-Bike-Rentals/d660-383300P3",
+        "note": "Independent reseller lists EzeBike as supplier and a step-through frame. Does not assign a particular bike or establish acceptable ID."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://ezebike.us/",
+        "note": "Provider lists beach drop-off. No specific lawful off-site exchange arranged. For delivery on property see house-delivery."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://ezebike.us/ebike-store",
+        "note": "Sales catalog includes a 750 W model. Do not infer an assigned rental is below the Florida threshold from the brand or frame."
+      }
+    ]
+  },
+  {
+    "id": "ezebike-tuesday",
+    "vendor": "EzeBike",
+    "modes": [
+      "stepthrough-ebike"
+    ],
+    "product": "Tuesday four-hour trial for two",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 130,
+      "unit": "2 e-bikes · 4 hours · Dec 29, 10 am–2 pm · subtotal",
+      "parts": {
+        "Unit one": 65,
+        "Unit two": 65
+      }
+    },
+    "pro": "Two step-through e-bikes priced together. Harbor Beach is listed for delivery with helmets, fitting and locks.",
+    "con": "Rider ID, final fees, holiday handoff and model class unresolved. No hold.",
+    "next": "Check the model label, eligibility for each rider and final bill before relying on the service.",
+    "checks": [
+      {
+        "kind": "calendar",
+        "checkedAt": "2026-12-26T07:23:09Z",
+        "url": "https://book.peek.com/s/729aa2a2-65f0-4fe9-9ab9-92e8ee789b25/eB8A7",
+        "note": "Two selected together. Up to four hours $130, 24 hours $216. The 10 am–2 pm summary showed two bikes. No personal details submitted."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://ezebike.us/hotel-ebike-delivery",
+        "note": "Names Harbor Beach for free delivery and pickup, helmet and lock included. Four hours from $65 each."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://ezebike.us/hotel-ebike-delivery",
+        "note": "Operator names Aventon pedal assist, fitting, helmet, heavy-duty lock and phone mount. Airbnbs and Harbor Beach are listed. No specific wattage or model assigned."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.viator.com/tours/Fort-Lauderdale/Electric-Bike-Rentals/d660-383300P3",
+        "note": "Independent reseller lists EzeBike as supplier and a step-through frame. Does not assign a particular bike or establish acceptable ID."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://ezebike.us/",
+        "note": "Provider lists beach drop-off. No specific lawful off-site exchange arranged. For delivery on property see house-delivery."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://ezebike.us/ebike-store",
+        "note": "Sales catalog includes a 750 W model. Do not infer an assigned rental is below the Florida threshold from the brand or frame."
+      }
+    ]
+  },
+  {
+    "id": "bahia-bike",
+    "vendor": "Best Boat Club",
+    "modes": [
+      "pedal-bike"
+    ],
+    "product": "Bahia Mar beach bicycle · directory lead",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 20,
+      "unit": "1 bike · directory price per day only"
+    },
+    "pro": "At 801 Seabreeze, much closer for pickup than Lauderdale-by-the-Sea if offered.",
+    "con": "No bikes in the Fort Lauderdale online booking menu. Current service, eligibility, cost and return time unresolved.",
+    "next": "Require current operator confirmation of two bikes, public access, locks, ID and total before comparing with a dated rental.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://fortlauderdaleboatrentals.com/reserve-your-boat-online/",
+        "note": "Fort Lauderdale location displayed ten boats, including three pontoons. No bicycle or standalone jet ski in the menu. This does not exclude offline rentals."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://fortlauderdaleboatrentals.com/ft-lauderdale-boat-rentals/",
+        "note": "Operator confirms the address and a boat rental location."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://discoverftlbeach.com/things-to-do/best-boat-club/",
+        "note": "Visitor directory lists beach bicycles at $20 a day. No date or inventory shown."
+      }
+    ]
+  },
+  {
+    "id": "broward-share",
+    "vendor": "Broward B-Cycle",
+    "product": "Beach-area bike-share docks",
+    "modes": [
+      "pedal-bike"
+    ],
+    "status": "conflict",
+    "price": null,
+    "pro": "City transit page still references the system. Older imagery shows docks near the beach.",
+    "con": "No operational rental or return dock confirmed. Directory-listed GBFS link returned 404. The event guide and hardware alone cannot prove active service.",
+    "next": "Verify a working checkout and return location before treating it as transport. Do not lock private bikes to a bike-share dock.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T09:18:00Z",
+        "url": "https://revolutionbts.com/our-systems/",
+        "note": "Successor’s 28-market list names Aventura but no Broward or Fort Lauderdale service.",
+        "review": "repeat"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://revolutionbts.com/2026/06/23/announcing-revolution/",
+        "note": "BCycle rebrand."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://gbfs.bcycle.com/bcycle_broward/gbfs.json",
+        "note": "HTTP 404 compared with HTTP 200 for Aventura. Does not prove all third-party inventory absent."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.fortlauderdale.gov/Government/Departments/Transportation-and-Mobility/Transportation-Division/LauderGO-Mobility-Services/Attending-an-Event-on-the-Beach-This-Weekend-Here-Are-Your-Local-Transit-Options",
+        "note": "City suggests B-Cycle. The linked operator website did not yield a working booking page during this check."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://raw.githubusercontent.com/MobilityData/gbfs/master/systems.csv",
+        "note": "Directory maps Fort Lauderdale to bcycle_broward."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://gbfs.bcycle.com/bcycle_broward/gbfs.json",
+        "note": "Public station discovery feed returned 404. Status inconclusive."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.rocktheocean.com/wp-content/uploads/2025/03/2025-Volunteer-Guide.pdf#page=5",
+        "note": "Historical reference to rental docks near the beach. No trip-date inventory."
+      }
+    ]
+  },
+  {
+    "id": "razor-manual",
+    "vendor": "Target",
+    "modes": [
+      "kick-scooter"
+    ],
+    "product": "Razor A5 Lux · purchase only · cherry red",
+    "status": "blocked",
+    "price": {
+      "currency": "USD",
+      "amount": 109.99,
+      "unit": "1 manual scooter to buy · before tax and gear"
+    },
+    "pro": "Folds, no motor, no assembly required. Maximum rider weight 220 lb. No rental ID dependency.",
+    "con": "ZIP 33316 search showed only one unit at Miami Lakes. No nearby pair. No guarantee of suitable pavement. Requires helmets, storage and a plan for the scooters after the trip.",
+    "next": "Exclude from the pair plan. No roadway recommendation. Check sidewalk restrictions, crowds and surface conditions before considering this type of device.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.target.com/p/-/A-91068998",
+        "note": "Check stores within 50 miles of 33316 returned Miami Lakes only, one left. No order or store selection."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://razor.com/product/a5-lux-scooter/",
+        "note": "Manufacturer lists folding mechanism, no assembly and 220 lb maximum."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.flsenate.gov/Laws/Statutes/2026/316.2065",
+        "note": "Subsections 9–11 cover human-powered devices and roadway limits for coasters, toy vehicles and similar devices."
+      }
+    ]
+  },
+  {
+    "id": "ezebike-monday",
+    "vendor": "EzeBike",
+    "modes": [
+      "stepthrough-ebike"
+    ],
+    "product": "Monday four-hour trial for two",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 130,
+      "unit": "2 e-bikes · 4 hours · Dec 28, 10 am–2 pm · subtotal",
+      "parts": {
+        "Unit one": 65,
+        "Unit two": 65
+      }
+    },
+    "pro": "Two step-through e-bikes priced together. Harbor Beach is listed for delivery with helmets, fitting and locks.",
+    "con": "Rider ID, final fees, holiday handoff and model class unresolved. No hold.",
+    "next": "Check the model label, eligibility for each rider and final bill before relying on the service.",
+    "checks": [
+      {
+        "kind": "calendar",
+        "checkedAt": "2026-12-26T08:11:00Z",
+        "url": "https://book.peek.com/s/729aa2a2-65f0-4fe9-9ab9-92e8ee789b25/eB8A7",
+        "note": "Monday Dec 28, 10 am–2 pm. Two selected, $130 for four hours. Contact step confirmed 2x rentals and the full window. Four individual bikes showed $260. Checked to the minute. No submission."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://ezebike.us/hotel-ebike-delivery",
+        "note": "Names Harbor Beach for free delivery and pickup, helmet and lock included. Four hours from $65 each."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://ezebike.us/hotel-ebike-delivery",
+        "note": "Operator names Aventon pedal assist, fitting, helmet, heavy-duty lock and phone mount. Airbnbs and Harbor Beach are listed. No specific wattage or model assigned."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.viator.com/tours/Fort-Lauderdale/Electric-Bike-Rentals/d660-383300P3",
+        "note": "Independent reseller lists EzeBike as supplier and a step-through frame. Does not assign a particular bike or establish acceptable ID."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://ezebike.us/",
+        "note": "Provider lists beach drop-off. No specific lawful off-site exchange arranged. For delivery on property see house-delivery."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://ezebike.us/ebike-store",
+        "note": "Sales catalog includes a 750 W model. Do not infer an assigned rental is below the Florida threshold from the brand or frame."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://ezebike.us/rentals",
+        "note": "Rental images name Aventon Sinch. A caption cannot establish the exact variant for this reservation."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.aventon.com/blogs/aventon_bikes/introducing-aventon-s-foldable-step-through-ebike-sinch-st",
+        "note": "Manufacturer describes Sinch ST as 500 W, 750 W peak and 20 mph. Peak and rated power are different. Check the assigned label, class and operation.",
+        "review": "challenger"
+      }
+    ]
+  },
+  {
+    "id": "ezebike-monday-four",
+    "vendor": "EzeBike",
+    "modes": [
+      "stepthrough-ebike"
+    ],
+    "product": "Monday four-hour bundle for four",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 195,
+      "unit": "4 e-bikes · 4 hours · Dec 28, 10 am–2 pm · bundle subtotal"
+    },
+    "pro": "One bundle priced for four riders. Harbor Beach is in the advertised free delivery zone. This time is outside the Dec 27 high-tide advisory.",
+    "con": "Fat tire step-through description does not give rated power or class. No verified ID, stock, delivery time or final fees.",
+    "next": "Need model, rental eligibility and final total before relying on delivery.",
+    "checks": [
+      {
+        "kind": "calendar",
+        "checkedAt": "2026-12-26T08:13:00Z",
+        "url": "https://book.peek.com/s/729aa2a2-65f0-4fe9-9ab9-92e8ee789b25/63xKY",
+        "note": "Monday Dec 28, 10 am–2 pm. One bundle of four bikes showed $195 for four hours. Contact step showed 1x eBike Bundle 4 Bikes and the full window. Checked to the minute. No submission."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://ezebike.us/hotel-ebike-delivery",
+        "note": "Names Harbor Beach for free delivery and pickup, helmet and lock included. Four hours from $65 each."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://ezebike.us/hotel-ebike-delivery",
+        "note": "Operator names Aventon pedal assist, fitting, helmet, heavy-duty lock and phone mount. Airbnbs and Harbor Beach are listed. No specific wattage or model assigned."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.viator.com/tours/Fort-Lauderdale/Electric-Bike-Rentals/d660-383300P3",
+        "note": "Independent reseller lists EzeBike as supplier and a step-through frame. Does not assign a particular bike or establish acceptable ID."
+      },
+      {
+        "kind": "calendar",
+        "checkedAt": "2026-12-26",
+        "url": "https://book.peek.com/s/729aa2a2-65f0-4fe9-9ab9-92e8ee789b25/eB8A7",
+        "note": "On the standard form, four individual bikes for the same period showed $260. Use quantity one in the separate bundle for the $195 price."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://ezebike.us/",
+        "note": "Provider lists beach drop-off. No specific lawful off-site exchange arranged. For delivery on property see house-delivery."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://ezebike.us/ebike-store",
+        "note": "Sales catalog includes a 750 W model. Do not infer an assigned rental is below the Florida threshold from the brand or frame."
+      }
+    ]
+  },
+  {
+    "id": "cloud-hybrid",
+    "vendor": "Cloud of Goods",
+    "modes": [
+      "pedal-bike"
+    ],
+    "product": "Hybrid #32 · example delivery rate",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 26.67,
+      "unit": "one bike/day · three-day example before fees"
+    },
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.cloudofgoods.com/ft-lauderdale-fl/experience/tropical-sailing-ft-lauderdale-fl-rental",
+        "note": "The nearby partner page accepts a passport from international visitors on delivery. Three-day rates are samples, not an assigned partner or a price for these dates.",
+        "review": "challenger"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.cloudofgoods.com/ft-lauderdale-fl/bikes-rentals/men-s-hybrid-bike-32",
+        "note": "Product specifications vary by partner. Two for three days model to about $160 before fees."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.cloudofgoods.com/cancellation_policy",
+        "note": "Check order terms. Deadline under §3.1 if booking at least two calendar days ahead."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.cloudofgoods.com/ft-lauderdale-fl/bikes-rentals/women-s-hybrid-bike-31",
+        "note": "Alternate frame #31 advertised at same sample rate."
+      },
+      {
+        "kind": "calendar",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.cloudofgoods.com/ft-lauderdale-fl/bikes-rentals/men-s-hybrid-bike-32",
+        "note": "Dec 28 through Dec 31, same house address, flexible delivery and pickup, quantity 2. Form required name, email and phone before pricing. Stopped without submitting."
+      }
+    ],
+    "pro": "A multigear bike with lock and helmet. Nearby delivery instructions accept a passport.",
+    "con": "The Dec 28–31 form accepted the address and two bikes, then required contact details. No final fees or inventory.",
+    "next": "Confirm the partner, model, rider ID and off-property handoff. For Dec 28 if booked Dec 26, standard cancellation cutoff is Dec 27, 8 am ET unless overridden."
+  },
+  {
+    "id": "cloud-cruiser",
+    "vendor": "Cloud of Goods",
+    "modes": [
+      "pedal-bike"
+    ],
+    "product": "Cruiser #101 · example delivery rate",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 30,
+      "unit": "one bike/day · three-day example before fees"
+    },
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.cloudofgoods.com/ft-lauderdale-fl/experience/tropical-sailing-ft-lauderdale-fl-rental",
+        "note": "The nearby partner page accepts a passport from international visitors on delivery. Three-day rates are samples, not an assigned partner or a price for these dates.",
+        "review": "challenger"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.cloudofgoods.com/ft-lauderdale-fl/bikes-rentals/women-s-cruiser-bike-101",
+        "note": "Product specifications vary by partner. Two for three days model to about $180 before fees."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.cloudofgoods.com/cancellation_policy",
+        "note": "Check order terms. Deadline under §3.1 if booking at least two calendar days ahead."
+      }
+    ],
+    "pro": "One to three speeds. Helmet and lock listed. Nearby delivery instructions accept a passport.",
+    "con": "No exact size, two-bike confirmation or final charges.",
+    "next": "Confirm the partner, model, rider ID and off-property handoff. For Dec 28 if booked Dec 26, standard cancellation cutoff is Dec 27, 8 am ET unless overridden."
+  },
+  {
+    "id": "cloud-electric",
+    "vendor": "Cloud of Goods",
+    "modes": [
+      "stepthrough-ebike"
+    ],
+    "product": "E-bike #189 · example delivery rate",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 53.33,
+      "unit": "one bike/day · three-day example before fees"
+    },
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.cloudofgoods.com/ft-lauderdale-fl/experience/tropical-sailing-ft-lauderdale-fl-rental",
+        "note": "The nearby partner page accepts a passport from international visitors on delivery. Three-day rates are samples, not an assigned partner or a price for these dates.",
+        "review": "challenger"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.cloudofgoods.com/ft-lauderdale-fl/mobility-rentals/electric-bike-189",
+        "note": "Product specifications vary by partner. Two for three days model to about $320 before fees."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.cloudofgoods.com/cancellation_policy",
+        "note": "Check order terms. Deadline under §3.1 if booking at least two calendar days ahead."
+      }
+    ],
+    "pro": "20 mph and 350–500 W with disc brakes advertised. Local delivery policy mentions passports.",
+    "con": "Throttle option. Actual motor, class, helmets, locks, holiday price and stock unknown.",
+    "next": "Confirm the partner, model, rider ID and off-property handoff. For Dec 28 if booked Dec 26, standard cancellation cutoff is Dec 27, 8 am ET unless overridden."
+  },
+  {
+    "id": "cloud-manual",
+    "vendor": "Cloud of Goods",
+    "modes": [
+      "kick-scooter"
+    ],
+    "product": "Folding kick scooter #355",
+    "status": "quote",
+    "price": null,
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.cloudofgoods.com/ft-lauderdale-fl/mobility-rentals/kick-scooter-355",
+        "note": "Product page lists a 200 lb maximum. No household inventory claim.",
+        "review": "challenger"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T15:54:04Z",
+        "url": "https://www.cloudofgoods.com/cancellation_policy",
+        "note": "407-545-3103. Standard same-day orders have a one-hour full refund window. Expedited same-day orders allow ten minutes before fulfillment acceptance. No availability inferred."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T15:54:45Z",
+        "url": "https://www.cloudofgoods.com/mobility-rentals/kick-scooter-355",
+        "note": "Foldable design with a rear foot brake. Listed limit 200 lb. Request adult size and a quote for two manual scooters for 24 hours."
+      }
+    ],
+    "pro": "No motor and folds. Potential short, flat trips.",
+    "con": "200 lb limit. Date, partner, helmet and surface fit unverified. Do not treat the electric listing as the same item.",
+    "next": "Check brakes, fit, adult rating and delivered quantity."
+  },
+  {
+    "id": "guest-demo",
+    "vendor": "GuestRide",
+    "modes": [
+      "stepthrough-ebike"
+    ],
+    "product": "Demo checkout",
+    "status": "blocked",
+    "price": null,
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://guestride.app/book?host=HOST-FLL-001",
+        "note": "Demo host and simulated booking. No live unit counted."
+      }
+    ],
+    "pro": "Advertises lodging delivery.",
+    "con": "The demo host shows simulated confirmation. It cannot prove live booking.",
+    "next": "Only use an actual participating property checkout."
+  },
+  {
+    "id": "house-delivery",
+    "vendor": "Mango Key",
+    "modes": [
+      "pedal-bike",
+      "stepthrough-ebike",
+      "kick-scooter",
+      "ada-mobility-scooter"
+    ],
+    "product": "Delivery on property · access rule",
+    "status": "conflict",
+    "price": null,
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T09:22:00Z",
+        "url": "https://www.travelocity.com/Fort-Lauderdale-Hotels-Walk-To-Beach-Heated-Pool-Serenity-At-Its-Finest-Mango-Key.h134720198.Hotel-Information",
+        "note": "House rules require a host decision and a $1 million per-occurrence certificate before check-in for independently arranged outside vendors. Actual stay contract and no-entry exchanges unconfirmed.",
+        "review": "repeat"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://homes-and-villas.marriott.com/en/properties/40828703-fort-lauderdale-walk-to-beach-heated-pool-serenity-at-its-finest-mango-key",
+        "note": "Same rule in the lodging syndication, potentially from the same feed."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://latitudekey.com/715/fort-lauderdale-vacation-rentals/",
+        "note": "The host names bike vendors. A recommendation does not mean the host arranged the transaction."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://latitudekey.com/rentals/MangoKey/",
+        "note": "Manager overview does not settle whether a simple delivery is covered."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://ezebike.us/",
+        "note": "EzeBike advertises delivery to the beach. No specific public meeting point is confirmed."
+      }
+    ],
+    "pro": "A host-arranged service may avoid the outside-vendor procedure. Shop pickup avoids entry.",
+    "con": "A syndicated listing requires host approval and a $1m liability certificate per occurrence before check-in for outside vendors. Applicability to a no-entry handoff and exact stay terms unknown.",
+    "next": "Use an authorized off-property exchange or obtain property clearance before arranging entry."
+  },
+  {
+    "id": "carvelle-st",
+    "vendor": "Carvelle Bikes",
+    "modes": [
+      "pedal-bike"
+    ],
+    "product": "Retrospec Beaumont ST · two step-throughs",
+    "status": "review",
+    "price": {
+      "currency": "USD",
+      "amount": 80,
+      "unit": "2 pedal bikes · 1 day · listed rate"
+    },
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.carvellebikes.com/rentals",
+        "note": "Confirmed Passport in required Government-Issued ID options. Two at $40/day or $140/week each, four at $160/day. Confirmation by email. No request placed.",
+        "review": "challenger"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.carvellebikes.com/post/carvelle-bikes-hours-store-hours-and-services",
+        "note": "One shop post lists Sunday opening, but a second lists Sunday closure. Avoid relying on Sunday.",
+        "review": "challenger"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.carvellebikes.com/post/carvelle-bike-shop-hours-your-guide-to-visiting-and-riding",
+        "note": "Conflicting shop posts leave Sunday opening unresolved."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T15:52:30Z",
+        "url": "https://www.carvellebikes.com/rentals",
+        "note": "954-406-1568 at 2917 NE 6th Ave, Wilton Manors. Both linked shop posts below agree on Saturday 10 am–6 pm, disagree about Sunday. These are typical hours only."
+      }
+    ],
+    "pro": "Passport in ID selector. Walk-ins allowed subject to stock. $280 for a week for two at published rates.",
+    "con": "Wilton Manors shop. No verified holiday quantity, locks, helmets, deposit, delivery or return cutoff.",
+    "next": "Match both frames, gear and shop return to the day. Do not assume transport back to the house."
+  },
+  {
+    "id": "carvelle-st-week",
+    "vendor": "Carvelle Bikes",
+    "modes": [
+      "pedal-bike"
+    ],
+    "product": "Retrospec Beaumont ST · weekly shop pickup",
+    "status": "review",
+    "price": {
+      "currency": "USD",
+      "amount": 280,
+      "unit": "2 pedal bikes · 1 week · listed rate",
+      "parts": {
+        "First week-long rental": 140,
+        "Second week-long rental": 140
+      }
+    },
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.carvellebikes.com/rentals",
+        "note": "Confirmed Passport in required Government-Issued ID options. Two at $40/day or $140/week each, four at $160/day. Confirmation by email. No request placed.",
+        "review": "challenger"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.carvellebikes.com/post/carvelle-bikes-hours-store-hours-and-services",
+        "note": "One shop post lists Sunday opening, but a second lists Sunday closure. Avoid relying on Sunday.",
+        "review": "challenger"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.carvellebikes.com/post/carvelle-bike-shop-hours-your-guide-to-visiting-and-riding",
+        "note": "Conflicting shop posts leave Sunday opening unresolved."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T15:52:30Z",
+        "url": "https://www.carvellebikes.com/rentals",
+        "note": "954-406-1568 at 2917 NE 6th Ave, Wilton Manors. Both linked shop posts below agree on Saturday 10 am–6 pm, disagree about Sunday. These are typical hours only."
+      }
+    ],
+    "pro": "Passport option on the request form. A week costs less than four separate days at the shop’s posted rates.",
+    "con": "Wilton Manors shop. No verified holiday quantity, locks, helmets, deposit, delivery or return cutoff.",
+    "next": "Match both frames, gear and shop return to the day. Do not assume transport back to the house."
+  },
+  {
+    "id": "carvelle-magnum",
+    "vendor": "Carvelle Bikes",
+    "modes": [
+      "stepthrough-ebike"
+    ],
+    "product": "Magnum CPO fat tire · two step-throughs",
+    "status": "review",
+    "price": {
+      "currency": "USD",
+      "amount": 180,
+      "unit": "2 e-bikes · 1 day · listed rate"
+    },
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.carvellebikes.com/rentals",
+        "note": "Confirmed Passport in required Government-Issued ID options. Two at $90/day or $300/week each, four at $360/day. Confirmation by email. No request placed.",
+        "review": "challenger"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.carvellebikes.com/post/carvelle-bikes-hours-store-hours-and-services",
+        "note": "One shop post lists Sunday opening, but a second lists Sunday closure. Avoid relying on Sunday.",
+        "review": "challenger"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.carvellebikes.com/post/carvelle-bike-shop-hours-your-guide-to-visiting-and-riding",
+        "note": "Conflicting shop posts leave Sunday opening unresolved."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T15:52:30Z",
+        "url": "https://www.carvellebikes.com/rentals",
+        "note": "954-406-1568 at 2917 NE 6th Ave, Wilton Manors. Both linked shop posts below agree on Saturday 10 am–6 pm, disagree about Sunday. These are typical hours only."
+      }
+    ],
+    "pro": "Passport in ID selector. Walk-ins allowed subject to stock. $600 for a week for two at published rates.",
+    "con": "Wilton Manors shop. No verified holiday quantity, locks, helmets, deposit, delivery or return cutoff. Motor rating and class unknown.",
+    "next": "Match both frames, gear and shop return to the day. Do not assume transport back to the house."
+  },
+  {
+    "id": "big-cat-pair",
+    "vendor": "Big Cat Bikes",
+    "modes": [
+      "pedal-bike"
+    ],
+    "product": "Two pedal bikes · same-day shop return",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 70,
+      "unit": "2 pedal bikes · until shop closing that day · $35 each",
+      "hold": 0,
+      "parts": {
+        "Bike 1": 35,
+        "Bike 2": 35
+      }
+    },
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T05:08:58Z",
+        "url": "https://www.bigcatbikes.com/pages/fl-rentals",
+        "note": "Lists $35/day and return times."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-25T16:20:10Z",
+        "url": "https://www.bigcatbikes.com/pages/fl-rentals",
+        "note": "Renter must be 18+ with photo ID. Each rider signs a waiver. Helmet and lock included, no deposit. Sunday 10 am–4 pm. Hotel service costs $100 each way. Confirm residential address and ID type."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T07:07:11Z",
+        "url": "https://waiver.smartwaiver.com/w/ispy4vnfyqwsmei8dmjrbu/web/",
+        "note": "Florida agreement §§7–9 and ID options allow government photo ID including passport for adults. No security deposit. Signers retain liability. Shop return by closing, Sunday 4 pm."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T09:15:00Z",
+        "url": "https://www.bigcatbikes.com/pages/fl-rentals",
+        "note": "Returns Mon–Wed by 5, Thu–Sat by 6, Sunday by 4. Hotel delivery advertised at $100 each way. No residential terms.",
+        "review": "repeat"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T15:51:30Z",
+        "url": "https://www.bigcatbikes.com/pages/fl-rentals",
+        "note": "262 E Commercial Blvd. Call 754-206-3646 or text 631-316-2999. Regular hours Saturday 10 am–6 pm, Sunday 10 am–4 pm. Pedal bikes return at closing. Electric $25 per hour, $75 for four hours, $125 for 24 hours per bike. Gear included. Hotel service costs $100 each way."
+      }
+    ],
+    "pro": "Includes helmet and lock with no deposit. Photo ID and waiver required. Passport accepted under the Florida agreement.",
+    "con": "Lauderdale-by-the-Sea pickup. Sunday return by 4 pm. The agreement specifies shop return. No home handoff verified.",
+    "next": "Confirm holiday hours, two sizes, accepted ID and residence charges. For two bikes, the same-day base is $70 before transport."
+  },
+  {
+    "id": "bahia-pass",
+    "vendor": "Bahia Mar · ResortPass",
+    "modes": [
+      "pedal-bike"
+    ],
+    "product": "Day pass for two · bike access mentioned",
+    "status": "review",
+    "price": {
+      "currency": "USD",
+      "amount": 70,
+      "unit": "2 adult day passes · Dec 28 · bike price unknown",
+      "parts": {
+        "Adult 1": 35,
+        "Adult 2": 35
+      }
+    },
+    "checks": [
+      {
+        "kind": "calendar",
+        "checkedAt": "2026-12-26T09:11:00Z",
+        "url": "https://www.resortpass.com/experiences/day-pass-3221650?date=2026-12-28",
+        "note": "Dec 28 selector returned $35 per adult, $70 for two and $140 for four. Reset without Reserve. Bike rentals based on availability. Pool hours do not establish bicycle hours.",
+        "review": "repeat"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.hilton.com/en/hotels/fllbmdt-bahia-mar-fort-lauderdale-beach/",
+        "note": "Hotel daily resort charge includes bikes for two. Do not import overnight benefits into day passes."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.browardcdn.org/api/public/content/5813c48c805a4851a24a52a26f6f487c",
+        "note": "Monday Route 40 #3055 at 10:01 am to #1893 at 10:04, then cross at the light. Return #3510 at 1:34 pm to #2498 at 1:37. Allow extra time."
+      }
+    ],
+    "pro": "Near Beach Park. Pass explicitly offers bike rentals subject to availability. Monday admission priced for two and four adults.",
+    "con": "No price or inclusion established for bikes on a day pass. The overnight hotel terms differ. ID for riders, bike hours, usable quantity, off-site use and lock terms unresolved.",
+    "next": "Do not pay for a pass solely for bikes until a pair is confirmed. Pass refund cutoff 11:59 pm ET on Dec 27."
+  },
+  {
+    "id": "ac-room",
+    "vendor": "AC Hotel Fort Lauderdale Beach · ResortPass",
+    "modes": [
+      "pedal-bike"
+    ],
+    "product": "Day room with two-hour bike rental for two",
+    "status": "conflict",
+    "price": {
+      "currency": "USD",
+      "amount": 269,
+      "unit": "1 day room · Dec 28 · 2 hours of bike rental for 2 · higher listed fee, tax extra",
+      "parts": {
+        "Day room": 239,
+        "Higher listed charge": 30
+      }
+    },
+    "checks": [
+      {
+        "kind": "calendar",
+        "checkedAt": "2026-12-26T09:09:00Z",
+        "url": "https://www.resortpass.com/experiences/day-room-3231149?date=2026-12-28",
+        "note": "Public day room showed $239 plus mandatory destination charge, conflicting amount in policies. No transaction.",
+        "review": "challenger"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.resortpass.com/experiences/day-pass-3231147",
+        "note": "General day pass did not show bike rental. The two-hour inclusion is for the day room only."
+      }
+    ],
+    "pro": "Package expressly lists two hours for two guests. Room 11 am–5 pm. 3029 Alhambra Street.",
+    "con": "Package and guest policies disagree on $25 vs $30 fee and food credit. Named 21+ guest must remain present. No guarantee both riders can leave, use passports for bikes or collect two at once.",
+    "next": "Use only if room also needed. Photo ID, booking ID and credit card at check-in. Day pass lacks this bike benefit. Cancellation cutoff 10 am ET the day before."
+  },
+  {
+    "id": "bike-dude-mon-1",
+    "vendor": "Bike Dude Rentals",
+    "modes": [
+      "pedal-bike"
+    ],
+    "product": "One cruiser + one three-speed city bike · 1 day",
+    "status": "review",
+    "price": {
+      "currency": "USD",
+      "amount": 79.1,
+      "unit": "2 bikes · 1 day from Dec 28 · separate orders with tax and fees · delivery terms apply",
+      "parts": {
+        "Cruiser": 33.9,
+        "City bike": 45.2
+      },
+      "hold": 0
+    },
+    "checks": [
+      {
+        "kind": "checkout",
+        "checkedAt": "2026-12-26T09:18:00Z",
+        "url": "https://fareharbor.com/embeds/book/riverwalkrec/items/601626/availability/1671312186/book/?flow=1763083&full-items=yes",
+        "note": "1 day selection for one cruiser $33.90. Second unit disabled. Pick up or delivery. Quantity cleared."
+      },
+      {
+        "kind": "checkout",
+        "checkedAt": "2026-12-26T09:17:00Z",
+        "url": "https://fareharbor.com/embeds/book/riverwalkrec/items/781814/availability/-116730420/book/?flow=1763083&full-items=yes",
+        "note": "1 day selection for one city bike $45.20. No second unit. Cleared."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.bikeduderentals.com/faq/",
+        "note": "Approximate height range 5 ft–6 ft 5 in cruiser, 5 ft–6 ft 2 in city. Delivery and cancellation policy. No e-bikes."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.bikeduderentals.com/pricing/",
+        "note": "Published rate table before fees."
+      }
+    ],
+    "pro": "Lights, helmets, locks and front basket on the city bike. Delivery under 15 min $20, longer $30. Unclear if charged separately. Pickup available by appointment.",
+    "con": "One left per type on separate forms. No combined inventory, exact handoff, house entry or ID approval. Return at the delivery hour needs confirmation.",
+    "next": "Earlier price only. Saturday request sold out. Prefer the morning window for Dec 28. Refund requires more than 48 hours’ notice. Confirm both bikes together, collection day and approved meeting spot."
+  },
+  {
+    "id": "bike-dude-mon-3",
+    "vendor": "Bike Dude Rentals",
+    "modes": [
+      "pedal-bike"
+    ],
+    "product": "One cruiser + one three-speed city bike · 3 days",
+    "status": "review",
+    "price": {
+      "currency": "USD",
+      "amount": 192.1,
+      "unit": "2 bikes · 3 days from Dec 28 · separate orders with tax and fees · delivery terms apply",
+      "parts": {
+        "Cruiser": 84.75,
+        "City bike": 107.35
+      },
+      "hold": 0
+    },
+    "checks": [
+      {
+        "kind": "checkout",
+        "checkedAt": "2026-12-26T09:16:00Z",
+        "url": "https://fareharbor.com/embeds/book/riverwalkrec/items/601626/availability/1671312186/book/?flow=1763083&full-items=yes",
+        "note": "3 day selection for one cruiser $84.75. Second unit disabled. Pick up or delivery. Quantity cleared."
+      },
+      {
+        "kind": "checkout",
+        "checkedAt": "2026-12-26T09:17:00Z",
+        "url": "https://fareharbor.com/embeds/book/riverwalkrec/items/781814/availability/-116730420/book/?flow=1763083&full-items=yes",
+        "note": "3 day selection for one city bike $107.35. No second unit. Cleared."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.bikeduderentals.com/faq/",
+        "note": "Approximate height range 5 ft–6 ft 5 in cruiser, 5 ft–6 ft 2 in city. Delivery and cancellation policy. No e-bikes."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.bikeduderentals.com/pricing/",
+        "note": "Published rate table before fees."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.bikeduderentals.com/faq/",
+        "note": "No deposit, lights, helmets and locks. Advance collection by arrangement. Shop not staffed for walk-ins.",
+        "review": "repeat"
+      }
+    ],
+    "pro": "One cruiser and one city bike. No deposit per FAQ. Lights, helmets and locks included. Free delivery advertised for 3+ days within ten miles. Pickup possible by appointment.",
+    "con": "One left per type on separate forms. No combined inventory, exact handoff, house entry or ID approval. Return at the delivery hour needs confirmation.",
+    "next": "Earlier price only. Saturday request sold out. Prefer the morning window for Dec 28. Refund requires more than 48 hours’ notice. Confirm both bikes together, collection day and approved meeting spot."
+  },
+  {
+    "id": "bike-dude-mon-4",
+    "vendor": "Bike Dude Rentals",
+    "modes": [
+      "pedal-bike"
+    ],
+    "product": "One cruiser + one three-speed city bike · 4 days",
+    "status": "review",
+    "price": {
+      "currency": "USD",
+      "amount": 231.65,
+      "unit": "2 bikes · 4 days from Dec 28 · separate orders with tax and fees · delivery terms apply",
+      "parts": {
+        "Cruiser": 101.7,
+        "City bike": 129.95
+      },
+      "hold": 0
+    },
+    "checks": [
+      {
+        "kind": "checkout",
+        "checkedAt": "2026-12-26T09:18:00Z",
+        "url": "https://fareharbor.com/embeds/book/riverwalkrec/items/601626/availability/1671312186/book/?flow=1763083&full-items=yes",
+        "note": "4 day selection for one cruiser $101.70. Second unit disabled. Pick up or delivery. Quantity cleared."
+      },
+      {
+        "kind": "checkout",
+        "checkedAt": "2026-12-26T09:17:00Z",
+        "url": "https://fareharbor.com/embeds/book/riverwalkrec/items/781814/availability/-116730420/book/?flow=1763083&full-items=yes",
+        "note": "4 day selection for one city bike $129.95. No second unit. Cleared."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.bikeduderentals.com/faq/",
+        "note": "Approximate height range 5 ft–6 ft 5 in cruiser, 5 ft–6 ft 2 in city. Delivery and cancellation policy. No e-bikes."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.bikeduderentals.com/pricing/",
+        "note": "Published rate table before fees."
+      }
+    ],
+    "pro": "Lights, helmets, locks and front basket on the city bike. Delivery advertised free for 3+ days within ten miles. Pickup available by appointment.",
+    "con": "One left per type on separate forms. No combined inventory, exact handoff, house entry or ID approval. Jan 1 return requires holiday confirmation.",
+    "next": "Earlier price only. Saturday request sold out. Prefer the morning window for Dec 28. Refund requires more than 48 hours’ notice. Confirm both bikes together, collection day and approved meeting spot."
+  },
+  {
+    "id": "lugg-pair",
+    "vendor": "Lugg",
+    "modes": [
+      "pedal-bike",
+      "stepthrough-ebike"
+    ],
+    "product": "Transport for two bicycles · separate crew",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 220,
+      "unit": "two typical local jobs · both directions, excludes rental",
+      "max": 340
+    },
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://lugg.com/fort-lauderdale-fl-bicycle-delivery",
+        "note": "Service lists typical $110–$170 per local job. Not a trip quote."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://lugg.com/vehicles/pickup",
+        "note": "No passenger carriage."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://lugg.com/help/booking/can-lugg-provide-a-certificate-of-insurance-coi",
+        "note": "Certificate available, contents not verified for a rental bike delivery."
+      }
+    ],
+    "pro": "Bike delivery, tie-downs and padding advertised. Certificates of insurance available on request.",
+    "con": "No passengers. Two-person crew for several bikes. Price varies by vehicle, load, distance, time and fees. No confirmation a rental or the property permits this.",
+    "next": "Secure approval from shop and property, coverage in transit and authorized adults at both ends. A family carrier avoids the extra dispatch."
+  },
+  {
+    "id": "downtown-purchase",
+    "vendor": "Downtown Bicycles",
+    "modes": [
+      "pedal-bike"
+    ],
+    "product": "Two medium step-through bikes to buy",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 975.99,
+      "unit": "Buy 2 bikes · before tax, gear and transport",
+      "parts": {
+        "Liv Flourish 4": 496,
+        "Batch Step-Thru": 479.99
+      }
+    },
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T09:16:00Z",
+        "url": "https://www.downtownbicycles.com/product/liv-flourish-4-389120-1.htm",
+        "note": "Medium Trekking Green, GTIN 4712878656918 listed InStock.",
+        "review": "challenger"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T09:16:00Z",
+        "url": "https://www.downtownbicycles.com/product/batch-bicycles-the-step-thru-comfort-bike-393458-1.htm",
+        "note": "Gloss Dusty Rose Medium GTIN 811950030012 listed InStock."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.downtownbicycles.com/articles/store-policies-pg181.htm",
+        "note": "Collection usually within one business day. Assembly may take longer."
+      }
+    ],
+    "pro": "Two different medium variants marked in stock in product data at one shop. The pair can be kept after this trip.",
+    "con": "Store-level count, assembly, fit, stock, accessories, storage and later transport uncertain. Expensive for one week.",
+    "next": "Only consider if both fit and the group can keep them. Store transfer and assembly may take longer than the usual one business day."
+  },
+  {
+    "id": "abc-pair",
+    "vendor": "A Baby’s Choice",
+    "modes": [
+      "pedal-bike"
+    ],
+    "product": "Jamis Taxi low-bar cruiser kits · 2 adults",
+    "status": "review",
+    "price": {
+      "currency": "USD",
+      "amount": 271.53,
+      "unit": "2 bikes · Dec 28–31 (4 calendar dates) · helmets, locks and beach delivery",
+      "parts": {
+        "26″ Jamis cruisers": 150,
+        "Locks": 8,
+        "Helmets": 12,
+        "Delivery to Fort Lauderdale Beach": 69,
+        "Waiver and convenience fees": 17,
+        "Tax net of display rounding": 15.53
+      }
+    },
+    "checks": [
+      {
+        "kind": "checkout",
+        "checkedAt": "2026-12-26T09:22:00Z",
+        "url": "https://ababyschoice.com/products/details/bikes-26-inch",
+        "note": "Dec 28–31. Fort Lauderdale Beach. 2 of each item. Screen showed $15.54 tax at 6.5%, 6% damage waiver and 4% convenience. Displayed total $271.53, one cent below sum of rounded lines. Preserved total. No checkout or hold."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://ababyschoice.com/products/details/bike-lock",
+        "note": "Combination lock $4 each in dated cart."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://ababyschoice.com/products/details/helmets-required-by-florida-law-1",
+        "note": "Helmet $6 each. Adult fit not guaranteed."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://ababyschoice.com/terms-of-service",
+        "note": "Terms list 5% damage waiver vs cart 6%. 48 hours’ web delivery notice, holiday cancellation risk, certificate process and prior signed waiver."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://ababyschoice.com/faq",
+        "note": "Advertises $1 million liability insurance, not a specific certificate. Normal delivery Monday–Saturday 8 am–4 pm. Pickup ready by noon. $25 charge on request."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.ababyschoice.com/fortlauderdale",
+        "note": "Local page confirms Fort Lauderdale bike service.",
+        "review": "challenger"
+      }
+    ],
+    "pro": "Low frame and coaster brakes. Published $1 million liability coverage and property certificate process. Credit $25 initial charge toward total.",
+    "con": "Limited bikes. No confirmed inventory, passport decision, adult helmet fit, lights or certificate and entry approval. Holiday date changes or cancellation can cost the full amount less delivery.",
+    "next": "Delivery needs 48 hours’ notice. Certificate requirements before invoice. Equipment ready by noon on pickup day. Do not rely on this as house authorization."
+  },
+  {
+    "id": "abc-four",
+    "vendor": "A Baby’s Choice",
+    "modes": [
+      "pedal-bike"
+    ],
+    "product": "Jamis Taxi low-bar cruiser kits · 4 adults",
+    "status": "review",
+    "price": {
+      "currency": "USD",
+      "amount": 469.58,
+      "unit": "4 bikes · Dec 28–31 (4 calendar dates) · helmets, locks and beach delivery",
+      "parts": {
+        "26″ Jamis cruisers": 300,
+        "Locks": 16,
+        "Helmets": 24,
+        "Delivery to Fort Lauderdale Beach": 69,
+        "Waiver and convenience fees": 34,
+        "Tax net of display rounding": 26.58
+      }
+    },
+    "checks": [
+      {
+        "kind": "checkout",
+        "checkedAt": "2026-12-26T09:24:00Z",
+        "url": "https://ababyschoice.com/products/details/bikes-26-inch",
+        "note": "Dec 28–31. Fort Lauderdale Beach. 4 of each item. Screen showed $26.59 tax at 6.5%, 6% damage waiver and 4% convenience. Displayed total $469.58, one cent below sum of rounded lines. Preserved total. No checkout or hold."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://ababyschoice.com/products/details/bike-lock",
+        "note": "Combination lock $4 each in dated cart."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://ababyschoice.com/products/details/helmets-required-by-florida-law-1",
+        "note": "Helmet $6 each. Adult fit not guaranteed."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://ababyschoice.com/terms-of-service",
+        "note": "Terms list 5% damage waiver vs cart 6%. 48 hours’ web delivery notice, holiday cancellation risk, certificate process and prior signed waiver."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://ababyschoice.com/faq",
+        "note": "Advertises $1 million liability insurance, not a specific certificate. Normal delivery Monday–Saturday 8 am–4 pm. Pickup ready by noon. $25 charge on request."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.ababyschoice.com/fortlauderdale",
+        "note": "Local page confirms Fort Lauderdale bike service.",
+        "review": "challenger"
+      }
+    ],
+    "pro": "Low frame and coaster brakes. Published $1 million liability coverage and property certificate process. Credit $25 initial charge toward total.",
+    "con": "Limited bikes. No confirmed inventory, passport decision, adult helmet fit, lights or certificate and entry approval. Holiday date changes or cancellation can cost the full amount less delivery.",
+    "next": "Delivery needs 48 hours’ notice. Certificate requirements before invoice. Equipment ready by noon on pickup day. Do not rely on this as house authorization."
+  },
+  {
+    "id": "baby-borrow-four",
+    "vendor": "Baby Borrow",
+    "modes": [
+      "pedal-bike"
+    ],
+    "product": "Four beach cruisers with helmets and four locks",
+    "status": "review",
+    "price": {
+      "currency": "USD",
+      "amount": 248,
+      "unit": "4 bikes · Dec 28–31 (4 calendar dates) · minimum delivery included, tax extra",
+      "minimum": true,
+      "parts": {
+        "Four cruisers with helmets": 180,
+        "Four locks": 8,
+        "Delivery minimum": 60
+      }
+    },
+    "checks": [
+      {
+        "kind": "checkout",
+        "checkedAt": "2026-12-26T09:26:00Z",
+        "url": "https://www.babyborrow.com/choice-of-24or-26-womens-or-mens-cruiser-bikes/",
+        "note": "Fort Lauderdale, Dec 28–31. Four Woman’s Beach Cruisers at $45 each including helmet. $180 total before locks. No order.",
+        "review": "repeat"
+      },
+      {
+        "kind": "checkout",
+        "checkedAt": "2026-12-26T09:26:00Z",
+        "url": "https://www.babyborrow.com/cobination-bike-lock/",
+        "note": "Four locks × $2 in same cart, $188 equipment subtotal before delivery and tax. Checkout required contact details."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.babyborrow.com/terms-and-conditions/",
+        "note": "Minimum delivery $60. Extra $30 for redelivery. Cancellation and late pickup terms."
+      }
+    ],
+    "pro": "All four accepted in one cart. Lower equipment subtotal than A Baby’s Choice. No Sunday or New Year’s Day pickup.",
+    "con": "Contact details needed before actual delivery charge. Inventory, ID, approved property entry, brake type and fit unknown. Broward tax and delivery extras apply.",
+    "next": "Seek a firm price, four assigned sizes and a delivery plan within regular weekday hours, 9 am–5 pm. Cancellation fee $25 plus 3% and possible 5% restocking."
+  },
+  {
+    "id": "bike-dude-sun-4",
+    "vendor": "Bike Dude Rentals",
+    "modes": [
+      "pedal-bike"
+    ],
+    "product": "Sunday Dec 27 · 4 days · cruiser and city bike",
+    "status": "conflict",
+    "price": {
+      "currency": "USD",
+      "amount": 231.65,
+      "unit": "2 bikes · 4 days from Dec 27 · separate orders with fees",
+      "parts": {
+        "Cruiser": 101.7,
+        "City bike": 129.95
+      }
+    },
+    "checks": [
+      {
+        "kind": "checkout",
+        "checkedAt": "2026-12-26",
+        "url": "https://fareharbor.com/embeds/book/riverwalkrec/items/601626/availability/1671312155/book/?flow=1763083&full-items=yes",
+        "note": "Dec 26 around 4:38–4:39 am ET. Sunday 4-day cruiser total $101.70 with tax and fees. Cleared selection."
+      },
+      {
+        "kind": "checkout",
+        "checkedAt": "2026-12-26",
+        "url": "https://fareharbor.com/embeds/book/riverwalkrec/items/781814/availability/-116730419/book/?flow=1763083&full-items=yes",
+        "note": "Dec 26 around 4:38–4:39 am ET. Sunday 4-day city bike total $129.95 with tax and fees. Cleared selection."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.bikeduderentals.com/pricing/",
+        "note": "Rate table matches before tax and fees."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.bikeduderentals.com/faq/",
+        "note": "Timing, inclusions, refund period, delivery radius and sizing. City bike about 5 ft to 6 ft 2, cruiser about 5 ft to 6 ft 5.",
+        "review": "challenger"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T15:51:30Z",
+        "url": "https://www.bikeduderentals.com/faq/",
+        "note": "Call or text 305-889-4520 daily 9 am–5 pm. Same-day rental may be possible by text. Fort Lauderdale Beach is in the service area. Delivery and pickup included within ten miles from three days. Shop appointments only. Inside 48 hours the reservation is nonrefundable."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T15:53:30Z",
+        "url": "https://fareharbor.com/embeds/book/riverwalkrec/items/601626/?flow=1763083&full-items=yes&date=2026-12-26",
+        "note": "Cruiser listing directs same-day inquiries to the operator. Includes lights and lock. Request both helmets. No Dec 26 slot established."
+      },
+      {
+        "kind": "checkout",
+        "url": "https://fareharbor.com/embeds/book/riverwalkrec/items/781814/availability/-116730419/book/?flow=1763083&full-items=yes",
+        "checkedAt": "2026-12-26T15:55:00Z",
+        "note": "Around 10:55 am Eastern. Sunday Dec 27, city bike for four days. One selected, $115 plus $14.95 tax and fees, $129.95 total. Returned quantity to zero before cart. No matched pair or delivery time.",
+        "review": "repeat"
+      }
+    ],
+    "pro": "Helmets, lights, locks and a basket on the city bike. Free delivery advertised for three days or longer within ten miles. No deposit stated.",
+    "con": "Already inside the 48-hour full-refund deadline. Separate selections only. No verified pair, passport terms, property approval or exact return date. Four full days could finish Dec 31.",
+    "next": "Earlier price only. Saturday request sold out. 9 am–1 pm or 1–6 pm requested window, assigned that morning. Collection at same time of day. Exact duration and holiday collection still need confirmation."
+  },
+  {
+    "id": "bike-dude-sun-5",
+    "vendor": "Bike Dude Rentals",
+    "modes": [
+      "pedal-bike"
+    ],
+    "product": "Sunday Dec 27 · 5 days · cruiser and city bike",
+    "status": "conflict",
+    "price": {
+      "currency": "USD",
+      "amount": 259.9,
+      "unit": "2 bikes · 5 days from Dec 27 · separate orders with fees",
+      "parts": {
+        "Cruiser": 113,
+        "City bike": 146.9
+      }
+    },
+    "checks": [
+      {
+        "kind": "checkout",
+        "checkedAt": "2026-12-26",
+        "url": "https://fareharbor.com/embeds/book/riverwalkrec/items/601626/availability/1671312155/book/?flow=1763083&full-items=yes",
+        "note": "Dec 26 around 4:37–4:38 am ET. Sunday 5-day cruiser total $113.00 with tax and fees. Second of this type rejected. Cleared selection."
+      },
+      {
+        "kind": "checkout",
+        "checkedAt": "2026-12-26",
+        "url": "https://fareharbor.com/embeds/book/riverwalkrec/items/781814/availability/-116730419/book/?flow=1763083&full-items=yes",
+        "note": "Dec 26 around 4:37–4:38 am ET. Sunday 5-day city bike total $146.90 with tax and fees. Second of this type rejected. Cleared selection."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.bikeduderentals.com/pricing/",
+        "note": "Rate table matches before tax and fees."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.bikeduderentals.com/faq/",
+        "note": "Timing, inclusions, refund period, delivery radius and sizing. City bike about 5 ft to 6 ft 2, cruiser about 5 ft to 6 ft 5.",
+        "review": "challenger"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T15:51:30Z",
+        "url": "https://www.bikeduderentals.com/faq/",
+        "note": "Call or text 305-889-4520 daily 9 am–5 pm. Same-day rental may be possible by text. Fort Lauderdale Beach is in the service area. Delivery and pickup included within ten miles from three days. Shop appointments only. Inside 48 hours the reservation is nonrefundable."
+      }
+    ],
+    "pro": "Helmets, lights, locks and a basket on the city bike. Free delivery advertised for three days or longer within ten miles. No deposit stated.",
+    "con": "Already inside the 48-hour full-refund deadline. Separate selections only. No verified pair, passport terms, property approval or exact return date. Five full days could require Jan 1 service.",
+    "next": "Earlier price only. Saturday request sold out. 9 am–1 pm or 1–6 pm requested window, assigned that morning. Collection at same time of day. Exact duration and holiday collection still need confirmation."
+  },
+  {
+    "id": "eden-trial",
+    "vendor": "Back to Eden Bikes",
+    "modes": [
+      "stepthrough-ebike"
+    ],
+    "product": "Pedal assist only · two for 4 hours",
+    "status": "conflict",
+    "price": {
+      "currency": "USD",
+      "amount": 140,
+      "unit": "2 e-bikes · 4 hours before extras"
+    },
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.edenebikes.com/rent-e-bikes",
+        "note": "Published pair calculation. Two bikes $110/2h, $140/4h, $200/8h, $250/24h, $350/3d, $500/5d, $580/6d, $670/week. Four-hour form checked around 4:41 am ET."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.edenebikes.com/blog/e-bike-delivery-hollywood-beach",
+        "note": "Owner explains pedal assist only, step-throughs, orientation, accessories and payment.",
+        "review": "challenger"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.edenebikes.com/contact",
+        "note": "5.5-mile radius in text and 8,850 metres in public service-area markup. Home is within that circle. Service boundary by road unconfirmed."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.edenebikes.com/waiver",
+        "note": "Adult responsibility for theft and damage. No separate passport assurance."
+      }
+    ],
+    "pro": "No throttle. Step-through frames available. Includes helmet, basket, lock, familiarization and pickup. Advertises cash at delivery.",
+    "con": "Contact page radius covers the house by air. The business describes Dania Beach and Hollywood Beach service. Road estimate 6.3 mi. Form asks for contact details before delivery or ride times.",
+    "next": "No trip-date offer, confirmed zone, passport rule, printed class, power rating or property clearance. Adults sign for responsibility including loss."
+  },
+  {
+    "id": "eden-five",
+    "vendor": "Back to Eden Bikes",
+    "modes": [
+      "stepthrough-ebike"
+    ],
+    "product": "Pedal assist only · two for 5 days",
+    "status": "conflict",
+    "price": {
+      "currency": "USD",
+      "amount": 500,
+      "unit": "2 e-bikes · 5 days before extras"
+    },
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.edenebikes.com/rent-e-bikes",
+        "note": "Published pair calculation. Two bikes $110/2h, $140/4h, $200/8h, $250/24h, $350/3d, $500/5d, $580/6d, $670/week. Four-hour form checked around 4:41 am ET."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.edenebikes.com/blog/e-bike-delivery-hollywood-beach",
+        "note": "Owner explains pedal assist only, step-throughs, orientation, accessories and payment.",
+        "review": "challenger"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.edenebikes.com/contact",
+        "note": "5.5-mile radius in text and 8,850 metres in public service-area markup. Home is within that circle. Service boundary by road unconfirmed."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.edenebikes.com/waiver",
+        "note": "Adult responsibility for theft and damage. No separate passport assurance."
+      }
+    ],
+    "pro": "No throttle. Step-through frames available. Includes helmet, basket, lock, familiarization and pickup. Advertises cash at delivery.",
+    "con": "Contact page radius covers the house by air. The business describes Dania Beach and Hollywood Beach service. Road estimate 6.3 mi. Form asks for contact details before delivery or ride times.",
+    "next": "No trip-date offer, confirmed zone, passport rule, printed class, power rating or property clearance. Adults sign for responsibility including loss."
+  },
+  {
+    "id": "eden-six",
+    "vendor": "Back to Eden Bikes",
+    "modes": [
+      "stepthrough-ebike"
+    ],
+    "product": "Pedal assist only · two for 6 days",
+    "status": "conflict",
+    "price": {
+      "currency": "USD",
+      "amount": 580,
+      "unit": "2 e-bikes · 6 days before extras"
+    },
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.edenebikes.com/rent-e-bikes",
+        "note": "Published pair calculation. Two bikes $110/2h, $140/4h, $200/8h, $250/24h, $350/3d, $500/5d, $580/6d, $670/week. Four-hour form checked around 4:41 am ET."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.edenebikes.com/blog/e-bike-delivery-hollywood-beach",
+        "note": "Owner explains pedal assist only, step-throughs, orientation, accessories and payment.",
+        "review": "challenger"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.edenebikes.com/contact",
+        "note": "5.5-mile radius in text and 8,850 metres in public service-area markup. Home is within that circle. Service boundary by road unconfirmed."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.edenebikes.com/waiver",
+        "note": "Adult responsibility for theft and damage. No separate passport assurance."
+      }
+    ],
+    "pro": "No throttle. Step-through frames available. Includes helmet, basket, lock, familiarization and pickup. Advertises cash at delivery.",
+    "con": "Contact page radius covers the house by air. The business describes Dania Beach and Hollywood Beach service. Road estimate 6.3 mi. Form asks for contact details before delivery or ride times.",
+    "next": "No trip-date offer, confirmed zone, passport rule, printed class, power rating or property clearance. Adults sign for responsibility including loss."
+  },
+  {
+    "id": "depot-transfer",
+    "vendor": "The Home Depot",
+    "modes": [
+      "pedal-bike"
+    ],
+    "product": "Two bike transfers · 8 ft F250, three seats",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 68,
+      "unit": "two rentals of 120 to 150 min · model only",
+      "max": 88
+    },
+    "checks": [
+      {
+        "kind": "calendar",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.homedepot.com/p/rental/load-n-go-truck-rental/316822131",
+        "note": "8 ft F250, three seats, same-store return. Dec 26 immediate pickup search showed 2 at East Fort Lauderdale #6372."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.homedepot.com/l/E-Fort-Lauderdale/FL/Fort-Lauderdale/33304/6372/rentals",
+        "note": "1000 NE 4th Ave. Local rentals page lists 8 ft flatbeds."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.homedepot.com/c/Tool_Rental_FAQ",
+        "note": "Starts at $19 per 75 min, about $5 per further 15 min. For two 120–150 min trips $68–88 before extras."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.homedepot.com/c/truck-rentals",
+        "note": "Rental eligibility, insurance and verification requirements. Local rates may differ."
+      }
+    ],
+    "pro": "A qualified third driver and both riders could travel together. The store’s Dec 26 locator showed two units for immediate pickup.",
+    "con": "No holiday reservation for Dec 28 or 31. Needs a third driver, 21+, US or Canadian license, insurance, credit card and applicable identity verification. Typical $150 deposit per rental.",
+    "next": "Allow for refueling, tax, gate permission, secure padding and straps. Verify three belts, actual fit, total and stock. All travelers in the cab."
+  },
+  {
+    "id": "five-points-van",
+    "vendor": "U-Haul",
+    "modes": [
+      "pedal-bike"
+    ],
+    "product": "Two bike transfers · Five Points 9 ft cargo van",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 72.03,
+      "unit": "2 van rentals · 27 mi total · estimated before extras · hours unconfirmed",
+      "parts": {
+        "Two rentals": 39.9,
+        "Mileage": 32.13
+      }
+    },
+    "checks": [
+      {
+        "kind": "calendar",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Wilton-Manors-FL-33334/788080/",
+        "note": "Five Points. Dec 28 same-branch search listed a 9 ft van as available equipment, $19.95 plus $1.19 per mile. No reservation."
+      },
+      {
+        "kind": "calendar",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Wilton-Manors-FL-33334/788080/",
+        "note": "Repeated on Dec 31. Same van and rate. 27 total miles is an estimate for the two separate depot loops."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.uhaul.com/Truck-Rentals/Cargo-Van/",
+        "note": "Cargo vehicle and dimensions. Verify exact vehicle and tie points."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.uhaul.com/Tips/how-many-seats-are-in-a-moving-truck-36261/",
+        "note": "Two cab seats including the driver."
+      }
+    ],
+    "pro": "Branch at 2801 N Dixie Hwy offers same-depot vans near Carvelle. Both dated searches displayed $19.95 + $1.19 per mile.",
+    "con": "Two seats total. A licensed adult drives cargo, both riders travel separately. Date searches do not confirm exact hours, minimums or all charges.",
+    "next": "Check loading access, driver eligibility, straps, clearance, insurance, fuel and fees. No riders in the cargo bay."
+  },
+  {
+    "id": "lugg-local",
+    "vendor": "Lugg",
+    "modes": [
+      "pedal-bike"
+    ],
+    "product": "Two-mover estimate · Carvelle and Harbor Beach",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 210.78,
+      "unit": "two example trips by Pickup, excluding rider travel or rental",
+      "parts": {
+        "Shop to area": 105.39,
+        "Area to shop": 105.39
+      }
+    },
+    "checks": [
+      {
+        "kind": "calendar",
+        "checkedAt": "2026-12-26",
+        "url": "https://lugg.com/estimate",
+        "note": "Dec 26. Carvelle Bikes to 3030 Holiday Dr and reverse separately, both Pickup $105.39 or Van $137.25. Neither route was booked."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://lugg.com/fort-lauderdale-fl-bicycle-delivery",
+        "note": "Advertises transport of assembled bikes. Multiple bikes need appropriate capacity."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://lugg.com/terms",
+        "note": "Customers may not ride with the goods. Adult, card and phone requirements."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://lugg.com/help/pricing/a-pending-charge-from-lugg-on-my-card",
+        "note": "Card authorization at the high end of the actual estimate, five days before or closer at booking."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://lugg.com/help/booking/can-lugg-provide-a-certificate-of-insurance-coi",
+        "note": "Certificate possible. Per-occurrence insurance limit and rental-bike loss coverage unverified."
+      }
+    ],
+    "pro": "Public route estimator displayed $105.39 each way for Pickup and $137.25 each way for Van. Carries assembled bikes with padding and straps.",
+    "con": "Public hotel at 3030 Holiday Dr used to model distance. No authorization or handoff there. Not a house price. Neither riders nor a specific date included.",
+    "next": "Exact addresses, shop and property consent, coverage and holiday slot open. Adult account, phone and credit card. Expect card authorization."
+  },
+  {
+    "id": "go-oversize",
+    "vendor": "GO Airport Shuttle",
+    "modes": [
+      "pedal-bike"
+    ],
+    "product": "Private transfer for riders with oversized gear",
+    "status": "quote",
+    "price": null,
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://gowithus.com/cities/fort-lauderdale/",
+        "note": "Point-to-point service advertised."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://gowithus.com/faqs/",
+        "note": "Declare bicycles and confirm special service in advance."
+      }
+    ],
+    "pro": "Fort Lauderdale point-to-point trips and vans advertised. The company specifically refers to bicycles as oversized baggage.",
+    "con": "No confirmation of two assembled bikes, secure separation, trunk capacity or applicable price.",
+    "next": "Quote both directions, with both riders and the actual dimensions. Airport rates are not a local quote."
+  },
+  {
+    "id": "prime-van-bikes",
+    "vendor": "Delivery Prime Vans",
+    "modes": [
+      "pedal-bike"
+    ],
+    "product": "Small load · store to home",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 140,
+      "unit": "two small loads, possible rate before distance and time",
+      "max": 220
+    },
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://deliveryprimevans.com/store-pickups/",
+        "note": "Small loads of 1–5 items. Store pickup has separate timing terms."
+      }
+    ],
+    "pro": "Local small-load band of $70–110 per trip. Padding and straps listed.",
+    "con": "No bicycle-specific or passenger coverage established. Store, waiting and same-day fees may differ.",
+    "next": "Require written acceptance of two assembled rentals, property approval, insurance and an actual dated total."
+  },
+  {
+    "id": "cloud-cycle-rack",
+    "vendor": "Cloud of Goods",
+    "modes": [
+      "pedal-bike"
+    ],
+    "product": "Rack for an existing approved vehicle",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 45,
+      "unit": "1 bike rack · 1 day before delivery"
+    },
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.cloudofgoods.com/ft-lauderdale-fl/accessories-rentals/bike-rack-109",
+        "note": "Advertised daily figure. Item description allows three. Final location-specific charges behind the contact stage."
+      }
+    ],
+    "pro": "Lists a preassembled rack for up to three bikes.",
+    "con": "On Dec 28–31 the site reached the contact stage without presenting a local total. No vehicle or frame match.",
+    "next": "Confirm the mount, permitted load, fit and owner consent. Do not attach to a rental vehicle without authority."
+  },
+  {
+    "id": "downtown-rack",
+    "vendor": "Downtown Bicycles",
+    "modes": [
+      "pedal-bike"
+    ],
+    "product": "Purchase · Hollywood Trail Rider 2",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 299.99,
+      "unit": "Buy 1 bike rack · hitch and adapter extra"
+    },
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.downtownbicycles.com/product/hollywood-racks-trail-rider-236662-1.htm",
+        "note": "Store listing for two-bike rack. A purchase is not evidence of a matching vehicle."
+      }
+    ],
+    "pro": "Rated for two bikes up to 45 lb each. Advertised for 1¼ or 2 inch receiver.",
+    "con": "Requires a compatible authorized vehicle. Step-through frames may need adapters. Local stock and actual carrier fit unverified.",
+    "next": "Confirm receiver, rack and weight limits including accessories before any purchase."
+  },
+  {
+    "id": "model-y-bikes",
+    "vendor": "Turo",
+    "modes": [
+      "pedal-bike"
+    ],
+    "product": "Fort Lauderdale Model Y · two bikes as extras",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 40,
+      "unit": "two extras per day plus car, fees and coverage"
+    },
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://turo.com/us/en/suv-rental/united-states/fort-lauderdale-fl/tesla/model-y/2729067",
+        "note": "Listing specifies capacity for two on rack."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://help.turo.com/en_us/adding-extras-to-a-trip-guests-r1Fb44eVc",
+        "note": "Extras and protection conditions."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://help.turo.com/messaging-your-guest-r1oqSNlV5",
+        "note": "Host contact typically follows booking."
+      }
+    ],
+    "pro": "A listed extra includes the rack. Offers adult and child sizes at $20 each per day.",
+    "con": "Requires a licensed approved driver 21+. Host requests availability confirmation. No proof of two adult bikes or matching trip dates. Extras outside Turo protection.",
+    "next": "Only consider with an independent need for the car. Verify the exact adult pair, terms, protective equipment and coverage."
+  },
+  {
+    "id": "harper-pair",
+    "vendor": "Carvelle Bikes",
+    "modes": [
+      "pedal-bike"
+    ],
+    "product": "Buy two · Retrospec Harper",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 399.98,
+      "unit": "Buy 2 bikes · before tax and gear"
+    },
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.carvellebikes.com/product-page/retrospec-harper-single-speed",
+        "note": "Two at $199.99 per item. A product page does not confirm two units ready for pickup."
+      }
+    ],
+    "pro": "Lower purchase price for a single-speed pair.",
+    "con": "No verified ready-to-ride stock, frame sizes or freewheel and brake configuration.",
+    "next": "Verify in-store pair, final cost, assembly, safe transport and the plan after checkout. No resale credit assumed."
+  },
+  {
+    "id": "beaumont-pair",
+    "vendor": "Carvelle Bikes",
+    "modes": [
+      "pedal-bike"
+    ],
+    "product": "Buy two · Retrospec Beaumont ST",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 599.98,
+      "unit": "Buy 2 bikes · before tax and gear"
+    },
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.carvellebikes.com/product-page/retrospec-beaumont-city-bike-step-through-7-speed",
+        "note": "Two at $299.99 per item. A product page does not confirm two units ready for pickup."
+      }
+    ],
+    "pro": "Low frame and seven speeds for starting and stopping.",
+    "con": "Higher cost than a rental. No two-bike stock or assembly confirmation.",
+    "next": "Verify in-store pair, final cost, assembly, safe transport and the plan after checkout. No resale credit assumed."
+  },
+  {
+    "id": "judd-pair",
+    "vendor": "Carvelle Bikes",
+    "modes": [
+      "pedal-bike"
+    ],
+    "product": "Buy two · Retrospec Judd",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 759.98,
+      "unit": "Buy 2 bikes · before tax and gear"
+    },
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.carvellebikes.com/product-page/retrospec-judd-folding-bike",
+        "note": "Two at $379.99 per item. A product page does not confirm two units ready for pickup."
+      }
+    ],
+    "pro": "Folding design may simplify transport and storage.",
+    "con": "Verify folding dimensions, rider fit, brake type, assembly and transit approval.",
+    "next": "Verify in-store pair, final cost, assembly, safe transport and the plan after checkout. No resale credit assumed."
+  },
+  {
+    "id": "hiboy-s2-pair",
+    "vendor": "Carvelle Bikes",
+    "modes": [
+      "kick-scooter"
+    ],
+    "product": "Buy two · Hiboy S2 or S2 SE",
+    "status": "conflict",
+    "price": {
+      "currency": "USD",
+      "amount": 599.98,
+      "unit": "Buy 2 scooters · before tax and gear"
+    },
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.carvellebikes.com/product-page/hiboy-s2-scooter",
+        "note": "Two at $299.99 per item. A product page does not confirm two units ready for pickup."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.hiboy.com/products/hiboy-s2-se-electric-scooter-2-pack",
+        "note": "Manufacturer sells a separate S2 SE two-pack. The model match and arrival before the trip are unknown."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.faa.gov/hazmat/packsafe/small-vehicles",
+        "note": "Air travel with battery-powered personal transportation devices is limited. No return flight transport assumed."
+      }
+    ],
+    "pro": "Retail description lists 350 W and 19 mph.",
+    "con": "Title names S2 but description names S2 SE. No confirmed model or legal sidewalk route. Battery transport restrictions apply.",
+    "next": "Verify in-store pair, final cost, assembly, safe transport and the plan after checkout. No resale credit assumed."
+  },
+  {
+    "id": "buy-two-kick",
+    "vendor": "Buy2Rental",
+    "modes": [
+      "kick-scooter"
+    ],
+    "product": "Motorized scooters",
+    "status": "blocked",
+    "price": null,
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://buy2rental.com/",
+        "note": "Florida catalog includes scooters. FAQ requires 21+ and a valid driver’s license for motorized scooters. No confirmed Harbor Beach pickup."
+      }
+    ],
+    "pro": "Florida catalog includes scooters.",
+    "con": "FAQ requires 21+ and a valid driver’s license for motorized scooters. No confirmed Harbor Beach pickup.",
+    "next": "No date-specific solution established. Verify eligibility and terms for the exact equipment before including it."
+  },
+  {
+    "id": "mr-scooter",
+    "vendor": "Mr. Scooter’s",
+    "modes": [
+      "seated-scooter"
+    ],
+    "product": "Local motor scooter rentals",
+    "status": "quote",
+    "price": null,
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.mrscootersinc.com/",
+        "note": "Fort Lauderdale shop advertises rentals and sells electric models. No qualifying stand-up hire, rental motor rating, passport-only handoff or no-license approval verified."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T15:52:30Z",
+        "url": "https://mr-scooters.com/",
+        "note": "Mr. Scooters lists rentals at 954-689-6200 and 5100 NW 12th Ave, Saturday 10 am–5 pm, Sunday closed. The domains and names differ. No link established between that rental desk and specific electric models on the other site."
+      }
+    ],
+    "pro": "Fort Lauderdale shop advertises rentals and sells electric models.",
+    "con": "No qualifying stand-up hire, rental motor rating, passport-only handoff or no-license approval verified.",
+    "next": "No date-specific solution established. Verify eligibility and terms for the exact equipment before including it."
+  },
+  {
+    "id": "frenchies-cycles",
+    "vendor": "Frenchies Cycles",
+    "modes": [
+      "pedal-bike"
+    ],
+    "product": "Broward bicycle shop",
+    "status": "quote",
+    "price": null,
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://frenchiescycles.com/wp/bicycle-shop-fort-lauderdale/",
+        "note": "Shop advertises bicycle rentals for Broward visitors. No near-house pickup, date-specific pair, rate or ID confirmation obtained."
+      }
+    ],
+    "pro": "Shop advertises bicycle rentals for Broward visitors.",
+    "con": "No near-house pickup, date-specific pair, rate or ID confirmation obtained.",
+    "next": "No date-specific solution established. Verify eligibility and terms for the exact equipment before including it."
+  },
+  {
+    "id": "enterprise-pickup",
+    "vendor": "Enterprise Truck Rental",
+    "modes": [
+      "pedal-bike"
+    ],
+    "product": "Carry two bikes with a licensed driver",
+    "status": "quote",
+    "price": null,
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.enterprisetrucks.com/truckrental/en_US/locations/us/e141z3-fort-lauderdale.html",
+        "note": "Local location 2601 S Federal Hwy. Personal pickup category available. No confirmed long bed, secure cargo arrangement or holiday stock."
+      }
+    ],
+    "pro": "Local location 2601 S Federal Hwy. Personal pickup category available.",
+    "con": "No confirmed long bed, secure cargo arrangement or holiday stock.",
+    "next": "No date-specific solution established. Verify eligibility and terms for the exact equipment before including it."
+  },
+  {
+    "id": "turo-f250",
+    "vendor": "Turo",
+    "modes": [
+      "pedal-bike"
+    ],
+    "product": "Pompano Ford F-250 XL",
+    "status": "quote",
+    "price": null,
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://turo.com/us/en/truck-rental/united-states/pompano-beach-fl/ford/super-duty-f-250/3810767",
+        "note": "Listing advertises an eight-foot bed and six seats. A licensed driver must collect it in Pompano. Unverified holiday pricing, approval and securement."
+      }
+    ],
+    "pro": "Listing advertises an eight-foot bed and six seats.",
+    "con": "A licensed driver must collect it in Pompano. Unverified holiday pricing, approval and securement.",
+    "next": "No date-specific solution established. Verify eligibility and terms for the exact equipment before including it."
+  },
+  {
+    "id": "turo-highlander",
+    "vendor": "Turo",
+    "modes": [
+      "pedal-bike"
+    ],
+    "product": "Dania Highlander with rack feature",
+    "status": "quote",
+    "price": null,
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://turo.com/us/en/suv-rental/united-states/dania-fl/toyota/highlander-hybrid/3939520",
+        "note": "Listing notes a rack on a seven-seat vehicle. No number of bike slots, step-through compatibility, price or dated confirmation. Requires a licensed driver."
+      }
+    ],
+    "pro": "Listing notes a rack on a seven-seat vehicle.",
+    "con": "No number of bike slots, step-through compatibility, price or dated confirmation. Requires a licensed driver.",
+    "next": "No date-specific solution established. Verify eligibility and terms for the exact equipment before including it."
+  },
+  {
+    "id": "ezebike-mid-pair",
+    "vendor": "EzeBike",
+    "modes": [
+      "stepthrough-ebike"
+    ],
+    "product": "2 step-through e-bikes · 4 days ending Dec 31",
+    "status": "review",
+    "price": {
+      "currency": "USD",
+      "amount": 558,
+      "unit": "2 e-bikes · 4 calendar days · Dec 28 8 am – Dec 31 5 pm · subtotal"
+    },
+    "checks": [
+      {
+        "kind": "calendar",
+        "checkedAt": "2026-12-26T10:40:00Z",
+        "url": "https://book.peek.com/s/729aa2a2-65f0-4fe9-9ab9-92e8ee789b25/eB8A7",
+        "note": "Two individual e-bikes selected for 4 days at $558. Contact page confirmed two bikes from Dec 28 8 am through Dec 31 at 5 pm ET. No submission."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://ezebike.us/hotel-ebike-delivery",
+        "note": "Harbor Beach is named for delivery. Prices on that page do not settle final fees or the actual model for this visit."
+      }
+    ],
+    "pro": "Same order for 2 bikes. Finishes before the holiday and checkout. Harbor Beach delivery, locks and helmets advertised.",
+    "con": "Contact step before final quote. No assigned equipment or assurance of holiday inventory, renter ID, charger, overnight storage or host approval.",
+    "next": "Check actual 8 am handoff, 5 pm pickup, motor label under 750 W and class eligibility, fit, braking, charger, overnight security and full terms. Choose two individual bikes."
+  },
+  {
+    "id": "ezebike-sun-pair",
+    "vendor": "EzeBike",
+    "modes": [
+      "stepthrough-ebike"
+    ],
+    "product": "2 step-through e-bikes · 5 days ending Dec 31",
+    "status": "review",
+    "price": {
+      "currency": "USD",
+      "amount": 638,
+      "unit": "2 e-bikes · 5 calendar days · Dec 27 8 am – Dec 31 5 pm · subtotal"
+    },
+    "checks": [
+      {
+        "kind": "calendar",
+        "checkedAt": "2026-12-26T10:40:00Z",
+        "url": "https://book.peek.com/s/729aa2a2-65f0-4fe9-9ab9-92e8ee789b25/eB8A7",
+        "note": "Two individual e-bikes selected for 5 days at $638. Contact page confirmed two bikes from Dec 27 8 am through Dec 31 at 5 pm ET. No submission."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://ezebike.us/hotel-ebike-delivery",
+        "note": "Harbor Beach is named for delivery. Prices on that page do not settle final fees or the actual model for this visit."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T15:52:30Z",
+        "url": "https://ezebike.us/hotel-ebike-delivery",
+        "note": "954-698-4433, open daily 7:30 am–7:30 pm. Harbor Beach in advertised free delivery and pickup area. Aventon, helmet, heavy-duty lock and phone mount. Per bike $65 for up to four hours, $108 for 24 hours. No site permission or holiday inventory."
+      }
+    ],
+    "pro": "Same order for 2 bikes. Finishes before the holiday and checkout. Harbor Beach delivery, locks and helmets advertised.",
+    "con": "Sunday morning high water possible. Contact step before final quote. No assigned equipment or assurance of holiday inventory, renter ID, charger, overnight storage or host approval.",
+    "next": "Check actual 8 am handoff, 5 pm pickup, motor label under 750 W and class eligibility, fit, braking, charger, overnight security and full terms. Choose two individual bikes."
+  },
+  {
+    "id": "ezebike-mid-four",
+    "vendor": "EzeBike",
+    "modes": [
+      "stepthrough-ebike"
+    ],
+    "product": "4 step-through e-bikes · 4 days ending Dec 31",
+    "status": "review",
+    "price": {
+      "currency": "USD",
+      "amount": 799,
+      "unit": "4 e-bikes · 4 calendar days · Dec 28 8 am – Dec 31 5 pm · subtotal"
+    },
+    "checks": [
+      {
+        "kind": "calendar",
+        "checkedAt": "2026-12-26T10:40:00Z",
+        "url": "https://book.peek.com/s/729aa2a2-65f0-4fe9-9ab9-92e8ee789b25/63xKY",
+        "note": "One bundle explicitly labelled four bikes selected for 4 days at $799. Contact page confirmed one bundle × four from Dec 28 8 am through Dec 31 at 5 pm ET. No submission."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://ezebike.us/hotel-ebike-delivery",
+        "note": "Harbor Beach is named for delivery. Prices on that page do not settle final fees or the actual model for this visit."
+      }
+    ],
+    "pro": "Same order for 4 bikes. Finishes before the holiday and checkout. One four-bike package. Harbor Beach delivery, locks and helmets advertised.",
+    "con": "Contact step before final quote. No assigned equipment or assurance of holiday inventory, renter ID, charger, overnight storage or host approval.",
+    "next": "Check actual 8 am handoff, 5 pm pickup, motor label under 750 W and class eligibility, fit, braking, charger, overnight security and full terms. Select one package for four."
+  },
+  {
+    "id": "ezebike-sun-four",
+    "vendor": "EzeBike",
+    "modes": [
+      "stepthrough-ebike"
+    ],
+    "product": "4 step-through e-bikes · 5 days ending Dec 31",
+    "status": "review",
+    "price": {
+      "currency": "USD",
+      "amount": 899,
+      "unit": "4 e-bikes · 5 calendar days · Dec 27 8 am – Dec 31 5 pm · subtotal"
+    },
+    "checks": [
+      {
+        "kind": "calendar",
+        "checkedAt": "2026-12-26T10:40:00Z",
+        "url": "https://book.peek.com/s/729aa2a2-65f0-4fe9-9ab9-92e8ee789b25/63xKY",
+        "note": "One bundle explicitly labelled four bikes selected for 5 days at $899. Contact page confirmed one bundle × four from Dec 27 8 am through Dec 31 at 5 pm ET. No submission."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://ezebike.us/hotel-ebike-delivery",
+        "note": "Harbor Beach is named for delivery. Prices on that page do not settle final fees or the actual model for this visit."
+      }
+    ],
+    "pro": "Same order for 4 bikes. Finishes before the holiday and checkout. One four-bike package. Harbor Beach delivery, locks and helmets advertised.",
+    "con": "Sunday morning high water possible. Contact step before final quote. No assigned equipment or assurance of holiday inventory, renter ID, charger, overnight storage or host approval.",
+    "next": "Check actual 8 am handoff, 5 pm pickup, motor label under 750 W and class eligibility, fit, braking, charger, overnight security and full terms. Select one package for four."
+  },
+  {
+    "id": "ezebike-aruba",
+    "vendor": "EzeBike",
+    "modes": [
+      "stepthrough-ebike"
+    ],
+    "product": "Aruba Beach Cafe meeting point · off-site",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 130,
+      "unit": "2 e-bikes · up to 4 hours · listed rate"
+    },
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://ezebike.us/lauderdale-by-the-sea-ebike-rental",
+        "note": "Operator identifies the café as a meeting point, $65 per rider up to four hours, $108 for 24 hours and longer rentals up to six days."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://ezebike.us/rentals",
+        "note": "Rental images name Aventon Sinch. A caption cannot establish the exact variant for this reservation."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.aventon.com/blogs/aventon_bikes/introducing-aventon-s-foldable-step-through-ebike-sinch-st",
+        "note": "Manufacturer describes Sinch ST as 500 W, 750 W peak and 20 mph. Peak and rated power are different. Check the assigned label, class and operation.",
+        "review": "challenger"
+      }
+    ],
+    "pro": "An actual off-site meeting point at 1 Commercial Blvd, Lauderdale-by-the-Sea. Includes helmet, lock and setup. Avoids a vendor visit at home.",
+    "con": "Far north of Harbor Beach. No specific date, rider ID, property permission, equipment assignment, fee or collection time at the café confirmed. Separate municipality. No approved route from home on these bikes.",
+    "next": "Only a local outing with a confirmed exchange both ways. The December 28 price in the general calendar does not establish a café reservation."
+  },
+  {
+    "id": "bike-dude-transfer",
+    "vendor": "Bike Dude Rentals",
+    "modes": [
+      "pedal-bike"
+    ],
+    "product": "Three-day mixed pair with Route 40 pickup and return",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 208.1,
+      "unit": "2 bikes · 3 days from Dec 28 · includes 4 bus rides per person for 2 · estimate",
+      "parts": {
+        "Cruiser": 84.75,
+        "City bike": 107.35,
+        "Rider fares": 16
+      }
+    },
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.bikeduderentals.com/faq/",
+        "note": "Pickup by prior arrangement. Timing and one location on both days not promised."
+      },
+      {
+        "kind": "checkout",
+        "checkedAt": "2026-12-26T09:16:00Z",
+        "url": "https://fareharbor.com/embeds/book/riverwalkrec/items/601626/availability/1671312186/book/?flow=1763083&full-items=yes",
+        "note": "3 day selection for one cruiser $84.75. Second unit disabled. Pick up or delivery. Quantity cleared."
+      },
+      {
+        "kind": "checkout",
+        "checkedAt": "2026-12-26T09:17:00Z",
+        "url": "https://fareharbor.com/embeds/book/riverwalkrec/items/781814/availability/-116730420/book/?flow=1763083&full-items=yes",
+        "note": "3 day selection for one city bike $107.35. No second unit. Cleared."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.browardcdn.org/api/public/content/5813c48c805a4851a24a52a26f6f487c",
+        "note": "Weekday #2498 at noon to #0998 at 12:23. #0910 1:53 to #3054 at 2:15. Earlier outbound 11:30 to 11:53. Later return 2:25 to 2:46.",
+        "review": "repeat"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.broward.org/BCT/Fares",
+        "note": "Two adults times four one-way bus trips at $2 each."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.fortlauderdale.gov/Residents/City-News/Riverwalk-Seawall-Emergency-Replacement-Project",
+        "note": "Riverwalk seawall detour. Use street crossings and avoid work areas on both days."
+      }
+    ],
+    "pro": "Two direct trips on Route 40 with bikes plus two without. Avoids vendor access to the house and Jan 1 collection.",
+    "con": "Price combines two separate baskets and fares. No joint reservation, passport acceptance, confirmed pair of appointments, bike rack space or overnight storage. Downtown detour risk Dec 31.",
+    "next": "Only if the supplier accepts both IDs and agrees to both handoffs, modeled at 1 pm. Check both racks and rack fit. Keep return margin on Dec 31."
+  },
+  {
+    "id": "dicks-hex",
+    "vendor": "Dick’s Sporting Goods",
+    "modes": [
+      "kick-scooter"
+    ],
+    "product": "Buy two Jetson Hex manual folders · no local pickup found",
+    "status": "blocked",
+    "price": {
+      "currency": "USD",
+      "amount": 159.98,
+      "unit": "Buy 2 scooters · before tax and gear"
+    },
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T10:48:00Z",
+        "url": "https://www.dickssportinggoods.com/p/jetson-hex-big-wheel-kick-scooter-25xafyjtsnhxkckscwhg/25xafyjtsnhxkckscwhg?categoryId=2013566&color=Pink",
+        "note": "Selected the pink variant. Pickup filter for 33316 returned zero of 17 stores. Ft Lauderdale branch showed Not Available."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T10:48:00Z",
+        "url": "https://www.dickssportinggoods.com/p/jetson-hex-big-wheel-kick-scooter-25xafyjtsnhxkckscwhg/25xafyjtsnhxkckscwhg?categoryId=2013566&color=Blue",
+        "note": "Blue selection returned zero of 17 stores within 100 miles of 33316. No purchase.",
+        "review": "repeat"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://ridejetson.com/products/hex-kick-scooter-1",
+        "note": "Manufacturer dimensions and rider fit. Local availability is separate."
+      }
+    ],
+    "pro": "Large 8-inch wheels. $79.99 per scooter. Folding manual model rated to 220 lb.",
+    "con": "Neither color showed store pickup within 100 mi of ZIP 33316. Seventeen stores in unfiltered results. No confirmed pair arriving for the trip.",
+    "next": "Exclude this store pickup until specific units are released locally. No shipping date verified for the house."
+  },
+  {
+    "id": "sprite-pair",
+    "vendor": "NINI and LOLI",
+    "modes": [
+      "kick-scooter"
+    ],
+    "product": "Buy two Micro Sprite LED manual scooters",
+    "status": "review",
+    "price": {
+      "currency": "USD",
+      "amount": 259.98,
+      "unit": "Buy 2 scooters · before tax, transport and gear",
+      "parts": {
+        "Pink": 129.99,
+        "Blue": 129.99
+      }
+    },
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T10:49:00Z",
+        "url": "https://niniandloli.com/products/sprite-led-scooter?variant=43143136968750",
+        "note": "Blue SKU 338666 listed online at $129.99. Product page offered Add to Cart. No store commitment."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T10:48:00Z",
+        "url": "https://niniandloli.com/products/sprite-led-scooter?variant=43143136935982",
+        "note": "Pink SKU 338665 listed online at $129.99. Separate color, no same-store pair confirmed."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://niniandloli.com/pages/stores-1",
+        "note": "Store pickup by scheduled date and location. Aventura Mall, Sawgrass Mills and a weekday Hallandale warehouse."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://microkickboard.com/products/sprite-led-scooter",
+        "note": "Manual child and teen model. 6.8 lb each, 25.5 to 37 inch bar height, 220 lb maximum. Weight rating alone does not establish adult fit.",
+        "review": "challenger"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://cdn.shopify.com/s/files/1/0460/9815/3624/files/Micro_Adult_Scooter_Product_Manual.pdf?v=1778253636#page=26",
+        "note": "Micro general safety guidance includes helmets, pads, low speed and avoiding wet, irregular and sandy areas."
+      }
+    ],
+    "pro": "Pink and Sapphire Blue offered online separately. Store pickup advertised including Aventura. Folds to carry without batteries.",
+    "con": "Designed for children and teens. 220 lb maximum and 37 in maximum handlebar. No adult fit or Dec 27–29 pickup confirmation. Used equipment cannot be treated as returnable.",
+    "next": "Requires a fit check, helmets, pads, dry smooth pavement and a plan to keep both. Dismount at driveways, all crossings and crowds. Stay out of traffic and bike lanes."
+  },
+  {
+    "id": "prime-ebike-4h",
+    "vendor": "Prime Golf Cars · e-bike rentals",
+    "modes": [
+      "stepthrough-ebike"
+    ],
+    "product": "Two step-through or folding e-bikes · 4 hours",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 118,
+      "unit": "2 e-bikes · 4 hours · before fees and delivery"
+    },
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T11:08:35Z",
+        "url": "https://fortlauderdalegolfcartrental.com/index.php/e-bike-rental-service/",
+        "note": "Prices per bike $59/4h, $79/8h, $119/24h, $159/3 days and $249/week. Double for two. Separate from golf cart conditions."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://rentalelectricbikes.com/e-bike-rental-rates/",
+        "note": "Matching rate sheet. Delivery address and times are requests, no quantity confirmation or location-specific availability.",
+        "review": "challenger"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T11:08:35Z",
+        "url": "https://electricbikerents.com/electric-bike-rental-fort-lauderdale-rent-e-bike-miami/",
+        "note": "Regional offer refers to pickup at the main Riviera Beach store. A local Fort Lauderdale exchange is unresolved."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.primegolfcars.com/bintelli-b2-ebike/",
+        "note": "B2 is a rental lead with 350 W motor, throttle and assist, 20 mph, 58 lb bike weight and 200 lb rider limit. No particular fleet assignment."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.primegolfcars.com/contact-us/",
+        "note": "729 NW 1st St, Bay 1. Local office only, pickup unverified."
+      }
+    ],
+    "pro": "Step-through, city step-through and folding types all have the same posted prices. Timed handoff request form.",
+    "con": "Rate only. The Fort Lauderdale office does not establish collection there. No approved residential delivery, assigned model, ID, charging, insurance or date check.",
+    "next": "Match exact bikes, legal labels, helmet, locks, ID and delivery and pickup location. Treat the regional pages as one supplier."
+  },
+  {
+    "id": "prime-ebike-3d",
+    "vendor": "Prime Golf Cars · e-bike rentals",
+    "modes": [
+      "stepthrough-ebike"
+    ],
+    "product": "Two step-through or folding e-bikes · 3 days",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 318,
+      "unit": "2 e-bikes · 3 days · before fees and delivery"
+    },
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T11:08:35Z",
+        "url": "https://fortlauderdalegolfcartrental.com/index.php/e-bike-rental-service/",
+        "note": "Prices per bike $59/4h, $79/8h, $119/24h, $159/3 days and $249/week. Double for two. Separate from golf cart conditions."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://rentalelectricbikes.com/e-bike-rental-rates/",
+        "note": "Matching rate sheet. Delivery address and times are requests, no quantity confirmation or location-specific availability.",
+        "review": "challenger"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T11:08:35Z",
+        "url": "https://electricbikerents.com/electric-bike-rental-fort-lauderdale-rent-e-bike-miami/",
+        "note": "Regional offer refers to pickup at the main Riviera Beach store. A local Fort Lauderdale exchange is unresolved."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.primegolfcars.com/bintelli-b2-ebike/",
+        "note": "B2 is a rental lead with 350 W motor, throttle and assist, 20 mph, 58 lb bike weight and 200 lb rider limit. No particular fleet assignment."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.primegolfcars.com/contact-us/",
+        "note": "729 NW 1st St, Bay 1. Local office only, pickup unverified."
+      }
+    ],
+    "pro": "Step-through, city step-through and folding types all have the same posted prices. Timed handoff request form.",
+    "con": "Rate only. The Fort Lauderdale office does not establish collection there. No approved residential delivery, assigned model, ID, charging, insurance or date check.",
+    "next": "Match exact bikes, legal labels, helmet, locks, ID and delivery and pickup location. Treat the regional pages as one supplier."
+  },
+  {
+    "id": "prime-ebike-week",
+    "vendor": "Prime Golf Cars · e-bike rentals",
+    "modes": [
+      "stepthrough-ebike"
+    ],
+    "product": "Two step-through or folding e-bikes · 1 week",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 498,
+      "unit": "2 e-bikes · 1 week · before fees and delivery"
+    },
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T11:08:35Z",
+        "url": "https://fortlauderdalegolfcartrental.com/index.php/e-bike-rental-service/",
+        "note": "Prices per bike $59/4h, $79/8h, $119/24h, $159/3 days and $249/week. Double for two. Separate from golf cart conditions."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://rentalelectricbikes.com/e-bike-rental-rates/",
+        "note": "Matching rate sheet. Delivery address and times are requests, no quantity confirmation or location-specific availability.",
+        "review": "challenger"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T11:08:35Z",
+        "url": "https://electricbikerents.com/electric-bike-rental-fort-lauderdale-rent-e-bike-miami/",
+        "note": "Regional offer refers to pickup at the main Riviera Beach store. A local Fort Lauderdale exchange is unresolved."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.primegolfcars.com/bintelli-b2-ebike/",
+        "note": "B2 is a rental lead with 350 W motor, throttle and assist, 20 mph, 58 lb bike weight and 200 lb rider limit. No particular fleet assignment."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.primegolfcars.com/contact-us/",
+        "note": "729 NW 1st St, Bay 1. Local office only, pickup unverified."
+      }
+    ],
+    "pro": "Step-through, city step-through and folding types all have the same posted prices. Timed handoff request form.",
+    "con": "Rate only. The Fort Lauderdale office does not establish collection there. No approved residential delivery, assigned model, ID, charging, insurance or date check.",
+    "next": "Match exact bikes, legal labels, helmet, locks, ID and delivery and pickup location. Treat the regional pages as one supplier."
+  },
+  {
+    "id": "sobe-kick",
+    "vendor": "Bike Ride SOBE",
+    "modes": [
+      "kick-scooter"
+    ],
+    "product": "Standing electric scooters · two for 24 hours",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 170,
+      "unit": "2 scooters · 24 hours · mileage, taxes and deposit extra"
+    },
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T11:08:35Z",
+        "url": "https://bikeridesobe.com/rentals",
+        "note": "556 Euclid Ave, Miami Beach. Standard $35 day or $55/24h. Standing scooter or electric bike $65 day or $85/24h. Delivery Mon–Sat 9–4, other times by agreement. $10 cancellation after confirmation."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T15:51:30Z",
+        "url": "https://bikeridesobe.com/rentals",
+        "note": "786-357-1518, 556 Euclid Ave Unit 1, Miami Beach. Saturday 9 am–4 pm. Appointment outside hours or Sunday. Request mileage, equipment, ID, security and round-trip quote before relying on delivery."
+      }
+    ],
+    "pro": "Publishes a mileage quote beyond its free Miami Beach zone. Deposit alternatives of ID or $100 appear on the page. Charger listed.",
+    "con": "Saturday is pickup only in Miami Beach. Passport accepted for this inquiry. Confirm model, speed, deposit and Sunday return by appointment before traveling.",
+    "next": "786-357-1518. Verify pickup for both riders, price with taxes and return time. The general delivery form does not establish service today."
+  },
+  {
+    "id": "sobe-bikes",
+    "vendor": "Bike Ride SOBE",
+    "modes": [
+      "pedal-bike"
+    ],
+    "product": "Standard bicycles · two for 24 hours",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 110,
+      "unit": "2 bikes · 24 hours · mileage, taxes and deposit extra"
+    },
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T11:08:35Z",
+        "url": "https://bikeridesobe.com/rentals",
+        "note": "556 Euclid Ave, Miami Beach. Standard $35 day or $55/24h. Standing scooter or electric bike $65 day or $85/24h. Delivery Mon–Sat 9–4, other times by agreement. $10 cancellation after confirmation."
+      }
+    ],
+    "pro": "Publishes a mileage quote beyond its free Miami Beach zone. Deposit alternatives of ID or $100 appear on the page.",
+    "con": "No Fort Lauderdale service commitment. A deposit alternative does not establish passport eligibility. Model, permissible street use, pair, property permission and return unknown.",
+    "next": "Verify zone, total mileage both ways, ID, number of deposits and exchange. No automatic online confirmation."
+  },
+  {
+    "id": "trikke-aria",
+    "vendor": "Hollywood Beach Trikke",
+    "modes": [
+      "kick-scooter"
+    ],
+    "product": "Purchase · two Ettrone Aria LX folding electric scooters",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 799.98,
+      "unit": "Buy 2 scooters · $399.99 each before tax"
+    },
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T11:04:57Z",
+        "url": "https://www.hollywoodbeachtrikke.com/products/ettrone-aria-lx-scooter-350w-20mph-speed-up-to-20-mi-range",
+        "note": "Live retail price $399.99. SKU SQ2558290 showed 14 online. Separate from the Broadwalk rental restrictions.",
+        "review": "challenger"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.surdykeyamaha.com/NEW-Inventory-2022-ETTRONE-Motorcycle-Scooter-Aria-LX-Surdyke-Yamaha-13561058",
+        "note": "Comparison model lists 360 Wh. Confirm the exact version for sale."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.faa.gov/hazmat/packsafe/lithium-batteries",
+        "note": "Larger ordinary recreational lithium batteries cannot be treated as normal passenger baggage. Establish the exact Wh before purchase. No exit logistics confirmed."
+      }
+    ],
+    "pro": "Website showed 14 in the sales listing on Dec 26. Folding, 350 W, 29 lb each and advertised 20 mph.",
+    "con": "No branch release or rental rights. Confirm the top speed and label. Ownership after checkout, battery transport and charging unresolved.",
+    "next": "Check both units at a specific branch, fit, compliant model, accessories and exit plan first."
+  },
+  {
+    "id": "us1-kick",
+    "vendor": "US1 Scooters",
+    "modes": [
+      "kick-scooter"
+    ],
+    "product": "Purchase · two folding Hiboy S2 SE",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 1099.98,
+      "unit": "Buy 2 scooters · before tax"
+    },
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.us1scooters.com/product/hiboy-s2-se",
+        "note": "Lists $549.99 each. No verified local quantity."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.us1scooters.com/",
+        "note": "805 W Broward Blvd. Local shop advertises assembly and pickup."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.faa.gov/hazmat/packsafe/lithium-batteries",
+        "note": "Larger ordinary recreational lithium batteries cannot be treated as normal passenger baggage. Establish the exact Wh before purchase. No exit logistics confirmed."
+      }
+    ],
+    "pro": "Local Fort Lauderdale storefront near Prime. Assembled pickup advertised. 350 W scooter, 19 mph.",
+    "con": "Retail purchase only. No branch pair or release date verified. Battery carriage after checkout, route, assembly and fit remain unresolved.",
+    "next": "Verify actual stock, equipment and device classification. Lease promotion is not a rental or a purchase price."
+  },
+  {
+    "id": "us1-bikes",
+    "vendor": "US1 Scooters",
+    "modes": [
+      "stepthrough-ebike"
+    ],
+    "product": "Purchase · two folding Hiboy C1",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 1399.98,
+      "unit": "Buy 2 bikes · before tax"
+    },
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.us1scooters.com/e-bicycles",
+        "note": "Lists $699.99 each. No verified local quantity."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.us1scooters.com/",
+        "note": "805 W Broward Blvd. Local shop advertises assembly and pickup."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.faa.gov/hazmat/packsafe/lithium-batteries",
+        "note": "Larger ordinary recreational lithium batteries cannot be treated as normal passenger baggage. Establish the exact Wh before purchase. No exit logistics confirmed."
+      }
+    ],
+    "pro": "Local Fort Lauderdale storefront near Prime. Assembled pickup advertised. Folding bike.",
+    "con": "Retail purchase only. No branch pair or release date verified. Battery carriage after checkout, route, assembly and fit remain unresolved.",
+    "next": "Verify actual stock, equipment and device classification. Lease promotion is not a rental or a purchase price."
+  },
+  {
+    "id": "seeker-24",
+    "vendor": "FriendWithA · Davie",
+    "modes": [
+      "stepthrough-ebike"
+    ],
+    "product": "Two Seeker 24 peer listings · 750 W",
+    "status": "blocked",
+    "price": null,
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://friendwitha.com/rentals/all/davie-fl/seeker-24-ebike-davie/",
+        "note": "First listing advertises 750 W."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://friendwitha.com/rentals/all/davie-fl/seeker-24-ebike-davie-m75j/",
+        "note": "Second listing also advertises 750 W."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.flsenate.gov/Laws/Statutes/2026/316.003",
+        "note": "Section 316.003(23) requires less than 750 watts and a class-compliant bike."
+      }
+    ],
+    "pro": "Both listings advertise delivery from $25.",
+    "con": "Both specify 750 W. Florida’s electric bicycle definition requires less than 750 W. Neither listing establishes the intended license-free classification.",
+    "next": "Only reconsider with verified equipment within the Florida definition, helmet, allowed route and ID terms."
+  },
+  {
+    "id": "big-cat-hour",
+    "vendor": "Big Cat Bikes",
+    "modes": [
+      "stepthrough-ebike"
+    ],
+    "product": "One-hour e-bike trial near the shop",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 50,
+      "unit": "2 e-bikes · 1 hour · listed $25 each, no deposit"
+    },
+    "pro": "Pedal-assist and throttle models listed. Passport accepted under the Florida agreement.",
+    "con": "Shop in Lauderdale-by-the-Sea. Limited time before closing after check-in. Actual motor class and both sizes unverified.",
+    "next": "Bring both passports. Choose an early Sunday shop trial if Saturday timing fails. Each adult signs before riding.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T15:51:30Z",
+        "url": "https://www.bigcatbikes.com/pages/fl-rentals",
+        "note": "262 E Commercial Blvd. Call 754-206-3646 or text 631-316-2999. Regular hours Saturday 10 am–6 pm, Sunday 10 am–4 pm. Pedal bikes return at closing. Electric $25 per hour, $75 for four hours, $125 for 24 hours per bike. Gear included. Hotel service costs $100 each way."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T07:07:11Z",
+        "url": "https://waiver.smartwaiver.com/w/ispy4vnfyqwsmei8dmjrbu/web/",
+        "note": "Florida agreement §§7–9 and ID options allow government photo ID including passport for adults. No security deposit. Signers retain liability. Shop return by closing, Sunday 4 pm."
+      }
+    ]
+  },
+  {
+    "id": "ezebike-day",
+    "vendor": "EzeBike",
+    "modes": [
+      "stepthrough-ebike"
+    ],
+    "product": "Overnight e-bike rental request",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 216,
+      "unit": "2 e-bikes · 24 hours · $108 each before extras"
+    },
+    "pro": "Overnight option with delivery and pickup advertised in Harbor Beach. Helmet, lock and phone mount included.",
+    "con": "No actual delivery appointment, motor class, overnight storage, charger or passport approval. Do not ride after dark.",
+    "next": "Request Saturday evening to Sunday evening. If unavailable, request four hours Sunday afternoon for two instead.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T15:52:30Z",
+        "url": "https://ezebike.us/hotel-ebike-delivery",
+        "note": "954-698-4433, open daily 7:30 am–7:30 pm. Harbor Beach in advertised free delivery and pickup area. Aventon, helmet, heavy-duty lock and phone mount. Per bike $65 for up to four hours, $108 for 24 hours. No site permission or holiday inventory."
+      }
+    ]
+  },
+  {
+    "id": "bike-dude-five-base",
+    "vendor": "Bike Dude Rentals",
+    "modes": [
+      "pedal-bike"
+    ],
+    "product": "Saturday to Thursday request · mixed pair",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 230,
+      "unit": "2 pedal bikes · 5 rental days · base before taxes and fees",
+      "parts": {
+        "Cruiser": 100,
+        "City bike": 130
+      }
+    },
+    "pro": "Helmets, lights, locks and a basket on the city bike. Free delivery advertised for three days or longer within ten miles. No deposit stated.",
+    "con": "Saturday is a same-day request only. No approved exchange or guaranteed pair. No full refund inside 48 hours.",
+    "next": "Earlier price only. Saturday request sold out. Text for Saturday after check-in and matching Thursday pickup. If unavailable, compare the separate four-day Sunday carts.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T15:52:30Z",
+        "url": "https://www.bikeduderentals.com/pricing/",
+        "note": "Published five-day rates $100 beach cruiser plus $130 city bike. Free delivery from three days within the stated radius. No date selected."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T15:51:30Z",
+        "url": "https://www.bikeduderentals.com/faq/",
+        "note": "Call or text 305-889-4520 daily 9 am–5 pm. Same-day rental may be possible by text. Fort Lauderdale Beach is in the service area. Delivery and pickup included within ten miles from three days. Shop appointments only. Inside 48 hours the reservation is nonrefundable."
+      }
+    ]
+  },
+  {
+    "id": "cloud-seated",
+    "vendor": "Cloud of Goods",
+    "modes": [
+      "seated-scooter"
+    ],
+    "product": "Seated folding scooter with basket · item 433",
+    "status": "quote",
+    "price": null,
+    "pro": "Adjustable seat, rear basket and folding frame. Advertised 450 W, 15.5 mph and 265 lb rider limit. Basket helps with small errands.",
+    "con": "Advertised as a scooter, moped and e-bike. The actual device, road classification and non-driver terms are unconfirmed. No local price or timing. This recreational model is not an elder mobility aid.",
+    "next": "Call 407-545-3103 for two for 24 hours or until Thursday. Request the actual model, wheels, maximum level speed, ID rules, helmet, lock, charger, all fees, delivery and return before ordering.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T15:54:45Z",
+        "url": "https://www.cloudofgoods.com/ft-lauderdale-fl/mobility-rentals/scooter-bike-433",
+        "note": "Local item page lists 450 W, 15.5 mph, adjustable seat with basket, 34.5 lb folding weight, up to 265 lb rider. Price depends on location and dates. Models can vary."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T15:54:45Z",
+        "url": "https://www.cloudofgoods.com/mobility-rentals/scooter-bike-433",
+        "note": "National page repeats specifications. No local stock inferred."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T15:54:04Z",
+        "url": "https://www.flsenate.gov/Laws/Statutes/2026/316.003",
+        "note": "Section 316.003(48) covers qualifying powered devices with or without seats, at most three wheels, maximum level speed at most 20 mph, excluding electric bicycles."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T15:54:04Z",
+        "url": "https://www.flsenate.gov/Laws/Statutes/2026/316.2128",
+        "note": "Florida does not require a driver license for qualifying motorized scooters. Local operation rules and vendor requirements still matter."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T15:54:04Z",
+        "url": "https://www.cloudofgoods.com/cancellation_policy",
+        "note": "407-545-3103. Standard same-day orders have a one-hour full refund window. Expedited same-day orders allow ten minutes before fulfillment acceptance. No availability inferred."
       }
     ]
   }

@@ -60,10 +60,72 @@ assert.deepEqual([...intro.matchAll(/<section id="([^"]+)"/g)].map(m=>m[1]),
 assert.match(intro, /holiday_beach&amp;mode=walk/)
 assert.match(intro, /both directions/)
 assert.doesNotMatch(html, /ZERO SB|ZERO physical|zero southbound|no southbound lane|no license required/i)
-const offers = ['transit','watercraft'].flatMap(file =>
+const offers = ['transit','watercraft','cycles','docks','mobility','road'].flatMap(file =>
   JSON.parse(readFileSync('public/commute/data/vendors/'+file+'.json', 'utf8')))
 const offer = id => offers.find(o => o.id === id)
+const quick = intro.split('<div class="today"')[1].split('<div class="answers">')[0]
+assert.equal((quick.match(/id="pick-/g)||[]).length,6)
+assert.equal((quick.match(/<summary><img /g)||[]).length,6)
+const quoteList=[...quick.matchAll(/data-quote="([^"]+)">([^<]+)/g)]
+assert.equal(quoteList.length,5)
+for(const [,id,val] of quoteList){
+  const price=offer(id).price.amount
+  const label=id==='cj-sport-week'?offer('cj-mobility').price.amount+'–'+price:(Number.isInteger(price)?price:price.toFixed(2))
+  assert.ok(val.startsWith('$'+label+' · '),id)
+  if(id==='cj-sport-week')assert.equal(price-offer('cj-mobility').price.amount,22)
+  assert.match(val,/hour|week|days/)
+}
+for(const [,path,alt] of quick.matchAll(/<img [^>]*src="([^"]+)" alt="([^"]+)"/g)){
+  assert.ok(existsSync('public/commute/'+path)&&alt.length>=18,path)
+}
+assert.ok(quick.includes('$952.50')&&quick.includes('$352.50')&&quick.includes('Sat 1:40 pm ET'))
+assert.ok(quick.replaceAll('&amp;', '&').includes(offer('jetskifl-sun').checks[0].url))
+const decisions = intro.split('<div class="answers">')[1].split('<p class="as-of">')[0]
+const targetIds = [...intro.matchAll(/\sid="([^"]+)"/g)].map(m=>m[1])
+assert.equal(new Set(targetIds).size,targetIds.length,'Duplicate guide anchor')
+for (const [,target] of intro.matchAll(/href="#([^"]+)"/g)) {
+  assert.ok(targetIds.includes(target) || directory.includes('id="'+target+'"'), 'Missing navigation target '+target)
+}
+for(const id of ['prices','rentals','scooters','directions','dividers','water','launch-map','docks','conditions']){
+  assert.ok(decisions.includes('href="#'+id+'"') && intro.includes('<details id="'+id+'">'),'Opening screen jump '+id)
+}
+const roadPhotos=[...intro.matchAll(/<img [^>]*src="(\.\.\/commute-map\/streetview\/sv_\w+\.jpg)" alt="([^"]+)"/g)]
+assert.equal(new Set(roadPhotos.map(m=>m[1])).size,4)
+for(const [,photo] of roadPhotos)assert.ok(existsSync(path.resolve('public/commute',photo)),photo)
+assert.match(intro,/between the sidewalk and water/)
+// Reserve the first screen for the takeaways. Check each amount against
+// the exact offer, including a different record for the weekly rate.
+assert.doesNotMatch(decisions,/\$\d/)
+assert.match(decisions,/Skip swimming and wading/)
+assert.match(decisions,/Rip currents can pull people offshore/)
+const periods = {
+  'big-cat-pair':'return by closing that day', 'carvelle-st':'1 day', 'carvelle-st-week':'1 week',
+  'baby-borrow-weekdays':'four calendar days', 'big-cat-hour':'1 hour', 'prime-ebike-4h':'4 hours',
+  'ezebike-trial':'4 hours','big-cat-trial':'4 hours',
+  'jetskifl-sun':'1 hour', 'doctor-sun':'1 hour', 'blue-moon-sun':'1 hour'
+}
+const cards=[...intro.matchAll(/<li data-rate="([^"]+)">([\s\S]*?)<\/li>/g)]
+assert.deepEqual(cards.map(m=>m[1]),Object.keys(periods))
+for(const [,id,card] of cards) {
+  const price=offer(id).price, amount=price.amount
+  const label=(price.minimum?'From ':'')+'$'+(Number.isInteger(amount)?amount:amount.toFixed(2))
+  assert.ok(card.includes('<strong>'+label+'</strong>') && card.includes('vendors/?offer='+id+'"'),id)
+  assert.match(card,/<span>2 (?:bikes|e-bikes|jet skis) · /,id)
+  assert.ok(card.includes(periods[id]),id)
+}
+for(const [,summary] of intro.matchAll(/<summary>([^<]*\$\d[^<]*)<\/summary>/g)){
+  assert.match(summary,/hour|days|Dec 28–31|bus passes|Buying/, 'Explain price in '+summary)
+}
+for(const phrase of ['Home delivery unconfirmed','Painted lanes offer no barrier','No stops verified'])assert.ok(decisions.includes(phrase),'Lost first-screen qualification '+phrase)
 assert.equal(offer('holiday-walk').price.amount, 0)
+assert.equal((intro.match(/<details\b/g)||[]).length,(intro.match(/<\/details>/g)||[]).length)
+assert.equal((intro.match(/<summary>/g)||[]).length,(intro.match(/<details\b/g)||[]).length)
+for(const id of ['jungle-ten','bay-one','bay-express','bay-cabin','bay-evening','baymingo-four','sun-bare'])assert.match(offer(id).con+' '+offer(id).next,/infant ashore/i)
+assert.ok(offer('beach-park-walk').checks.some(c=>c.url.includes('Beach-Rules-and-Regulations')))
+assert.ok(intro.includes('Prime · 2 e-bikes · 4 hours · $118') && intro.includes('EzeBike · 4 hours · $130 for 2'))
+assert.ok(intro.includes('15th Street Fisheries') && intro.includes('Port security'))
+assert.equal(offer('sun-dania-6').price.amount*100-offer('sun-bare').price.amount*100,14980)
+assert.ok(offer('sun-river-4').checks.some(c=>c.url.includes('ZoningDistrict')))
 assert.ok(intro.includes('vendors/?offer=holiday-walk'))
 for (const id of ['jetskifl-pair','jetskifl-single']) {
   const {price,checks} = offer(id)
@@ -72,7 +134,45 @@ for (const id of ['jetskifl-pair','jetskifl-single']) {
   assert.ok(intro.includes('$'+price.amount.toFixed(2)) && intro.includes('$'+price.hold+' '),
     'Review the displayed total and security for ' + id)
 }
+for(const [,id] of intro.matchAll(/href="vendors\/\?offer=([\w-]+)"/g)) assert.ok(offer(id),'Broken featured offer '+id)
+for(const id of ['ezebike-monday','ezebike-monday-four','ezebike-tuesday','ezebike-tuesday-four','doctor-tue','doctor-tue-four','jetskifl-tue','jetskifl-tue-four','jetskifl-tue-double','blue-moon-tue','baby-borrow-weekdays','baby-borrow-week','birch-cruisers','birch-four','birch-tandem','doctor-ocean','doctor-ocean-four','doctor-ocean-half','jetskifl-four','jetskifl-double-pair','blue-moon-hour','blue-moon-90','blue-moon-ocean','blue-moon-ocean-four','ferretti-pier','galeon-bahia','monterey-extra','jungle-ten','bay-evening','bay-cabin','dockwa-bahia-mar','dockwa-las-olas','dockwa-seventeenth','marina-village-pwc','big-cat-pair','scootaround-short','mobimed-beach','bahia-pass','ac-room','abc-pair','abc-four','bike-dude-mon-1','bike-dude-mon-3','bike-dude-mon-4','downtown-purchase','baby-borrow-four','localbird-pair','localbird-four','bay-one','bay-express','baymingo-four','eden-trial','eden-five','eden-six','bike-dude-sun-4','bike-dude-sun-5','birch-kayak','birch-solo','las-olas-mini','las-olas-two','blue-pedal-pair','blue-pedal-four','blue-pedal-long','american-hour','american-half','exotic-pair','exotic-four','rent-ski-1','rent-ski-2','rent-ski-3','rent-ski-4','rent-ski-6','lamboat-hour','lamboat-repeat','sff-dine-3','sff-dine-4','sff-dine-5','take-boat-test','bike-dude-transfer','ezebike-mid-four','ezebike-mid-pair','ezebike-sun-pair','ezebike-sun-four','sun-dania-2','sun-dania-3','sun-bare','sun-dania-5','sun-dania-6','sun-dania-7','sun-dania-8','sun-crew','sun-river-4','sobe-bikes','sobe-kick','prime-ebike-4h','prime-ebike-3d','prime-ebike-week','trikke-aria','us1-kick','us1-bikes','mia-passport']) {
+  const amount=offer(id).price.amount
+  const value=amount.toLocaleString('en-US',{style:'currency',currency:'USD',minimumFractionDigits:Number.isInteger(amount)?0:2})
+  assert.ok(intro.includes('vendors/?offer='+id) && intro.includes(value),'Check guide price and link for '+id)
+}
+for (const id of ['out','back','directions','other-places','rentals','water','docks','family','launch-map','conditions','other-water','water-id','jetcar','carriers','collect-pair','racks','sun-dania','sun-river','charter-skis','dine','long-skis','bike-pickup','wake']) assert.ok(intro.includes('id="'+id+'"'))
+assert.ok(intro.includes('east across Seabreeze') && intro.includes('cross Seabreeze west'))
+const maps=intro.split('<details id="launch-map">')[1].split('</details>')[0]
+assert.equal((maps.match(/role="group" aria-label="[^"]+North up/g)||[]).length,2)
+const pins=[...maps.matchAll(/<a href="vendors\/\?offer=([\w-]+)" aria-label="([^"]+) by air\. Open evidence\.">/g)]
+assert.ok(pins.length>=11)
+for(const [,id,label] of pins) {
+  assert.ok(offer(id),id)
+  assert.match(label,/\d+\.\d mi$/)
+}
+for(const [id,text] of [['jetskifl-tue','GalleryONE, Inland'],['doctor-tue','Ocean Sky, Atlantic'],['blue-moon-tue','Blue Moon, Guided'],['bouyah-marriott','Marriott, No date found'],['marina-village-pwc','Marina Village, PWC visitor']]) {
+  assert.ok(pins.some(([,key,label])=>key===id && label.startsWith(text)))
+}
+assert.ok(intro.includes('park-bike') && intro.includes('anchor-gate'))
+for (const id of ['jetskifl-tue','doctor-tue','blue-moon-tue','ezebike-monday','ezebike-monday-four']) {
+  assert.ok(intro.replaceAll('&amp;', '&').includes(offer(id).checks[0].url),'Verify featured trip link '+id)
+}
+for (const [id,security] of [['jetskifl-tue',600],['doctor-tue',0],['blue-moon-tue',0]]) {
+  const total=offer(id).price.amount+10+2*(id==='jetskifl-tue'?10:offer('fwc-temporary').price.amount)
+  for(const n of [total,total+security])assert.ok(intro.includes('$'+n.toFixed(2)),'Verify costs with fares and two tests for '+id)
+}
+assert.equal(offer('doctor-tue').price.hold,undefined,'Review the deposit scenarios once the policy is settled')
+const marriottForms = offer('bouyah-marriott').checks.filter(c=>c.kind==='calendar' && c.checkedAt.startsWith('2026-12-26'))
+assert.equal(new Set(marriottForms.map(c=>c.url)).size,4,'Keep evidence for both rental and tour lengths')
 assert.equal(offer('bouyah-marriott').status, 'blocked', 'Revisit the Marriott advice when slots appear')
+const threeDays = 3*offer('carvelle-st').price.amount
+for (const [id,transit] of [['five-points-van',30], ['lugg-local',20], ['depot-transfer',26]]) {
+  const {price}=offer(id)
+  for (const amount of [price.amount,price.max].filter(Number.isFinite)) {
+    const total=(threeDays+transit+amount).toFixed(2).replace(/\.00$/,'')
+    assert.ok(intro.includes('$'+total), 'Check combined bike and carrier estimate for '+id)
+  }
+}
 assert.ok(existsSync('research/three-answers.md'), 'Missing evidence notes')
 
 // 4. Verify EVERY SINGLE ONE of the 42 photos is rendered as an <img src="photos/..."> in the live DOM!

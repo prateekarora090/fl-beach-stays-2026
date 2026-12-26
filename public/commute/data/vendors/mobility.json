@@ -6,7 +6,7 @@
       "ada-mobility-scooter"
     ],
     "product": "Portable four-wheel scooter pair",
-    "status": "review",
+    "status": "blocked",
     "price": {
       "currency": "USD",
       "amount": 474,
@@ -17,7 +17,7 @@
       }
     },
     "pro": "Previous pair selection fits check-in and checkout windows. Portable four-wheel category advertised at 300 lb and up to 12 miles.",
-    "con": "Refund cutoff Dec 24 at 8 am has passed. In-person delivery. No standard equipment on beaches or in standing water. Prior $50 pair waiver excludes theft and loss.",
+    "con": "The calendar now blocks Dec 26 and 27. The old cart is historical. Refund cutoff Dec 24 at 8 am has passed. In-person delivery. No standard equipment on beaches or in standing water. Prior $50 pair waiver excludes theft and loss.",
     "next": "Verify exact models and lift weights, home fee, dry charging space and early collection. Allow a buffer before checkout.",
     "checks": [
       {
@@ -68,6 +68,12 @@
         "url": "https://www.mobimedrentals.com/policies-procedures-2/",
         "note": "Independent review · Someone must be present for vacation-home delivery. Provider prohibits standard equipment on beaches or in standing water. No new inventory or total.",
         "review": "repeat"
+      },
+      {
+        "kind": "calendar",
+        "checkedAt": "2026-12-26T16:56:00Z",
+        "url": "https://www.mobimedrentals.com/product/portable-4-wheel-scooter-rental-fort-lauderdale/",
+        "note": "The Fort Lauderdale portable product marked Dec 26 and 27 unavailable and Dec 28 selectable. No direct exception confirmed."
       }
     ]
   },
@@ -128,7 +134,7 @@
     "price": {
       "currency": "USD",
       "amount": 80,
-      "unit": "starting price · duration unknown"
+      "unit": "1 scooter · duration unknown · starting rate"
     },
     "pro": "300 lb capacity advertised.",
     "con": "Page shows a sold-out label alongside booking controls. Three or four wheels depends on allocation. $80 has no stated duration.",
@@ -283,12 +289,26 @@
       "ada-mobility-scooter"
     ],
     "product": "Go-Go Elite Traveller four-wheel",
-    "status": "quote",
-    "price": null,
-    "pro": "300 lb capacity. 39.5 × 19.5 inches and 34 lb heaviest section. Broward delivery advertised around the clock.",
-    "con": "Up to six miles on 12 Ah battery. Tight clearance, 44-inch turning radius. Published per-day teaser is a monthly rate.",
-    "next": "Verify two units, fresh batteries, slope and threshold suitability, exact home timing and all-in charge. Test advertised price-beat terms.",
+    "status": "review",
+    "price": {
+      "currency": "USD",
+      "amount": 186,
+      "unit": "1 scooter · Dec 26 at 4 pm to Jan 1 at 8 pm · 7 billed days plus doorstep option, before tax",
+      "parts": {
+        "Rental": 127,
+        "Doorstep pickup / delivery": 59
+      }
+    },
+    "pro": "300 lb limit. Compact 39.5 × 19.5 in, 44 in turning radius. Heaviest section 34 lb. Costs $22 less than the Sport on identical form dates.",
+    "con": "Up to 6 miles on 12 Ah battery. Only 0.75 in anti-tip clearance. Dispatch, fit, thresholds, tax, holiday pickup and final location charge unconfirmed. Optional damage coverage $23.95.",
+    "next": "561-552-6639. Confirm indoor turning space, exact battery, model and handoff. Request fitting and demo after property clearance. Compare the Sport for more range or a 325 lb limit.",
     "checks": [
+      {
+        "kind": "calendar",
+        "checkedAt": "2026-12-26T17:13:00Z",
+        "url": "https://cjmobilityscooters.com/products/go-go-elite-traveller%C2%AE-4-wheel",
+        "note": "One unit selected Dec 26 at 16:00 to Jan 1 at 20:00. Seven billed days $127. Doorstep pickup / delivery +$59. Sum $186 before any tax, adjustments or optional insurance. No appointment or hold."
+      },
       {
         "kind": "source",
         "checkedAt": "2026-12-25T16:23:48Z",
@@ -384,8 +404,8 @@
     "product": "Beach wheelchair · Sebastian Street at A1A",
     "status": "quote",
     "price": null,
-    "pro": "Lifeguard station hours for beach wheelchair service 10 am–4:30 pm. Accessible showers and nearby parking.",
-    "con": "Separate from Beach Park South. Fee, reservation, transfer assistance, holidays and simultaneous availability are unconfirmed.",
+    "pro": "City lists reservations via Ocean Rescue, 954-828-4595. Sebastian Street station, 10 am–4:30 pm.",
+    "con": "Different from Beach Park South. Fee, transfer assistance, holiday availability and path to storage unverified.",
     "next": "Verify chair availability, any fee, assistance and return with Ocean Rescue at 954-828-4595. Plan transport to Sebastian and secure storage for the road device.",
     "checks": [
       {
@@ -418,6 +438,13 @@
         "checkedAt": "2026-12-25T16:24:32Z",
         "url": "https://www.visitlauderdale.com/accessibility/resources/",
         "note": "Independent review · Visit Lauderdale corroborates the Sebastian Street location, hours and assistance number. Confirm fee and chair availability.",
+        "review": "repeat"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.fortlauderdale.gov/Government/Departments/Human-Resources/Risk-Management/Accessibility/ADA-Accessibility-in-City-Parks",
+        "note": "The city explicitly lists the reservation number. Beach Park South has facilities but this service is at Sebastian Street.",
         "review": "repeat"
       }
     ]
@@ -594,7 +621,7 @@
     "price": {
       "currency": "USD",
       "amount": 250,
-      "unit": "2 scooters · bi-weekly tariff only, before transport",
+      "unit": "2 scooters · advertised “bi-weekly” rate · exact period unclear · transport extra",
       "hold": 1000,
       "parts": {
         "Unit one": 125,
@@ -648,6 +675,132 @@
         "checkedAt": "2026-12-25T16:22:33Z",
         "url": "https://scootaround.com/en/rental-cancellation-equipment-protection",
         "note": "Independent review · Optional motorized equipment protection costs $6 or $11 per device daily. For two over seven days, add $84 or $154. Cancellation protection costs $10 or $30 per item. Refund outcomes differ by plan and timing."
+      }
+    ]
+  },
+  {
+    "id": "birch-chair",
+    "vendor": "Hugh Taylor Birch State Park",
+    "modes": [
+      "ada-mobility-scooter"
+    ],
+    "product": "Ranger station beach wheelchair",
+    "status": "quote",
+    "price": null,
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.floridastateparks.org/parks-and-trails/hugh-taylor-birch-state-park/experiences-amenities",
+        "note": "State park lists a beach wheelchair at the ranger station.",
+        "review": "challenger"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.visitlauderdale.com/accessibility/resources/",
+        "note": "Regional accessibility resources corroborate the park option."
+      }
+    ],
+    "pro": "Second published beach chair site, same park as The Grove.",
+    "con": "Quantity, assistance, surface, day availability, fees and beach crossing unresolved. Separate from Beach Park South.",
+    "next": "Confirm transfer, sizing, opening, assistance and return to the ranger station."
+  },
+  {
+    "id": "sky-chair",
+    "vendor": "Sky Rentals",
+    "modes": [
+      "ada-mobility-scooter"
+    ],
+    "product": "Balloon-tire beach chair",
+    "status": "conflict",
+    "price": {
+      "currency": "USD",
+      "amount": 89,
+      "unit": "1 beach chair · 1 day before fees"
+    },
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://fortlauderdale.skyrentalsbeach.com/beachrentals/beach-wheelchair-rentals/",
+        "note": "Published daily rate.",
+        "review": "challenger"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://fortlauderdale.skyrentalsbeach.com/terms/",
+        "note": "Delivery scope inconsistent."
+      }
+    ],
+    "pro": "12-inch balloon tires. Three days model to $240.30 with advertised discount.",
+    "con": "Requires advance call. Territory terms omit Fort Lauderdale despite local advertising.",
+    "next": "Require delivery zone and assistance confirmation before pricing."
+  },
+  {
+    "id": "cj-sport-week",
+    "vendor": "CJ Mobility",
+    "modes": [
+      "ada-mobility-scooter"
+    ],
+    "product": "Pride Go-Go Sport · four wheels, one rider",
+    "status": "review",
+    "price": {
+      "currency": "USD",
+      "amount": 208,
+      "unit": "1 scooter · Dec 26 at 4 pm to Jan 1 at 8 pm · 7 billed days plus doorstep option, before tax",
+      "parts": {
+        "Rental": 149,
+        "Doorstep pickup / delivery": 59
+      }
+    },
+    "pro": "325 lb capacity. Up to 12 miles with a 150 lb rider per the table. Evening pickup avoids checkout. Compare the 52 in turning radius against 44 in for the Elite.",
+    "con": "Price from the selector plus its doorstep option. No dispatch guarantee. Location fees may vary. Optional damage insurance $23.95 per rental. Without coverage the terms assign repair costs beyond normal wear to the renter.",
+    "next": "561-552-6639. Verify local fee, stock and holiday pickup. Arrange a charged scooter, charger and hands-on demo with prior property clearance. Test stopping, turning, reversing and the dry threshold. No sand or water.",
+    "checks": [
+      {
+        "kind": "calendar",
+        "checkedAt": "2026-12-26T16:58:00Z",
+        "url": "https://cjmobilityscooters.com/products/pride-go-go-sport-4-wheel",
+        "note": "Quantity one. Selected Dec 26 16:00 to Jan 1 20:00. Price field showed 7 days / $149.00. Doorstep pickup / Delivery listed separately at +$59.00. $208 is the calculated sum. No address, reservation or payment."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T16:56:00Z",
+        "url": "https://cjmobilityscooters.com/pages/faq",
+        "note": "Broward home delivery. Confirm timing, distance fee and fit directly. Published delivery service does not verify a dispatch slot."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T17:13:00Z",
+        "url": "https://cjmobilityscooters.com/products/pride-go-go-sport-4-wheel",
+        "note": "Sport 43 × 20 in. The specifications table quotes 12 miles with a 150 lb rider, the introductory copy up to 12.75. Use the lower figure for comparison only. Actual range varies."
+      }
+    ]
+  },
+  {
+    "id": "scootaround-single-short",
+    "vendor": "Scootaround",
+    "modes": [
+      "ada-mobility-scooter"
+    ],
+    "product": "Transportable scooter for a short stay",
+    "status": "review",
+    "price": {
+      "currency": "USD",
+      "amount": 114,
+      "unit": "1 scooter · 1–3 days · residential base, delivery extra"
+    },
+    "pro": "Same published base for three days as for one. Transportable category lists 325 lb limit.",
+    "con": "Delivery and pickup separate. Wheel count and same-day availability for this home unverified.",
+    "next": "888-441-7575. Ask for a four-wheel unit, full price including pickup, demonstration, delivery timing and exact model.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T16:56:00Z",
+        "url": "https://scootaround.com/en/fort-lauderdale/",
+        "note": "Residential pricing, one transportable unit. The seven-day rate is $186 before delivery."
       }
     ]
   }

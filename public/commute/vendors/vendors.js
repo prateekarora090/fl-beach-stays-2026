@@ -8,21 +8,28 @@ const appendChoices = (id, choices) => {
   for (const [key, label] of Object.entries(choices)) el(id).add(new Option(label,key))
 }
 
+// Editorial examples only. Filters always search every record.
+const examples = ['cj-sport-week','carvelle-st-week','big-cat-hour','sobe-kick','jetskifl-sun','doctor-sun']
+
 function start(rows) {
   const records = new Map(rows.map(row => [row.id,row]))
   const selected = new Set((initial.get('compare') || '').split(',').filter(id => records.has(id)).slice(0,3))
   let single = initial.get('offer')
+  if (!records.has(single)) single=null
   let comparing = selected.size >= 2 && !single
+  let expanded = initial.get('list')==='all'
   appendChoices('mode', Object.fromEntries(Object.entries(modes).map(([id,name]) =>
     [id, `${name} (${rows.filter(r => r.modes.includes(id)).length})`])))
   appendChoices('kind', kinds)
   appendChoices('status', statuses)
   for (const key of fields) el(key).value = initial.get(key) || ''
 
+  el('search-panel').open=!comparing && !single && (expanded || fields.some(key=>el(key).value))
   function updateURL() {
     const query = new URLSearchParams()
     for (const key of fields) if (el(key).value) query.set(key, el(key).value)
     if (single) query.set('offer', single)
+    if (expanded && !single && !comparing && !query.size) query.set('list','all')
     if (comparing) query.set('compare', [...selected].join(','))
     history.replaceState(null, '', location.pathname + (query.size ? '?' + query : ''))
   }
@@ -41,7 +48,7 @@ function start(rows) {
       remove.setAttribute('aria-label', `Remove ${r.vendor} ${r.product} from comparison`)
       remove.onclick = () => {
         selected.delete(id)
-        if (selected.size < 2) comparing = false
+        if (selected.size < 2 && comparing) {comparing=false;expanded=true;el('search-panel').open=true}
         render()
       }
       panel.append(remove)
@@ -52,26 +59,34 @@ function start(rows) {
   }
   function render() {
     const filters = Object.fromEntries(fields.map(k => [k,el(k).value]))
-    const result = comparing ? [...selected].map(id => records.get(id)) :
+    const curated = !Object.values(filters).some(Boolean) && !expanded && !single && !comparing
+    el('show-more').hidden=!curated
+    el('show-more').textContent='Show all '+rows.length+' records'
+    document.body.classList.toggle('specific',!!single||comparing)
+    el('results').classList.toggle('single',!!single)
+    const result = curated ? examples.map(id=>records.get(id)).filter(Boolean) : comparing ? [...selected].map(id => records.get(id)) :
       single ? [records.get(single)].filter(Boolean) : filterRows(rows, filters)
     const count = new Set(result.map(r => r.vendor)).size
     el('count').textContent = `${result.length} of ${rows.length} records · ${count} ${count === 1 ? 'provider or access point' : 'providers or access points'}`
+    if(curated) el('count').textContent='Six examples · '+rows.length+' searchable records'
     const mode = filters.mode
-    el('modeLink').innerHTML = single ? ' · <a href="./">All offers</a>' :
-      mode && !comparing ? ` · <a href="../#opt-${related[mode] || mode}">Related guide</a>` : ''
+    el('modeLink').innerHTML = single ? ' · <a href="?list=all">All offers</a>' :
+      mode && !comparing ? ` · <a href="../#${['mini-boat','paddle'].includes(mode)?'other-water':'opt-'+(related[mode]||mode)}">Related guide</a>` : ''
     el('results').classList.toggle('compare', comparing)
-    el('results').innerHTML = !result.length ? '<p>No matching records. Reset filters to see all offers.</p>' :
+    el('results').innerHTML = !result.length ? '<p>No matches. Clear a filter or reset to see the starting examples.</p>' :
       comparing ? comparison(result) : result.map(r => card(r,selected)).join('')
-    el('hint').hidden = comparing
-    if (single && result.length) el('results').querySelector('details').open = true
+    el('hint').hidden = comparing || !!single
+    if (single && result.length) el('results').querySelector('details.terms').open = true
     showSelection()
     updateURL()
   }
+  el('show-more').onclick=()=>{expanded=true;render();el('count').scrollIntoView({block:'center'})}
   el('filters').onsubmit = e => e.preventDefault()
   el('filters').oninput = () => { single = null; comparing = false; render() }
   el('filters').onreset = e => {
     e.preventDefault()
     selected.clear()
+    expanded=false
     single = null
     comparing = false
     for (const key of fields) el(key).value = ''
@@ -87,6 +102,8 @@ function start(rows) {
   el('compare').onclick = () => {
     single = null
     comparing = !comparing
+    if(!comparing)expanded=true
+    el('search-panel').open=!comparing
     render()
     el('selection').scrollIntoView({block:'start'})
   }

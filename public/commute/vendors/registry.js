@@ -22,10 +22,12 @@ export const modes = {
   'uber-baby-delivery': 'Rides and delivery',
   'brightline-waymo': 'Rail and onward rides',
   'standard-jetski': 'Jet Skis',
+  'mini-boat': 'Mini powerboats',
+  paddle: 'Kayaks, canoes, boards and water bikes',
   dock: 'Dock access and storage',
   'jet-car': 'Jet cars',
   'seadoo-switch': 'Sea-Doo Switch',
-  'self-drive-pontoon': 'Self-drive pontoons',
+  'self-drive-pontoon': 'Self-drive pontoons and other boats',
   'group-charter': 'Captained group boats',
   'ecoboats-captained': 'Electric boat tours'
 }
@@ -34,6 +36,8 @@ export const related = {
   'group-charter': 'self-drive-pontoon',
   'airport-van': 'vip-sprinter-13seat',
   'group-van': 'minivan-7seat',
+  'mini-boat': 'self-drive-pontoon',
+  paddle: 'ecoboats-captained',
   dock: 'standard-jetski'
 }
 export const statuses = {
@@ -64,7 +68,7 @@ export function checkedAt(at) {
 }
 export function priceLabel(price) {
   if (!price) return 'Price unknown'
-  return money(price.amount) + (price.max == null ? '' : '–' + money(price.max))
+  return (price.minimum ? 'From ' : '') + money(price.amount) + (price.max == null ? '' : '–' + money(price.max))
 }
 export function evidenceCount(row) {
   return row.checks.filter(check => check.checkedAt).length
@@ -83,6 +87,29 @@ export function ordered(rows) {
   return [...rows].sort((a,b) => rank.indexOf(a.status) - rank.indexOf(b.status) ||
     a.vendor.localeCompare(b.vendor, 'en') || a.id.localeCompare(b.id))
 }
+// Named offers only. Generic examples must never imply a guaranteed unit.
+const pictureGroups = [
+  [['cj-mobility'],'gear/elite.jpg','CJ · Go-Go Elite Traveller'],
+  [['cj-sport-week'],'gear/pride.jpg','CJ · Pride Go-Go Sport'],
+  [['mobimed-portable'],'gear/portable.webp','MobiMed · portable model shown'],
+  [['carvelle-st','carvelle-st-week'],'gear/beaumont.webp','Carvelle · Beaumont ST'],
+  [['big-cat-hour','big-cat-trial','big-cat-electric'],'gear/bigcat.webp','Big Cat · rental fleet'],
+  [['ezebike-trial','ezebike-monday','ezebike-monday-four','ezebike-four','ezebike-day','ezebike-tuesday','ezebike-tuesday-four','ezebike-sun-pair','ezebike-sun-four','ezebike-mid-pair','ezebike-mid-four'],'photos/ebike_ezebike_ftl.jpg','EzeBike · example from vendor'],
+  [['sobe-kick','cloud-kick'],'photos/kick_segway_max.jpg','Standing scooter example · model unknown'],
+  [['cloud-manual'],'gear/manual.webp','Cloud #355 · manual model shown'],
+  [['cloud-seated'],'gear/seated.webp','Cloud #433 · seated model shown'],
+  [['jetskifl-sun','jetskifl-sun-am','jetskifl-sat','jetskifl-pair','jetskifl-tue','jetskifl-tue-double','jetskifl-tue-four'],'photos/jetski_ftl_1.jpg','Jet Ski FL · GalleryONE rear dock'],
+  [['blue-moon-sun','blue-moon-tue','blue-moon-hour','blue-moon-90'],'gear/blue.jpg','Blue Moon · tour example, route varies'],
+  [['doctor-sun','doctor-sun-noon','doctor-sun-half','doctor-sun-noon-half','doctor-tue','doctor-ocean','doctor-tue-four'],'gear/ocean.jpg','Doctor Jetski · promotional image']
+]
+const offerPictures = new Map(pictureGroups.flatMap(([ids,src,label])=>ids.map(id=>[id,{src,label}])))
+export function offerPhoto(id) {
+  const pic=offerPictures.get(id)
+  if(!pic)return ''
+  const url='../'+pic.src
+  return `<figure class="offer-photo"><img loading="lazy" src="${url}" alt="${pic.label}"><figcaption>${pic.label}</figcaption></figure>`
+}
+
 export async function loadRows() {
   const blocks = await Promise.all(files.map(async file => {
     const res = await fetch(new URL('../data/vendors/' + file + '.json', import.meta.url))

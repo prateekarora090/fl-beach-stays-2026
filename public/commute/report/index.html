@@ -20,7 +20,7 @@
   </div>
   <form id="planner" aria-label="Trip settings">
     <label>Destination<select id="to"></select></label>
-    <label>Traveling with<select id="profile"><option value="pair">Two adults, no driver</option><option value="stroller">A stroller</option><option value="mobility">A mobility aid</option><option value="group">All ten together</option></select></label>
+    <label>Travelers and mode<select id="profile"><option value="pair">Two adults · pedal bikes</option><option value="ebike">Two adults · e-bikes</option><option value="walk">Two adults · walking</option><option value="stroller">A stroller</option><option value="mobility">A mobility aid</option><option value="group">All ten together</option></select></label>
     <label>Trip date<select id="date"></select></label>
   </form>
   <p id="loading" role="status">Loading the local routes, timetables and offers…</p>
@@ -30,8 +30,7 @@
   <section id="road"></section>
   <details class="vendors" id="comparisons">
     <summary>Compare transport and prices</summary>
-    <div class="section-head"><div><p class="label">Vendor comparison</p><h2>Which offers are worth a closer look?</h2></div><a href="../vendors/">All offers ↗</a></div>
-    <label class="choose-lane">Show offers for <select id="lanes"></select></label>
+    <div class="section-head"><label class="choose-lane">Compare <select id="lanes"></select></label><a href="../vendors/">All offers ↗</a></div>
     <div id="offers" aria-live="polite"></div>
   </details>
   <details id="checks"><summary>Sources and open questions</summary><section id="review"></section></details>

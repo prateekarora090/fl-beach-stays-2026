@@ -1,6 +1,6 @@
 import { modes, related } from './vendors/registry.js'
 import { OPTIONS, ALL_PHOTOS } from './data/commute-data.js'
-import { answers } from './answers.js'
+import { answers, notes } from './answers.js?v=weekend3'
 
 import {
   ROSTER,
@@ -27,6 +27,7 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': 
 
 const FILTERS = [
   { id: 'all', label: 'All Options' },
+  { id: 'rider', label: 'Ride yourself · check rental terms' },
   { id: 'no-license', label: 'Walk or ride as a passenger' },
   { id: 'older-adults', label: '♿ Older Adults / Sidewalk' },
   { id: 'multi-person', label: '👨‍👩‍👧‍👦 Multi-Person (2–13 Pax)' },
@@ -42,7 +43,8 @@ let lbIndex = 0
 let pendingVoteOptionId = null
 
 function optionMatches(opt) {
-  if (activeFilter === 'no-license' ? !carFree.has(opt.id) : activeFilter !== 'all' && !opt.categories.includes(activeFilter)) return false
+  const selected = activeFilter === 'rider' ? riders : activeFilter === 'no-license' ? carFree : null
+  if (selected ? !selected.has(opt.id) : activeFilter !== 'all' && !opt.categories.includes(activeFilter)) return false
   if (searchQuery) {
     const q = searchQuery.toLowerCase()
     const hay = [
@@ -74,32 +76,7 @@ function renderPhotosGrid(photos, optionName) {
   `
 }
 
-// Keep the original photos, individual mode links and voting IDs. The longer
-// research and superseded estimates stay in the repository, outside the trip advice.
-const notes = {
-  'walking-mango-key': 'Use Holiday Drive for sand or the park farther north for facilities. The Surf Club entrance is private.',
-  'laudergo-transit': 'Route 40 crosses the bridge to Harbor Shops. Beach Link is free at designated stops. Circuit pickup at the house is unconfirmed.',
-  'water-taxi-f5': 'Walk to F5 at Pier 66 for Marina Village, Las Olas or GalleryONE. Allow for waiting and boarding.',
-  'uber-baby-delivery': 'Use a cab or rideshare for heavier loads. A ride category alone cannot guarantee an appropriate child seat.',
-  'kick-scooter': 'WOW requires a car license. Greetwell uses the same supplier. No suitable local pair is confirmed.',
-  'seated-scooter': 'A seat alone does not establish the vehicle class or who may rent it. An eligible local model has not been established.',
-  'stepthrough-ebike': 'Useful for longer trips with confident adult riders. The beach approach includes street riding or dismounts. Compare pedal bikes too.',
-  'moped-ebike': 'Working pedals, motor power and class matter. An electric moped can have different licensing requirements.',
-  'cargo-ebike': 'No specific rental with an appropriate child seat and weight limits has been verified. Prefer walking with the stroller.',
-  'electric-trike': 'Availability, width and the turning space needed on the return are unresolved. Three wheels do not provide traffic separation.',
-  'surrey-3rider': 'Treat this as an outing within a rental area. Road access from the house has not been established.',
-  'ada-mobility-scooter': 'For paved travel, match the device to the rider and route. A beach wheelchair is a separate service at Sebastian Street.',
-  'standard-jetski': 'GalleryONE showed timed rentals on the Intracoastal. Marriott showed no availability. See the jet-ski answer above for totals.',
-  'seadoo-switch': 'This is a boat. Capacity and operator requirements depend on the actual model and the rental agreement.',
-  'self-drive-pontoon': 'Confirm capacity including the child, the allowed route and boating credentials. A captained charter is another option.',
-  'jet-car': 'A recreational watercraft. Riding limits and eligibility depend on the operator.',
-  'golf-cart-6seat': 'A street-legal low-speed vehicle requires a licensed driver. Six seats split the group. The Prime agreement excludes state roads.',
-  'blue-moke-4seat': 'Requires a qualified driver. Check vehicle class and route restrictions. Four seats limit its value for this group.',
-  'minivan-7seat': 'Seven seats leave three people needing other transport. Compare a larger self-drive van if there is a qualified driver.',
-  'vip-sprinter-13seat': 'A chauffeured alternative for all ten. Luggage room, a suitable rear-facing seat and total waiting costs remain open.',
-  'ecoboats-captained': 'A captained outing avoids needing a family operator. Verify route and child policies for a particular boat.',
-  'brightline-waymo': 'For a regional trip, include the ride to the station and the connection at the other end.'
-}
+const riders = new Set(['stepthrough-ebike','electric-trike','cargo-ebike','kick-scooter','ada-mobility-scooter','surrey-3rider','standard-jetski','seadoo-switch','self-drive-pontoon','jet-car'])
 const carFree = new Set(['walking-mango-key','laudergo-transit','water-taxi-f5','uber-baby-delivery','vip-sprinter-13seat','ecoboats-captained','brightline-waymo'])
 const photoCaption = p => {
   if (p.src.includes('/map_')) return 'Archived illustration · routes and availability have changed'
@@ -230,6 +207,7 @@ function renderApp() {
     <div class="more">
       <details id="options">
         <summary>Explore all transport options</summary>
+        <p><a href="vendors/?mode=pedal-bike">Pedal bikes</a> · <a href="#other-water">Mini-boats and kayaks</a> · <a href="#docks">Docks</a>. These have separate comparisons. The filters below cover the original 22 voting options.</p>
         <section class="filter-dock" aria-label="Filter commute options">
       <div class="filter-row">
         ${FILTERS.map(f => `
@@ -237,7 +215,7 @@ function renderApp() {
         `).join('')}
       </div>
       <div class="search-row">
-        <input type="search" id="search-input" class="search-input" value="${esc(searchQuery)}" aria-label="Search transport options" placeholder="Search by activity or vendor">
+        <input type="search" id="search-input" class="search-input" value="${esc(searchQuery)}" aria-label="Search transport options" placeholder="Search the 22 voting options">
         <div class="voter-status-bar">
           <span id="visible-count">Showing <strong>${visibleCount}</strong> of ${OPTIONS.length} options</span>
           <button type="button" id="btn-reset-filter" class="btn-secondary" style="padding:5px 10px;font-size:12.5px;display:${activeFilter !== 'all' || searchQuery ? 'inline-flex' : 'none'};">Reset filters</button>
@@ -250,7 +228,7 @@ function renderApp() {
       </div>
     </section>
         <div class="options-stack">
-          ${[...OPTIONS].sort((a,b) => Number(carFree.has(b.id))-Number(carFree.has(a.id))).map(renderOptionCard).join('')}
+          ${[...OPTIONS].sort((a,b) => Number(riders.has(b.id))-Number(riders.has(a.id))).map(renderOptionCard).join('')}
         </div>
         <details id="objective-ledger">
           <summary>Earlier sketches and dock photos</summary>
@@ -292,6 +270,10 @@ function showLinkedSection() {
   target.scrollIntoView({block:'start',behavior:'instant'})
 }
 window.addEventListener('hashchange',showLinkedSection)
+document.addEventListener('click',event=>{
+  const href = event.target.closest('a[href^="#"]')?.getAttribute('href')
+  if (href && href === location.hash) showLinkedSection()
+})
 
 function openLightbox(items, startIndex = 0) {
   lbItems = items && items.length ? items : ALL_PHOTOS
@@ -478,18 +460,29 @@ function bindVoteBoardEvents() {
   document.querySelectorAll('#vote-mount [data-vote-opt]').forEach(btn => {
     btn.addEventListener('click', () => handleVoteClick(btn.dataset.voteOpt))
   })
+  async function copyVote(value,success) {
+    const status = document.getElementById('vote-copy-status')
+    try {
+      await navigator.clipboard.writeText(value)
+      if (status) status.textContent = success
+    } catch {
+      if (status) status.textContent = 'Copy blocked. Select the text below to copy it manually.'
+      const box = document.createElement('textarea')
+      box.readOnly = true
+      box.setAttribute('aria-label', 'Text to copy')
+      box.value = value
+      status?.append(box)
+      box.select()
+    }
+  }
   document.getElementById('btn-copy-vote-msg')?.addEventListener('click', async () => {
     const v = getActiveVoter()
     const text = v ? formatMemberVoteMessage(v.id, OPTIONS) : `See all 42 Mango Key Fort Lauderdale commute photos & add your votes: ${shareVoteUrl('#vote')}`
-    try { await navigator.clipboard.writeText(text) } catch {}
-    const st = document.getElementById('vote-copy-status')
-    if (st) st.textContent = 'Copied vote summary + link!'
+    await copyVote(text, 'Copied vote summary and link')
   })
   document.getElementById('btn-copy-vote-url')?.addEventListener('click', async () => {
     const url = shareVoteUrl('#vote')
-    try { await navigator.clipboard.writeText(url) } catch {}
-    const st = document.getElementById('vote-copy-status')
-    if (st) st.textContent = 'Copied shareable ?votes= URL!'
+    await copyVote(url, 'Copied voting link')
   })
   document.getElementById('btn-import-votes')?.addEventListener('click', () => {
     const ta = document.getElementById('vote-import-text')
