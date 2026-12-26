@@ -6,7 +6,7 @@ Start with [the trip handoff](COMMUTE_HANDOFF.md) and the [mode guide](https://p
 
 Read the [requirements](COMMUTE_TODAY.md) first. Check [mobility](research/today-mobility.md), [land](research/today-land.md) and [water](research/today-water.md) for superseded quotes. Compare `cj-mobility`, `cj-sport-week`, `scootaround` for one scooter and `jetskifl-sun`, `doctor-sun`, `blue-moon-sun` for two skis. Keep dispatch, a priced form, an eligibility response and a reservation distinct. Report specific outcomes without publishing private correspondence.
 
-[Current evidence and corrections](research/three-answers.md) supersede the earlier beach and jet-ski assumptions. The Dec 26 guide covers 22 destinations, 52 comparisons and 364 records in 29 categories. A provider can have several products or party sizes. The directory starts with six examples. Open all records or search by name for alternatives.
+[Current evidence and corrections](research/three-answers.md) supersede the earlier beach and jet-ski assumptions. The Dec 26 guide covers 22 destinations, 55 comparisons and 369 records in 29 categories. A provider can have several products or party sizes. The directory starts with six examples. Open all records or search by name for alternatives.
 
 | What to reproduce | Starting records | Evidence that would change the decision |
 | --- | --- | --- |

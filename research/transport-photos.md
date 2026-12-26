@@ -4,6 +4,7 @@ Images from public listings reviewed Dec 26, 2026. Photos identify categories or
 
 | Guide image | Source and use |
 | --- | --- |
+| go-chair.jpg | [CJ Mobility](https://cjmobilityscooters.com/products/pride-go-chair%C2%AE) · separate joystick power wheelchair |
 | elite.jpg | [CJ Mobility](https://cjmobilityscooters.com/products/go-go-elite-traveller%C2%AE-4-wheel) · Elite Traveller four-wheel |
 | pride.jpg | [CJ Mobility](https://cjmobilityscooters.com/products/pride-go-go-sport-4-wheel) · Pride Go-Go Sport four-wheel |
 | portable.webp | [MobiMed](https://www.mobimedrentals.com/product/portable-4-wheel-scooter-rental-fort-lauderdale/) · portable model shown |

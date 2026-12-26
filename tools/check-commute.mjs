@@ -79,6 +79,19 @@ for(const [milestone,key] of [['pickup','pickup'],['trial','trial'],['lastDelive
 assert.equal(decisionTime(Date.parse('2026-12-26T18:39:59Z')).upcoming,true)
 assert.match(decisionTime(Date.parse('2026-12-26T18:40:00Z')).alert[1],/no voluntary refund/)
 assert.equal(decisionTime(Date.parse('2027-01-02T15:00:00Z')).closed,true)
+for(const [kind,one] of [['elite','cj-mobility'],['sport','cj-sport-week']]){
+  const pair=offer('cj-'+kind+'-pair'),split=offer('cj-'+kind+'-split')
+  assert.equal(pair.price.amount,2*offer(one).price.amount-59)
+  assert.equal(split.price.amount,pair.price.amount+59)
+  assert.ok(split.price.unit.includes('Sun Dec 27 at 8 am'))
+  for(const row of [pair,split,offer(one),offer('cj-go-chair')]){
+    assert.ok(intro.includes('vendors/?offer='+row.id+'">$'+row.price.amount),row.id)
+    assert.ok(row.checks.some(c=>c.url.endsWith('terms-of-service')))
+  }
+}
+assert.equal(guideTarget('seated-scooter'),'seated-433')
+assert.equal(decisionTime(Date.parse('2026-12-27T13:00:00Z')).elapsed.secondScooter,true)
+assert.ok(intro.includes('Limited walking · no pedals')&&intro.includes('Two wheels, saddle and pedals'))
 const overnight=offer('ezebike-day')
 assert.equal(overnight.status,'conflict')
 assert.equal(250-overnight.price.amount,34)

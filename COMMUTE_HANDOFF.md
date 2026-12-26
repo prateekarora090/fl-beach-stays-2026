@@ -4,11 +4,12 @@
 
 **What matters** — People should be able to get coffee, reach a public beach, have a meal, pick up groceries or take a short break on the water while others work or stay home. For each trip, ask who can go independently, what changes with a stroller or mobility aid, and how they get back. A quick solo ride and a trip with the whole group answer different questions.
 
-## Weekend handoff · Dec 26, 2026 at 12:36 pm ET
+## Weekend handoff · Dec 26, 2026 at 1:02 pm ET
 
-[Decision requirements](COMMUTE_TODAY.md) · [One mobility scooter](research/today-mobility.md) · [Pedal, electric and recreational](research/today-land.md) · [Timed water rides](research/today-water.md) · [Photo credits](research/transport-photos.md). These findings supersede earlier estimates for the same dates.
+[Decision requirements](COMMUTE_TODAY.md) · [Mobility aids and split deliveries](research/today-mobility.md) · [Pedal, electric and recreational](research/today-land.md) · [Timed water rides](research/today-water.md) · [Photo credits](research/transport-photos.md). These findings supersede earlier estimates for the same dates.
 
 - Start at [today.js](public/commute/today.js). Six photo cards put the action, quantity, duration and blocker together. The [registry](public/commute/vendors/registry.js) links offer IDs to equipment photos in comparisons. Keep captions specific about examples. Verify price scope in both places.
+- Compare #scooter-prices for single or separate visits, #wheelchair-fit for transfer and control considerations, #ezebike for a bicycle with a saddle, and #seated-433 for a recreational two-wheeler. The mobility pair estimates assume one or two $59 fees. The Sunday selector accepted 8 am but only dispatch can guarantee it. CJ weekend starts are nonrefundable once paid.
 - CJ’s form priced one four-wheel scooter for seven billed days including doorstep service at $186 for the Elite or $208 for the Sport before extras. No dispatch or vendor clearance. MobiMed blocks Dec 26 and 27 online. Bike Dude reported full. Carvelle for multiple days, Big Cat for a short trial. SOBE offered pickup in Miami Beach only.
 - EzeBike offered Saturday delivery from 5 pm with the 24-hour rental. No passport or road license requested for that inquiry. Unclear if 750 W is rated or peak. See #ezebike and ezebike-day. Verify class labels and approved property access.
 - GalleryONE, Sunday 1:40 pm. Passport eligibility with boating proof confirmed for the inquiry. Repriced at 12:03 and 12:28 pm. The $322.50 pair plus two $10 tests and $10 bus fares totals $352.50, plus $600 security. This is a closed-area outing. No closer matched launch. No reservations or payments.
@@ -20,9 +21,9 @@
 | Page | Current behavior | Where to edit |
 | --- | --- | --- |
 | [Photo guide](https://prateekarora090.github.io/fl-beach-stays-2026/commute/) | Start here. Open a picture for actions, sources and alternatives. Expand for evidence, 22 modes, photos and the separate vote. | [Answers](public/commute/answers.js), [evidence and corrections](research/three-answers.md), [mode notes](public/commute/commute.js), [styles](public/commute/commute.css) |
-| [Trip planner](https://prateekarora090.github.io/fl-beach-stays-2026/commute/report/) | Choose destination, party and date. Check both directions and open one of 52 comparisons. | [Report](public/commute/report/), [destinations](public/commute-map/places.js), [schedules and offers](public/commute/data/), [initial research](research/p0/) |
+| [Trip planner](https://prateekarora090.github.io/fl-beach-stays-2026/commute/report/) | Choose destination, party and date. Check both directions and open one of 55 comparisons. | [Report](public/commute/report/), [destinations](public/commute-map/places.js), [schedules and offers](public/commute/data/), [initial research](research/p0/) |
 | [Route map](https://prateekarora090.github.io/fl-beach-stays-2026/commute-map/) | 22 destinations. Walk, ADA scooter, e-bike / e-trike and pedal bike. Filter stops, select routes and view 12 historical road photos on 10 segments. Water Taxi filters stops only. | [Map](public/commute-map/index.html) with [shared route data](public/commute-map/places.js). Keep these two files together. Routes are precomputed. |
-| [Vendor comparison](https://prateekarora090.github.io/fl-beach-stays-2026/commute/vendors/) | Six examples open by default. Show all 364 records, search, filter by mode, status and evidence, share a single offer or compare up to three. | [Offer files](public/commute/data/vendors/), [UI and mode IDs](public/commute/vendors/), [schema, review process and open work](COMMUTE_RESEARCH.md) |
+| [Vendor comparison](https://prateekarora090.github.io/fl-beach-stays-2026/commute/vendors/) | Six examples open by default. Show all 369 records, search, filter by mode, status and evidence, share a single offer or compare up to three. | [Offer files](public/commute/data/vendors/), [UI and mode IDs](public/commute/vendors/), [schema, review process and open work](COMMUTE_RESEARCH.md) |
 
 The archived PNGs and old estimates in `commute-data.js` predate the route corrections. Use the current map, registry and [source notes](research/three-answers.md) for decisions. Keep the original planner at `/` and approved lodging guide at `/family/` separate.
 

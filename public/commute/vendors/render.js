@@ -1,4 +1,4 @@
-import { offerPhoto, modes, statuses, kinds, money, checkedAt, priceLabel, evidenceCount } from './registry.js?v=weekend4'
+import { offerPhoto, modes, statuses, kinds, money, checkedAt, priceLabel, evidenceCount } from './registry.js?v=mobility5'
 
 const esc = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'}[c]))
 

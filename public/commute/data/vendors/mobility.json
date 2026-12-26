@@ -288,7 +288,7 @@
     "modes": [
       "ada-mobility-scooter"
     ],
-    "product": "Go-Go Elite Traveller four-wheel",
+    "product": "Elite Traveller · four-wheel mobility aid for limited walking",
     "status": "review",
     "price": {
       "currency": "USD",
@@ -300,9 +300,34 @@
       }
     },
     "pro": "300 lb limit. Compact 39.5 × 19.5 in, 44 in turning radius. Heaviest section 34 lb. Costs $22 less than the Sport on identical form dates.",
-    "con": "Up to 6 miles on 12 Ah battery. Only 0.75 in anti-tip clearance. Dispatch, fit, thresholds, tax, holiday pickup and final location charge unconfirmed. Optional damage coverage $23.95.",
+    "con": "Nonrefundable once paid for this weekend start. Up to 6 miles on 12 Ah battery. Only 0.75 in anti-tip clearance. Dispatch, fit, thresholds, tax, holiday pickup and final location charge unconfirmed. Optional damage coverage $23.95.",
     "next": "561-552-6639. Confirm indoor turning space, exact battery, model and handoff. Request fitting and demo after property clearance. Compare the Sport for more range or a 325 lb limit.",
     "checks": [
+      {
+        "kind": "calendar",
+        "checkedAt": "2026-12-26T18:01:00Z",
+        "url": "https://cjmobilityscooters.com/products/go-go-elite-traveller%C2%AE-4-wheel",
+        "note": "Form recheck. Dec 26 at 4 pm through Jan 1 at 8 pm. Seven billed days at $127 plus $59 doorstep service. No address, payment or booking.",
+        "review": "repeat"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T18:02:00Z",
+        "url": "https://cjmobilityscooters.com/policies/terms-of-service",
+        "note": "Payment at booking. Section 3.2 makes cancellation inside 48 hours or after delivery nonrefundable. Missed service may incur $50. Return charged. Obtain specific trial or exchange terms in writing."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T18:02:00Z",
+        "url": "https://cjmobilityscooters.com/pages/faq",
+        "note": "Trial options and 24/7 home deliveries advertised. Fees depend on location. No promise of a free doorstep fitting or a particular time."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T18:02:00Z",
+        "url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=33789",
+        "note": "Functional criteria for a seated mobility scooter include transferring safely, using tiller steering and remaining seated with stability. Use for fit questions only. No coverage judgment."
+      },
       {
         "kind": "calendar",
         "checkedAt": "2026-12-26T17:13:00Z",
@@ -744,7 +769,7 @@
     "modes": [
       "ada-mobility-scooter"
     ],
-    "product": "Pride Go-Go Sport · four wheels, one rider",
+    "product": "Sport · four-wheel mobility aid for limited walking",
     "status": "review",
     "price": {
       "currency": "USD",
@@ -756,9 +781,34 @@
       }
     },
     "pro": "325 lb capacity. Up to 12 miles with a 150 lb rider per the table. Evening pickup avoids checkout. Compare the 52 in turning radius against 44 in for the Elite.",
-    "con": "Price from the selector plus its doorstep option. No dispatch guarantee. Location fees may vary. Optional damage insurance $23.95 per rental. Without coverage the terms assign repair costs beyond normal wear to the renter.",
+    "con": "Nonrefundable once paid for this weekend start. Price from the selector plus its doorstep option. No dispatch guarantee. Location fees may vary. Optional damage insurance $23.95 per rental. Without coverage the terms assign repair costs beyond normal wear to the renter.",
     "next": "561-552-6639. Verify local fee, stock and holiday pickup. Arrange a charged scooter, charger and hands-on demo with prior property clearance. Test stopping, turning, reversing and the dry threshold. No sand or water.",
     "checks": [
+      {
+        "kind": "calendar",
+        "checkedAt": "2026-12-26T18:00:00Z",
+        "url": "https://cjmobilityscooters.com/products/pride-go-go-sport-4-wheel",
+        "note": "Form recheck. Dec 26 at 4 pm through Jan 1 at 8 pm. Seven billed days at $149 plus $59 doorstep service. No address, payment or booking.",
+        "review": "repeat"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T18:02:00Z",
+        "url": "https://cjmobilityscooters.com/policies/terms-of-service",
+        "note": "Payment at booking. Section 3.2 makes cancellation inside 48 hours or after delivery nonrefundable. Missed service may incur $50. Return charged. Obtain specific trial or exchange terms in writing."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T18:02:00Z",
+        "url": "https://cjmobilityscooters.com/pages/faq",
+        "note": "Trial options and 24/7 home deliveries advertised. Fees depend on location. No promise of a free doorstep fitting or a particular time."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T18:02:00Z",
+        "url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=33789",
+        "note": "Functional criteria for a seated mobility scooter include transferring safely, using tiller steering and remaining seated with stability. Use for fit questions only. No coverage judgment."
+      },
       {
         "kind": "calendar",
         "checkedAt": "2026-12-26T16:58:00Z",
@@ -801,6 +851,263 @@
         "checkedAt": "2026-12-26T16:56:00Z",
         "url": "https://scootaround.com/en/fort-lauderdale/",
         "note": "Residential pricing, one transportable unit. The seven-day rate is $186 before delivery."
+      }
+    ]
+  },
+  {
+    "id": "cj-sport-pair",
+    "vendor": "CJ Mobility",
+    "modes": [
+      "ada-mobility-scooter"
+    ],
+    "product": "Sport · two four-wheel mobility scooters together",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 357,
+      "unit": "2 scooters · Sat Dec 26 at 4 pm to Fri Jan 1 at 8 pm · 7 billed days each · estimate before tax",
+      "parts": {
+        "Two rentals": 298,
+        "Doorstep option shown once": 59
+      }
+    },
+    "pro": "Both devices available for use on the first day if dispatched. A shared visit could save $59 vs separate fees.",
+    "con": "One service fee assumed from the form. Final local fee and stock unconfirmed. No refund after payment for this start. Damage coverage optional at $47.90 for both.",
+    "next": "Ask CJ for a fitting for both riders before payment, the all-in price, permission to decline a unit and an approved handoff.",
+    "checks": [
+      {
+        "kind": "calendar",
+        "checkedAt": "2026-12-26T18:00:00Z",
+        "url": "https://cjmobilityscooters.com/products/pride-go-go-sport-4-wheel",
+        "note": "Quantity two. Form showed $149 per rental × 2 plus a displayed $59 doorstep option. Coverage doubled from $23.95 to $47.90. The displayed doorstep fee stayed at $59. This estimate adds those components, without coverage. No checkout completed."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T18:02:00Z",
+        "url": "https://cjmobilityscooters.com/policies/terms-of-service",
+        "note": "Payment at booking. Section 3.2 makes cancellation inside 48 hours or after delivery nonrefundable. Missed service may incur $50. Return charged. Obtain specific trial or exchange terms in writing."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T18:02:00Z",
+        "url": "https://cjmobilityscooters.com/pages/faq",
+        "note": "Trial options and 24/7 home deliveries advertised. Fees depend on location. No promise of a free doorstep fitting or a particular time."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T18:02:00Z",
+        "url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=33789",
+        "note": "Functional criteria for a seated mobility scooter include transferring safely, using tiller steering and remaining seated with stability. Use for fit questions only. No coverage judgment."
+      }
+    ]
+  },
+  {
+    "id": "cj-sport-split",
+    "vendor": "CJ Mobility",
+    "modes": [
+      "ada-mobility-scooter"
+    ],
+    "product": "Sport · two scooters in separate visits",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 416,
+      "unit": "2 scooters · Sat Dec 26 at 4 pm (7 billed days) + Sun Dec 27 at 8 am (6 billed days) · both through Fri Jan 1 at 8 pm · estimate",
+      "parts": {
+        "First scooter": 149,
+        "Second scooter": 149,
+        "Two assumed service fees": 118
+      }
+    },
+    "pro": "One Saturday fitting allows a separate decision for the second rider. The Sunday selector accepted 8 am.",
+    "con": "Two independent estimates, assuming $59 per visit. No guaranteed Sunday delivery or stock. Before tax, extras or adjustments. Nonrefundable once paid for these starts.",
+    "next": "Request the second unit later Saturday or a written Sunday 8–9 am arrival guarantee before relying on split service. Confirm pickup for both.",
+    "checks": [
+      {
+        "kind": "calendar",
+        "checkedAt": "2026-12-26T18:01:00Z",
+        "url": "https://cjmobilityscooters.com/products/pride-go-go-sport-4-wheel",
+        "note": "One unit Sunday Dec 27 at 8 am to Jan 1 at 8 pm. Six billed days, $149 plus $59. The website accepted the start time. No timed commitment."
+      },
+      {
+        "kind": "calendar",
+        "checkedAt": "2026-12-26T18:00:00Z",
+        "url": "https://cjmobilityscooters.com/products/pride-go-go-sport-4-wheel",
+        "note": "Form recheck. Dec 26 at 4 pm through Jan 1 at 8 pm. Seven billed days at $149 plus $59 doorstep service. No address, payment or booking.",
+        "review": "repeat"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T18:02:00Z",
+        "url": "https://cjmobilityscooters.com/policies/terms-of-service",
+        "note": "Payment at booking. Section 3.2 makes cancellation inside 48 hours or after delivery nonrefundable. Missed service may incur $50. Return charged. Obtain specific trial or exchange terms in writing."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T18:02:00Z",
+        "url": "https://cjmobilityscooters.com/pages/faq",
+        "note": "Trial options and 24/7 home deliveries advertised. Fees depend on location. No promise of a free doorstep fitting or a particular time."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T18:02:00Z",
+        "url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=33789",
+        "note": "Functional criteria for a seated mobility scooter include transferring safely, using tiller steering and remaining seated with stability. Use for fit questions only. No coverage judgment."
+      }
+    ]
+  },
+  {
+    "id": "cj-elite-pair",
+    "vendor": "CJ Mobility",
+    "modes": [
+      "ada-mobility-scooter"
+    ],
+    "product": "Elite Traveller · two four-wheel mobility scooters together",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 313,
+      "unit": "2 scooters · Sat Dec 26 at 4 pm to Fri Jan 1 at 8 pm · 7 billed days each · estimate before tax",
+      "parts": {
+        "Two rentals": 254,
+        "Doorstep option shown once": 59
+      }
+    },
+    "pro": "Both devices available for use on the first day if dispatched. A shared visit could save $59 vs separate fees.",
+    "con": "One service fee assumed from the form. Final local fee and stock unconfirmed. No refund after payment for this start. Damage coverage optional at $47.90 for both.",
+    "next": "Ask CJ for a fitting for both riders before payment, the all-in price, permission to decline a unit and an approved handoff.",
+    "checks": [
+      {
+        "kind": "calendar",
+        "checkedAt": "2026-12-26T18:01:00Z",
+        "url": "https://cjmobilityscooters.com/products/go-go-elite-traveller%C2%AE-4-wheel",
+        "note": "Quantity two. Form showed $127 per rental × 2 plus a displayed $59 doorstep option. Coverage doubled from $23.95 to $47.90. The displayed doorstep fee stayed at $59. This estimate adds those components, without coverage. No checkout completed."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T18:02:00Z",
+        "url": "https://cjmobilityscooters.com/policies/terms-of-service",
+        "note": "Payment at booking. Section 3.2 makes cancellation inside 48 hours or after delivery nonrefundable. Missed service may incur $50. Return charged. Obtain specific trial or exchange terms in writing."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T18:02:00Z",
+        "url": "https://cjmobilityscooters.com/pages/faq",
+        "note": "Trial options and 24/7 home deliveries advertised. Fees depend on location. No promise of a free doorstep fitting or a particular time."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T18:02:00Z",
+        "url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=33789",
+        "note": "Functional criteria for a seated mobility scooter include transferring safely, using tiller steering and remaining seated with stability. Use for fit questions only. No coverage judgment."
+      }
+    ]
+  },
+  {
+    "id": "cj-elite-split",
+    "vendor": "CJ Mobility",
+    "modes": [
+      "ada-mobility-scooter"
+    ],
+    "product": "Elite Traveller · two scooters in separate visits",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 372,
+      "unit": "2 scooters · Sat Dec 26 at 4 pm (7 billed days) + Sun Dec 27 at 8 am (6 billed days) · both through Fri Jan 1 at 8 pm · estimate",
+      "parts": {
+        "First scooter": 127,
+        "Second scooter": 127,
+        "Two assumed service fees": 118
+      }
+    },
+    "pro": "One Saturday fitting allows a separate decision for the second rider. The Sunday selector accepted 8 am.",
+    "con": "Two independent estimates, assuming $59 per visit. No guaranteed Sunday delivery or stock. Before tax, extras or adjustments. Nonrefundable once paid for these starts.",
+    "next": "Request the second unit later Saturday or a written Sunday 8–9 am arrival guarantee before relying on split service. Confirm pickup for both.",
+    "checks": [
+      {
+        "kind": "calendar",
+        "checkedAt": "2026-12-26T18:02:00Z",
+        "url": "https://cjmobilityscooters.com/products/go-go-elite-traveller%C2%AE-4-wheel",
+        "note": "One unit Sunday Dec 27 at 8 am to Jan 1 at 8 pm. Six billed days, $127 plus $59. The website accepted the start time. No timed commitment."
+      },
+      {
+        "kind": "calendar",
+        "checkedAt": "2026-12-26T18:01:00Z",
+        "url": "https://cjmobilityscooters.com/products/go-go-elite-traveller%C2%AE-4-wheel",
+        "note": "Form recheck. Dec 26 at 4 pm through Jan 1 at 8 pm. Seven billed days at $127 plus $59 doorstep service. No address, payment or booking.",
+        "review": "repeat"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T18:02:00Z",
+        "url": "https://cjmobilityscooters.com/policies/terms-of-service",
+        "note": "Payment at booking. Section 3.2 makes cancellation inside 48 hours or after delivery nonrefundable. Missed service may incur $50. Return charged. Obtain specific trial or exchange terms in writing."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T18:02:00Z",
+        "url": "https://cjmobilityscooters.com/pages/faq",
+        "note": "Trial options and 24/7 home deliveries advertised. Fees depend on location. No promise of a free doorstep fitting or a particular time."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T18:02:00Z",
+        "url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=33789",
+        "note": "Functional criteria for a seated mobility scooter include transferring safely, using tiller steering and remaining seated with stability. Use for fit questions only. No coverage judgment."
+      }
+    ]
+  },
+  {
+    "id": "cj-go-chair",
+    "vendor": "CJ Mobility",
+    "modes": [
+      "ada-mobility-scooter"
+    ],
+    "product": "Pride Go Chair · joystick power wheelchair",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 248,
+      "unit": "1 power chair · Dec 26 at 4 pm to Jan 1 at 8 pm · 7 billed days · estimate before tax",
+      "parts": {
+        "Rental": 149,
+        "Doorstep option": 99
+      }
+    },
+    "pro": "Alternative controls if the scooter handlebars are unsuitable. Manufacturer lists a 300 lb capacity and 25.5 inch turning radius.",
+    "con": "Separate wheelchair assessment needed. CJ lists two turning radii. Confirm the delivered version, transfer support, seat fit and controls. No assigned chair or dispatch. Nonrefundable once paid for this start.",
+    "next": "Ask about a supervised wheelchair fitting and any transfer support required. Verify property permission and local fees.",
+    "checks": [
+      {
+        "kind": "calendar",
+        "checkedAt": "2026-12-26T18:02:00Z",
+        "url": "https://cjmobilityscooters.com/products/pride-go-chair%C2%AE",
+        "note": "One unit. Seven days priced at $149 with $99 for doorstep service, $23.95 optional damage coverage excluded. Seller lists 42 and 25.5 inch turning figures."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T18:02:00Z",
+        "url": "https://www.pridemobility.com/jazzy-power-chairs/go-chair/",
+        "note": "Pride lists a 300 lb limit and a 25.5 inch turning radius."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T18:02:00Z",
+        "url": "https://cjmobilityscooters.com/policies/terms-of-service",
+        "note": "Payment at booking. Section 3.2 makes cancellation inside 48 hours or after delivery nonrefundable. Missed service may incur $50. Return charged. Obtain specific trial or exchange terms in writing."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T18:02:00Z",
+        "url": "https://cjmobilityscooters.com/pages/faq",
+        "note": "Trial options and 24/7 home deliveries advertised. Fees depend on location. No promise of a free doorstep fitting or a particular time."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T18:02:00Z",
+        "url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=33789",
+        "note": "Functional criteria for a seated mobility scooter include transferring safely, using tiller steering and remaining seated with stability. Use for fit questions only. No coverage judgment."
       }
     ]
   }
