@@ -10,7 +10,7 @@
     "price": {
       "currency": "USD",
       "amount": 268.2,
-      "unit": "9 adults · pass type needs confirmation",
+      "unit": "9 adult passes · day or evening unconfirmed",
       "parts": {
         "Nine adult tickets": 225,
         "Admin": 7.2,
@@ -96,7 +96,7 @@
     "price": {
       "currency": "USD",
       "amount": 38,
-      "unit": "1 adult · day before fees"
+      "unit": "1 adult · 1 day pass before fees"
     },
     "pro": "Flexible stops for an independent outing.",
     "con": "Nine adult bases total $342 before fees. The 10 pm service window end is not a guaranteed departure back to F5.",
@@ -154,16 +154,23 @@
       "laudergo-transit"
     ],
     "product": "Beach Link",
-    "status": "review",
+    "status": "conflict",
     "price": {
       "currency": "USD",
       "amount": 0,
       "unit": "per passenger"
     },
-    "pro": "Free shuttle with city route information.",
-    "con": "Limited to listed stops, with service ending early evening. Downtown connections can require a fare.",
-    "next": "Use live shuttle tracking to match both stops. Verify service on Jan 1, stroller rules and the actual last bus back.",
+    "pro": "Free service with two accessible seats. Public tracker includes Bahia Mar, Harbor Shops and Galleria.",
+    "con": "Eight tracker stops. No Parkway, Mayan or Harbor Drive stop despite conflicting timetable data. No confirmed holiday return.",
+    "next": "Use only signed tracker stops in the correct direction. No house pickup.",
     "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T08:48:11Z",
+        "url": "https://www.fortlauderdale.gov/Government/Departments/Transportation-and-Mobility/Transportation-Division/LauderGO-Mobility-Services/LauderGO-Community-Shuttle",
+        "note": "City limits boarding to tracker pins. Beach route 41945 returned only eight stops including #1893 and #3510, nearest at Bahia Mar. No #2498 or #3055.",
+        "review": "repeat"
+      },
       {
         "kind": "source",
         "checkedAt": "2026-12-25T16:20:02Z",
@@ -321,6 +328,13 @@
         "checkedAt": "2026-12-25",
         "url": "https://www.broward.org/BCT",
         "note": "The active Sunrise Boulevard bridge detour uses Bayview Drive and NE 11th. Do not rely on the scheduled Galleria turnaround to make a jet-ski appointment."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.broward.org/BCT/Fares",
+        "note": "Full fare $2 single, $5 day, $12 three days, $20 seven days per adult. Two adults $40/week. One separate pass each.",
+        "review": "repeat"
       }
     ]
   },
@@ -330,17 +344,30 @@
     "modes": [
       "laudergo-transit"
     ],
-    "product": "Micro Mover",
-    "status": "quote",
+    "product": "Free shared ride · no house pickup",
+    "status": "blocked",
     "price": {
       "currency": "USD",
       "amount": 0,
       "unit": "per passenger · inside service area only"
     },
-    "pro": "Free pooled ride in the downtown and beach zone. City lists vehicles seating up to five.",
-    "con": "Harbor Shops appears outside the zone and the house is near its southern edge. Adult supplies a child seat below 65 lb. No dispatch guarantee.",
-    "next": "Check both map pins in the app before counting on service. Check holiday changes and use a separate ride if outside the zone.",
+    "pro": "The Holiday Drive signal, Beach Park, Bahia Mar and Las Olas are inside the published area. Up to five shared seats.",
+    "con": "House, both Parkway bus stops, Pier Sixty-Six and Harbor Shops are outside. No advance guarantee. Adult supplies child seat under 65 lb.",
+    "next": "Use only between eligible in-app pins when dispatched.",
     "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T08:50:59Z",
+        "url": "https://circuit-website-maps.s3.amazonaws.com/mapdata.js",
+        "note": "Checked the operator’s FLL004 serviceArea polygon, 107 vertices. House pin about 320 m outside. Two independent checks agree on the exclusion.",
+        "review": "repeat"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.ridecircuit.com/fortlauderdale",
+        "note": "Local service and fare. Confirm both active stops in the app."
+      },
       {
         "kind": "source",
         "checkedAt": "2026-12-25T16:20:02Z",
@@ -666,7 +693,7 @@
     "price": {
       "currency": "USD",
       "amount": 25,
-      "unit": "1 adult · after 5 pm · before fees"
+      "unit": "1 adult · 1 evening pass after 5 pm · before fees"
     },
     "pro": "Lower price for short evening visits. Nine adult bases total $225.",
     "con": "Short return window and no guaranteed group boarding. The Dec 24 cart had a different label.",
@@ -730,10 +757,16 @@
       "amount": 0,
       "unit": "on foot · round trip · purchases excluded"
     },
-    "pro": "Lobby café open to non-guests. The mapped approach avoids the drawbridge.",
-    "con": "Internal pathways, driveways and holiday restaurant hours can affect arrival. A timed walk to the resort entrance ends short of coffee.",
-    "next": "Use the main lobby entrance and verify any holiday hours before setting out.",
+    "pro": "Cashless resort lobby café open to non-guests. The south sidewalk route avoids Haskins and the drawbridge.",
+    "con": "Mayan islands, turning traffic at SE 25th, the SE 23rd crossing and resort driveways. No confirmed bike storage. Allow time to reach the lobby.",
+    "next": "Use the marked crossings both ways. Regular hours 6 am–3 pm. Holiday hours uncertain.",
     "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://piersixtysix.com/faq",
+        "note": "Operator confirms lobby, card or digital payment, visitor access and normal hours."
+      },
       {
         "kind": "source",
         "checkedAt": "2026-12-25T16:21:47Z",
@@ -755,10 +788,22 @@
       "amount": 0,
       "unit": "on foot · round trip · food and boat fares excluded"
     },
-    "pro": "Walk-ins and accessible marina facilities. The same area serves Water Taxi F5.",
-    "con": "Seating depends on demand. Access to the marina does not guarantee boarding the boat.",
+    "pro": "Restaurant accepts walk-ins. F5 serves Pier Sixty-Six separately.",
+    "con": "Marina facilities do not establish a step-free route from home. Haskins sidewalk and final marina path unverified. Strollers must fold and stow aboard. Motorized and non-folding wheelchairs cannot board at F5.",
     "next": "Check the marina path and holiday kitchen hours. Identify the dock separately for F5.",
     "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://watertaxi.com/faqs/",
+        "note": "The rider must fold and store the stroller. Stop 4 only for motorized and non-foldable wheelchairs. Captain may deny boarding."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.pelicanlandingrestaurant.com/faq",
+        "note": "Walk-in restaurant. On-site parking directions do not verify a continuous walkway from home."
+      },
       {
         "kind": "source",
         "checkedAt": "2026-12-25T16:21:47Z",
@@ -801,6 +846,43 @@
         "checkedAt": "2026-12-25T16:21:07Z",
         "url": "https://www.fortlauderdale.gov/Government/Departments/Human-Resources/Risk-Management/Accessibility/ADA-Accessibility-in-City-Parks",
         "note": "City lists accessible restrooms, showers and parking at South Beach Picnic Area, 600 South A1A. The wheelchair station is on Sebastian Street."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T07:11:39Z",
+        "url": "https://gis.fortlauderdale.gov/server/rest/services/DBLocalGov/SidewalkNetwork/MapServer/0/query?where=OBJECTID%20IN%20%2813639%2C13638%2C13627%2C1565%2C1775%2C1776%2C1777%2C1769%29&outFields=OBJECTID%2CNAME%2CSTATUS%2CCURBTYPE&returnGeometry=false&f=pjson",
+        "note": "City identifies existing sidewalks 13639, 13638, 13627 and 1565. Driveways and intersections break curb separation."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T07:11:39Z",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=AjV1oVWwccPmhKVWlC3sRQ&heading=165&pitch=-8&fov=45",
+        "note": "June 2024. Silver bike-shaped rack beside south accessible spaces, white wall. No live condition, capacity or vacancy data."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T07:11:39Z",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=xV8PZRr25O7skaUA8T7pZg&heading=112&pitch=-6&fov=61",
+        "note": "June 2024. Second angle near end of parking aisle."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T07:11:58Z",
+        "url": "https://services1.arcgis.com/O1JpcwDW8sjYuddV/arcgis/rest/services/eTraffic_Exhibit_A_Devices_Public/FeatureServer/0/query?where=OBJECTID%20IN%20(5742,5763,29706,5765,5739,5736)&outFields=OBJECTID,LocationDescription,SigDes2,MP_Lat,MP_Long,LPI&returnGeometry=false&f=pjson",
+        "note": "FDOT distinguishes the Holiday Drive signal from the pedestrian signal by the south park entrance."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T11:06:00Z",
+        "url": "https://www.fortlauderdale.gov/Government/Departments/Fire-Rescue/Emergency-Response/Ocean-Rescue/Beach-Rules-and-Regulations",
+        "note": "Rule 7.3 identifies the 600 South Atlantic Boulevard launch area for manually powered and sail craft. No jet ski rental right follows from a map marker.",
+        "review": "challenger"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.parks.fortlauderdale.gov/beach/beaches",
+        "note": "Park listing identifies a nonmotorized ramp. The park covers more than one entrance. Keep the ramp distinct from the bicycle rack."
       }
     ]
   },
@@ -855,6 +937,13 @@
     "checks": [
       {
         "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://gis.fortlauderdale.gov/server/rest/services/DBLocalGov/SidewalkNetwork/MapServer/0/query?geometry=-80.1075%2C26.107%2C-80.102%2C26.1094&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=OBJECTID,NAME,STATUS,CURBTYPE&outSR=4326&geometryPrecision=7&f=pjson",
+        "note": "Future sections include 1762, 1763 and 1761 and segments toward resort, 1767 and 1773. Partial sidewalk is visible by the bend. This is uncertainty, not a field-confirmed break.",
+        "review": "repeat"
+      },
+      {
+        "kind": "source",
         "checkedAt": "2026-12-25",
         "url": "https://ca.dep.state.fl.us/arcgis/rest/services/External_Services/ORP_APP/MapServer/1/query?geometry=-80.114%2C26.100%2C-80.100%2C26.116&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=*&outSR=4326&geometryPrecision=6&f=pjson",
         "note": "State beach inventory separates Holiday Drive FL2150 from South Beach Park FL2151."
@@ -876,7 +965,457 @@
         "checkedAt": "2026-12-25",
         "url": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/-80.10980,26.10218;-80.10738,26.10810;-80.10593,26.10826?overview=full&steps=true&geometries=geojson",
         "note": "Pedestrian routing to the street end totals 899 m from the road by the house. Walking time excludes signal delay and walking on sand."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T07:11:39Z",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=g0He-Dc2CDYvsd8x3azL4Q&heading=35&pitch=-6&fov=78",
+        "note": "July 2024. Canopy at FL2150 leads to sand. Accessible spaces visible. No verified bike parking at this end."
       }
     ]
+  },
+  {
+    "id": "anchor-gate",
+    "vendor": "Anchor Drive beach access",
+    "modes": [
+      "walking-mango-key",
+      "pedal-bike"
+    ],
+    "product": "Gate at S Ocean Lane · FL2263",
+    "status": "review",
+    "price": {
+      "currency": "USD",
+      "amount": 0,
+      "unit": "Public access only · rental excluded"
+    },
+    "pro": "A route using Mayan and S Ocean Drive avoids riding along A1A. Approximately 0.67 mile to the public entrance, another 220 m to open sand.",
+    "con": "Multi-stage signal and shared streets with incomplete sidewalks. No confirmed public rack, gate clearance, bicycle passage, restroom or car parking.",
+    "next": "Use the pedestrian entrance only. Keep clear of private lots and do not rely on leaving a bike.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://ca.dep.state.fl.us/arcgis/rest/services/External_Services/ORP_APP/MapServer/1/query?where=SITE_ID%3D%27FL2263%27&outFields=*&outSR=4326&f=pjson",
+        "note": "FL2263 full public access at Anchor and S Ocean Lane. No restroom. ADA field cannot establish passage to sand."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.fortlauderdale.gov/files/assets/public/v/1/office-of-management-and-budget/documents/budget/budget-amendments/fy-2026/accessible-versions/budget-amendment-approved-march-3-2026.pdf#page=10",
+        "note": "City p. 10 reports S Ocean Drive bridge replacement substantially complete, after older closure photos."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://tiles.arcgis.com/tiles/JMAJrTsHNLrSsWf5/arcgis/rest/services/Aerials2026_V2/MapServer/tile/19/222745/145476",
+        "note": "January 2026 aerial shows the paved span. No trip-day inspection."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=GywB2EUYnTcBa6T-NmTDWA&heading=112&pitch=-3&fov=40",
+        "note": "June 2024. Pedestrian opening and loops near a hydrant. Public lock-up unconfirmed."
+      }
+    ]
+  },
+  {
+    "id": "ski-bus-36",
+    "vendor": "Broward County Transit",
+    "product": "Parkway to GalleryONE or George English Park · 40 + 36",
+    "modes": [
+      "laudergo-transit"
+    ],
+    "status": "review",
+    "price": {
+      "currency": "USD",
+      "amount": 10,
+      "unit": "2 adults · two local day passes, Dec 28 or 29",
+      "parts": {
+        "Pass 1": 5,
+        "Pass 2": 5
+      }
+    },
+    "pro": "Outbound 40 to 36 via Sunrise. Weekday scheduled direct 40 return from #1634 at 12:46 or #1635 at 12:47 to #2498 by 1 pm. Backup via Birch.",
+    "con": "Scheduled service only. Bridge delays, check-in time, road works and walks affect both directions. A missed connection can cost a rental.",
+    "next": "Use the early schedule under jet skis. The timetable excludes walks. The Galleria terminus in the regular schedule is affected by an alert.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.browardcdn.org/api/public/content/5813c48c805a4851a24a52a26f6f487c",
+        "note": "Official GTFS Nov 22 to Jan 30. Dec 28 weekday connections checked by trip and stop ID. Outbound 3055 at 8:45 am or 9:17 am. Return options include 1634 at 1:01 pm or 1635 at 1:02 pm."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.broward.org/BCT",
+        "note": "Route 40 bridge construction detour at Bayview until further notice. Used 3896 and 1819 instead of Galleria."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.broward.org/BCT/Fares",
+        "note": "Local day passes cost $5 each. Compare $2 each boarding per adult."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://d4fdot.com/projects/t4711/",
+        "note": "Sunrise bridge project maintains access on the side opposite construction. This itinerary transfers on the bridge’s east side."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.browardcdn.org/api/public/content/5813c48c805a4851a24a52a26f6f487c",
+        "note": "Rechecked the Dec 29 calendar, trip identifiers and stop times. Same outward and return trips as Dec 28."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T08:55:13Z",
+        "url": "https://www.browardcdn.org/api/public/content/5813c48c805a4851a24a52a26f6f487c",
+        "note": "Weekday trip 26SEPT_40-01_6_muwtf. Non-timepoint intermediate stops. Direct return to Parkway. Verify detour at pickup.",
+        "review": "repeat"
+      }
+    ]
+  },
+  {
+    "id": "clipper-coffee",
+    "vendor": "Clipper Express Café",
+    "modes": [
+      "walking-mango-key",
+      "pedal-bike"
+    ],
+    "product": "Coffee from Beach Park · east side of A1A",
+    "status": "quote",
+    "price": null,
+    "pro": "Same ocean side as the park. The Clipper lobby café lists coffee and food from 6 am to 3 pm. The park has historical evidence of a silver bicycle rack.",
+    "con": "The hotel does not explicitly confirm walk-in café access for non-guests on the trip dates. No verified capacity for two or four bikes.",
+    "next": "If visiting the park, keep bikes at the south rack only if secure and unobstructed. Elate is an alternative with a public visitor policy.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.boceanresort.com/dining/clipper-express/",
+        "note": "Café in main lobby of Clipper building serving Starbucks products. Daily 6 am–3 pm."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.boceanresort.com/b-informed/",
+        "note": "Hotel lists the same hours for grab-and-go items."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.boceanresort.com/rooms-and-suites/",
+        "note": "The Clipper building sits on the ocean side of A1A."
+      }
+    ]
+  },
+  {
+    "id": "park-bike",
+    "vendor": "Beach Park south entrance",
+    "modes": [
+      "pedal-bike",
+      "stepthrough-ebike"
+    ],
+    "product": "Adult approach from Harbor Beach Parkway · rack evidence",
+    "status": "review",
+    "price": null,
+    "pro": "Two historical views show a silver bicycle-shaped rack beside the white wall at the south parking aisle. Marked signals for crossings. No riding in the A1A traffic lanes required.",
+    "con": "No continuous protection or on-site inspection. Driveways, turning cars and sidewalk width matter. No confirmed sign status, curb clearance or capacity today.",
+    "next": "Only ride where permitted and clear. Push at intersections and within the park. Keep the frame and lock out of accessible parking and paths. Turn back if blocked.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=AjV1oVWwccPmhKVWlC3sRQ&heading=165&pitch=-8&fov=45",
+        "note": "Silver bicycle fixture next to white wave wall, June 2024."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=xV8PZRr25O7skaUA8T7pZg&heading=112&pitch=-6&fov=58",
+        "note": "Second June 2024 view looking toward the sand."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.goriverwalk.com/wp-content/uploads/2017/05/GRW-June-2017Web.pdf#page=9",
+        "note": "City rack design with wheel emblem and bars matches. This is a design comparison."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=eafsyOtOfsSSeWCCX99e6Q&heading=140&pitch=-6&fov=52",
+        "note": "Different black rental docks next to B Ocean. Do not count them for private locks or a current bike-share rental."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.rocktheocean.com/wp-content/uploads/2025/03/2025-Volunteer-Guide.pdf#page=5",
+        "note": "Volunteer map points to the bike-share location. It does not establish public locking permission."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://services1.arcgis.com/O1JpcwDW8sjYuddV/arcgis/rest/services/Annual_Average_Daily_Traffic_TDA/FeatureServer/0/query?where=ROADWAY%3D%2786180000%27&outFields=YEAR_,AADT,AADTFLG,BEGIN_POST,END_POST,DESC_FRM,DESC_TO&returnGeometry=false&f=pjson",
+        "note": "Annual average daily traffic on this section is a corridor measure. No protection guarantee."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://services1.arcgis.com/vEO7zMZKFkKFr1Do/arcgis/rest/services/BSAP_Crash_Data/FeatureServer/0/query?where=CRASH_YEAR%20BETWEEN%202018%20AND%202023%20AND%20S4_BICYCLIST_COUNT%3E0&geometry=-80.1102%2C26.10217%2C-80.10623%2C26.1094&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=OBJECTID,CRASH_YEAR,ON_STREET_ROAD_HIGHWAY,FROM_INTERSECTION_OF,S4_IS_BICYCLIST_INVOLVED,S4_BICYCLIST_COUNT,P_MODE,P_KSI_CRASH,P_PRIVATE_PARKING_LOT,S4_CRASH_TYPE_SIMPLIFIED,S4_GEOLOCATION_STATUS_x&outSR=4326&geometryPrecision=7&f=pjson",
+        "note": "Five historical records coded bicycle involved within the search bounds, 2018–23. Locations are approximate. No assignment to lane, sidewalk or crossing."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=YBCCBXzf-elFaW2zkx6qVg&heading=4&pitch=-11&fov=76",
+        "note": "Southern Seabreeze crossing at Parkway, Nov 2024."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Jsgo8bb_fd0azoYjBsZAsw&heading=124&pitch=-8&fov=82",
+        "note": "East side of Parkway, Nov 2024."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=tJNzf05pzyiNx_WBps18Nw&heading=314&pitch=-8&fov=78",
+        "note": "West side of Parkway, Nov 2024. Markings less clear in Jan 2026 aerial."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=vNM1kcgdIXg1tmwP7CIGIw&heading=282&pitch=-6&fov=90",
+        "note": "Holiday signal, Nov 2024."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.parks.fortlauderdale.gov/parks/park-rules",
+        "note": "Sections 5.4 and 5.7. Guide advises pushing all bikes in park, with power off."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://aa.usno.navy.mil/api/rstt/oneday?date=2026-12-26&coords=26.102,-80.110&tz=-5",
+        "note": "USNO local sunrise about 7:06–7:08 am and sunset 5:37–5:41 pm for all eight dates. Chosen riding window adds a daylight margin."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T09:15:00Z",
+        "url": "https://gis.fortlauderdale.gov/arcgis/rest/services/LauderStreet/LauderStreet/MapServer/4/query?where=1%3D1&geometry=-80.1117%2C26.0965%2C-80.1045%2C26.1096&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=OBJECTID,MOTID,APPLSTATUS,PROJNAME,BEGINDATE,ENDDATE,JOBSTATUS&returnGeometry=false&f=pjson",
+        "note": "No listed active/upcoming road permit in the queried home–park envelope. Does not prove path open or clear.",
+        "review": "repeat"
+      }
+    ]
+  },
+  {
+    "id": "ski-bus-11",
+    "vendor": "Broward County Transit",
+    "product": "Parkway to Ocean Sky · 40 + 11",
+    "modes": [
+      "laudergo-transit"
+    ],
+    "status": "review",
+    "price": {
+      "currency": "USD",
+      "amount": 10,
+      "unit": "2 adults · two local day passes, Dec 28 or 29",
+      "parts": {
+        "Pass 1": 5,
+        "Pass 2": 5
+      }
+    },
+    "pro": "Dec 28 or 29. From #3055 at 8:20 am to #3616 at 8:24. Transfer there at 8:56 to #0937 at 9:11. Back on 11 from #3745 at 11:54 to #3507 at 12:14. Route 40 at 12:24 to #2498 at 12:29.",
+    "con": "Trips are scheduled. Long transfer at Las Olas. Allow extra time to get to the beach desk, check in and cross A1A on return. No continuous accessible approach confirmed.",
+    "next": "For a full extra bus of margin, use #3055 at 7:49, transfer #3616 at 8:16 and arrive #0937 at 8:31. Check conditions on Galt Ocean Drive.",
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.browardcdn.org/api/public/content/5813c48c805a4851a24a52a26f6f487c",
+        "note": "Mon Dec 28 weekday GTFS stop pairs. Trips 26SEPT_40-06_2_muwtf, 11-05_2, 11-02_4 and 40-02_6 in the same feed."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://services1.arcgis.com/O1JpcwDW8sjYuddV/arcgis/rest/services/eTraffic_Exhibit_A_Devices_Public/FeatureServer/0/query?geometry=-80.1000%2C26.1768%2C-80.0963%2C26.1797&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=*&outSR=4326&geometryPrecision=6&f=pjson",
+        "note": "FDOT 5952 at A1A and NE 41st Street. Cross A1A only by the signal."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=26.179115,-80.09824&heading=72&pitch=-8&fov=110",
+        "note": "May 2024 view of NE 41st at Galt shows a small island and a faded crossing. Watch traffic."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=26.17842,-80.09819&heading=82&pitch=-5&fov=100",
+        "note": "May 2024 view of the Ocean Sky driveway. Use the hotel side of Galt."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://d4fdot.com/projects/t4711/",
+        "note": "Sunrise bridge project maintains access on the side opposite construction. This itinerary transfers on the bridge’s east side."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.browardcdn.org/api/public/content/5813c48c805a4851a24a52a26f6f487c",
+        "note": "Rechecked the Dec 29 calendar, trip identifiers and stop times. Same outward and return trips as Dec 28."
+      }
+    ]
+  },
+  {
+    "id": "marina-bike",
+    "vendor": "Marina Village",
+    "modes": [
+      "pedal-bike",
+      "stepthrough-ebike",
+      "walking-mango-key"
+    ],
+    "product": "Bicycle stands near Mainland Bar",
+    "status": "review",
+    "price": null,
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=VYxwu7V0De-D3-0YnLD3_Q&heading=293&pitch=-8&fov=30",
+        "note": "Nov 2024 side angle of the three brown loops beside the striped curb access. One bike present."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=axrakNwlOHXV9gvHHZAhEA&heading=275&pitch=-7&fov=19",
+        "note": "Nov 2024 front view of the same group of stands."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://webdocs.fortlauderdale.gov/WebLink/edoc/11516786/UDP-RS24001_Backup.pdf?dbid=0&repo=COFTL#page=13",
+        "note": "Filed drawing near bus bay shows a rack and pump. Drawing alone is not proof of installation."
+      }
+    ],
+    "pro": "Three steel loops at the curb outside the bar, with a bicycle against one. Site plan and two older angles align.",
+    "con": "No present condition, pump, secure fit or two open spaces established. Parking aisle and A1A crossing.",
+    "next": "Use the ground crossing at Bahia Mar Road. Keep frames clear of pedestrians, accessible parking and the bus stop."
+  },
+  {
+    "id": "market-deli",
+    "vendor": "Bahia Mar Market Deli",
+    "modes": [
+      "pedal-bike",
+      "stepthrough-ebike",
+      "walking-mango-key"
+    ],
+    "product": "Breakfast and essentials · 801 Seabreeze",
+    "status": "review",
+    "price": null,
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.hilton.com/en/hotels/fllbmdt-bahia-mar-fort-lauderdale-beach/dining/",
+        "note": "Hotel posts regular hours."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://discoverftlbeach.com/food-drink/the-market-deli/",
+        "note": "Local beach directory names products and address."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.ecoboatsfl.com/find-us",
+        "note": "Operator directions refer to the ground-level crossing near the deli."
+      }
+    ],
+    "pro": "Coffee, fruit, breakfast and sunscreen. Opens 7 am, closes 8 pm Sunday–Thursday and 9 pm Friday and Saturday.",
+    "con": "Holiday exceptions unverified. Expect parking aisles and turning cars. No on-site rack confirmation.",
+    "next": "From the south rack follow the wave wall north ~430 m, walk west across the lot ~60 m and use the marked crossing at Bahia Mar Road. Return the same way."
+  },
+  {
+    "id": "las-olas-market",
+    "vendor": "The MKT at Las Olas Oceanside Park",
+    "modes": [
+      "pedal-bike",
+      "stepthrough-ebike",
+      "walking-mango-key"
+    ],
+    "product": "Dec 27 · produce without the 17th Street bridge",
+    "status": "review",
+    "price": null,
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://discoverftlbeach.com/event/the-mkt-at-the-loop-2/2026-12-27/",
+        "note": "Sunday event at 3000 E Las Olas."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://soflocommunitymarkets.com/markets/",
+        "note": "Organizer gives earlier closing hour."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.parks.fortlauderdale.gov/Home/Components/FacilityDirectory/FacilityDirectory/232/1091",
+        "note": "City lists a bike rack at the park."
+      }
+    ],
+    "pro": "City lists bicycle rack. Dec 27 listings overlap 10 am–4 pm. Produce and prepared food.",
+    "con": "Calendar says 5 pm close, organizer says 4 pm. Morning high tide, crowds, road crossing and unknown rack capacity.",
+    "next": "Prefer midday on dry paths. Push in park and cross the northbound lanes west at Las Olas signal. Reverse, push south and follow the Beach Park return."
+  },
+  {
+    "id": "speedway-store",
+    "vendor": "Speedway",
+    "modes": [
+      "pedal-bike",
+      "stepthrough-ebike",
+      "walking-mango-key"
+    ],
+    "product": "Small errand at 2300 SE 17th",
+    "status": "review",
+    "price": null,
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.speedway.com/locations/fl/fort-lauderdale/2300-se-17-th-st-43365",
+        "note": "Operator location 43365. Local holiday opening and exact inventory unverified."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www2.myfloridalicense.com/abt/documents/CityFeeDistribution3rdQtr2025-2026.pdf#page=754",
+        "note": "State record places business at 2300 SE 17th."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://tiles.arcgis.com/tiles/JMAJrTsHNLrSsWf5/arcgis/rest/services/Aerials2026_V2/MapServer/tile/20/445489/290938",
+        "note": "Broward aerial of the active forecourt."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://gis.fortlauderdale.gov/server/rest/services/DBLocalGov/SidewalkNetwork/MapServer/0/query?where=OBJECTID%20IN%20%2813639,2082,13624,12708,270,131,13011,274,278,281,256,255%29&outFields=OBJECTID,NAME,STATUS,CURBTYPE&outSR=4326&geometryPrecision=7&f=pjson",
+        "note": "South side path and sidewalk status near Haskins."
+      }
+    ],
+    "pro": "About 635 m including forecourt. South approach bypasses the conflicting Haskins records. No big drawbridge.",
+    "con": "Mayan crossings, turning traffic at SE 25th, active forecourt and no confirmed rack or holiday hours.",
+    "next": "Use pedestrian signals and islands at Mayan and the south sidewalk over the short bridge. Push bikes both ways."
   }
 ]

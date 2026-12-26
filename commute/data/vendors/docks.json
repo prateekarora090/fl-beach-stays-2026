@@ -9,9 +9,15 @@
     "status": "quote",
     "price": null,
     "pro": "Private dock inventory across Fort Lauderdale.",
-    "con": "Boat berths do not establish Jet Ski lift permission or short-term gate access.",
+    "con": "The Rio Vista and Las Olas listings seen are boat slips, with no confirmed rental PWC lift, gate or weekly price.",
     "next": "Verify seven nights, distance, registered rental acceptance, lift, insurance and access hours.",
     "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.fortlauderdaledockrental.com/",
+        "note": "Short-term filter and Rio Vista Isles at $3.50/ft/night. No evidence this tariff applies to small rental craft."
+      },
       {
         "kind": "source",
         "checkedAt": "2026-12-25T05:09:29Z",
@@ -28,11 +34,21 @@
     ],
     "product": "Residential Jet Ski lift listing",
     "status": "conflict",
-    "price": null,
-    "pro": "A dedicated lift lead warrants a direct check.",
-    "con": "Older guide reported no matching ports. Search snippet showed $612 per ski with no reliable duration.",
-    "next": "Verify current listing, location, minimum period and permission for rented craft.",
+    "price": {
+      "currency": "USD",
+      "amount": 612,
+      "unit": "per ski · billing period unclear"
+    },
+    "pro": "Floating jet ski dock, one parking space and a dedicated rate.",
+    "con": "Insurance required. No early or late access or boarding of rental passengers. Preference for 3–5 weekly visits or fewer. Exact proximity unresolved.",
+    "next": "Clarify rental delivery vs boarding, gate, term and acceptable policy.",
     "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://piershare.com/docks/1717937837346x540173717126250500",
+        "note": "Full listing opened. $612 per ski with no visible term. Twice that number is not a seven-night quote."
+      },
       {
         "kind": "source",
         "checkedAt": "2026-12-24",
@@ -54,12 +70,24 @@
       "dock"
     ],
     "product": "Nearby property inquiry",
-    "status": "lead",
+    "status": "quote",
     "price": null,
     "pro": "Local manager could coordinate access.",
     "con": "No house dock and no permission for another property.",
     "next": "Confirm seven nights, gate access, rented craft, lift, insurance and independent daylight use in writing.",
     "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://latitudekey.com/contact/",
+        "note": "Manager accepts property and service questions. Separate rental at other managed houses does not transfer access here."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.airbnb.com/rooms/888281013678453081",
+        "note": "Example of a different managed property offering its dock separately."
+      },
       {
         "kind": "lead",
         "checkedAt": null,
@@ -74,18 +102,63 @@
     "modes": [
       "dock"
     ],
-    "product": "Private property lead",
-    "status": "lead",
+    "product": "Lake Mayan · optional dock by arrangement",
+    "status": "blocked",
     "price": null,
-    "pro": "Potential nearby dock.",
-    "con": "Listing alone grants no dock access.",
-    "next": "Confirm seven nights, gate access, rented craft, lift, insurance and independent daylight use in writing.",
+    "pro": "The house listing explicitly offers a separate dock rental subject to availability.",
+    "con": "Published pin maps to RS-4.4. Section 8-91(g) bars dock rental there. The offer appears in guest instructions. Outside renter access, actual dimensions, lift and vendor delivery remain unproven.",
+    "next": "Exclude unless the actual berth and a lawful exception are documented. An online form cannot grant legal access.",
     "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.airbnb.com/rooms/1097976296731851293",
+        "note": "Guest access section requires a request before booking. Owner boat already on site. Owner side access does not confer a renter key."
+      },
       {
         "kind": "lead",
         "checkedAt": null,
         "url": "https://www.airbnb.com/rooms/1097976296731851293",
         "note": "Earlier research lead. Current service, price and dates need direct verification."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://latitudekey.com/vrp/unit/SeabreezeKey",
+        "note": "Public manager pin used for district screening, not a parcel survey."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://mcclibraryfunctions.azurewebsites.us/api/ordinanceDownload/13463/559847/pdf#page=3",
+        "note": "Section 8-91(g) restricts rental of dock space, moorings and boats in RS-8 and RS-4.4. This screen concerns a separate paid rental, not a conclusion on every owner use."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://gis.fortlauderdale.gov/server/rest/services/ZoningDistrict/MapServer/0",
+        "note": "Independent district check for public listing location. RS-4.4. Excluded from the paid plan.",
+        "review": "repeat"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T09:01:04Z",
+        "url": "https://gis.fortlauderdale.gov/server/rest/services/SiteAddressPoint/MapServer/0",
+        "note": "164 address points across Lucille, Mercedes, Isla Bahia Drive and Terrace, and Del Lago matched RS-4.4. Street sample only.",
+        "review": "repeat"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://library.municode.com/fl/fort_lauderdale/codes/code_of_ordinances?nodeId=COOR_CH8BODOBEWA_ARTIVDOBOSLET_DIV1GE_S8-91MOST",
+        "note": "City §8-91(g) and (h). Separate paid berth screen in RS-4.4 and RS-8. Applies to lessor and lessee."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T09:07:59Z",
+        "url": "https://corpuslaw.us/city/FL-FORTLAUDERDALE/ordinances/8-91-mooring-structures",
+        "note": "Supplement 67 cross-check against the city ordinance.",
+        "review": "repeat"
       }
     ]
   },
@@ -95,18 +168,63 @@
     "modes": [
       "dock"
     ],
-    "product": "Private property lead",
-    "status": "lead",
+    "product": "Lake Mayan · optional dock by arrangement",
+    "status": "quote",
     "price": null,
-    "pro": "Potential nearby dock.",
-    "con": "Guest-only rules may exclude outside riders.",
-    "next": "Confirm seven nights, gate access, rented craft, lift, insurance and independent daylight use in writing.",
+    "pro": "The house listing explicitly offers a separate dock rental subject to availability.",
+    "con": "The public pin maps to RML-25. That removes one specific zoning objection only. The offer appears in guest instructions. Outside renter access, actual dimensions, lift and vendor delivery remain unproven.",
+    "next": "Get written permission for the gates, independent returns, overnight storage, rented craft, handoff and insurance.",
     "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.airbnb.com/rooms/888281013678453081",
+        "note": "Guest access section requires a request before booking. No confirmation guests staying at another house may enter."
+      },
       {
         "kind": "lead",
         "checkedAt": null,
         "url": "https://www.airbnb.com/rooms/888281013678453081",
         "note": "Earlier research lead. Current service, price and dates need direct verification."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://latitudekey.com/vrp/unit/LagoKey",
+        "note": "Manager listing for this separate property. Gate access and dock rental are not transferable between guests."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://mcclibraryfunctions.azurewebsites.us/api/ordinanceDownload/13463/559847/pdf#page=3",
+        "note": "Section 8-91(g) restricts rental of dock space, moorings and boats in RS-8 and RS-4.4. This screen concerns a separate paid rental, not a conclusion on every owner use."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://gis.fortlauderdale.gov/server/rest/services/ZoningDistrict/MapServer/0",
+        "note": "Independent district check for public listing location. RML-25. Further property and use authorization required.",
+        "review": "repeat"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T09:01:04Z",
+        "url": "https://gis.fortlauderdale.gov/server/rest/services/SiteAddressPoint/MapServer/0",
+        "note": "Lago Key pin in RML-25 near RS-8 boundary. Confirm the actual parcel and guest policy.",
+        "review": "repeat"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://library.municode.com/fl/fort_lauderdale/codes/code_of_ordinances?nodeId=COOR_CH8BODOBEWA_ARTIVDOBOSLET_DIV1GE_S8-91MOST",
+        "note": "City §8-91(g) and (h). Separate paid berth screen in RS-4.4 and RS-8. Applies to lessor and lessee."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T09:07:59Z",
+        "url": "https://corpuslaw.us/city/FL-FORTLAUDERDALE/ordinances/8-91-mooring-structures",
+        "note": "Supplement 67 cross-check against the city ordinance.",
+        "review": "repeat"
       }
     ]
   },
@@ -117,12 +235,18 @@
       "dock"
     ],
     "product": "Commercial marina",
-    "status": "lead",
+    "status": "quote",
     "price": null,
-    "pro": "Close to the house.",
-    "con": "Yacht-size berths do not imply PWC acceptance.",
-    "next": "Confirm seven nights, gate access, rented craft, lift, insurance and independent daylight use in writing.",
+    "pro": "164 deep-water slips and floating dockage advertised near the resort.",
+    "con": "Published range 40–400 ft and 3 ft freeboard. No small-craft exception, jet ski handoff, lift or slot established.",
+    "next": "Get written permission for the gates, independent returns, overnight storage, rented craft, handoff and insurance.",
     "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.piersixtysixmarina.com/",
+        "note": "The marina describes yachts from 40 feet. This range alone neither promises nor prohibits a smaller craft."
+      },
       {
         "kind": "lead",
         "checkedAt": null,
@@ -137,13 +261,29 @@
     "modes": [
       "dock"
     ],
-    "product": "Residential slip search",
-    "status": "lead",
-    "price": null,
-    "pro": "Earlier research located lift language.",
-    "con": "Minimum stay differs across platforms.",
-    "next": "Confirm seven nights, gate access, rented craft, lift, insurance and independent daylight use in writing.",
+    "product": "Harbor Beach · Lucille Drive dual lift",
+    "status": "blocked",
+    "price": {
+      "currency": "USD",
+      "amount": 2.5,
+      "unit": "per foot per day · boat rate only"
+    },
+    "pro": "The owner lists a dual lift, short stays, 24-hour access and no fixed bridges. About 0.51 mi straight or 0.76 mi along mapped streets.",
+    "con": "Published pin maps to RS-4.4. Section 8-91(g) bars dock rental there. Gated. The host calls it a dual Ski-Doo lift. No confirmation it takes rental PWCs, is included or is free for our dates.",
+    "next": "Exclude unless the actual berth and a lawful exception are documented. An online form cannot grant legal access.",
     "checks": [
+      {
+        "kind": "calendar",
+        "checkedAt": "2026-12-26T08:54:09Z",
+        "url": "https://www.dockskipper.com/listings/private-boat-lift-very-close-to-pier-66/",
+        "note": "Short Term form accepted Dec 27–Jan 1 and 12 × 4 ft. $2.50/ft/day, then Request To Book. One 12 ft hull models to $30/day, no total, no request. The one-month minimum is in Long Term only."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://yachtnslip.com/docks/6a4bccc45a36c42a1dee6604",
+        "note": "YachtNSlip copies this offer as unclaimed with an indicative $83/day. Use the original short-term form."
+      },
       {
         "kind": "lead",
         "checkedAt": null,
@@ -173,6 +313,39 @@
         "checkedAt": null,
         "url": "https://www.dockskipper.com/listings/100-feet-dock-deep-canal-4-houses-from-intercostal-fort-lauderdale/",
         "note": "Harbor Beach Isles (100-ft deep canal) · earlier listing, verify terms and access."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://mcclibraryfunctions.azurewebsites.us/api/ordinanceDownload/13463/559847/pdf#page=3",
+        "note": "Section 8-91(g) restricts rental of dock space, moorings and boats in RS-8 and RS-4.4. This screen concerns a separate paid rental, not a conclusion on every owner use."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://gis.fortlauderdale.gov/server/rest/services/ZoningDistrict/MapServer/0",
+        "note": "Independent district check for public listing location. RS-4.4. Excluded from the paid plan.",
+        "review": "repeat"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T09:01:04Z",
+        "url": "https://gis.fortlauderdale.gov/server/rest/services/SiteAddressPoint/MapServer/0",
+        "note": "164 address points across Lucille, Mercedes, Isla Bahia Drive and Terrace, and Del Lago matched RS-4.4. Street sample only.",
+        "review": "repeat"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://library.municode.com/fl/fort_lauderdale/codes/code_of_ordinances?nodeId=COOR_CH8BODOBEWA_ARTIVDOBOSLET_DIV1GE_S8-91MOST",
+        "note": "City §8-91(g) and (h). Separate paid berth screen in RS-4.4 and RS-8. Applies to lessor and lessee."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T09:07:59Z",
+        "url": "https://corpuslaw.us/city/FL-FORTLAUDERDALE/ordinances/8-91-mooring-structures",
+        "note": "Supplement 67 cross-check against the city ordinance.",
+        "review": "repeat"
       }
     ]
   },
@@ -182,13 +355,35 @@
     "modes": [
       "dock"
     ],
-    "product": "Short-term slips",
-    "status": "lead",
-    "price": null,
-    "pro": "Daily and weekly filters.",
-    "con": "Earlier listings lacked a confirmed PWC lift.",
-    "next": "Confirm seven nights, gate access, rented craft, lift, insurance and independent daylight use in writing.",
+    "product": "Shady Banks · two jet skis",
+    "status": "blocked",
+    "price": {
+      "currency": "USD",
+      "amount": 300,
+      "unit": "one week · advertised dock rate"
+    },
+    "pro": "Floating dock explicitly for two skis. Maximum four visitors and one car.",
+    "con": "Dec 26 start unavailable. A Dec 27 start requires paying through at least Jan 3. On the New River, outside Harbor Beach. No lift.",
+    "next": "Would require an unused extra night and confirmation of delivery, 7 ft dock fit and permission.",
     "checks": [
+      {
+        "kind": "calendar",
+        "checkedAt": "2026-12-26",
+        "url": "https://m.dockshare.app/Dock/Details/585",
+        "note": "Calendar blocked Dec 26. With Dec 27 selected, Jan 2 still marked minimum stay required. Jan 3 first displayed without that flag. No booking submitted."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://m.dockshare.app/Dock/Details/1358",
+        "note": "The 33316 alternative in Lauderdale Harbors shows $3,500 monthly without a lift."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://m.dockshare.app/Dock/Details/1697",
+        "note": "The $300/month jet ski dock is in North Miami."
+      },
       {
         "kind": "lead",
         "checkedAt": null,
@@ -215,13 +410,37 @@
     "modes": [
       "dock"
     ],
-    "product": "Lift listing cross-check",
-    "status": "lead",
+    "product": "33316 · eight Harbor Beach cross-checks",
+    "status": "conflict",
     "price": null,
-    "pro": "Potential way to cross-check a mirrored listing.",
-    "con": "Minimums may exceed the stay.",
-    "next": "Confirm seven nights, gate access, rented craft, lift, insurance and independent daylight use in writing.",
+    "pro": "A ZIP search found nearby piers missing from the full-address search.",
+    "con": "Eight neighborhood results referred back to DockSkipper or PierShare. All eight marked unverified. Some daily rates differ sharply.",
+    "next": "Use the original listing. Distinguish a month-only rate from a short-term tab.",
     "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T08:52:09Z",
+        "url": "https://yachtnslip.com/",
+        "note": "21 results for ZIP 33316. Eight near the resort were copies, including two on Del Lago requiring one and three months and one Lucille listing whose original returned 404."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.dockskipper.com/listings/close-to-intracoastal-private-exclusive-home-area-100-ft-cement-dock/",
+        "note": "Del Lago concrete dock costs $5,000 monthly, one month minimum."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.dockskipper.com/listings/private-dock-in-harbor-beach-fort-lauderdale-up-to-105-with-2x-100amp/",
+        "note": "Other Del Lago dock has a three-month minimum at $9,000/month."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://yachtnslip.com/docks/6a4d45a77d7680da735bfb8a",
+        "note": "95 ft listing was unclaimed. Original DockSkipper page unavailable on direct recheck."
+      },
       {
         "kind": "lead",
         "checkedAt": null,
@@ -236,13 +455,31 @@
     "modes": [
       "dock"
     ],
-    "product": "Transient marina bookings",
-    "status": "lead",
+    "product": "Transient slip calculators",
+    "status": "review",
     "price": null,
-    "pro": "Potential commercial berths.",
-    "con": "A small-boat price does not prove a compatible lift.",
-    "next": "Confirm seven nights, gate access, rented craft, lift, insurance and independent daylight use in writing.",
+    "pro": "Three independent marina pages showed prices for a 12 ft vessel.",
+    "con": "No quote proves that a jet ski is eligible or that a delivery business can use the berth.",
+    "next": "Get written permission for the gates, independent returns, overnight storage, rented craft, handoff and insurance.",
     "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://dockwa.com/explore/destination/2gcl53-bahia-mar-yachting-center",
+        "note": "Checked the seven-night comparison on the three marina forms."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://dockwa.com/explore/destination/d9cqjg-17th-street-yacht-basin",
+        "note": "Lowest displayed total of the three, no acceptance decision."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://dockwa.com/explore/destination/55cpe37-las-olas-marina",
+        "note": "Highest model berth cost."
+      },
       {
         "kind": "lead",
         "checkedAt": null,
@@ -258,12 +495,22 @@
       "dock"
     ],
     "product": "Dockwa · transient berth for a 12 ft craft",
-    "status": "lead",
-    "price": null,
-    "pro": "Potential walkable option near F6.",
-    "con": "Prior search used a 30 ft billing minimum. No confirmed PWC lift.",
-    "next": "Check Dec 26 to Jan 2 for a rented PWC, lift, insurance, access hours and all-in charge.",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 1674.12,
+      "unit": "1 berth for a 12 ft boat · 7 nights · Dec 26–Jan 2 · estimate"
+    },
+    "pro": "Short-term calculator returned a price for a 12 ft vessel.",
+    "con": "The marina bills the greater of slip and vessel length. The displayed amount can change. No confirmation of rental handoff, lift or availability.",
+    "next": "Get written permission for the gates, independent returns, overnight storage, rented craft, handoff and insurance.",
     "checks": [
+      {
+        "kind": "calendar",
+        "checkedAt": "2026-12-26",
+        "url": "https://dockwa.com/explore/destination/2gcl53-bahia-mar-yachting-center",
+        "note": "12 ft length, 4 ft height, 1 ft draft. Dock Price repeated the older figure. Stopped before Continue to Reserve. No vessel identity entered."
+      },
       {
         "kind": "lead",
         "checkedAt": null,
@@ -279,12 +526,22 @@
       "dock"
     ],
     "product": "Dockwa · transient berth for a 12 ft craft",
-    "status": "lead",
-    "price": null,
-    "pro": "Near the F4 Water Taxi transfer.",
-    "con": "Earlier winter minimum may make a small craft uneconomic. No confirmed PWC lift.",
-    "next": "Check Dec 26 to Jan 2 for a rented PWC, lift, insurance, access hours and all-in charge.",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 1617.84,
+      "unit": "1 berth for a 12 ft boat · 7 nights · Dec 26–Jan 2 · estimate"
+    },
+    "pro": "Short-term calculator returned a price for a 12 ft vessel.",
+    "con": "Winter minimum listed at $200 for standard vessels up to 45 ft. West of the drawbridge. No confirmation of rental handoff, lift or availability.",
+    "next": "Get written permission for the gates, independent returns, overnight storage, rented craft, handoff and insurance.",
     "checks": [
+      {
+        "kind": "calendar",
+        "checkedAt": "2026-12-26",
+        "url": "https://dockwa.com/explore/destination/d9cqjg-17th-street-yacht-basin",
+        "note": "12 ft length, 4 ft height, 1 ft draft. Dock Price repeated the older figure. Stopped before Continue to Reserve. No vessel identity entered."
+      },
       {
         "kind": "lead",
         "checkedAt": null,
@@ -300,12 +557,22 @@
       "dock"
     ],
     "product": "Dockwa · transient berth for a 12 ft craft",
-    "status": "lead",
-    "price": null,
-    "pro": "Another option north along the beach.",
-    "con": "Earlier quote was the highest of three commercial berths. No confirmed PWC lift.",
-    "next": "Check Dec 26 to Jan 2 for a rented PWC, lift, insurance, access hours and all-in charge.",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 3159.66,
+      "unit": "1 berth for a 12 ft boat · 7 nights · Dec 26–Jan 2 · estimate"
+    },
+    "pro": "Short-term calculator returned a price for a 12 ft vessel.",
+    "con": "Farther north near Las Olas. No PWC-specific tariff. No confirmation of rental handoff, lift or availability.",
+    "next": "Get written permission for the gates, independent returns, overnight storage, rented craft, handoff and insurance.",
     "checks": [
+      {
+        "kind": "calendar",
+        "checkedAt": "2026-12-26",
+        "url": "https://dockwa.com/explore/destination/55cpe37-las-olas-marina",
+        "note": "12 ft length, 4 ft height, 1 ft draft. Dock Price repeated the older figure. Stopped before Continue to Reserve. No vessel identity entered."
+      },
       {
         "kind": "lead",
         "checkedAt": null,
@@ -320,13 +587,19 @@
     "modes": [
       "dock"
     ],
-    "product": "Dockwa · transient berth for a 12 ft craft",
-    "status": "lead",
+    "product": "Transient booking through Dockwa",
+    "status": "blocked",
     "price": null,
-    "pro": "Possible fuel and marina stop.",
-    "con": "Earlier search required a phone quote. No confirmed PWC lift.",
-    "next": "Check Dec 26 to Jan 2 for a rented PWC, lift, insurance, access hours and all-in charge.",
+    "pro": "Fuel dock and restaurant at a commercial marina.",
+    "con": "The listing is outside Dockwa’s booking network. No independent PWC price or handoff.",
+    "next": "Reopen if a direct marina policy or bookable PWC listing appears.",
     "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://dockwa.com/explore/destination/55clvg-lauderdale-marina",
+        "note": "Dockwa page expressly marks this marina as a nonmember. No short-term quote controls."
+      },
       {
         "kind": "lead",
         "checkedAt": null,
@@ -334,5 +607,629 @@
         "note": "Earlier listing only. No confirmed price or access."
       }
     ]
+  },
+  {
+    "id": "mercedes-slip",
+    "vendor": "DockSkipper",
+    "modes": [
+      "dock"
+    ],
+    "product": "Mercedes Drive · deep-water dock",
+    "status": "blocked",
+    "price": {
+      "currency": "USD",
+      "amount": 2.5,
+      "unit": "per foot per day · boat rate only"
+    },
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.dockskipper.com/listings/prime-deep-water-dockage-right-across-from-pier-66/",
+        "note": "Host lists short and long stays. At 12 ft the boat rate models to $30 a day before extras. No jet ski offer established."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://yachtnslip.com/docks/6a4bccc35a36c42a1dee65fe",
+        "note": "Unclaimed copy of the same berth. Daily headline is indicative."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://mcclibraryfunctions.azurewebsites.us/api/ordinanceDownload/13463/559847/pdf#page=3",
+        "note": "Section 8-91(g) restricts rental of dock space, moorings and boats in RS-8 and RS-4.4. This screen concerns a separate paid rental, not a conclusion on every owner use."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://gis.fortlauderdale.gov/server/rest/services/ZoningDistrict/MapServer/0",
+        "note": "Independent district check for public listing location. RS-4.4. Excluded from the paid plan.",
+        "review": "repeat"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T09:01:04Z",
+        "url": "https://gis.fortlauderdale.gov/server/rest/services/SiteAddressPoint/MapServer/0",
+        "note": "164 address points across Lucille, Mercedes, Isla Bahia Drive and Terrace, and Del Lago matched RS-4.4. Street sample only.",
+        "review": "repeat"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://library.municode.com/fl/fort_lauderdale/codes/code_of_ordinances?nodeId=COOR_CH8BODOBEWA_ARTIVDOBOSLET_DIV1GE_S8-91MOST",
+        "note": "City §8-91(g) and (h). Separate paid berth screen in RS-4.4 and RS-8. Applies to lessor and lessee."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T09:07:59Z",
+        "url": "https://corpuslaw.us/city/FL-FORTLAUDERDALE/ordinances/8-91-mooring-structures",
+        "note": "Supplement 67 cross-check against the city ordinance.",
+        "review": "repeat"
+      }
+    ],
+    "pro": "Closer by air. The listing advertises 24-hour access near Pier Sixty-Six but describes boats and yachts.",
+    "con": "Published pin maps to RS-4.4. Section 8-91(g) bars dock rental there. No published rental PWC permission, compatible lift, approved gate entry or dated availability.",
+    "next": "Exclude unless the actual berth and a lawful exception are documented. An online form cannot grant legal access."
+  },
+  {
+    "id": "isla-slip",
+    "vendor": "DockSkipper",
+    "modes": [
+      "dock"
+    ],
+    "product": "Isla Bahia · concrete canal dock",
+    "status": "blocked",
+    "price": {
+      "currency": "USD",
+      "amount": 1.5,
+      "unit": "per foot per day · boat rate only"
+    },
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.dockskipper.com/listings/100-feet-dock-deep-canal-4-houses-from-intercostal-fort-lauderdale/",
+        "note": "Host lists short and long stays. At 12 ft the boat rate models to $18 a day before extras. No jet ski offer established."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://yachtnslip.com/docks/6a4bccc35a36c42a1dee65fb",
+        "note": "Unclaimed copy of the same berth. Daily headline is indicative."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://mcclibraryfunctions.azurewebsites.us/api/ordinanceDownload/13463/559847/pdf#page=3",
+        "note": "Section 8-91(g) restricts rental of dock space, moorings and boats in RS-8 and RS-4.4. This screen concerns a separate paid rental, not a conclusion on every owner use."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://gis.fortlauderdale.gov/server/rest/services/ZoningDistrict/MapServer/0",
+        "note": "Independent district check for public listing location. RS-4.4. Excluded from the paid plan.",
+        "review": "repeat"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T09:01:04Z",
+        "url": "https://gis.fortlauderdale.gov/server/rest/services/SiteAddressPoint/MapServer/0",
+        "note": "164 address points across Lucille, Mercedes, Isla Bahia Drive and Terrace, and Del Lago matched RS-4.4. Street sample only.",
+        "review": "repeat"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://library.municode.com/fl/fort_lauderdale/codes/code_of_ordinances?nodeId=COOR_CH8BODOBEWA_ARTIVDOBOSLET_DIV1GE_S8-91MOST",
+        "note": "City §8-91(g) and (h). Separate paid berth screen in RS-4.4 and RS-8. Applies to lessor and lessee."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T09:07:59Z",
+        "url": "https://corpuslaw.us/city/FL-FORTLAUDERDALE/ordinances/8-91-mooring-structures",
+        "note": "Supplement 67 cross-check against the city ordinance.",
+        "review": "repeat"
+      }
+    ],
+    "pro": "The listing mentions 24-hour access and nearby fuel. The approach is guarded.",
+    "con": "Published pin maps to RS-4.4. Section 8-91(g) bars dock rental there. No published rental PWC permission, compatible lift, approved gate entry or dated availability.",
+    "next": "Exclude unless the actual berth and a lawful exception are documented. An online form cannot grant legal access."
+  },
+  {
+    "id": "pier-isla",
+    "vendor": "PierShare",
+    "modes": [
+      "dock"
+    ],
+    "product": "Isla Bahia · residential dock",
+    "status": "blocked",
+    "price": {
+      "currency": "USD",
+      "amount": 21.1,
+      "unit": "per foot per month · boat tariff"
+    },
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://piershare.com/docks/1705875145397x880691787480956900",
+        "note": "Direct listing differs from the YachtNSlip mirror. Rate per foot per month. Permission to board passengers does not establish a rental base."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://yachtnslip.com/docks/6a4cf88de8a83c724f86f370",
+        "note": "Location from unclaimed mirror. No independent inventory."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://mcclibraryfunctions.azurewebsites.us/api/ordinanceDownload/13463/559847/pdf#page=3",
+        "note": "Section 8-91(g) restricts rental of dock space, moorings and boats in RS-8 and RS-4.4. This screen concerns a separate paid rental, not a conclusion on every owner use."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://gis.fortlauderdale.gov/server/rest/services/ZoningDistrict/MapServer/0",
+        "note": "Other Harbor Beach pins in these streets fall in RS-4.4. Mirror addresses alone cannot clear this parcel.",
+        "review": "repeat"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T09:01:04Z",
+        "url": "https://gis.fortlauderdale.gov/server/rest/services/SiteAddressPoint/MapServer/0",
+        "note": "164 address points across Lucille, Mercedes, Isla Bahia Drive and Terrace, and Del Lago matched RS-4.4. Street sample only.",
+        "review": "repeat"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://library.municode.com/fl/fort_lauderdale/codes/code_of_ordinances?nodeId=COOR_CH8BODOBEWA_ARTIVDOBOSLET_DIV1GE_S8-91MOST",
+        "note": "City §8-91(g) and (h). Separate paid berth screen in RS-4.4 and RS-8. Applies to lessor and lessee."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T09:07:59Z",
+        "url": "https://corpuslaw.us/city/FL-FORTLAUDERDALE/ordinances/8-91-mooring-structures",
+        "note": "Supplement 67 cross-check against the city ordinance.",
+        "review": "repeat"
+      }
+    ],
+    "pro": "The posted rules permit rental and charter passenger boarding and early and late entry.",
+    "con": "Street-level zoning screen finds RS-4.4. Separate paid dock space excluded pending exact parcel and lawful authorization. Insured boats, preference for 3–5 visits weekly or fewer. Boarding policy does not settle rented jet skis, short dates or lift.",
+    "next": "Exclude as a paid berth without evidence of a lawful exception and precise site."
+  },
+  {
+    "id": "pier-parking",
+    "vendor": "PierShare",
+    "modes": [
+      "dock"
+    ],
+    "product": "Lucille area · parking only",
+    "status": "blocked",
+    "price": {
+      "currency": "USD",
+      "amount": 50.1,
+      "unit": "per foot per month · boat tariff"
+    },
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://piershare.com/docks/1738693880233x767186198455648300",
+        "note": "Insurance required. No evidence that this is the dual lift."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://yachtnslip.com/docks/6a4cfa28f7e3d6eb990cbb3a",
+        "note": "Nearby street per unclaimed mirror."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://mcclibraryfunctions.azurewebsites.us/api/ordinanceDownload/13463/559847/pdf#page=3",
+        "note": "Section 8-91(g) restricts rental of dock space, moorings and boats in RS-8 and RS-4.4. This screen concerns a separate paid rental, not a conclusion on every owner use."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://gis.fortlauderdale.gov/server/rest/services/ZoningDistrict/MapServer/0",
+        "note": "Other Harbor Beach pins in these streets fall in RS-4.4. Mirror addresses alone cannot clear this parcel.",
+        "review": "repeat"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T09:01:04Z",
+        "url": "https://gis.fortlauderdale.gov/server/rest/services/SiteAddressPoint/MapServer/0",
+        "note": "164 address points across Lucille, Mercedes, Isla Bahia Drive and Terrace, and Del Lago matched RS-4.4. Street sample only.",
+        "review": "repeat"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://library.municode.com/fl/fort_lauderdale/codes/code_of_ordinances?nodeId=COOR_CH8BODOBEWA_ARTIVDOBOSLET_DIV1GE_S8-91MOST",
+        "note": "City §8-91(g) and (h). Separate paid berth screen in RS-4.4 and RS-8. Applies to lessor and lessee."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T09:07:59Z",
+        "url": "https://corpuslaw.us/city/FL-FORTLAUDERDALE/ordinances/8-91-mooring-structures",
+        "note": "Supplement 67 cross-check against the city ordinance.",
+        "review": "repeat"
+      }
+    ],
+    "pro": "Near a second Harbor Beach listing for a dual lift.",
+    "con": "Street-level zoning screen finds RS-4.4. Separate paid dock space excluded pending exact parcel and lawful authorization. Parking only preference. No early or late access or boarding rental passengers. No daily tariff.",
+    "next": "Exclude as a paid berth without evidence of a lawful exception and precise site."
+  },
+  {
+    "id": "marina-village-pwc",
+    "vendor": "Marina Village",
+    "modes": [
+      "dock"
+    ],
+    "product": "Bahia Mar · arriving by jet ski",
+    "status": "review",
+    "price": {
+      "currency": "USD",
+      "amount": 15,
+      "unit": "1 jet ski · 2-hour dock visit only"
+    },
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://marinavillageftl.com/docking/",
+        "note": "Two hours for a personal watercraft. Free pickup refers to takeaway food."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://compass.dockwa.com/explore/destination/16c5jlm-marina-village-at-bahia-mar",
+        "note": "Older nonmember listing separates vendor pickups, transient use and overnights. Do not treat those rates as live options."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://marinas.com/view/marina/16c5jlm_Marina_Village_at_Bahia_Mar__Fort_Lauderdale_FL_United_States",
+        "note": "Directory coordinates identify the venue area. Do not navigate to the pin as a berth."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T16:02:03Z",
+        "url": "https://marinavillageftl.com/docking/",
+        "note": "Rechecked visitor dockage at $15 for one personal watercraft for two hours. 954-253-5970. The reservation statement refers to vessels over 55 ft. No rental handoff, storage or passage from GalleryONE established."
+      }
+    ],
+    "pro": "Explicit visiting PWC rate at the food hall, 849 Seabreeze. Closest verified visitor tariff found.",
+    "con": "No proof of handoff, overnight space or permission from a rental operator to stop here. Advance reservations advertised for vessels over 55 ft.",
+    "next": "Match a rental allowing a stop with dock capacity. Get separate staging consent for a commercial handoff."
+  },
+  {
+    "id": "jetbay-valet",
+    "vendor": "JetBay",
+    "modes": [
+      "dock"
+    ],
+    "product": "Boat ramp delivery from storage",
+    "status": "quote",
+    "price": {
+      "currency": "USD",
+      "amount": 200,
+      "unit": "month of storage · delivery extra"
+    },
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://jetbay.org/",
+        "note": "A single storage month with one outward and one return trip models to $350 before rental. Confirm billing per craft."
+      }
+    ],
+    "pro": "One-way delivery advertised at $75 within a 50-mile Miami radius. Wash and flush included.",
+    "con": "Owner storage service, not a rental or a key to a dock. Four hours’ notice, no acceptance of third-party skis established.",
+    "next": "Requires supplier approval, venue authorization and a confirmed delivery calendar."
+  },
+  {
+    "id": "cox-ramp",
+    "vendor": "Cox’s Landing",
+    "modes": [
+      "dock"
+    ],
+    "product": "Public ramp · SE 15th Street",
+    "status": "conflict",
+    "price": null,
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.parks.fortlauderdale.gov/Home/Components/FacilityDirectory/FacilityDirectory/234/1161",
+        "note": "Public ramp at 1784 SE 15th Street."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://webdocs.fortlauderdale.gov/WebLink/edoc/10450744/UDP-T22010_BACKUP.pdf?dbid=0&repo=COFTL#page=12",
+        "note": "Police distinguished launching or retrieving craft from conducting business at public ramps."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://ftlweb04app.azurewebsites.us/ParkingLocations/rampMarinaParking.asp",
+        "note": "Parking $4/hour, 2 hours minimum."
+      }
+    ],
+    "pro": "Four lanes and staging docks. Around 0.8 mi by air but 2.1 mi by road via the bridge and Cordova.",
+    "con": "Public launching is distinct from a commercial rental handoff or storage. Metered parking is not a slip fee.",
+    "next": "Require explicit site permission for the transaction and independent use."
+  },
+  {
+    "id": "dania-towne",
+    "vendor": "Harbour Towne Marina",
+    "modes": [
+      "dock"
+    ],
+    "product": "Dania Beach · trailer ramp",
+    "status": "conflict",
+    "price": {
+      "currency": "USD",
+      "amount": 20,
+      "unit": "1 launch with trailer parking · boat rental excluded"
+    },
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://harbourtownemarina.com/boats/",
+        "note": "Ramp hours, vehicle rules and fee.",
+        "review": "challenger"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://gis.myfwc.com/mapping/rest/services/Open_Data/FWC_Florida_Boat_Ramp_Inventory/MapServer/4/query?geometry=-80.153%2C26.04%2C-80.1%2C26.091&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&returnGeometry=false&outFields=RampID,RampName,RampType,AccessType,PrimaryAdminEntity,Status,Hours,FeeAmount,Rate,TotalLanes,RampStatusComments,OperationalComments&f=pjson",
+        "note": "FWC inventory BW59809CA lists shorter hours."
+      }
+    ],
+    "pro": "Commercially managed ramp. Posted fee includes trailer parking.",
+    "con": "No reservations, tow vehicle must stay attached. Marina says 24 hours vs sunrise to sunset in state inventory. No supplier authorization verified.",
+    "next": "No confirmed vendor, rental return, unattended berth or independent departure. Use daylight limits for skis."
+  },
+  {
+    "id": "dania-mizell",
+    "vendor": "Dr. Von D. Mizell–Eula Johnson State Park",
+    "modes": [
+      "dock"
+    ],
+    "product": "Dania Beach · state ramp",
+    "status": "conflict",
+    "price": {
+      "currency": "USD",
+      "amount": 9,
+      "unit": "1 launch · admission extra"
+    },
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.floridastateparks.org/parks-and-trails/dr-von-d-mizell-eula-johnson-state-park/hours-fees",
+        "note": "Park fee page lists $9.",
+        "review": "challenger"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://gis.myfwc.com/mapping/rest/services/Open_Data/FWC_Florida_Boat_Ramp_Inventory/MapServer/4/query?geometry=-80.153%2C26.04%2C-80.1%2C26.091&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&returnGeometry=false&outFields=RampID,RampName,RampType,AccessType,PrimaryAdminEntity,Status,Hours,FeeAmount,Rate,TotalLanes,RampStatusComments,OperationalComments&f=pjson",
+        "note": "FWC BW00200MF lists $6."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-62D-2-014",
+        "note": "Subsection 8 covers launching, on-site rentals and paid passengers."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.daniabeachfl.gov/beach",
+        "note": "No motorized launching or landing on the city beach."
+      }
+    ],
+    "pro": "Designated ramp with a published fee. 8 am to sunset park hours.",
+    "con": "FWC ramp inventory shows $6. In-park rentals restricted to the state or concessionaire. No paired jet ski operator or parking agreement.",
+    "next": "Keep a private launch of a craft obtained elsewhere separate from an on-site commercial handoff. No beach shortcut."
+  },
+  {
+    "id": "marina-one-storage",
+    "vendor": "Marina One",
+    "modes": [
+      "dock"
+    ],
+    "product": "PWC storage · Deerfield Beach",
+    "status": "blocked",
+    "price": {
+      "currency": "USD",
+      "amount": 425,
+      "unit": "monthly storage for owners"
+    },
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://marinaone.com/personal-watercraft-storage/",
+        "note": "Published monthly price. No matched supplier."
+      }
+    ],
+    "pro": "Dedicated personal watercraft storage service.",
+    "con": "Distant from Harbor Beach. No stay-length service or acceptance of a rented ski verified.",
+    "next": "Owner storage cannot substitute for a permitted rental, transfer and ride plan."
+  },
+  {
+    "id": "pelican-dock-a",
+    "vendor": "Pelican Landing",
+    "modes": [
+      "dock"
+    ],
+    "product": "Pier Sixty-Six · Dock A dining visit",
+    "status": "conflict",
+    "price": {
+      "currency": "USD",
+      "amount": 20,
+      "unit": "boat visit up to 2 hours · PWC eligibility unknown"
+    },
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.pelicanlandingrestaurant.com/faq",
+        "note": "Dock & Dine section specifies A110–A116, prior contact, first come, $20 for up to two hours or $20 minimum fuel. An alternate slip may have separate rates."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.piersixtysixmarina.com/faqs",
+        "note": "General published service range starts at 40 ft. Does not resolve the dining exception for small craft.",
+        "review": "challenger"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.pelicanlandingrestaurant.com/",
+        "note": "Restaurant names Dock A without promising jet ski access.",
+        "review": "repeat"
+      }
+    ],
+    "pro": "A110–A116 on Dock A at Pier Sixty-Six. Restaurant lists a $20 two-hour stop or a minimum $20 fuel purchase. First come after contacting the marina.",
+    "con": "General marina FAQ specifies 40–400 ft. No confirmed size exception or personal watercraft acceptance at Dock A. No confirmed rental handoff, unattended storage or re-entry. Not a launch.",
+    "next": "Only relevant with marina approval for the actual craft and a rental expressly allowing an intermediate stop. Neither condition is established for the timed rides."
+  },
+  {
+    "id": "boatyard-dining",
+    "vendor": "Boatyard",
+    "modes": [
+      "dock"
+    ],
+    "product": "Dining slips · reservation required",
+    "status": "review",
+    "price": null,
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://boatyard.restaurant/dock-and-dine/",
+        "note": "Published slip dimensions, guest limit and booking terms. No jet ski exception confirmed."
+      }
+    ],
+    "pro": "Three dining slips. An online reservation can cover slip and table for up to six with at least 24 hours’ notice. Two-hour dining period. Vessels up to 65 ft, 20 ft beam.",
+    "con": "Deposit required. No overnight docking. No verified date, access for jet skis, vendor handoff or secure unattended storage.",
+    "next": "Match dimensions, permissions and trip time to an actual boat before treating this as a stop."
+  },
+  {
+    "id": "dania-boat",
+    "vendor": "Dania Beach Marina",
+    "modes": [
+      "dock"
+    ],
+    "product": "Sun rental check-in · commercial permission unresolved",
+    "status": "quote",
+    "price": null,
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.daniabeachfl.gov/dania-beach-marina",
+        "note": "The city confirms the marina location across from the pier."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://daniabeachmarina.com/marina-rules-regulations/",
+        "note": "Rules 15 and 18 address commercial use, written authorization and vendor check-in. No riding bicycles or scooters on docks.",
+        "review": "challenger"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://newriverboatrentals.com/",
+        "note": "Operator names Dania Beach Marina, with directions to the far end of the lot."
+      }
+    ],
+    "pro": "City confirms 151 N Beach Rd. Sun lists check-in at the far end of the lot on the left before the park entrance.",
+    "con": "Commercial use requires written approval in the commercial zone. No boat-specific authorization, open gate, trailer parking or ski handoff established.",
+    "next": "Match Sun, the exact vessel and authorization for the marina. Do not assume guest dockage permits rental pickup."
+  },
+  {
+    "id": "fisheries-stop",
+    "vendor": "15th Street Fisheries",
+    "modes": [
+      "dock"
+    ],
+    "product": "Boat arrival for downstairs dining",
+    "status": "quote",
+    "price": null,
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.15streetfisheries.com/",
+        "note": "1900 SE 15th Street. Boat arrivals welcome."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.15streetfisheries.com/dockside",
+        "note": "11:30 am to 9:30 pm daily, walk-ins."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://newriverboatrentals.com/boaters-guide",
+        "note": "Sun Dania section names 15th Street Fisheries."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.law.cornell.edu/cfr/text/33/165.760",
+        "note": "Port traffic and security zones can interrupt transit."
+      }
+    ],
+    "pro": "Restaurant accepts boat arrivals. The Dania rental guide lists this stop by name. Dockside has walk-in service.",
+    "con": "No guaranteed space. Port interruptions can change return time. Restaurant welcome does not confer permission for a ski or transfer.",
+    "next": "Separate a table from available berthing. Confirm actual tie-up rules for the rental and a return margin."
+  },
+  {
+    "id": "coconuts-stop",
+    "vendor": "Coconuts",
+    "modes": [
+      "dock"
+    ],
+    "product": "Boat arrival · limited restaurant dock space",
+    "status": "quote",
+    "price": null,
+    "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.coconutsfortlauderdale.com/hours",
+        "note": "429 Seabreeze Blvd, Tuesday 11:30 am to 10 pm. Shirts and shoes required."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://newriverboatrentals.com/boaters-guide",
+        "note": "Listed from the New River branch, no claim about the separately priced Dania vessel."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26",
+        "url": "https://www.coastalfloridarides.com/pontoon",
+        "note": "Also named on the pontoon page."
+      }
+    ],
+    "pro": "Sun New River and Coastal both name Coconuts. Restaurant gives specific boat arrival rules.",
+    "con": "First come. No dockmaster, restaurant reservation or promise of space. No permission for an unattended rental, beach transfer or ski.",
+    "next": "Confirm the actual boat, legal starting dock, permitted mooring and return window."
   }
 ]

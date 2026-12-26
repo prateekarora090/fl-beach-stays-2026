@@ -63,6 +63,9 @@ details p+*,details summary+p,.section-head+p{margin-top:10px}
 .offer-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,274px),1fr));margin:18px 0}
 .offer-grid article{font-size:15px;padding:20px}
 .offer-grid strong{font-size:27px;color:var(--teal);margin-top:16px}
+.offer-price{background:#f0f6f3;padding:10px 12px;border-radius:8px;margin:12px 0;font-weight:600}
+.offer-grid .offer-price strong {margin:0 0 4px}
+#usage{white-space:pre-line}
 .constraint{margin-top:12px}
 .badge{display:inline-block;padding:4px 9px;font-size:12px;background:#e9eff4;color:#235271;border-radius:18px;font-weight:690}
 .review{background:var(--mint);color:#14584a}
@@ -99,3 +102,7 @@ footer.wrap{font-size:14px;padding-bottom:32px}
 }
 @media(max-width:410px){form{grid-template-columns:minmax(0,1fr)}}
 @media print{header,#share,#lanes,figure{display:none}.feature{display:block;background:white;color:var(--ink)}article,.legs,.times{break-inside:avoid}}
+
+.offer-photo {margin:12px 0;text-align:center}
+.offer-photo img {width:100%;height:138px;object-fit:contain;border-radius:7px;background:white}
+.offer-photo figcaption {font-size:12px;line-height:1.3;font-weight:500;margin-top:4px;color:#456267}
