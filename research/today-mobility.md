@@ -1,4 +1,24 @@
-# One mobility scooter · Saturday Dec 26
+# Four-wheel mobility aids · Saturday Dec 26
+
+## Same visit or separate deliveries
+
+Checked CJ’s [Sport](https://cjmobilityscooters.com/products/pride-go-go-sport-4-wheel) and [Elite](https://cjmobilityscooters.com/products/go-go-elite-traveller%C2%AE-4-wheel) calendars between 1 and 1:02 pm Eastern. All estimates end Friday Jan 1 at 8 pm. A selected time does not establish stock, dispatch, authority to visit a property or a reservation.
+
+| Scenario | Elite | Sport |
+| --- | ---: | ---: |
+| One Sat 4 pm for 7 billed days | $127 + $59 = $186 | $149 + $59 = $208 |
+| Two Sat 4 pm for 7 days each | $254 + $59 = $313 | $298 + $59 = $357 |
+| One Sat 4 pm for 7 days, one Sun 8 am for 6 days | $254 + $118 = $372 | $298 + $118 = $416 |
+
+On quantity two the equipment line doubled. The optional damage charge changed from $23.95 to $47.90 while the doorstep option still showed $59. The pair estimates assume one fee for a joint visit. Split estimates assume two fees. No final address, tax, local fee, after-hours or pickup adjustment has been entered. Repeated Sunday form checks retained the 8 am start. Ask for written arrival timing and the latest decision time for a separate delivery.
+
+CJ’s [FAQ](https://cjmobilityscooters.com/pages/faq) advertises trials and round-the-clock delivery. It does not establish a free home trial. Request a fitting for both adults before paying, a written right to decline or exchange equipment and a final total. The [agreement](https://cjmobilityscooters.com/policies/terms-of-service) takes payment at booking and does not refund cancellations inside 48 hours or after delivery. It calls for a charged return and allows a $50 missed-appointment fee. Confirm host approval, any required liability certificate and a safe handoff.
+
+## Scooter or power wheelchair
+
+A mobility scooter has a seat and handlebar controls. It does not require pedaling. [CMS functional criteria](https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=33789) include safe transfers, seated stability and tiller control. Consider individual fitting and transfer support if any are uncertain. A seated recreational two-wheeler still requires balance.
+
+[CJ’s Go Chair](https://cjmobilityscooters.com/products/pride-go-chair%C2%AE) is a separate joystick power wheelchair. The Dec 26 at 4 pm to Jan 1 at 8 pm form showed $149 plus $99 service, or $248 for one over seven billed days. [Pride](https://www.pridemobility.com/jazzy-power-chairs/go-chair/) lists 300 lb and a 25.5-inch turning radius. CJ’s own tables conflict on turning radius, so confirm the specific unit and fit. No chair selected or held.
 
 ## Arrange first
 

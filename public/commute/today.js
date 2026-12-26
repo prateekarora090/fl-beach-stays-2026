@@ -2,18 +2,38 @@
 // Every primary price is verified against its registry entry in check-commute.mjs.
 const cases = [
   {
-    id:'mobility', label:'Mobility scooter · CJ', photo:'gear/pride.jpg', alt:'CJ’s red Pride Go-Go Sport with armrests, basket and four wheels',
-    name:'Sport for longer outings', price:'$186–208 · 1 scooter · 7 days', offer:'cj-sport-week',alternative:'cj-mobility',
+    id:'mobility', label:'CJ · Mobility scooter', photo:'gear/pride.jpg', alt:'CJ’s red Pride Go-Go Sport with armrests, basket and four wheels',
+    name:'Limited walking · no pedals', price:'$186–208 · 1 scooter · 7 days', offer:'cj-sport-week',alternative:'cj-mobility',
     status:'Estimates · dispatch pending',
-    actions:[['Call CJ','tel:+15615526639'],['Compare models','report/?lane=singlemobility&amp;date=2026-12-26#comparisons']],
-    body:`<p><b>Request CJ first.</b> The Sport adds range for $22. Elite turns tighter. Both estimates include doorstep service for seven billed days, before local adjustments or tax.</p>
-      <p><b>Sat Dec 26, 4 pm → Fri Jan 1, 8 pm.</b> Proposed times only. Property clearance and dispatch still pending.</p>
+    actions:[['Call CJ','tel:+15615526639'],['One vs two','#scooter-prices'],['Compare fit','report/?lane=mobilefit&amp;date=2026-12-26#comparisons']],
+    body:`<p><b>Four wheels, a seat and handlebars.</b> For adults with limited walking, including older adults. Each rider needs to get on and off safely, sit steadily and steer and stop. <a href="#wheelchair-fit">If unsure, compare a power chair.</a></p>
+      <p class="dispatch-note"><b>Try both before paying.</b> Ask CJ to bring two and charge only for the ones that fit. <a href="https://cjmobilityscooters.com/pages/faq">Trials advertised</a>, terms unconfirmed. <a href="https://cjmobilityscooters.com/policies/terms-of-service">No cancellation refund within 48 hours</a>, including both weekend starts.</p>
       <div class="scooter-pair">
-        <figure><img loading="lazy" src="gear/elite.jpg" alt="CJ’s compact four-wheel Go-Go Elite Traveller"><figcaption><a href="https://cjmobilityscooters.com/products/go-go-elite-traveller%C2%AE-4-wheel">Elite · $186 / 7 days</a><br>$127 + $59 service<br>300 lb limit · 44 in turn<br>Up to 6 mi</figcaption></figure>
-        <figure><img loading="lazy" src="gear/pride.jpg" alt="CJ’s longer-range Go-Go Sport with four wheels"><figcaption><a href="https://cjmobilityscooters.com/products/pride-go-go-sport-4-wheel">Sport · $208 / 7 days</a><br>$149 + $59 service<br>325 lb limit · 52 in turn<br>Up to 12 mi at 150 lb</figcaption></figure>
+        <figure><img loading="lazy" src="gear/elite.jpg" alt="CJ’s compact four-wheel Go-Go Elite Traveller"><figcaption><a href="https://cjmobilityscooters.com/products/go-go-elite-traveller%C2%AE-4-wheel">Elite · tighter turns</a><br>300 lb limit · 44 in turn<br>Up to 6 mi</figcaption></figure>
+        <figure><img loading="lazy" src="gear/pride.jpg" alt="CJ’s longer-range Go-Go Sport with four wheels"><figcaption><a href="https://cjmobilityscooters.com/products/pride-go-go-sport-4-wheel">Sport · longer outings</a><br>325 lb limit · 52 in turn<br>Up to 12 mi at 150 lb</figcaption></figure>
       </div>
-      <p>Choose the Elite for short outings if its lower capacity and clearance work. Optional damage coverage adds $23.95.</p>
-      <p><b>561-552-6639</b> · forms checked Sat 11:58 am–12:13 pm ET · <a href="https://cjmobilityscooters.com/pages/faq">Home service in Broward</a>. Request a charged unit, charger and demo. <span data-until="mobility">The form also lists 6 and 8 pm starts.</span><span hidden data-after="mobility">The Saturday windows have passed.</span> After dark, do the demo indoors with permission. Wait for dispatch confirmation and <a href="#rentals">property clearance</a> before paying.</p>
+      <div id="scooter-prices">
+        <table class="mobility-price">
+          <caption>Estimated total · through Fri Jan 1, 8 pm</caption>
+          <thead><tr><th scope="col">Start times · ET</th><th scope="col">Elite</th><th scope="col">Sport</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><a href="report/?lane=singlemobility&amp;date=2026-12-26#comparisons">One Saturday</a><small>4 pm · 7 billed days</small></th><td><a href="vendors/?offer=cj-mobility">$186</a></td><td><a href="vendors/?offer=cj-sport-week">$208</a></td></tr>
+            <tr><th scope="row"><a href="report/?lane=mobilepair&amp;date=2026-12-26#comparisons">Two Saturday</a><small>4 pm · 7 days each</small></th><td><a href="vendors/?offer=cj-elite-pair">$313</a></td><td><a href="vendors/?offer=cj-sport-pair">$357</a></td></tr>
+            <tr><th scope="row"><a href="report/?lane=mobilesplit&amp;date=2026-12-26#comparisons">Two visits</a><small>Sat 4 pm + Sun 8 am<br>7 days + 6 days</small></th><td><a href="vendors/?offer=cj-elite-split">$372</a></td><td><a href="vendors/?offer=cj-sport-split">$416</a></td></tr>
+          </tbody>
+        </table>
+        <p>Forms checked Dec 26, 1–1:02 pm. Assumes $59 per visit before tax, local charges and damage coverage. No confirmed delivery.</p>
+      </div>
+      <p data-until="secondScooter"><b>One first?</b> Ask about a second Saturday evening or get a written Sunday 8–9 am arrival window. The form accepts 8 am. Dispatch and <a href="#rentals">property clearance</a> are still pending.</p>
+      <p hidden data-after="secondScooter">The proposed start times have passed. Prices are historical estimates.</p>
+      <details><summary>Delivery, demo &amp; pickup</summary>
+        <p><a href="tel:+15615526639">CJ · 561-552-6639</a> · request charged units, chargers, supervised fittings and a written total. <span data-until="mobility">The form also lists Saturday 6 and 8 pm starts.</span> Confirm insurance documents, property access and a return time first.</p>
+        <p>Elite $127 or Sport $149 per rental for either window. Optional damage coverage adds $23.95 each. Without it the renter bears damage or loss costs. Confirm the actual turning space. Return charged. A missed visit can cost $50.</p>
+      </details>
+      <details id="wheelchair-fit"><summary>When to ask about a power wheelchair</summary>
+        <figure><img loading="lazy" src="gear/go-chair.jpg" alt="Blue Pride Go Chair power wheelchair with a joystick beside the armrest"><figcaption><a href="vendors/?offer=cj-go-chair">$248 · 1 Pride Go Chair · 7 days</a> · Sat 4 pm to Fri 8 pm. $149 plus $99 service. Dispatch unconfirmed.</figcaption></figure>
+        <p>A joystick can help if handlebars are hard to use. If transfers, sitting support or controls are uncertain, get an individual assessment from a mobility professional before renting either device. <a href="https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=33789">Scooter fit criteria</a></p>
+      </details>
       <details><summary>Fit, beach limits &amp; backup vendors</summary><p><b>Check fit.</b> Try turning, braking, reversing and the threshold on dry, level pavement with another adult. Charge in a dry, ventilated space. Keep off sand and out of standing water. The beach route has no verified continuous step-free path.</p>
       <p><b>Backup · <a href="tel:+18884417575">Scootaround</a>.</b> One scooter costs <a href="vendors/?offer=scootaround-single-short">$114 for 1–3 days</a> or <a href="vendors/?offer=scootaround">$186 for 7 days</a> before delivery. CJ’s Elite includes a doorstep fee at the same weekly price. Confirm four wheels at Scootaround.</p>
       <figure><img loading="lazy" src="gear/portable.webp" alt="MobiMed’s four-wheel portable scooter"><figcaption><a href="vendors/?offer=mobimed-portable">MobiMed</a> · its calendar blocked Dec 26 and 27. Disregard the older cart unless dispatch makes an exception. <a href="https://wa.me/13214055445">WhatsApp</a></figcaption></figure>
@@ -49,23 +69,31 @@ const cases = [
       <a href="#directions">Beach directions</a> · <a href="#collect-pair">Moving two bikes</a>`
   },
   {
-    id:'assist',label:'E-bikes · Big Cat',photo:'gear/bigcat.webp',alt:'Rental e-bikes outside Big Cat in Lauderdale-by-the-Sea',cover:true,
-    name:'Try before renting all day', price:'$50 · 2 e-bikes · 1 hour',offer:'big-cat-hour',
+    id:'assist',label:'E-bikes · pedal assist',photo:'gear/bigcat.webp',alt:'Rental e-bikes outside Big Cat in Lauderdale-by-the-Sea',cover:true,
+    name:'Big Cat · try at the shop', price:'$50 · 2 e-bikes · 1 hour',offer:'big-cat-hour',
     status:'Passport OK · check stock',
     actions:[['Call Big Cat','tel:+17542063646'],['Text shop','sms:+16313162999'],['Call EzeBike','tel:+19546984433']],
-    body:`<p><b>Big Cat for a short trial.</b> Passports accepted. Assist helps on longer rides but adds weight at crossings. Verify both motor labels first. Ride only in calm, dry conditions.</p>
-      <p><b>EzeBike offered 5 pm Saturday at the earliest.</b> Free delivery on <a href="vendors/?offer=ezebike-day">two for 24 hours · $216</a> before extras. No passport or road license requested. <b>Wait for the bike labels and property clearance.</b> No appointment.</p>
+    body:`<p><b>Two wheels, saddle and pedals.</b> Both riders must balance and steer. Assist helps on longer rides but adds weight at crossings. <a href="#pick-mobility">Need help walking?</a></p>
+      <div class="scooter-pair">
+        <figure><img loading="lazy" src="photos/ebike_ezebike_ftl.jpg" alt="EzeBike rental bikes with pedals and saddles, example only"><figcaption><a href="#ezebike">EzeBike · bicycles</a><br>2 for 24 hours · $216<br>Delivery offered</figcaption></figure>
+        <figure><img loading="lazy" src="gear/seated.webp" alt="Cloud number 433 single-seat two-wheel electric scooter with a basket"><figcaption><a href="#seated-433">Cloud · scooter #433</a><br>1 seat per scooter<br>No local pair priced</figcaption></figure>
+      </div>
+      <p><b>Big Cat for a short trial.</b> Two for one hour at the shop, $50. Passports accepted. Verify the motor labels and stock. Ride only in calm, dry conditions.</p>
+      <p><b><span data-until="ezDelivery">EzeBike offered 5 pm Saturday at the earliest.</span><span hidden data-after="ezDelivery">EzeBike’s earliest Saturday offer has passed.</span></b> Free delivery on <a href="vendors/?offer=ezebike-day">two for 24 hours · $216</a> before extras. No passport or road license requested. <b>Wait for the bike labels and property clearance.</b> No appointment.</p>
       <details id="ezebike"><summary>Why 750 W matters · delivery &amp; return</summary>
-        <figure><img loading="lazy" src="photos/ebike_ezebike_ftl.jpg" alt="EzeBike rental bikes on the beach promenade"><figcaption><a href="https://ezebike.us/hotel-ebike-delivery">EzeBike</a> · example bikes. Helmets and locks included.</figcaption></figure>
+        <p><a href="https://ezebike.us/hotel-ebike-delivery">EzeBike</a> includes helmets and locks. The exact bikes are unassigned. Ask for a photo of both labels and the full price, then confirm the handoff, charger and pickup.</p>
         <p>Florida requires <a href="https://www.flsenate.gov/Laws/Statutes/2026/316.003">under 750 W</a> for an e-bike. The vendor said 750 W. It could be peak power. Check the <a href="https://www.flsenate.gov/Laws/Statutes/2026/316.20655">class, speed and wattage labels</a> on both bikes. Skip if unclear or rated 750 W.</p>
         <p>Big Cat charges $250 for two for 24 hours. EzeBike saves $34 but leaves at most 37 minutes before sunset. Allow for a fitting, secure overnight storage, charger and Sunday pickup. Prefer a daylight trial.</p>
+      </details>
+      <details id="seated-433"><summary>Seated scooter #433 · separate option</summary>
+        <p><a href="vendors/?offer=cloud-seated">Cloud of Goods</a> lists a 450 W two-wheeler with a basket. It requires balance. The request is for two separate single-rider units. The response about two-seaters leaves price, availability and non-driver eligibility unresolved. <a href="tel:+14075453103">Call Cloud</a> · <a href="#pick-kick">Other recreational scooters</a></p>
       </details>
       <details><summary>Big Cat · shop address &amp; trial times</summary><p><b>Try near <a href="https://www.bigcatbikes.com/pages/fl-rentals">the shop</a>.</b> 262 E Commercial Blvd, Lauderdale-by-the-Sea. <span data-until="trial">A 4:15 pm Saturday fitting conflicts with a 4 pm home delivery. Prioritize the mobility scooter if one person handles both. Start by 4:30, finish by 5:30 and return before 6.</span><span hidden data-after="trial">The planned Saturday fitting window has passed.</span> <a href="https://api.weather.gov/products/9a979661-1f4e-43f7-b9d8-9c0dca3142f0">Sunset 5:37 pm</a>. If late, skip the full hour. Sunday opens at 10 am. Both adults sign. Helmets and locks included, no deposit. Four hours cost $150 for two.</p></details>
       <details><summary>EzeBike · Sunday trial for 4 hours</summary><p>Sunday’s four-hour option was offered for two or four. <a href="https://book.peek.com/s/729aa2a2-65f0-4fe9-9ab9-92e8ee789b25/eB8A7">Two $130</a> or <a href="https://book.peek.com/s/729aa2a2-65f0-4fe9-9ab9-92e8ee789b25/63xKY">one bundle of four $195</a> before extras.</p>
       <p><span data-until="sundayTrial">Sunday 9–1 overlaps <a href="https://www.fortlauderdale.gov/Residents/City-News/Higher-Tides-Expected-Dec-20-27">high tide</a> and the jet ski departure. Choose one outing unless someone else handles pickup.</span><span hidden data-after="sundayTrial">The Sunday 9 am window has passed.</span> Verify the shorter rental terms, access, times and the bike’s <a href="#scooters">motor rating and class</a> before paying. Check the return time.</p></details>`
   },
   {
-    id:'kick',label:'E-scooters · SOBE',photo:'photos/kick_segway_max.jpg',alt:'Example Segway standing scooter, actual Bike Ride SOBE model unknown',
+    id:'kick',label:'Kick scooters · SOBE',photo:'photos/kick_segway_max.jpg',alt:'Example Segway standing scooter, actual Bike Ride SOBE model unknown',
     name:'Skip the Miami pickup', price:'$170 · 2 scooters · 24 hours',offer:'sobe-kick',
     status:'4 pm pickup · example photo',
     actions:[['Text SOBE','sms:+17863571518'],['Rates','https://bikeridesobe.com/rentals'],['Call Cloud','tel:+14075453103']],

@@ -9,6 +9,7 @@ export const scheduleET = {
   evening:'2026-12-26T18:00:00-05:00',
   trial:'2026-12-26T16:15:00-05:00',
   lastDelivery:'2026-12-26T20:00:00-05:00',
+  secondScooter:'2026-12-27T08:00:00-05:00',
   sundayTrial:'2026-12-27T09:00:00-05:00',
   weekendEnd:'2026-12-28T00:00:00-05:00',
   weekdayRide:'2026-12-29T10:00:00-05:00',
@@ -36,15 +37,15 @@ export function decisionTime(at=Date.now()){
     ['Trip archive','Dec 26, 2026 – Jan 2, 2027','Offers, schedules and conditions describe this trip.','Research','#guide']
   return {alert,upcoming,jet,day,closed,
     status:{
-      mobility:before('pickup')?'Sat 4 pm goal · no dispatch yet':before('lastDelivery')?'Evening dispatch unconfirmed':'Prior estimate · recheck dates',
+      mobility:before('pickup')?'Sat 4 pm target · no dispatch':before('lastDelivery')?'Evening delivery unconfirmed':before('secondScooter')?'Sun 8 am not guaranteed':'Past estimate · recheck dates',
       jet:jet?'Passport + boating rules · $600 hold':'Dec 27 ride passed · past quote',
       pedal:before('evening')?'Sat close 6 pm · stock unknown':'Listed rate · recheck stock',
-      assist:before('ezDelivery')?'EzeBike from 5 pm · check watts':'Stock & motor labels unverified',
+      assist:before('trial')?'Shop trial · verify model & stock':'Shop rate · verify model & stock',
       kick:before('pickup')?'Sat 4 pm pickup · example photo':'Sat pickup passed · example photo',
       beach:'Bike lane painted · sidewalk raised'
     },
     elapsed:{
-      refund:!upcoming,mobility:!before('lastDelivery'),pickup:!before('pickup'),jet:!jet,trial:!before('trial'),
+      secondScooter:!before('secondScooter'),ezDelivery:!before('ezDelivery'),refund:!upcoming,mobility:!before('lastDelivery'),pickup:!before('pickup'),jet:!jet,trial:!before('trial'),
       sundayTrial:!before('sundayTrial'),evening:!before('evening'),weekend:!day
     }
   }

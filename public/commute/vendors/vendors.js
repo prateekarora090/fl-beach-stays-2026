@@ -1,5 +1,5 @@
-import { modes, statuses, kinds, guideTarget, loadRows, filterRows } from './registry.js?v=weekend4'
-import { card, comparison } from './render.js?v=weekend4'
+import { modes, statuses, kinds, guideTarget, loadRows, filterRows } from './registry.js?v=mobility5'
+import { card, comparison } from './render.js?v=mobility5'
 
 const el = id => document.getElementById(id)
 const fields = ['mode', 'q', 'status', 'kind', 'depth', 'review']
@@ -68,7 +68,7 @@ function start(rows) {
       single ? [records.get(single)].filter(Boolean) : filterRows(rows, filters)
     if(filters.mode && !comparing && !single) {
       // Preserve the registry order after the dated shortlist.
-      const priority=[...examples,'cj-mobility','blue-moon-sun','ezebike-day','ezebike-trial','carvelle-st','big-cat-pair','cloud-manual','cloud-seated']
+      const priority=[...examples,'cj-mobility','cj-sport-pair','cj-elite-pair','cj-sport-split','cj-elite-split','cj-go-chair','blue-moon-sun','ezebike-day','ezebike-trial','carvelle-st','big-cat-pair','cloud-manual','cloud-seated']
       const rank=r=>priority.includes(r.id)?priority.indexOf(r.id):priority.length
       result.sort((a,b)=>rank(a)-rank(b))
     }

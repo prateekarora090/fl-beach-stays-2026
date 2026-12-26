@@ -1080,3 +1080,18 @@ dialog::backdrop { background: rgba(10, 22, 28, 0.82); backdrop-filter: blur(4px
   .today>details>summary span>b {font-size:11px}
   #guide {font-size:22px}
 }
+
+/* Compare the number of riders and the number of visits separately. */
+#scooter-prices {scroll-margin-top:96px}
+#pick-mobility .dispatch-note {padding:10px 12px;background:var(--sand);border-left:3px solid var(--ochre)}
+.mobility-price {width:100%;min-width:0;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+.mobility-price caption {font-weight:700;text-align:left;padding:12px 0 6px}
+.mobility-price th,.mobility-price td {text-align:right;padding:7px 5px;border-bottom:1px solid var(--line)}
+.mobility-price th:first-child {text-align:left}
+.mobility-price td {vertical-align:middle;white-space:nowrap;font-size:16px}
+.mobility-price thead,.mobility-price tbody tr:nth-child(2) {background:#edf6f2}
+.mobility-price small {display:block;font-size:12px;color:var(--sub);font-weight:400}
+.mobility-price a {display:inline-block;padding:4px 0}
+#pick-assist .scooter-pair img {height:105px;object-fit:contain}
+#pick-assist .scooter-pair figure {margin:0}
+#pick-assist .scooter-pair figure:first-child img {object-fit:cover}
