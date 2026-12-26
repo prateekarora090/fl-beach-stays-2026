@@ -79,6 +79,10 @@ for(const [milestone,key] of [['pickup','pickup'],['trial','trial'],['lastDelive
 assert.equal(decisionTime(Date.parse('2026-12-26T18:39:59Z')).upcoming,true)
 assert.match(decisionTime(Date.parse('2026-12-26T18:40:00Z')).alert[1],/no voluntary refund/)
 assert.equal(decisionTime(Date.parse('2027-01-02T15:00:00Z')).closed,true)
+const overnight=offer('ezebike-day')
+assert.equal(overnight.status,'conflict')
+assert.equal(250-overnight.price.amount,34)
+assert.ok(intro.includes('under 750 W') && intro.includes('id="ezebike"'))
 const quick = intro.split('<div class="today"')[1].split('<div class="answers">')[0]
 assert.equal((quick.match(/id="pick-/g)||[]).length,6)
 assert.equal((quick.match(/<summary><img /g)||[]).length,6)
@@ -117,7 +121,7 @@ assert.match(decisions,/Rip currents can pull people offshore/)
 const periods = {
   'big-cat-pair':'return by closing that day', 'carvelle-st':'1 day', 'carvelle-st-week':'1 week',
   'baby-borrow-weekdays':'four calendar days', 'big-cat-hour':'1 hour', 'prime-ebike-4h':'4 hours',
-  'ezebike-trial':'4 hours','big-cat-trial':'4 hours',
+  'ezebike-trial':'4 hours','big-cat-trial':'4 hours','ezebike-day':'24 hours',
   'jetskifl-sun':'1 hour', 'doctor-sun':'1 hour', 'blue-moon-sun':'1 hour'
 }
 const cards=[...intro.matchAll(/<li data-rate="([^"]+)">([\s\S]*?)<\/li>/g)]

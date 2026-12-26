@@ -12,7 +12,7 @@ export const notes = {
   'uber-baby-delivery': 'Use a cab or rideshare for heavier loads. A ride category alone cannot guarantee an appropriate child seat.',
   'kick-scooter': 'SOBE accepted passports for Miami Beach pickup only. WOW requires a car license. Cloud has no confirmed local pair.',
   'seated-scooter': 'A seat alone does not establish the vehicle class or who may rent it. An eligible local model has not been established.',
-  'stepthrough-ebike': 'Big Cat accepts passports at the shop. EzeBike advertises delivery to Harbor Beach. Check the model and ID policy. For short beach trips a lighter pedal bike is easier to push at crossings.',
+  'stepthrough-ebike': 'Big Cat accepts passports at the shop. EzeBike offered delivery from 5 pm Sat on a 24-hour rental. Verify motor labels and property access. For short beach trips a lighter pedal bike is easier to push at crossings.',
   'moped-ebike': 'Working pedals, motor power and class matter. An electric moped can have different licensing requirements.',
   'cargo-ebike': 'No specific rental with an appropriate child seat and weight limits has been verified. Prefer walking with the stroller.',
   'electric-trike': 'Availability, width and the turning space needed on the return are unresolved. Three wheels do not provide traffic separation.',
@@ -78,12 +78,13 @@ const rates = `
       </article>
       <article id="electric-prices">
         <h3>E-bikes</h3>
-        <p>Big Cat accepts passports. EzeBike showed a date, but its ID rules are unclear.</p>
+        <p>Big Cat for a short trial. EzeBike saves $34 over 24 hours for two. Check motor labels and delivery clearance.</p>
         <ul>
           ${rate('big-cat-hour','Big Cat','2 e-bikes · 1 hour','$50','Passports accepted. Ride near the shop and return before closing.')}
           ${rate('prime-ebike-4h','Prime','2 e-bikes · 4 hours','$118','Listed rate before fees and delivery. No dated stock.')}
           ${rate('ezebike-trial','EzeBike','2 e-bikes · 4 hours','$130','Dec 27, 9 am–1 pm. Before extras. Handoff unconfirmed.')}
           ${rate('big-cat-trial','Big Cat','2 e-bikes · 4 hours','$150','Shop return. Includes helmets and locks. No dated stock.')}
+          ${rate('ezebike-day','EzeBike','2 e-bikes · 24 hours','$216','Sat 5 pm earliest offered. Free delivery. Motor rating and property access unresolved.')}
         </ul>
       </article>
       <article id="ski-prices">
@@ -199,10 +200,10 @@ export const answers = `
             </details>
           </div>
         </details>
-        <details class="rental-set" id="assisted"><summary>E-bikes · four hours or several days</summary>
+        <details class="rental-set" id="assisted"><summary>E-bikes · trials, delivery and longer rentals</summary>
           <div>
         <details><summary>EzeBike · 4 hours · $130 for 2 or $195 for 4</summary>
-          <div><h3>EzeBike · delivery</h3><p><b>Mon Dec 28, 10 am–2 pm</b> · ${offer('ezebike-monday','$130 for two')} or ${offer('ezebike-monday-four','$195 for four')} before extras. For four, select <b>one bundle</b>. Four individual bikes priced at $260.</p><p><a href="https://book.peek.com/s/729aa2a2-65f0-4fe9-9ab9-92e8ee789b25/eB8A7">Individual bikes ↗</a> · <a href="https://book.peek.com/s/729aa2a2-65f0-4fe9-9ab9-92e8ee789b25/63xKY">Four-bike bundle ↗</a></p><p>${offer('ezebike-tuesday','Tuesday pair')} and ${offer('ezebike-tuesday-four','Tuesday bundle')} showed the same rates, but overlap the better jet-ski window. ${offer('ezebike-trial','Sunday also priced at $130')}. <a href="https://www.fortlauderdale.gov/Residents/City-News/Higher-Tides-Expected-Dec-20-27">Sunday’s high tide around 10:45 am</a> could flood low spots that morning. Prefer a later trial on dry pavement. <a href="https://ezebike.us/hotel-ebike-delivery">Aventon pedal assist with free Harbor Beach delivery and pickup</a>, locks, helmets and fitting advertised.</p><p><b>Which model?</b> <a href="https://ezebike.us/rentals">Rental photos name Aventon Sinch.</a> The <a href="https://www.aventon.com/blogs/aventon_bikes/introducing-aventon-s-foldable-step-through-ebike-sinch-st">Sinch ST</a> has a 500 W motor with a 750 W peak. The assigned bike must qualify by class and carry the right label, including rated power under 750 W. A Sunday option was offered. Exact model, ID acceptance and handoff still pending.</p></div>
+          <div><h3>EzeBike · delivery</h3><p><b>Mon Dec 28, 10 am–2 pm</b> · ${offer('ezebike-monday','$130 for two')} or ${offer('ezebike-monday-four','$195 for four')} before extras. For four, select <b>one bundle</b>. Four individual bikes priced at $260.</p><p><a href="https://book.peek.com/s/729aa2a2-65f0-4fe9-9ab9-92e8ee789b25/eB8A7">Individual bikes ↗</a> · <a href="https://book.peek.com/s/729aa2a2-65f0-4fe9-9ab9-92e8ee789b25/63xKY">Four-bike bundle ↗</a></p><p>${offer('ezebike-tuesday','Tuesday pair')} and ${offer('ezebike-tuesday-four','Tuesday bundle')} showed the same rates, but overlap the better jet-ski window. ${offer('ezebike-trial','Sunday also priced at $130')}. <a href="https://www.fortlauderdale.gov/Residents/City-News/Higher-Tides-Expected-Dec-20-27">Sunday’s high tide around 10:45 am</a> could flood low spots that morning. Prefer a later trial on dry pavement. <a href="https://ezebike.us/hotel-ebike-delivery">Aventon pedal assist with free Harbor Beach delivery and pickup</a>, locks, helmets and fitting advertised.</p><p><b>Which model?</b> <a href="https://ezebike.us/rentals">Rental photos name Aventon Sinch.</a> The <a href="https://www.aventon.com/blogs/aventon_bikes/introducing-aventon-s-foldable-step-through-ebike-sinch-st">Sinch ST</a> has a 500 W motor with a 750 W peak. The assigned bike must qualify by class and carry the right label, including rated power under 750 W. For a <a href="#ezebike">24-hour delivery from 5 pm Saturday</a>, EzeBike waived passport and license requirements but cited 750 W. Peak or rated remains unresolved. Sunday trials were offered separately.</p></div>
           <p>${offer('ezebike-aruba','Off-site pickup at Aruba Beach Cafe')} · $130 for two for four hours. 1 Commercial Blvd in Lauderdale-by-the-Sea, near Big Cat. This avoids house delivery but is a separate outing. No specific café slot or return confirmed.</p>
           <details><summary>Keep the bikes through Thursday evening</summary>
             <p><b>Return Dec 31 at 5 pm.</b> Start <a href="report/?lane=keepbikes&amp;date=2026-12-28#comparisons">Mon Dec 28 at 8 am</a> for ${offer('ezebike-mid-pair','$558 for two')} or ${offer('ezebike-mid-four','$799 for four')}. Start <a href="report/?lane=keepbikes&amp;date=2026-12-27#comparisons">Sun Dec 27 at 8 am</a> for ${offer('ezebike-sun-pair','$638 for two')} or ${offer('ezebike-sun-four','$899 for four')}. Use one bundle for four.</p>

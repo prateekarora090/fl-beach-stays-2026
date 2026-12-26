@@ -44,7 +44,7 @@ export const lanes = {
   manual:['Buy kick scooters','One or two manual scooters to buy','Razor is priced for one scooter. The other prices cover two. Local pickup unconfirmed. The smallest model is intended for younger riders. Adult fit and transport after checkout matter.',['sprite-pair','dicks-hex','razor-manual']],
   scooter: ['Kick scooters','Two storefronts, one restriction','Greetwell names WOW as the supplier. Treat the license requirement as applying to both unless the supplier confirms an exception. Consider a pedal bike instead.', ['wow-kick','greetwell-kick','cloud-kick']],
   singlemobility:['One mobility scooter','Compare home service for one rider','CJ’s Elite turns more tightly. The Sport adds range for $22. Both include the $59 doorstep option. Scootaround excludes delivery. Confirm timing and local charges. No dispatch yet.', ['cj-mobility','cj-sport-week','scootaround']],
-  satbikes:['Weekend trials','Two riders at the shop or by delivery','Big Cat’s one-hour e-bikes suit a trial. Carvelle’s pedal bikes work for multiple days. EzeBike delivery requires a separate appointment. These are published rates.', ['big-cat-hour','carvelle-st-week','ezebike-day']],
+  satbikes:['Weekend trials','Two riders at the shop or by delivery','Big Cat’s one-hour e-bikes suit a trial. Carvelle’s pedal bikes work for multiple days. EzeBike offered 5 pm Saturday at the earliest. $216 for two for 24 hours with delivery. No passport or road license requested. Wait for motor labels and host permission. No appointment.', ['big-cat-hour','carvelle-st-week','ezebike-day']],
   recscooter:['One-person scooters','Compare a standing electric pair with manual and seated options','Miami Beach pickup only for the standing pair. No confirmed local price or stock for two matching Cloud models.', ['sobe-kick','cloud-manual','cloud-seated']],
   mobility: ['Mobility','Two mobility scooters · short and weekly rates','Scootaround lists 1–3 days and 7 days separately. With $84 equipment and $20 cancellation protection, its 7-day pair costs $476 before delivery.', ['mobimed-portable','scootaround-pair','scootaround-short']],
   sand: ['Beach access','Getting from pavement to sand','Verify transfer assistance, reservation rules and the return to the road. Keep ordinary mobility scooters off sand. Confirm any accessible vehicle accepts the specific device.', ['beach-chair','birch-chair','mobimed-beach']],
@@ -67,7 +67,7 @@ export function comparisonFor(lane,date) {
     'Dec 27 at 8 am. Five days for a pair or one bundle of four. Sunday delivery and high tides need attention. The separate six-day pair option ends on New Year’s Day.',
     ['ezebike-sun-pair','ezebike-sun-four']]
   if(date==='2026-12-27' && lane==='trial') return [base[0],'Two e-bikes · four hours or a day',
-    'EzeBike on Sunday 9 am–1 pm overlaps high tide. Big Cat lists four hours and Carvelle one day. Both shop rates are undated.',
+    'EzeBike on Sunday 9 am–1 pm overlaps high tide. Verify class and motor labels on both bikes. Big Cat lists four hours and Carvelle one day. Both shop rates are undated.',
     ['ezebike-trial','big-cat-trial','carvelle-magnum']]
   if(date==='2026-12-27' && lane==='delivery') return [base[0],base[1],
     'Dec 27. EzeBike trial or longer Baby Borrow rental with Sunday fees still open. Read the property terms before planning delivery.',

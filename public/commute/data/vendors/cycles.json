@@ -1039,7 +1039,7 @@
       }
     },
     "pro": "Short trial with helmets, locks, delivery and pickup in the advertised Harbor Beach zone.",
-    "con": "The booking form priced two for Dec 27 from 9 am to 1 pm. No final fees, model, rider ID acceptance or confirmed handoff.",
+    "con": "No assigned model, guaranteed handoff or final charges. The 24-hour inquiry waived passport and road license requirements but raised a 750 W label question. Verify the actual bikes for a shorter ride too.",
     "next": "Confirm two step-through bikes and labels, approved riders, exact Dec 27 slot, sales tax and cancellation terms.",
     "checks": [
       {
@@ -4448,17 +4448,54 @@
     "modes": [
       "stepthrough-ebike"
     ],
-    "product": "Overnight e-bike rental request",
-    "status": "quote",
+    "product": "Harbor Beach · earliest offer Sat Dec 26, 5 pm",
+    "status": "conflict",
     "price": {
       "currency": "USD",
       "amount": 216,
       "unit": "2 e-bikes · 24 hours · $108 each before extras"
     },
-    "pro": "Overnight option with delivery and pickup advertised in Harbor Beach. Helmet, lock and phone mount included.",
-    "con": "No actual delivery appointment, motor class, overnight storage, charger or passport approval. Do not ride after dark.",
-    "next": "Request Saturday evening to Sunday evening. If unavailable, request four hours Sunday afternoon for two instead.",
+    "pro": "The weekend inquiry established free 24-hour delivery from 5 pm Saturday, helmets and locks, with no passport or road license requested. $34 less for two than Big Cat’s 24-hour shop rate.",
+    "con": "The operator cited 750 W without distinguishing rated from peak power. No bike labels, cleared handoff, overnight storage, charger or pickup time verified. Only 37 minutes to sunset at the earliest arrival.",
+    "next": "Wait for class, speed and motor labels on both units, property permission and an agreed return. Prefer an earlier daylight trial. No order or reserved time.",
     "checks": [
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T17:36:00Z",
+        "url": "https://ezebike.us/hotel-ebike-delivery",
+        "note": "Public price rechecked at $108 each for 24 hours. The separate Dec 26 inquiry at 12:32 pm ET established earliest delivery and ID terms for this request only. No confirmed appointment or final bill.",
+        "review": "repeat"
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T17:36:00Z",
+        "url": "https://www.flsenate.gov/Laws/Statutes/2026/316.003",
+        "note": "Section 316.003(23) requires operable pedals, a seat or saddle, a motor below 750 W and a qualifying class. Rental ID policy alone does not settle rider eligibility."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T17:36:00Z",
+        "url": "https://www.flsenate.gov/Laws/Statutes/2026/316.20655",
+        "note": "Section 316.20655(3) specifies a label with class, top assisted speed and motor wattage."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T17:36:00Z",
+        "url": "https://ezebike.us/rentals",
+        "note": "The gallery identifies Sinch bikes. This does not identify the two units offered."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T17:36:00Z",
+        "url": "https://www.aventon.com/blogs/aventon_bikes/introducing-aventon-s-foldable-step-through-ebike-sinch-st",
+        "note": "Example only. The Sinch ST has 500 W rated and 750 W peak. Do not assume the offered bikes are this model."
+      },
+      {
+        "kind": "source",
+        "checkedAt": "2026-12-26T17:36:00Z",
+        "url": "https://www.bigcatbikes.com/pages/fl-rentals",
+        "note": "24 hours for two at Big Cat costs 2 × $125 = $250 before extras. Separate shop pickup and return."
+      },
       {
         "kind": "source",
         "checkedAt": "2026-12-26T15:52:30Z",

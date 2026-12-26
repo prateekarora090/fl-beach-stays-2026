@@ -5,6 +5,7 @@ export const scheduleET = {
   jetDeparture:'2026-12-27T13:40:00-05:00',
   jetArrival:'2026-12-27T13:10:00-05:00',
   pickup:'2026-12-26T16:00:00-05:00',
+  ezDelivery:'2026-12-26T17:00:00-05:00',
   evening:'2026-12-26T18:00:00-05:00',
   trial:'2026-12-26T16:15:00-05:00',
   lastDelivery:'2026-12-26T20:00:00-05:00',
@@ -38,7 +39,7 @@ export function decisionTime(at=Date.now()){
       mobility:before('pickup')?'Sat 4 pm goal · no dispatch yet':before('lastDelivery')?'Evening dispatch unconfirmed':'Prior estimate · recheck dates',
       jet:jet?'Passport + boating rules · $600 hold':'Dec 27 ride passed · past quote',
       pedal:before('evening')?'Sat close 6 pm · stock unknown':'Listed rate · recheck stock',
-      assist:before('trial')?'Aim for Sat 4:15 · stock unknown':'Passport OK · recheck stock',
+      assist:before('ezDelivery')?'EzeBike from 5 pm · check watts':'Stock & motor labels unverified',
       kick:before('pickup')?'Sat 4 pm pickup · example photo':'Sat pickup passed · example photo',
       beach:'Bike lane painted · sidewalk raised'
     },
