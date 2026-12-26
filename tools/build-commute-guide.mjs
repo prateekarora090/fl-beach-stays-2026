@@ -43,7 +43,7 @@ for(let m of answers.matchAll(/href="vendors\/\?offer=([^"]+)"/g))if(!blocks.som
 const style=read('commute.css')+'body{padding-bottom:40px}.preview-links{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:12px;font-weight:700}.preview-links a{padding:10px 0}.guide .inside summary{line-height:1.45}.proof{overflow-wrap:anywhere}#tool{border:none;margin:0;width:100%;height:100%;max-width:none;max-height:none;padding:0;background:#faf9f6}#tool[open]{display:flex;flex-direction:column}#tool iframe{width:100%;border:0;flex:1;min-height:0}#close{color:white;background:#123d3a;padding:13px 20px;border:0;text-align:left;font:600 16px system-ui;cursor:pointer}body:has(#tool[open]){overflow:hidden}'
 const script=source=>'<script>'+source+'</script>'
 const gear = {}
-const portableAnswers=answers.replace(/src="((?:gear|photos)\/[\w.-]+\.(jpg|webp))"/g,(_,file,ext)=>{
+const portableAnswers=answers.replace(/src="((?:gear|photos)\/[\w.-]+\.(jpg|webp|png))"/g,(_,file,ext)=>{
   gear[file]='data:image/'+(ext==='jpg'?'jpeg':ext)+';base64,'+readFileSync(root+file).toString('base64')
   return 'data-gear="'+file+'"'
 }).replace(/src="\.\.\/commute-map\/streetview\/(sv_\w+\.jpg)"/g,(_,name)=>{

@@ -4,6 +4,7 @@ Images from public listings reviewed Dec 26, 2026. Photos identify categories or
 
 | Guide image | Source and use |
 | --- | --- |
+| [cloud-four-checkout.png](../public/commute/gear/cloud-four-checkout.png) | Owner-supplied Cloud checkout excerpt · four Scooter Bikes and selected windows only. The separate payment summary supplied the amount. No reservation or contact information shown. |
 | go-chair.jpg | [CJ Mobility](https://cjmobilityscooters.com/products/pride-go-chair%C2%AE) · separate joystick power wheelchair |
 | elite.jpg | [CJ Mobility](https://cjmobilityscooters.com/products/go-go-elite-traveller%C2%AE-4-wheel) · Elite Traveller four-wheel |
 | pride.jpg | [CJ Mobility](https://cjmobilityscooters.com/products/pride-go-go-sport-4-wheel) · Pride Go-Go Sport four-wheel |

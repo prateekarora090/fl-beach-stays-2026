@@ -24,7 +24,17 @@ For delivery, [EzeBike](https://ezebike.us/hotel-ebike-delivery), **954-698-4433
 
 ## Recreational scooters
 
-[Cloud of Goods](https://www.cloudofgoods.com/ft-lauderdale-fl/mobility-rentals/scooter-bike-433) at **407-545-3103** is the most specific seated lead. Request two for 24 hours or through Thursday. Its folding #433 lists a rear basket, adjustable seat, 450 W motor, 15.5 mph top speed and 265 lb rider limit. It also uses moped and e-bike labels. Match the actual device to [Florida's definition](https://www.flsenate.gov/Laws/Statutes/2026/316.003) and [licensing rule](https://www.flsenate.gov/Laws/Statutes/2026/316.2128), posted route rules and the vendor’s rider terms. No confirmed stock, price, approved handoff or specific model. A seated recreational scooter requires balance and is unsuitable as a substitute for a mobility aid.
+[Cloud of Goods](https://www.cloudofgoods.com/ft-lauderdale-fl/mobility-rentals/scooter-bike-433) at **407-545-3103** is the most specific seated lead. See the Dec 26 checkout comparison below. Its folding #433 lists a rear basket, adjustable seat, 450 W motor, 15.5 mph top speed and 265 lb rider limit. It also uses moped and e-bike labels. Match the actual device to [Florida's definition](https://www.flsenate.gov/Laws/Statutes/2026/316.003) and [licensing rule](https://www.flsenate.gov/Laws/Statutes/2026/316.2128), posted route rules and the vendor’s rider terms. No confirmed stock, approved handoff or specific model. A seated recreational scooter requires balance and is unsuitable as a substitute for a mobility aid.
+
+**Verified checkout comparison** · all request delivery Saturday Dec 26 from 4–6 pm Eastern. Equipment plus $5 drop-off, $5 collection and $11.99 platform fee per order. Prices were visible on the payment screen on Dec 26. No transaction completed.
+
+| Collection requested | Units | Equipment | Full order | vs original |
+| --- | ---: | ---: | ---: | ---: |
+| Thu Dec 31 · 4–6 pm, five nights | 4 | $660 | $681.99 | −$100 |
+| Thu Dec 31 · 4–6 pm, five nights | 5 | $825 | $846.99 | +$65 |
+| Fri Jan 1 · 8–10 am, six nights | 4 | $760 | $781.99 | Baseline |
+
+Prefer Dec 31 for collection before the Jan 1 departure. The fifth scooter adds $165 to the shorter rental. The $100 savings cover part of that increase. [Original selection](../public/commute/gear/cloud-four-checkout.png) shows quantity and times only. Stock, actual equipment, non-driver requirements and both handoffs remain open. Review [same-day cancellation terms](https://www.cloudofgoods.com/cancellation_policy).
 
 - [Manual #355](https://www.cloudofgoods.com/ft-lauderdale-fl/mobility-rentals/kick-scooter-355) folds and needs no charging. Rear foot brake, 200 lb listed limit. Best for short, smooth sections. No timed total.
 - [Standing electric #113](https://www.cloudofgoods.com/ft-lauderdale-fl/mobility-rentals/electric-kick-scooter-113) adds power, but 250 W alone cannot establish the maximum speed or legal class. Both need confirmation of two units, safe fit and total charges. [Cancellation terms](https://www.cloudofgoods.com/cancellation_policy) are stricter for expedited same-day orders.

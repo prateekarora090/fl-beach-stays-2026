@@ -1,7 +1,7 @@
-import { modes, guideTarget } from './vendors/registry.js?v=mobility5'
-import { today } from './today.js?v=mobility5'
-import { waterMap } from './water-map.js?v=mobility5'
-import { routeMap } from './beach-route.js?v=mobility5'
+import { modes, guideTarget } from './vendors/registry.js?v=pickup6'
+import { today } from './today.js?v=pickup6'
+import { waterMap } from './water-map.js?v=pickup6'
+import { routeMap } from './beach-route.js?v=pickup6'
 
 // Keep the original photos, individual mode links and voting IDs. The longer
 // research and superseded estimates stay in the repository, outside the trip advice.
@@ -11,7 +11,7 @@ export const notes = {
   'water-taxi-f5': 'From Pier Sixty-Six, F5 connects to Marina Village, Las Olas and GalleryONE (F8). The Haskins sidewalk link and the route to the dock are unverified. Allow for boarding and waiting.',
   'uber-baby-delivery': 'Use a cab or rideshare for heavier loads. A ride category alone cannot guarantee an appropriate child seat.',
   'kick-scooter': 'SOBE accepted passports for Miami Beach pickup only. WOW requires a car license. Cloud has no confirmed local pair.',
-  'seated-scooter': 'Cloud #433 is a seated two-wheel scooter for one rider. Requires balance. Local stock, total price and legal class remain unverified.',
+  'seated-scooter': 'Cloud #433 · Dec 26–31 costs $681.99 for four or $846.99 for five. Requires balance. Verify stock, legal class and delivery.',
   'stepthrough-ebike': 'Two-wheel bikes with saddles and pedals require balance. Big Cat accepts passports at the shop. EzeBike offered delivery from 5 pm Sat on a 24-hour rental. Verify motor labels and property access. For short beach trips a lighter pedal bike is easier to push at crossings.',
   'moped-ebike': 'Working pedals, motor power and class matter. An electric moped can have different licensing requirements.',
   'cargo-ebike': 'No specific rental with an appropriate child seat and weight limits has been verified. Prefer walking with the stroller.',
@@ -123,7 +123,7 @@ const modeFinder = `<div class="mode-finder">
 
 export const answers = `
   <header class="intro" id="top">
-    <div><p>Dec 26 – Jan 2 · Eastern time · No rentals booked</p>
+    <div><p>Return flight · Fri Jan 1 at 12:54 pm ET · Arrange early pickup</p>
     <h1>Harbor Beach without a car</h1></div>
     ${modeFinder}
   </header>
@@ -207,7 +207,7 @@ export const answers = `
           <p>${offer('ezebike-aruba','Off-site pickup at Aruba Beach Cafe')} · $130 for two for four hours. 1 Commercial Blvd in Lauderdale-by-the-Sea, near Big Cat. This avoids house delivery but is a separate outing. No specific café slot or return confirmed.</p>
           <details><summary>Keep the bikes through Thursday evening</summary>
             <p><b>Return Dec 31 at 5 pm.</b> Start <a href="report/?lane=keepbikes&amp;date=2026-12-28#comparisons">Mon Dec 28 at 8 am</a> for ${offer('ezebike-mid-pair','$558 for two')} or ${offer('ezebike-mid-four','$799 for four')}. Start <a href="report/?lane=keepbikes&amp;date=2026-12-27#comparisons">Sun Dec 27 at 8 am</a> for ${offer('ezebike-sun-pair','$638 for two')} or ${offer('ezebike-sun-four','$899 for four')}. Use one bundle for four.</p>
-            <p>${offer('ezebike-pair','Six dates for two')} · Dec 27 at 8 am to Jan 1 at 5 pm showed $698. New Year’s Day pickup is unconfirmed. All are subtotals. No charger, overnight storage or delivery clearance established.</p>
+            <p>${offer('ezebike-pair','Six dates for two')} · Dec 27 at 8 am to Jan 1 at 5 pm showed $698. That pickup is after departure. Reprice for Dec 31. All are subtotals. No charger, overnight storage or delivery clearance established.</p>
           </details>
         </details>
         <details><summary>Prime · 2 e-bikes · 4 hours · $118</summary>
@@ -248,8 +248,8 @@ export const answers = `
           <p><b>Mon Dec 28 to Thu Dec 31 · ${offer('bike-dude-transfer','$208.10 modeled')}.</b> The two separate bike orders cost $192.10. Four trips per person at $2 add $16. Two trips need space for both bikes on one bus. No deposit per the <a href="https://www.bikeduderentals.com/faq/">FAQ</a>. The shop is unstaffed. Both 1 pm appointments, passports, rack space and a secure place to keep the bikes are unconfirmed.</p>
           <p>Take <a href="https://www.broward.org/BCT/Schedules">Route 40</a> from Harbor Beach Parkway <a href="#racks">#2498</a> at noon to Andrews #0998 at 12:23 pm. Cross Andrews at the light. Use SW 2nd Street toward 220 SW 3rd Ave, about 430 m. Avoid the <a href="https://www.fortlauderdale.gov/Residents/City-News/Riverwalk-Seawall-Emergency-Replacement-Project">Riverwalk work zone</a>. Return via Andrews #0910 at 1:53 to Mayan #3054 at 2:15, or 2:25 to 2:46. Cross at the light via both islands.</p>
           <p>On Dec 31 bring bikes on the 11:30 am bus, arriving at 11:53. Keep noon as backup and allow for <a href="https://www.fortlauderdale.gov/Explore-FTL/Event-Calendar/Downtown-Countdown">New Year’s Eve setup</a>. Same buses back. <b>If both bikes can’t fit,</b> the driver cannot promise space on the next bus. A fallback is ${offer('lugg-local','a bike mover')} by prior agreement for both transfers. Don’t count on a protected ride across Las Olas. <a href="https://d4fdot.com/wp-content/uploads/2026/01/12-18-26-Broward-County-Traffic-Report_HighlightedFullClosures.pdf#page=12">Holiday operations pause through Dec 30</a> still leaves a <a href="https://d4fdot.com/projects/s-r-842-las-olas-blvd-over-icww/">bridge under construction</a>.</p>
-          <details><summary>Five-day alternative with a Jan 1 return</summary>
-          <p><b>Possible five-day plan · $275.90 for two including bus fare.</b> Requires an agreed 1 pm exchange at <a href="https://www.goriverwalk.com/riverwalk-recreation">220 SW 3rd Ave</a> on Dec 27 and Jan 1. The shop has no walk-in service. No appointment or bike rack space guaranteed. Passport acceptance is open.</p>
+          <details><summary>Past comparison · Jan 1 return conflicts with departure</summary>
+          <p><b>After departure · $275.90 for two including bus fare.</b> Requires an agreed 1 pm exchange at <a href="https://www.goriverwalk.com/riverwalk-recreation">220 SW 3rd Ave</a> on Dec 27 and Jan 1. The shop has no walk-in service. No appointment or bike rack space guaranteed. Passport acceptance is open.</p>
           <p>Sun Dec 27 · Route 40 from #2498 at 12:16 pm to #0998 at 12:34. Cross Andrews at the light and continue about 430 m west. After pickup, push about 405 m to #0910. The 1:53 arrives at Mayan #3054 at 2:11, with a 2:36 backup. Use the light and islands toward home.</p>
           <p>Fri Jan 1 · Same holiday schedule. Take the bikes on the earlier 11:36 am to #0998 at 11:54, leaving the 12:16 as backup. Same return times. <a href="https://www.broward.org/bct/riders/HowToRide">Remove loose gear</a> and tell the driver. <a href="https://watertaxi.com/frequently-asked-questions/">Water Taxi excludes bikes</a>.</p>
           </details>
@@ -295,7 +295,7 @@ export const answers = `
           </div>
         </details>
         <details id="scooters"><summary>Scooters and golf carts without a license</summary>
-          <p><b>No confirmed local scooter pair.</b> A qualifying kick scooter is possible. Two shops require a driver’s license and Cloud has yet to confirm eligibility. No unlicensed golf cart route from the house.</p>
+          <p><b>Seated scooters · <a href="#seated-433">compare four or five</a>.</b> A qualifying kick scooter is possible. Two shops require a driver’s license and Cloud has yet to confirm eligibility. No unlicensed golf cart route from the house.</p>
           <p>Florida allows adults to use <a href="https://www.flsenate.gov/Laws/Statutes/2026/316.20655">qualifying e-bikes</a> and <a href="https://www.flsenate.gov/Laws/Statutes/2026/316.2128">motorized scooters</a> without a car license. An <a href="https://www.flsenate.gov/Laws/Statutes/2026/316.003">e-bike</a> must have working pedals, a seat, a motor under 750 W and meet a class definition. Prefer a low-step pedal bike or low-assist Class 1.</p>
           <p>For an ordinary pedal bike, <a href="https://library.municode.com/Fl/fort_lauderdale/codes/code_of_ordinances?nodeId=COOR_CH26TRPA_ARTVBIPLVE_S26-183BIRE">local registration</a> is optional for riders who live outside the city. Carry proof of residence and the rental paperwork. An e-bike motor doesn’t solve the sidewalk or crossing problems.</p>
           <p>${offer('wow-kick','WOW')} requires a driver’s license even for a kick scooter. Greetwell lists the same supplier. ${offer('buy-two-kick','Buy2Rental')} also requires a driver’s license for scooters. ${offer('cloud-kick','Cloud')} describes a 250 W model. Its local handoff policy mentions passports. Top speed, renter ID, two units and deposit terms remain unresolved. ${offer('cloud-manual','Its folding manual scooter')} has a 200 lb limit. The <a href="https://library.municode.com/fl/fort_lauderdale/codes/code_of_ordinances?nodeId=COOR_CH27VEHI_ARTVIINOVESEPR_DIV2MIPR">city’s shared-device program</a> excludes this side of the Intracoastal apart from a designated corral. Private rentals have separate terms. ${offer('fun-e-pair','Fun E Ride’s two-bike offer')} specifies 750 W, outside the state electric bicycle definition. The local ${offer('razor-manual','folding kick scooter')} purchase check found only one red unit, in Miami Lakes.</p>
