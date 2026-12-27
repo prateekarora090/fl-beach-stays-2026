@@ -106,3 +106,11 @@ footer.wrap{font-size:14px;padding-bottom:32px}
 .offer-photo {margin:12px 0;text-align:center}
 .offer-photo img {width:100%;height:138px;object-fit:contain;border-radius:7px;background:white}
 .offer-photo figcaption {font-size:12px;line-height:1.3;font-weight:500;margin-top:4px;color:#456267}
+
+.badge.booked {background:#d8f1e4;color:#114b37}
+.badge.bounced {background:#fce0d4;color:#7f2716}
+.badge.partial,.badge.pending {background:#fff0d2;color:#623b0d}
+.badge.historical {background:#ecefee;color:#444c4b}
+.scooter-update {margin:0 0 18px;padding:14px 18px;border:1px solid #bcd9ce;border-radius:13px;background:#edf6f2;color:#183934;line-height:1.5}
+.scooter-update p {margin:5px 0}
+.scooter-update a {color:#125d53;text-decoration:underline}

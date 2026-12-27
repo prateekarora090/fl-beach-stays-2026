@@ -2,12 +2,15 @@
 // Every primary price is verified against its registry entry in check-commute.mjs.
 const cases = [
   {
-    id:'mobility', label:'CJ · Mobility scooter', photo:'gear/pride.jpg', alt:'CJ’s red Pride Go-Go Sport with armrests, basket and four wheels',
-    name:'Limited walking · no pedals', price:'$186–208 · 1 scooter · 6 billed days', offer:'cj-sport-week',alternative:'cj-mobility',
-    status:'Estimates · dispatch pending',
-    actions:[['Call CJ','tel:+15615526639'],['One vs two','#scooter-prices'],['Compare fit','report/?lane=mobilefit&amp;date=2026-12-26#comparisons']],
+    id:'mobility', label:'MobiMed · 2 booked', photo:'gear/portable.webp', alt:'Four-wheel mobility scooter example from MobiMed, actual model unverified',
+    name:'Limited walking · no pedals', price:'$448 · 2 scooters · 4 nights', offer:'mobimed-booked',
+    status:'Paid · Sun 11 am–noon ET',
+    actions:[['Booking','vendors/?offer=mobimed-booked'],['Compare fit','#wheelchair-fit'],['Earlier CJ prices','#scooter-prices']],
     body:`<p><b>Four wheels, a seat and handlebars.</b> For adults with limited walking, including older adults. Each rider needs to get on and off safely, sit steadily and steer and stop. <a href="#wheelchair-fit">If unsure, compare a power chair.</a></p>
-      <p class="dispatch-note"><b>Try both before paying.</b> Ask CJ to bring two and charge only for the ones that fit. <a href="https://cjmobilityscooters.com/pages/faq">Trials advertised</a>, terms unconfirmed. <a href="https://cjmobilityscooters.com/policies/terms-of-service">No cancellation refund within 48 hours</a>, including both weekend starts.</p>
+      <p class="dispatch-note"><b>Paid · Dec 27–31.</b> Sun 11 am–noon delivery, Thu 4–5 pm pickup ET. $199 each × 2 + $50 accidental damage protection for both = $448. Photo is an example.</p>
+      <p><b>Check both on arrival.</b> Verify fit, controls, brakes, turning, charging and storage. Try on dry level pavement with help. Keep off sand. Reopen the search only if needed.</p>
+      <details><summary>CJ · earlier estimates and models</summary>
+      <p>Superseded by the direct MobiMed booking. CJ <a href="https://cjmobilityscooters.com/pages/faq">advertises trials</a>. <a href="https://cjmobilityscooters.com/policies/terms-of-service">No cancellation refund within 48 hours</a> of the start.</p>
       <div class="scooter-pair">
         <figure><img loading="lazy" src="gear/elite.jpg" alt="CJ’s compact four-wheel Go-Go Elite Traveller"><figcaption><a href="https://cjmobilityscooters.com/products/go-go-elite-traveller%C2%AE-4-wheel">Elite · tighter turns</a><br>300 lb limit · 44 in turn<br>Up to 6 mi</figcaption></figure>
         <figure><img loading="lazy" src="gear/pride.jpg" alt="CJ’s longer-range Go-Go Sport with four wheels"><figcaption><a href="https://cjmobilityscooters.com/products/pride-go-go-sport-4-wheel">Sport · longer outings</a><br>325 lb limit · 52 in turn<br>Up to 12 mi at 150 lb</figcaption></figure>
@@ -22,21 +25,18 @@ const cases = [
             <tr><th scope="row"><a href="report/?lane=mobilesplit&amp;date=2026-12-26#comparisons">Two visits</a><small>Sat 4 pm + Sun 8 am<br>Billed days by unit</small></th><td><a href="vendors/?offer=cj-elite-split">$372</a><small>6 + 5 days</small></td><td><a href="vendors/?offer=cj-sport-split">$416</a><small>6 + 6 days</small></td></tr>
           </tbody>
         </table>
-        <p><b>Prefer the Elite if it fits.</b> Its form accepts 8 am pickup. Sport starts at 10 am, so ask for earlier collection or Dec 31 evening. Neither time is guaranteed. Includes $59 per visit before tax and extras.</p><details><summary>Why the same price for fewer days?</summary>The previous 7-day estimate ended Jan 1 at 8 pm, after departure. The new morning returns show the same base rates for these shorter rentals. Checked Dec 26.</details>
+        <p><b>Earlier pickup choices.</b> Elite showed 8 am, Sport 10 am. Neither time was guaranteed. Includes $59 per visit before tax and extras.</p><details><summary>Why the same price for fewer days?</summary>The previous 7-day estimate ended Jan 1 at 8 pm, after departure. The new morning returns show the same base rates for these shorter rentals. Checked Dec 26.</details>
       </div>
-      <p data-until="secondScooter"><b>One first?</b> Ask about a second Saturday evening or get a written Sunday 8–9 am arrival window. The form accepts 8 am. Dispatch and <a href="#rentals">property clearance</a> are still pending.</p>
-      <p hidden data-after="secondScooter">The proposed start times have passed. Prices are historical estimates.</p>
-      <details><summary>Delivery, demo &amp; pickup</summary>
-        <p><a href="tel:+15615526639">CJ · 561-552-6639</a> · request charged units, chargers, supervised fittings and a written total. <span data-until="mobility">The form also lists Saturday 6 and 8 pm starts.</span> Confirm insurance documents, property access and a return time first.</p>
-        <p>Elite $127 or Sport $149 per rental for either window. Optional damage coverage adds $23.95 each. Without it the renter bears damage or loss costs. Confirm the actual turning space. Return charged. A missed visit can cost $50.</p>
+      <p>CJ · 561-552-6639. Saturday evening and Sunday 8 am appeared as form choices only. A supervised fitting, delivery and earlier pickup were never confirmed.</p>
+      <p>Elite $127 or Sport $149 per rental. Optional damage coverage added $23.95 each. Without it the renter bore damage or loss costs. Return charged. A missed visit could cost $50.</p>
       </details>
       <details id="wheelchair-fit"><summary>When to ask about a power wheelchair</summary>
         <figure><img loading="lazy" src="gear/go-chair.jpg" alt="Blue Pride Go Chair power wheelchair with a joystick beside the armrest"><figcaption><a href="vendors/?offer=cj-go-chair">$248 · 1 Pride Go Chair · 7 days</a> · Previous quote through Fri 8 pm, after departure. Reprice for early pickup. $149 plus $99 service. Dispatch unconfirmed.</figcaption></figure>
         <p>A joystick can help if handlebars are hard to use. If transfers, sitting support or controls are uncertain, get an individual assessment from a mobility professional before renting either device. <a href="https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=33789">Scooter fit criteria</a></p>
       </details>
       <details><summary>Fit, beach limits &amp; backup vendors</summary><p><b>Check fit.</b> Try turning, braking, reversing and the threshold on dry, level pavement with another adult. Charge in a dry, ventilated space. Keep off sand and out of standing water. The beach route has no verified continuous step-free path.</p>
-      <p><b>Backup · <a href="tel:+18884417575">Scootaround</a>.</b> One scooter costs <a href="vendors/?offer=scootaround-single-short">$114 for 1–3 days</a> or <a href="vendors/?offer=scootaround">$186 for 7 days</a> before delivery. CJ’s Elite includes a doorstep fee at the same weekly price. Confirm four wheels at Scootaround.</p>
-      <figure><img loading="lazy" src="gear/portable.webp" alt="MobiMed’s four-wheel portable scooter"><figcaption><a href="vendors/?offer=mobimed-portable">MobiMed</a> · its calendar blocked Dec 26 and 27. Disregard the older cart unless dispatch makes an exception. <a href="https://wa.me/13214055445">WhatsApp</a></figcaption></figure>
+      <p><b>Backup · <a href="tel:+18884417575">Scootaround</a>.</b> One scooter costs <a href="vendors/?offer=scootaround-single-short">$114 for 1–3 days</a> or <a href="vendors/?offer=scootaround">$186 for 7 days</a> before delivery. CJ’s archived six-day estimate included a doorstep fee. Confirm four wheels at Scootaround.</p>
+      <figure><img loading="lazy" src="gear/portable.webp" alt="MobiMed’s four-wheel portable scooter"><figcaption><a href="vendors/?offer=mobimed-portable">MobiMed</a> · direct confirmation superseded the blocked online calendar. <a href="https://wa.me/13214055445">WhatsApp</a></figcaption></figure>
       <a href="vendors/?offer=beach-chair">Beach wheelchair</a></details>`
   },
   {
@@ -75,8 +75,8 @@ const cases = [
     actions:[['Call Big Cat','tel:+17542063646'],['Text shop','sms:+16313162999'],['Call EzeBike','tel:+19546984433']],
     body:`<p><b>Two wheels, saddle and pedals.</b> Both riders must balance and steer. Assist helps on longer rides but adds weight at crossings. <a href="#pick-mobility">Need help walking?</a></p>
       <div class="scooter-pair">
-        <figure><img loading="lazy" src="photos/ebike_ezebike_ftl.jpg" alt="EzeBike rental bikes with pedals and saddles, example only"><figcaption><a href="#ezebike">EzeBike · bicycles</a><br>2 for 24 hours · $216<br>Delivery offered</figcaption></figure>
-        <figure><img loading="lazy" src="gear/seated.webp" alt="Cloud number 433 single-seat two-wheel electric scooter with a basket"><figcaption><a href="#seated-433">Cloud · scooter #433</a><br>1 seat per scooter<br>$681.99 · 4 for 5 nights</figcaption></figure>
+        <figure><img loading="lazy" src="photos/ebike_ezebike_ftl.jpg" alt="EzeBike rental bikes with pedals and saddles, example only"><figcaption><a href="#ezebike">EzeBike · bicycles</a><br>2 for 24 hours · $216<br>Saturday offer only</figcaption></figure>
+        <figure><img loading="lazy" src="gear/seated.webp" alt="Cloud number 433 single-seat two-wheel electric scooter with a basket"><figcaption><a href="#seated-433">Cloud · scooter #433</a><br>1 seat per scooter<br>$161.99 · 1 for 4 nights</figcaption></figure>
       </div>
       <p><b>Big Cat for a short trial.</b> Two for one hour at the shop, $50. Passports accepted. Verify the motor labels and stock. Ride only in calm, dry conditions.</p>
       <p><b><span data-until="ezDelivery">EzeBike offered 5 pm Saturday at the earliest.</span><span hidden data-after="ezDelivery">EzeBike’s earliest Saturday offer has passed.</span></b> Free delivery on <a href="vendors/?offer=ezebike-day">two for 24 hours · $216</a> before extras. No passport or road license requested. <b>Wait for the bike labels and property clearance.</b> No appointment.</p>
@@ -91,11 +91,16 @@ const cases = [
   },
   {
     id:'seated',label:'Cloud · seated scooter',photo:'gear/seated.webp',alt:'Cloud #433 single-rider electric scooter with a saddle and rear basket',
-    name:'Return Dec 31 · save $100',price:'$681.99 · 4 scooters · 5 nights',offer:'cloud-four-dec31',
-    status:'Checkout quote · stock pending',
-    actions:[['Call Cloud','tel:+14075453103'],['Compare 4 or 5','report/?lane=cloudpickup&amp;date=2026-12-26#comparisons'],['Scooter #433','https://www.cloudofgoods.com/ft-lauderdale-fl/mobility-rentals/scooter-bike-433']],
+    name:'Seated · 1 of 5 booked',price:'$161.99 · 1 scooter · 4 nights',offer:'cloud-one-dec31',
+    status:'Both times unconfirmed',
+    actions:[['Compare leads','report/?lane=seatedgap&amp;date=2026-12-27#comparisons'],['Booked unit','vendors/?offer=cloud-one-dec31'],['Scooter #433','https://www.cloudofgoods.com/ft-lauderdale-fl/mobility-rentals/scooter-bike-433']],
     body:`<div id="seated-433">
-      <p><b>Five riders together?</b> Return on Dec 31 and pay $65 more than four through Jan 1. If four are enough, take the $100 savings. Either way, skip pickup on flight morning.</p>
+      <p><b>Sun Dec 27–Thu Dec 31.</b> The partner had one. Both amended times are blank. Reconfirm delivery before 10 am and request Thursday afternoon pickup. The original Sun 10 am–noon window was for three.</p>
+      <p><b>4 more needed.</b> Accept 1–4 from multiple suppliers. One rider, two wheels, saddle, wide flat footboard, throttle, no pedals. Balance required. <a href="#pick-mobility">Limited walking? See four-wheel aids.</a> Verify photo, model, speed, legal class, passport or state ID without a license, helmets, locks, chargers and all fees.</p>
+      <p><b>Sunday test preferred</b> before work Mon–Wed. Check Prime first. If short, reassess <a href="report/?lane=bananapair&amp;date=2026-12-28#comparisons">Banana’s shorter rentals</a> Sunday afternoon. The $400 pair would leave $288.01 for two more before fees.</p>
+      <details><summary>Amended order and refund status</summary><p>At 12:39 am Sunday, three for Dec 27–31 cost $441.99. The 12:54 and 12:56 am amendments show one for $161.99. The $280 refund was initiated. Allow 7–10 business days. Posting unverified. Saturday’s separate combined order was canceled without capture.</p></details>
+      <details><summary>Archive · Dec 26 quotes and checkout image</summary>
+      <p>Returning four on Dec 31 saved $100 in the earlier cart. Five cost $65 more than four through Jan 1. Those quantities were never fulfilled.</p>
       <table class="mobility-price">
         <caption>Whole rental · delivery Dec 26, 4–6 pm ET</caption>
         <thead><tr><th scope="col">Pickup requested</th><th scope="col">Qty</th><th scope="col">Total</th></tr></thead>
@@ -105,12 +110,12 @@ const cases = [
           <tr><th scope="row">Jan 1 · 8–10 am<small>6 nights</small></th><td>4</td><td><a href="vendors/?offer=cloud-seated">$781.99</a></td></tr>
         </tbody>
       </table>
-      <p><b>Before paying</b> · verify local stock, both windows and eligibility without a driver’s license. One rider per scooter. Balancing on two wheels is essential. <a href="#pick-mobility">For limited walking, see four-wheel aids.</a></p>
       <details><summary>Original screenshot &amp; fees</summary>
         <figure><a href="https://prateekarora090.github.io/fl-beach-stays-2026/commute/gear/cloud-four-checkout.png"><img loading="lazy" src="gear/cloud-four-checkout.png" alt="Cloud selection for four, Dec 26 from 4–6 pm until Jan 1 from 8–10 am"></a>
         <figcaption>Original selection · tap to enlarge. The payment page showed each total separately. No confirmed booking.</figcaption></figure>
         <p>Equipment per scooter for the full rental · $165 through Dec 31 or $190 through Jan 1. Each order adds $5 drop-off, $5 pickup and $11.99 platform fee.</p>
         <p><a href="https://www.cloudofgoods.com/cancellation_policy">Same-day cancellation</a> · generally one hour for standard orders or ten minutes for expedited orders before acceptance. Check the specific checkout terms.</p>
+      </details>
       </details>
       <details><summary>Model, gear &amp; route</summary><p>Cloud lists 450 W, 15.5 mph, an adjustable seat, basket and 265 lb limit. Confirm the model, charger, lock, helmet, route restrictions and approved handoff. <a href="#scooters">Riding rules</a> · <a href="#dividers">Road photos</a></p></details>
       </div>`
@@ -122,8 +127,8 @@ const cases = [
     actions:[['Text SOBE','sms:+17863571518'],['Rates','https://bikeridesobe.com/rentals'],['Call Cloud','tel:+14075453103']],
     body:`<p><b>Skip unless already in Miami Beach.</b> Passports accepted for a 4 pm Saturday pickup at 556 Euclid Ave, Unit 1. No Harbor Beach delivery on Dec 26. Standing model pictured is an example. $170 is the listed pair rate with chargers. One hour for two is $30, subject to hours. Confirm deposit, top speed, exact model, legal route and Sunday return appointment first.</p>
       <div class="scooter-pair"><figure><img loading="lazy" src="gear/manual.webp" alt="Cloud’s folding foot-powered scooter"><figcaption><a href="vendors/?offer=cloud-manual">Manual #355</a><br>Folds, no battery. Foot brake, 200 lb limit.</figcaption></figure>
-      <figure><img loading="lazy" src="gear/seated.webp" alt="Cloud’s seated two-wheel scooter with rear basket"><figcaption><a href="vendors/?offer=cloud-seated">Seated #433</a><br>Basket, 15.5 mph, 265 lb limit. Needs balance.</figcaption></figure></div>
-      <p><b>Cloud of Goods</b> has <a href="#seated-433">seated prices for four and five</a>. Manual prices and local stock are unknown. Check the exact vehicle class. The seated version is for one rider and cannot replace a mobility aid. WOW requires a road license. A street-legal golf cart needs a licensed driver and an approved route.</p>
+      <figure><img loading="lazy" src="gear/seated.webp" alt="Cloud’s seated two-wheel scooter with rear basket"><figcaption><a href="vendors/?offer=cloud-one-dec31">Seated #433</a><br>Basket, 15.5 mph, 265 lb limit. Needs balance.</figcaption></figure></div>
+      <p><b>Cloud of Goods</b> has <a href="#seated-433">one seated unit booked</a>. Manual prices and local stock are unknown. Check the exact vehicle class. The seated version is for one rider and cannot replace a mobility aid. WOW requires a road license. A street-legal golf cart needs a licensed driver and an approved route.</p>
       <a href="report/?lane=recscooter&amp;date=2026-12-26#comparisons">Compare types</a> · <a href="#scooters">Rules</a>`
   },
   {
@@ -150,6 +155,28 @@ function alternatives(id){
   const [mode,title,target,details]=compare[id]
   return `<div class="pick-compare"><a href="vendors/?mode=${mode}">${title} · all vendors</a> · <a href="${target}">${details}</a></div>`
 }
+export const scooterBrief = `<section class="scooter-brief" id="sunday" aria-labelledby="sunday-title">
+  <div class="brief-head"><h2 id="sunday-title">3 booked · 4 seated scooters still needed</h2><small>Sun Dec 27 · 1:21 am ET update</small></div>
+  <div class="bookings">
+    <a href="#pick-seated"><img src="gear/seated.webp" alt="Requested flat-footboard scooter with a saddle">
+      <span><b>Cloud · 1 of 5 seated</b>$161.99 for 1 · Dec 27–31<br>Both times missing. Recheck before 10 am.</span></a>
+    <a href="#pick-mobility"><img src="gear/portable.webp" alt="Example of a four-wheel mobility aid for limited walking">
+      <span><b>MobiMed · 2 of 2 mobility aids</b>$448 for both · Dec 27–31<br>Sun 11 am–noon → Thu 4–5 pm</span></a>
+  </div>
+  <p><b>$688.01 left for 4</b> · about $172 each for all 4 nights. Any 1–4 helps. <a href="report/?lane=seatedgap&amp;date=2026-12-27#comparisons">Compare suppliers →</a></p>
+  <div class="supplier-strip">
+    <div><a href="vendors/?offer=prime-seated">Prime · check from 8 am</a><span>No reply yet. Maps says Sun 8 am–6 pm. Other listings say closed. Verify before traveling.</span></div>
+    <div><a href="vendors/?offer=banana-pair-31">Banana · Sunday blocked</a><span>2 shown Mon–Thu · $400 before fees. Delivery unverified.</span></div>
+    <div><a href="vendors/?offer=sunshine-seated">Sunshine · Coral Springs</a><span>Operating Mon–Sat 10 am–6 pm. <b>Closed Sunday. Email failed.</b> Phone Mon 10 am.</span></div>
+  </div>
+  <details><summary>$609.99 for 5 calendar days · budget and timing</summary>
+    <p>Only the $161.99 Cloud rental counts against the flexible $850 seated budget. The $448 mobility pair is separate. Delivery remains unverified for all three.</p>
+    <p>Both photo requests sent at 1:16 am. No Prime reply or bounce at cutoff. Sunshine’s inbox rejected the message. No reply to wait for there.</p>
+    <p>Prime · <a href="tel:+19548260632">954-826-0632</a>. Maps shows Sun 8 am–6 pm. Other listings say closed. Sunshine · <a href="tel:+15614282786">561-428-2786</a> or <a href="tel:+15615125000">561-512-5000</a>.</p>
+    <p>Test Sunday morning before work Mon–Wed. Decide on Monday backups Sunday afternoon. <a href="https://github.com/prateekarora090/fl-beach-stays-2026/blob/main/research/sunday-scooters.md">Timeline, sources and rejected options ↗</a></p>
+  </details>
+</section>`
+
 export const today = `<div class="today" aria-label="Weekend choices">
   ${['mobility','seated','jet','beach','pedal','assist','kick'].map(id=>cases.find(c=>c.id===id)).map(c=>`<details id="pick-${c.id}" name="weekend-pick">
     <summary><img class="${c.cover?'scene':'product'}" src="${c.photo}" alt="${c.alt}">

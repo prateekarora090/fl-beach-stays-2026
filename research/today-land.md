@@ -1,5 +1,7 @@
 # Bike and recreational scooter decisions for Dec 26–27
 
+> **Dec 26 archive.** The [Sunday handoff](sunday-scooters.md) supersedes scooter availability, prices and actions here. Cloud confirmed one seated unit with times unresolved. MobiMed booked both four-wheel units directly.
+
 Checked Saturday Dec 26 around 10:51–10:57 am Eastern. Shop hours are regular posted hours. Updated through 12:36 pm ET. Individual responses are scoped to the weekend inquiry. No reservation or approved property visit. All prices below cover two adults unless marked per person. See [the registry](../public/commute/data/vendors/cycles.json) for the checks, [delivery and route evidence](three-answers.md) for house restrictions, and [the requirements](../COMMUTE_TODAY.md).
 
 ## Best chance of having bikes for the workdays

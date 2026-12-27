@@ -1,4 +1,4 @@
-import { offerPhoto, modes, statuses, kinds, money, checkedAt, priceLabel, evidenceCount } from './registry.js?v=pickup6'
+import { offerPhoto, modes, statuses, kinds, money, checkedAt, priceLabel, evidenceCount } from './registry.js?v=sunday7'
 
 const esc = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'}[c]))
 
@@ -26,6 +26,7 @@ function modeLinks(row) {
 }
 function card(row, selected) {
   const first = row.checks[0]
+  const showNext = ['booked','pending','partial','bounced'].includes(row.status)
   return `<article id="offer-${row.id}">
     <div class="card-head">${badge(row)}<label class="pick"><input type="checkbox" data-pick="${row.id}" ${selected.has(row.id) ? 'checked' : selected.size >= 3 ? 'disabled' : ''} aria-label="Compare ${esc(row.vendor)} ${esc(row.product)}">Compare</label></div>
     <h2>${esc(row.vendor)}</h2><p class="product">${esc(row.product)}</p>
@@ -33,12 +34,13 @@ function card(row, selected) {
     ${offerPhoto(row.id)}
     <div class="price">${cost(row.price)}</div>
     <p class="limit">${esc(row.con)}</p>
+    ${showNext ? `<p>${esc(row.next)}</p>` : ''}
     <details class="terms"><summary>Benefits and open questions</summary>
     <div class="stamp">Primary · ${kinds[first.kind]} · ${checkedAt(first.checkedAt)}</div>
     ${row.checks.some(c=>c.review==='repeat')?'<small>Independent recheck · see scope below</small>':row.checks.some(c=>c.review==='challenger')?'<small>Independent reviewer’s alternative</small>':''}
     <dl class="trade">
       <dt>Benefit</dt><dd>${esc(row.pro)}</dd>
-      <dt>Next check</dt><dd>${esc(row.next)}</dd>
+      ${showNext ? '' : `<dt>Next check</dt><dd>${esc(row.next)}</dd>`}
     </dl></details>
     ${evidence(row)}
     <a class="record" href="?offer=${row.id}">Link to this offer ↗</a>

@@ -11,6 +11,9 @@ export const scheduleET = {
   lastDelivery:'2026-12-26T20:00:00-05:00',
   secondScooter:'2026-12-27T08:00:00-05:00',
   sundayTrial:'2026-12-27T09:00:00-05:00',
+  mobilityStart:'2026-12-27T11:00:00-05:00',
+  mobilityEnd:'2026-12-27T12:00:00-05:00',
+  pickupEnd:'2026-12-31T17:00:00-05:00',
   weekendEnd:'2026-12-28T00:00:00-05:00',
   weekdayRide:'2026-12-29T10:00:00-05:00',
   tripEnd:'2027-01-02T10:00:00-05:00'
@@ -37,8 +40,8 @@ export function decisionTime(at=Date.now()){
     ['Trip archive','Dec 26, 2026 – Jan 2, 2027','Offers, schedules and conditions describe this trip.','Research','#guide']
   return {alert,upcoming,jet,day,closed,
     status:{
-      mobility:before('pickup')?'Sat 4 pm target · no dispatch':before('lastDelivery')?'Evening delivery unconfirmed':before('secondScooter')?'Sun 8 am not guaranteed':'Past estimate · recheck dates',
-      seated:before('pickup')?'4–6 pm requested · stock unknown':before('evening')?'Delivery window open · unconfirmed':'Dec 26 window passed · past quotes',
+      mobility:before('mobilityStart')?'Paid · Sun 11 am–noon ET':before('mobilityEnd')?'Delivery window · check arrival':before('pickupEnd')?'Verify receipt · Thu 4–5 pm pickup':'Past window · verify return',
+      seated:before('pickupEnd')?'Both times unconfirmed':'Dec 27–31 · verify return',
       jet:jet?'Passport + boating rules · $600 hold':'Dec 27 ride passed · past quote',
       pedal:before('evening')?'Sat close 6 pm · stock unknown':'Listed rate · recheck stock',
       assist:before('trial')?'Shop trial · verify model & stock':'Shop rate · verify model & stock',

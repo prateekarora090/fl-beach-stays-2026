@@ -53,13 +53,20 @@ export function guideTarget(id){
   return destinations[id] || 'opt-'+id
 }
 export const statuses = {
+  booked: 'Booked · delivery unverified',
+  pending: 'Sent · reply pending',
+  partial: 'Partial dates · no hold',
+  bounced: 'Email failed · phone only',
   review: 'Recheck before booking',
   quote: 'Quote needed',
   conflict: 'Conflicting evidence',
   blocked: 'Doesn’t fit this use',
+  historical: 'Earlier comparison',
   lead: 'Unverified lead'
 }
 export const kinds = {
+  booking: 'Booking summary',
+  outreach: 'Inquiry outcome',
   checkout: 'Checkout',
   calendar: 'Booking form',
   source: 'Published source',
@@ -101,6 +108,9 @@ export function ordered(rows) {
 }
 // Named offers only. Generic examples must never imply a guaranteed unit.
 const pictureGroups = [
+  [['mobimed-booked'],'gear/portable.webp','MobiMed · four-wheel example, model unverified'],
+  [['cloud-one-dec31'],'gear/seated.webp','Cloud #433 · requested model'],
+  [['prime-seated','sunshine-seated','banana-pair-31','banana-pair-30','banana-pair-29','banana-pair-28'],'gear/seated.webp','Requested shape only · supplier model unverified'],
   [['cj-mobility','cj-elite-pair','cj-elite-split'],'gear/elite.jpg','CJ · Go-Go Elite Traveller'],
   [['cj-go-chair'],'gear/go-chair.jpg','CJ · Pride Go Chair power wheelchair'],
   [['cj-sport-week','cj-sport-pair','cj-sport-split'],'gear/pride.jpg','CJ · Pride Go-Go Sport'],
@@ -125,7 +135,7 @@ export function offerPhoto(id) {
 
 export async function loadRows() {
   const blocks = await Promise.all(files.map(async file => {
-    const res = await fetch(new URL('../data/vendors/' + file + '.json?v=pickup6', import.meta.url))
+    const res = await fetch(new URL('../data/vendors/' + file + '.json?v=sunday7', import.meta.url))
     if (!res.ok) throw new Error(file + ' returned HTTP ' + res.status)
     return res.json()
   }))
