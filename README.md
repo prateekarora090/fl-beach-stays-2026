@@ -4,6 +4,7 @@
 
 | Start here | What it covers | Source |
 | --- | --- | --- |
+| [This week: boat day, Marriott, New Year's Eve](https://prateekarora090.github.io/fl-beach-stays-2026/activities/) | Boats from Bahia Mar with a route map, who gets into the Marriott and the day passes nearby, and four New Year's Eve nights with the way home | [Data](public/activities/data/) · [What was read](research/activities.md) |
 | [Getting around Mango Key](https://prateekarora090.github.io/fl-beach-stays-2026/commute/) | Start with the three answers on non-driver trips, cycling to the beach and jet skis. Expand for options and votes | [Answers](public/commute/answers.js) · [Verification](research/three-answers.md) |
 | [Round trips from Mango Key](https://prateekarora090.github.io/fl-beach-stays-2026/commute/report/) | Choose who is going, where and when. Compare both legs, seasonal bus service and dated vendor alternatives | [Report](public/commute/report/) · [Independent review](research/p0/review.md) |
 | [Interactive commute map](https://prateekarora090.github.io/fl-beach-stays-2026/commute-map/) | Compare walking, mobility scooters, e-bikes / trikes and pedal bikes. Inspect crossings and road photos | [Map and route data](public/commute-map/index.html) |
