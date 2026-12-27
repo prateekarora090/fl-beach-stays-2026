@@ -1,7 +1,7 @@
-import { modes, guideTarget } from './vendors/registry.js?v=pickup6'
-import { today } from './today.js?v=pickup6'
-import { waterMap } from './water-map.js?v=pickup6'
-import { routeMap } from './beach-route.js?v=pickup6'
+import { modes, guideTarget } from './vendors/registry.js?v=sunday7'
+import { today, scooterBrief } from './today.js?v=sunday7'
+import { waterMap } from './water-map.js?v=sunday7'
+import { routeMap } from './beach-route.js?v=sunday7'
 
 // Keep the original photos, individual mode links and voting IDs. The longer
 // research and superseded estimates stay in the repository, outside the trip advice.
@@ -11,13 +11,13 @@ export const notes = {
   'water-taxi-f5': 'From Pier Sixty-Six, F5 connects to Marina Village, Las Olas and GalleryONE (F8). The Haskins sidewalk link and the route to the dock are unverified. Allow for boarding and waiting.',
   'uber-baby-delivery': 'Use a cab or rideshare for heavier loads. A ride category alone cannot guarantee an appropriate child seat.',
   'kick-scooter': 'SOBE accepted passports for Miami Beach pickup only. WOW requires a car license. Cloud has no confirmed local pair.',
-  'seated-scooter': 'Cloud #433 · Dec 26–31 costs $681.99 for four or $846.99 for five. Requires balance. Verify stock, legal class and delivery.',
+  'seated-scooter': 'Cloud #433 · 1 of 5 booked for $161.99 total Dec 27–31. Both times unknown. Requires balance. Verify class and ID.',
   'stepthrough-ebike': 'Two-wheel bikes with saddles and pedals require balance. Big Cat accepts passports at the shop. EzeBike offered delivery from 5 pm Sat on a 24-hour rental. Verify motor labels and property access. For short beach trips a lighter pedal bike is easier to push at crossings.',
   'moped-ebike': 'Working pedals, motor power and class matter. An electric moped can have different licensing requirements.',
   'cargo-ebike': 'No specific rental with an appropriate child seat and weight limits has been verified. Prefer walking with the stroller.',
   'electric-trike': 'Availability, width and the turning space needed on the return are unresolved. Three wheels do not provide traffic separation.',
   'surrey-3rider': 'Treat this as an outing within a rental area. Road access from the house has not been established.',
-  'ada-mobility-scooter': 'A four-wheel mobility aid for limited walking. No pedaling. Check transfers, seated stability and tiller control. Compare the joystick chair if steering is difficult. Beach wheelchairs are separate.',
+  'ada-mobility-scooter': 'MobiMed · 2 four-wheel aids booked for $448 total Dec 27–31. Limited walking, no pedaling. Check transfers, seated stability and tiller control. Compare the joystick chair if steering is difficult. Beach wheelchairs are separate.',
   'standard-jetski': 'GalleryONE limits self-directed riding to the Intracoastal. Doctor Jetski offers bounded Atlantic riding farther north. Blue Moon has a guided ocean option in suitable conditions. No house-side launch verified.',
   'seadoo-switch': 'This is a boat. Capacity and operator requirements depend on the actual model and the rental agreement.',
   'self-drive-pontoon': 'Confirm capacity including the child, the allowed route and boating credentials. A captained charter is another option.',
@@ -97,7 +97,7 @@ const rates = `
         </ul>
       </article>
     </div>
-    <p class="rate-foot">USD for the full rental shown. No bookings or holds. <a href="#top">Back to summary ↑</a></p>
+    <p class="rate-foot">USD for the full rental shown. Check each booking status. <a href="#top">Back to summary ↑</a></p>
   </details>`
 
 export const modeNotes = {
@@ -123,10 +123,11 @@ const modeFinder = `<div class="mode-finder">
 
 export const answers = `
   <header class="intro" id="top">
-    <div><p>Return flight · Fri Jan 1 at 12:54 pm ET · Arrange early pickup</p>
+    <div><p>Return flight · Fri Jan 1 at 12:54 pm ET · Collect rentals Thursday</p>
     <h1>Harbor Beach without a car</h1></div>
     ${modeFinder}
   </header>
+  ${scooterBrief}
   <aside data-clock><small></small><div><strong></strong><span></span></div><a href="#pick-jet">Ride &amp; costs</a></aside>
   <div class="beach-brief">
     <div><b>Beach Park</b> · Light pedal bikes beat e-bikes at crossings. <strong>No protected bike path end to end.</strong></div>
@@ -295,7 +296,7 @@ export const answers = `
           </div>
         </details>
         <details id="scooters"><summary>Scooters and golf carts without a license</summary>
-          <p><b>Seated scooters · <a href="#seated-433">compare four or five</a>.</b> A qualifying kick scooter is possible. Two shops require a driver’s license and Cloud has yet to confirm eligibility. No unlicensed golf cart route from the house.</p>
+          <p><b>Seated scooters · <a href="#seated-433">1 booked, 4 still needed</a>.</b> A qualifying kick scooter is possible. Two shops require a driver’s license and Cloud has yet to confirm eligibility. No unlicensed golf cart route from the house.</p>
           <p>Florida allows adults to use <a href="https://www.flsenate.gov/Laws/Statutes/2026/316.20655">qualifying e-bikes</a> and <a href="https://www.flsenate.gov/Laws/Statutes/2026/316.2128">motorized scooters</a> without a car license. An <a href="https://www.flsenate.gov/Laws/Statutes/2026/316.003">e-bike</a> must have working pedals, a seat, a motor under 750 W and meet a class definition. Prefer a low-step pedal bike or low-assist Class 1.</p>
           <p>For an ordinary pedal bike, <a href="https://library.municode.com/Fl/fort_lauderdale/codes/code_of_ordinances?nodeId=COOR_CH26TRPA_ARTVBIPLVE_S26-183BIRE">local registration</a> is optional for riders who live outside the city. Carry proof of residence and the rental paperwork. An e-bike motor doesn’t solve the sidewalk or crossing problems.</p>
           <p>${offer('wow-kick','WOW')} requires a driver’s license even for a kick scooter. Greetwell lists the same supplier. ${offer('buy-two-kick','Buy2Rental')} also requires a driver’s license for scooters. ${offer('cloud-kick','Cloud')} describes a 250 W model. Its local handoff policy mentions passports. Top speed, renter ID, two units and deposit terms remain unresolved. ${offer('cloud-manual','Its folding manual scooter')} has a 200 lb limit. The <a href="https://library.municode.com/fl/fort_lauderdale/codes/code_of_ordinances?nodeId=COOR_CH27VEHI_ARTVIINOVESEPR_DIV2MIPR">city’s shared-device program</a> excludes this side of the Intracoastal apart from a designated corral. Private rentals have separate terms. ${offer('fun-e-pair','Fun E Ride’s two-bike offer')} specifies 750 W, outside the state electric bicycle definition. The local ${offer('razor-manual','folding kick scooter')} purchase check found only one red unit, in Miami Lakes.</p>
@@ -581,7 +582,7 @@ export const answers = `
         </details>
         <details><summary>Accessible sand and paved routes</summary>
           <p>Beach Park South has accessible facilities. The city’s ${offer('beach-chair','beach wheelchair service')} is farther north at Sebastian Street by A1A, Ocean Rescue, 10 am–4:30 pm by reservation. ${offer('birch-chair','Birch ranger station')} is a separate lead. No confirmed chair, transfer help or continuous step-free connection from home.</p>
-          <p><a href="#pick-mobility">Four-wheel mobility aids · one or two, fittings and delivery</a></p>
+          <p><a href="#pick-mobility">MobiMed · two booked, fit and handoffs</a></p>
           <p>${offer('scootaround-short','Two mobility scooters')} from $228 for 1–3 days at published rates. Use on permitted dry paved surfaces only. No child passengers. A ${offer('mobimed-beach','dedicated sand chair')} starts at $217.35 for three days. Home handoff and equipment fit remain open. <a href="report/?profile=mobility&amp;to=beach_park#bus">Review accessible approach</a></p>
         </details>
         <details><summary>New Year’s Eve · no midnight bus home</summary>

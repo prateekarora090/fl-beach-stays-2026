@@ -1078,7 +1078,7 @@ export const HOUSE_COMPARISON = [
 
 // Optional Budget Reference & Draft Outreach Templates (from mango-key-dec26-booking-playbook.md)
 export const BUDGET_ESTIMATE = [
-  { item: '1. Two mobility scooters', setup: 'Scootaround base vs MobiMed earlier checkout', cost: 'Compare delivered totals, coverage and fit in the trip report' },
+  { item: '1. Two mobility scooters', setup: 'MobiMed booked · two four-wheel aids Dec 27–31', cost: '$448 for both for 4 nights including $50 protection' },
   { item: '2. Two e-bikes', setup: 'Check the same six dates and return hour', cost: 'See the trip report for competing bases' },
   { item: '3. 6-Seater Street-Legal Golf Cart', setup: 'Latitude Key ($150/day × 7 + tax/fees) or local FLL backup', cost: '~$1,150 – $1,300 (+ $250 ref. dep.)' },
   { item: '4. Jet Ski + Dock (Path A: Full Week)', setup: 'Quote-only weekly PWC delivery (Lustré / Aqua Flight) + Harbor Beach slip', cost: '~$3,000 – $5,000+' },

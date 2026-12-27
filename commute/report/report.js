@@ -1,5 +1,5 @@
-import {offerPhoto, loadRows, checkedAt, money, kinds, statuses, priceLabel, modes, guideTarget} from '../vendors/registry.js?v=pickup6'
-import {alternateBoarding, alternateStop, boardingBarriers, routeMode, decision, comparisonFor, lanes, chooseLane, doubleTime, schedule, fmt, costGap, perOuting} from './model.js?v=pickup6'
+import {offerPhoto, loadRows, checkedAt, money, kinds, statuses, priceLabel, modes, guideTarget} from '../vendors/registry.js?v=sunday7'
+import {alternateBoarding, alternateStop, boardingBarriers, routeMode, decision, comparisonFor, lanes, chooseLane, doubleTime, schedule, fmt, costGap, perOuting} from './model.js?v=sunday7'
 
 const el = id=>document.getElementById(id)
 const query = new URLSearchParams(location.search)
@@ -36,7 +36,7 @@ function launch([rows,grocery,beach,local]) {
   const incoming=query.get('mode')||(['singlemobility','mobilepair','mobilesplit','mobilefit','mobility'].includes(query.get('lane'))?'ada':null), context=query.get('profile')
   choose('profile',incoming==='ada'?'mobility':incoming==='bike'?'pair':incoming==='ebike'?'ebike':
     incoming==='walk'&&!['stroller','group'].includes(context)?'walk':context||'pair')
-  choose('date',query.get('date')||(query.get('lane')==='jetski'?'2026-12-27':['singlemobility','mobilepair','mobilesplit','mobilefit','satbikes','recscooter'].includes(query.get('lane'))?'2026-12-26':['jetgroup','waterid','assist','powerboat','ocean','privatewater','jetcar','longskis','dine'].includes(query.get('lane'))?'2026-12-29':['lagoon','waterbikes','park','familywater'].includes(query.get('lane'))?'2026-12-30':query.get('lane')==='sundaybikes'?'2026-12-27':'2026-12-28'))
+  choose('date',query.get('date')||(['jetski','seatedgap','mobility'].includes(query.get('lane'))?'2026-12-27':['singlemobility','mobilepair','mobilesplit','mobilefit','satbikes','recscooter'].includes(query.get('lane'))?'2026-12-26':['jetgroup','waterid','assist','powerboat','ocean','privatewater','jetcar','longskis','dine'].includes(query.get('lane'))?'2026-12-29':['lagoon','waterbikes','park','familywater'].includes(query.get('lane'))?'2026-12-30':query.get('lane')==='sundaybikes'?'2026-12-27':'2026-12-28'))
   let lane = Object.hasOwn(lanes,query.get('lane')) ? query.get('lane') : null
   let times = ['out','back'].map((id,i)=>/^([01]\d|2[0-3]):[0-5]\d$/.test(query.get(id)) ? query.get(id) : ['10:00','12:00'][i])
   const place=()=>PLACES.find(p=>p.id===el('to').value)
@@ -180,7 +180,7 @@ function launch([rows,grocery,beach,local]) {
   function renderOffers(){
     el('lanes').innerHTML=Object.entries(lanes).map(([k,[label]])=>`<option value="${k}" ${k===lane?'selected':''}>${label}</option>`).join('')
     const [,title,note,ids]=comparisonFor(lane,el('date').value), list=ids.map(id=>byId.get(id))
-    const exampleDates={sunboat:['29'],riverboat:['29'],lowstep:['28'],longskis:['29'],dine:['29'],keepbikes:['27','28'],privatewater:['29','jan1'],assist:['29'],lagoon:['30'],waterbikes:['30'],jetcar:['29'],powerboat:['29'],sundaybikes:['27'],waterid:['29'],fourbikes:['28'],carriers:['28','31'],weekdays:['28'],nearby:['28'],trial:['27','28','29'],delivery:['27','28','29'],jetski:['26','27','28','29'],singlemobility:['26'],mobilepair:['26'],mobilesplit:['26'],mobilefit:['26'],jetgroup:['28','29'],ocean:['28','29'],park:['30'],familywater:['29','30']}
+    const exampleDates={seatedgap:['27','28'],bananapair:['28'],cloudpickup:['26'],sunboat:['29'],riverboat:['29'],lowstep:['28'],longskis:['29'],dine:['29'],keepbikes:['27','28'],privatewater:['29','jan1'],assist:['29'],lagoon:['30'],waterbikes:['30'],jetcar:['29'],powerboat:['29'],sundaybikes:['27'],waterid:['29'],fourbikes:['28'],carriers:['28','31'],weekdays:['28'],nearby:['28'],trial:['27','28','29'],delivery:['27','28','29'],jetski:['26','27','28','29'],singlemobility:['26'],mobilepair:['26'],mobilesplit:['26'],mobilefit:['26'],jetgroup:['28','29'],ocean:['28','29'],park:['30'],familywater:['29','30']}
     const mismatch=exampleDates[lane]&&!exampleDates[lane].some(day=>el('date').value===(day==='jan1'?'2027-01-01':'2026-12-'+day))
     const gap=costGap(lane,list)
     const groupModes=[...new Set(list.flatMap(r=>r.modes))]
@@ -197,10 +197,11 @@ function launch([rows,grocery,beach,local]) {
         ${r.price?.hold!=null?'<p>Refundable security · '+money(r.price.hold)+'</p>':''}
         <p class="fine">${kinds[r.checks[0].kind]} · ${checkedAt(r.checks[0].checkedAt)}</p>
         <p class="constraint">${esc(r.con)}</p>
-        <details><summary>Benefit and next check</summary><p>${esc(r.pro)}</p><p>${esc(r.next)}</p><a href="${evidence(r.id)}">View all evidence ↗</a></details>
+        ${lane==='seatedgap'||r.status==='booked'?`<p>${esc(r.next)}</p>`:''}
+        <details><summary>Benefit and evidence</summary><p>${esc(r.pro)}</p>${lane==='seatedgap'||r.status==='booked'?'':`<p>${esc(r.next)}</p>`}<a href="${evidence(r.id)}">View all evidence ↗</a></details>
       </article>`).join('')}</div>
       <div class="links"><a class="button" href="../vendors/?${ids.length===1?'offer':'compare'}=${ids.join(',')}">${ids.length===1?'See offer':'Compare full terms'} ↗</a>${groupModes.map(m=>`<a href="../vendors/?mode=${m}">All ${esc(modes[m].toLowerCase())} ↗</a>`).join('')}<a href="../#${guideTarget(groupModes[0])}">Mode guide ↗</a></div>
-      <p class="fine">Selected examples for comparison. The date changes the timetable, while each offer keeps its own dates and quantity. Missing charges and holds are unknown. No inventory is reserved.</p>
+      <p class="fine">Selected examples for comparison. The date changes the timetable, while each offer keeps its own dates and quantity. Missing charges and holds are unknown. Only records marked booked have a reservation. Delivery must be verified separately.</p>
       ${['pedal','electric','mobility'].includes(lane)?`<div class="controls usage"><label>Planned outings during the rental<select id="outings">${[1,2,3,4,5,6].map(n=>`<option value="${n}" ${outings===n?'selected':''}>${n} ${n===1?'outing':'outings'}</option>`).join('')}</select></label>
         <div><h3>Cost per outing for two people</h3><p id="usage" aria-live="polite"></p><p class="fine">Shown price divided by outings. Excludes unknown fees and refundable holds. <a href="${notes}ride.md">See short and weekly rates ↗</a></p></div></div>`:''}`
     if(el('outings')){

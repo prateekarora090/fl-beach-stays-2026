@@ -1,5 +1,5 @@
-import { modes, statuses, kinds, guideTarget, loadRows, filterRows } from './registry.js?v=pickup6'
-import { card, comparison } from './render.js?v=pickup6'
+import { modes, statuses, kinds, guideTarget, loadRows, filterRows } from './registry.js?v=sunday7'
+import { card, comparison } from './render.js?v=sunday7'
 
 const el = id => document.getElementById(id)
 const fields = ['mode', 'q', 'status', 'kind', 'depth', 'review']
@@ -9,7 +9,7 @@ const appendChoices = (id, choices) => {
 }
 
 // Editorial examples only. Filters always search every record.
-const examples = ['cj-sport-week','carvelle-st-week','big-cat-hour','sobe-kick','jetskifl-sun','doctor-sun']
+const examples = ['cloud-one-dec31','mobimed-booked','prime-seated','banana-pair-31','sunshine-seated','jetskifl-sun']
 
 function start(rows) {
   const records = new Map(rows.map(row => [row.id,row]))
@@ -68,7 +68,7 @@ function start(rows) {
       single ? [records.get(single)].filter(Boolean) : filterRows(rows, filters)
     if(filters.mode && !comparing && !single) {
       // Preserve the registry order after the dated shortlist.
-      const priority=[...examples,'cj-mobility','cj-sport-pair','cj-elite-pair','cj-sport-split','cj-elite-split','cj-go-chair','blue-moon-sun','ezebike-day','ezebike-trial','carvelle-st','big-cat-pair','cloud-manual','cloud-seated']
+      const priority=[...examples,'banana-pair-30','banana-pair-29','banana-pair-28','cj-go-chair','blue-moon-sun','ezebike-day','ezebike-trial','carvelle-st','big-cat-pair','cloud-manual']
       const rank=r=>priority.includes(r.id)?priority.indexOf(r.id):priority.length
       result.sort((a,b)=>rank(a)-rank(b))
     }
