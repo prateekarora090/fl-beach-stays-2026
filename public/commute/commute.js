@@ -1,7 +1,7 @@
-import { modes, related } from './vendors/registry.js?v=pickup6'
-import { OPTIONS, ALL_PHOTOS } from './data/commute-data.js?v=pickup6'
-import { initDecisionTime } from './timing.js?v=pickup6'
-import { answers, notes } from './answers.js?v=pickup6'
+import { modes, related } from './vendors/registry.js?v=sunday7'
+import { OPTIONS, ALL_PHOTOS } from './data/commute-data.js?v=sunday7'
+import { initDecisionTime } from './timing.js?v=sunday7'
+import { answers, notes } from './answers.js?v=sunday7'
 
 import {
   ROSTER,
@@ -22,7 +22,7 @@ import {
   importVotesFromText,
   tallyByOption,
   voterPillsHtml
-} from './votes.js?v=pickup6'
+} from './votes.js?v=sunday7'
 
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]))
 

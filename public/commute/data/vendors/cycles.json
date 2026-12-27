@@ -4546,7 +4546,7 @@
       "seated-scooter"
     ],
     "product": "Seated Scooter Bike #433 · 4 through Jan 1",
-    "status": "review",
+    "status": "historical",
     "price": {
       "currency": "USD",
       "amount": 781.99,
@@ -4560,7 +4560,7 @@
     },
     "pro": "Keeps all four overnight on New Year’s Eve. Folding two-wheeler with a basket. Requires balance.",
     "con": "Collection could run late on departure morning. Local stock, exact vehicle class, driver ID rules and both appointments are unconfirmed. Recreational scooter, separate from a mobility aid.",
-    "next": "Cloud · 407-545-3103. Verify 4 single-rider units, non-driver eligibility, chargers, locks, helmets, handoff location and both windows. Check same-day cancellation terms before payment.",
+    "next": "Archived estimate. See the amended Cloud order for 1 on Dec 27–31.",
     "checks": [
       {
         "kind": "checkout",
@@ -4613,7 +4613,7 @@
       "seated-scooter"
     ],
     "product": "Seated Scooter Bike #433 · 4 through Dec 31",
-    "status": "review",
+    "status": "historical",
     "price": {
       "currency": "USD",
       "amount": 681.99,
@@ -4627,7 +4627,7 @@
     },
     "pro": "Lowest total. Saves $100 and avoids a pickup on departure morning. Folding two-wheeler with a basket. Requires balance.",
     "con": "Collection cuts into Dec 31 evening. Local stock, exact vehicle class, driver ID rules and both appointments are unconfirmed. Recreational scooter, separate from a mobility aid.",
-    "next": "Cloud · 407-545-3103. Verify 4 single-rider units, non-driver eligibility, chargers, locks, helmets, handoff location and both windows. Check same-day cancellation terms before payment.",
+    "next": "Archived estimate. See the amended Cloud order for 1 on Dec 27–31.",
     "checks": [
       {
         "kind": "checkout",
@@ -4674,7 +4674,7 @@
       "seated-scooter"
     ],
     "product": "Seated Scooter Bike #433 · 5 through Dec 31",
-    "status": "review",
+    "status": "historical",
     "price": {
       "currency": "USD",
       "amount": 846.99,
@@ -4688,7 +4688,7 @@
     },
     "pro": "A fifth rider for $65 above the four-scooter Jan 1 plan. No departure-day pickup. Folding two-wheeler with a basket. Requires balance.",
     "con": "Collection cuts into Dec 31 evening. Local stock, exact vehicle class, driver ID rules and both appointments are unconfirmed. Recreational scooter, separate from a mobility aid.",
-    "next": "Cloud · 407-545-3103. Verify 5 single-rider units, non-driver eligibility, chargers, locks, helmets, handoff location and both windows. Check same-day cancellation terms before payment.",
+    "next": "Archived estimate. See the amended Cloud order for 1 on Dec 27–31.",
     "checks": [
       {
         "kind": "checkout",
@@ -4725,6 +4725,245 @@
         "checkedAt": "2026-12-26T15:54:04Z",
         "url": "https://www.cloudofgoods.com/cancellation_policy",
         "note": "407-545-3103. Standard same-day orders have a one-hour full refund window. Expedited same-day orders allow ten minutes before fulfillment acceptance. No availability inferred."
+      }
+    ]
+  },
+  {
+    "id": "cloud-one-dec31",
+    "vendor": "Cloud of Goods",
+    "modes": [
+      "seated-scooter"
+    ],
+    "product": "1 Scooter Bike #433 · 1 of 5 booked",
+    "status": "booked",
+    "price": {
+      "currency": "USD",
+      "amount": 161.99,
+      "unit": "1 seated scooter · Dec 27–31 · 4 nights · amended total"
+    },
+    "pro": "Local partner offered one and the traveler accepted. $688.01 remains for four more.",
+    "con": "Both times missing on the amendments. The original Sun 10 am–noon window was for three.",
+    "next": "Reconfirm delivery before 10 am and Thu afternoon pickup. Check model, ID, gear and the $280 refund.",
+    "checks": [
+      {
+        "kind": "booking",
+        "url": "https://github.com/prateekarora090/fl-beach-stays-2026/blob/main/research/sunday-scooters.md",
+        "checkedAt": "2026-12-27T06:21:00Z",
+        "note": "12:39 am $441.99 for 3. Amendments at 12:54 and 12:56 am cover 1. Refund initiated for $280, allow 7–10 business days. Posting unverified. Separate Saturday 5 + 2 canceled without capture."
+      },
+      {
+        "kind": "source",
+        "url": "https://www.cloudofgoods.com/ft-lauderdale-fl/mobility-rentals/scooter-bike-433",
+        "checkedAt": "2026-12-27T06:21:00Z",
+        "note": "Reference model only. Verify the actual delivered unit."
+      }
+    ]
+  },
+  {
+    "id": "prime-seated",
+    "vendor": "Prime Golf Cars",
+    "modes": [
+      "seated-scooter"
+    ],
+    "product": "Fort Lauderdale · 1–4 seated scooters requested · Sunday hours conflict",
+    "status": "pending",
+    "price": null,
+    "pro": "Local branch. Earliest possible phone check Sun 8 am. GOTRAX listed without model.",
+    "con": "Maps Sun 8 am–6 pm. FindOpen and Nextdoor show Sunday closed. JackRabbit has pegs. No matching quote, ID or stock confirmation.",
+    "next": "954-826-0632 · confirm opening before traveling, flat footboard, full price, delivery and pickup. Check for replies first.",
+    "checks": [
+      {
+        "kind": "outreach",
+        "url": "https://github.com/prateekarora090/fl-beach-stays-2026/blob/main/research/sunday-scooters.md",
+        "checkedAt": "2026-12-27T06:21:00Z",
+        "note": "Photo inquiry sent Sun 1:16 am. No reply or bounce at cutoff. Receipt unverified."
+      },
+      {
+        "kind": "source",
+        "url": "https://www.primegolfcars.com/contact-us/",
+        "checkedAt": "2026-12-27T06:21:00Z",
+        "note": "729 NW 1st St, Bay 1, Fort Lauderdale. No official Sunday hours verified."
+      },
+      {
+        "kind": "source",
+        "url": "https://www.google.com/maps/search/Prime+Golf+Cars+729+NW+1st+St+Fort+Lauderdale+FL",
+        "checkedAt": "2026-12-27T06:21:00Z",
+        "note": "Sunday 8 am–6 pm on the location listing."
+      },
+      {
+        "kind": "source",
+        "url": "https://find-open.com/fort-lauderdale/prime-golf-cars-fort-lauderdale-15434745",
+        "checkedAt": "2026-12-27T06:21:00Z",
+        "note": "Sunday closed."
+      },
+      {
+        "kind": "source",
+        "url": "https://www.primegolfcars.com/electric-bicycle-prime-prime-e-bike-electric-bike-rental/",
+        "checkedAt": "2026-12-27T06:21:00Z",
+        "note": "Folding e-bike rates of $159 for 3 days or $249 for a week per unit do not price the requested model."
+      }
+    ]
+  },
+  {
+    "id": "sunshine-seated",
+    "vendor": "Sunshine E-Ride",
+    "modes": [
+      "seated-scooter"
+    ],
+    "product": "Coral Springs operating · closed Sunday · Mon–Sat 10 am–6 pm",
+    "status": "bounced",
+    "price": null,
+    "pro": "Seated group rentals and helmets listed. 11520 Wiles Road.",
+    "con": "Published inbox inactive. No reply possible from the failed attempt. Rental model, stock, price, delivery and acceptable non-driver ID unverified.",
+    "next": "Earliest phone fallback Mon Dec 28 at 10 am · 561-428-2786 or 561-512-5000. Confirm multiday terms.",
+    "checks": [
+      {
+        "kind": "outreach",
+        "url": "https://github.com/prateekarora090/fl-beach-stays-2026/blob/main/research/sunday-scooters.md",
+        "checkedAt": "2026-12-27T06:21:00Z",
+        "note": "Photo inquiry sent Sun 1:16 am. Permanent delivery failure."
+      },
+      {
+        "kind": "source",
+        "url": "https://sunshineeride.com/contact-us/",
+        "checkedAt": "2026-12-27T06:21:00Z",
+        "note": "The active store is in Coral Springs."
+      },
+      {
+        "kind": "source",
+        "url": "https://sunshineeride.com/sunshine-scooters-coral-springs/",
+        "checkedAt": "2026-12-27T06:21:00Z",
+        "note": "Group rentals, age 18+ and valid ID."
+      },
+      {
+        "kind": "source",
+        "url": "https://sunshineeride.com/product/gyroor-c1s-electric-scooter-800w-front-rear-baskets/",
+        "checkedAt": "2026-12-27T06:21:00Z",
+        "note": "C1S shown for sale. Rental fleet model unknown."
+      }
+    ]
+  },
+  {
+    "id": "banana-pair-31",
+    "vendor": "Banana Bike Rentals",
+    "modes": [
+      "seated-scooter"
+    ],
+    "product": "Miami area · 2 seated scooters · Dec 28–31 · Sunday blocked",
+    "status": "partial",
+    "price": {
+      "currency": "USD",
+      "amount": 400,
+      "unit": "2 scooters · Dec 28–31 · 4 calendar dates · before fees"
+    },
+    "pro": "Closest photo match to the requested footboard. $200 each for this period.",
+    "con": "Monday start misses Sunday. Still short 2 with $288.01 remaining before fees.",
+    "next": "Recheck inventory, actual model, ID, fees, delivery and collection. No hold.",
+    "checks": [
+      {
+        "kind": "calendar",
+        "url": "https://banana.miami/products/seated-escooter",
+        "checkedAt": "2026-12-27T06:20:00Z",
+        "note": "Pair shown for Dec 28–31. Sun Dec 27 blocked."
+      },
+      {
+        "kind": "source",
+        "url": "https://gotrax.com/products/a7-seated-electric-scooter",
+        "checkedAt": "2026-12-27T06:21:00Z",
+        "note": "Manufacturer reference for the visual match only."
+      }
+    ]
+  },
+  {
+    "id": "banana-pair-30",
+    "vendor": "Banana Bike Rentals",
+    "modes": [
+      "seated-scooter"
+    ],
+    "product": "Miami area · 2 seated scooters · Dec 28–30 · Sunday blocked",
+    "status": "historical",
+    "price": {
+      "currency": "USD",
+      "amount": 300,
+      "unit": "2 scooters · Dec 28–30 · 3 calendar dates · before fees"
+    },
+    "pro": "Closest photo match to the requested footboard. $150 each for this period.",
+    "con": "Monday start misses Sunday. Ends before the requested Thursday pickup.",
+    "next": "Recheck inventory, actual model, ID, fees, delivery and collection. No hold.",
+    "checks": [
+      {
+        "kind": "calendar",
+        "url": "https://banana.miami/products/seated-escooter",
+        "checkedAt": "2026-12-26",
+        "note": "Pair shown for Dec 28–30. Shorter price check Saturday night."
+      },
+      {
+        "kind": "source",
+        "url": "https://gotrax.com/products/a7-seated-electric-scooter",
+        "checkedAt": "2026-12-27T06:21:00Z",
+        "note": "Manufacturer reference for the visual match only."
+      }
+    ]
+  },
+  {
+    "id": "banana-pair-29",
+    "vendor": "Banana Bike Rentals",
+    "modes": [
+      "seated-scooter"
+    ],
+    "product": "Miami area · 2 seated scooters · Dec 28–29 · Sunday blocked",
+    "status": "historical",
+    "price": {
+      "currency": "USD",
+      "amount": 200,
+      "unit": "2 scooters · Dec 28–29 · 2 calendar dates · before fees"
+    },
+    "pro": "Closest photo match to the requested footboard. $100 each for this period.",
+    "con": "Monday start misses Sunday. Ends before the requested Thursday pickup.",
+    "next": "Recheck inventory, actual model, ID, fees, delivery and collection. No hold.",
+    "checks": [
+      {
+        "kind": "calendar",
+        "url": "https://banana.miami/products/seated-escooter",
+        "checkedAt": "2026-12-26",
+        "note": "Pair shown for Dec 28–29. Shorter price check Saturday night."
+      },
+      {
+        "kind": "source",
+        "url": "https://gotrax.com/products/a7-seated-electric-scooter",
+        "checkedAt": "2026-12-27T06:21:00Z",
+        "note": "Manufacturer reference for the visual match only."
+      }
+    ]
+  },
+  {
+    "id": "banana-pair-28",
+    "vendor": "Banana Bike Rentals",
+    "modes": [
+      "seated-scooter"
+    ],
+    "product": "Miami area · 2 seated scooters · Dec 28 only · Sunday blocked",
+    "status": "historical",
+    "price": {
+      "currency": "USD",
+      "amount": 100,
+      "unit": "2 scooters · Dec 28 only · 1 calendar date · before fees"
+    },
+    "pro": "Closest photo match to the requested footboard. $50 each for this period.",
+    "con": "Monday start misses Sunday. Ends before the requested Thursday pickup.",
+    "next": "Recheck inventory, actual model, ID, fees, delivery and collection. No hold.",
+    "checks": [
+      {
+        "kind": "calendar",
+        "url": "https://banana.miami/products/seated-escooter",
+        "checkedAt": "2026-12-26",
+        "note": "Pair shown for Dec 28 only. Shorter price check Saturday night."
+      },
+      {
+        "kind": "source",
+        "url": "https://gotrax.com/products/a7-seated-electric-scooter",
+        "checkedAt": "2026-12-27T06:21:00Z",
+        "note": "Manufacturer reference for the visual match only."
       }
     ]
   }

@@ -6,7 +6,7 @@
       "ada-mobility-scooter"
     ],
     "product": "Portable four-wheel scooter pair",
-    "status": "blocked",
+    "status": "historical",
     "price": {
       "currency": "USD",
       "amount": 474,
@@ -18,7 +18,7 @@
     },
     "pro": "Previous pair selection fits check-in and checkout windows. Portable four-wheel category advertised at 300 lb and up to 12 miles.",
     "con": "The calendar now blocks Dec 26 and 27. The old cart is historical. Refund cutoff Dec 24 at 8 am has passed. In-person delivery. No standard equipment on beaches or in standing water. Prior $50 pair waiver excludes theft and loss.",
-    "next": "Verify exact models and lift weights, home fee, dry charging space and early collection. Allow a buffer before checkout.",
+    "next": "Archived estimate. MobiMed confirmed both directly for Dec 27–31. Check fit before considering alternatives.",
     "checks": [
       {
         "kind": "checkout",
@@ -289,7 +289,7 @@
       "ada-mobility-scooter"
     ],
     "product": "Elite Traveller · four-wheel mobility aid for limited walking",
-    "status": "review",
+    "status": "historical",
     "price": {
       "currency": "USD",
       "amount": 186,
@@ -301,7 +301,7 @@
     },
     "pro": "300 lb limit. Compact 39.5 × 19.5 in, 44 in turning radius. Heaviest section 34 lb. Costs $22 less than the Sport for six billed days.",
     "con": "Nonrefundable once paid for this weekend start. Up to 6 miles on 12 Ah battery. Only 0.75 in anti-tip clearance. Dispatch, fit, thresholds, tax, holiday pickup and final location charge unconfirmed. Optional damage coverage $23.95.",
-    "next": "Get the Jan 1 pickup at 8 am in writing. 561-552-6639. Confirm indoor turning space, exact battery, model and handoff. Request fitting and demo after property clearance. Compare the Sport for more range or a 325 lb limit.",
+    "next": "Archived estimate. MobiMed confirmed both directly for Dec 27–31. Check fit before considering alternatives.",
     "checks": [
       {
         "kind": "calendar",
@@ -776,7 +776,7 @@
       "ada-mobility-scooter"
     ],
     "product": "Sport · four-wheel mobility aid for limited walking",
-    "status": "review",
+    "status": "historical",
     "price": {
       "currency": "USD",
       "amount": 208,
@@ -788,7 +788,7 @@
     },
     "pro": "325 lb capacity. Up to 12 miles with a 150 lb rider per the table. Compare the 52 in turning radius against 44 in for the Elite.",
     "con": "Nonrefundable once paid for this weekend start. Price from the selector plus its doorstep option. No dispatch guarantee. Location fees may vary. Optional damage insurance $23.95 per rental. Without coverage the terms assign repair costs beyond normal wear to the renter.",
-    "next": "The Jan 1 form starts at 10 am. Request earlier pickup or the previous evening. 561-552-6639. Verify local fee, stock and holiday pickup. Arrange a charged scooter, charger and hands-on demo with prior property clearance. Test stopping, turning, reversing and the dry threshold. No sand or water.",
+    "next": "Archived estimate. MobiMed confirmed both directly for Dec 27–31. Check fit before considering alternatives.",
     "checks": [
       {
         "kind": "calendar",
@@ -873,7 +873,7 @@
       "ada-mobility-scooter"
     ],
     "product": "Sport · two four-wheel mobility scooters together",
-    "status": "quote",
+    "status": "historical",
     "price": {
       "currency": "USD",
       "amount": 357,
@@ -885,7 +885,7 @@
     },
     "pro": "Both devices available for use on the first day if dispatched. A shared visit could save $59 vs separate fees.",
     "con": "One service fee assumed from the form. Final local fee and stock unconfirmed. No refund after payment for this start. Damage coverage optional at $47.90 for both.",
-    "next": "The Jan 1 form starts at 10 am. Request earlier pickup or the previous evening. Ask CJ for a fitting for both riders before payment, the all-in price, permission to decline a unit and an approved handoff.",
+    "next": "Archived estimate. MobiMed confirmed both directly for Dec 27–31. Check fit before considering alternatives.",
     "checks": [
       {
         "kind": "calendar",
@@ -926,7 +926,7 @@
       "ada-mobility-scooter"
     ],
     "product": "Sport · two scooters in separate visits",
-    "status": "quote",
+    "status": "historical",
     "price": {
       "currency": "USD",
       "amount": 416,
@@ -939,7 +939,7 @@
     },
     "pro": "One Saturday fitting allows a separate decision for the second rider. The Sunday selector accepted 8 am.",
     "con": "Two independent estimates, assuming $59 per visit. No guaranteed Sunday delivery or stock. Before tax, extras or adjustments. Nonrefundable once paid for these starts.",
-    "next": "The Jan 1 form starts at 10 am. Request earlier pickup or the previous evening. Request the second unit later Saturday or a written Sunday 8–9 am arrival guarantee before relying on split service. Confirm pickup for both.",
+    "next": "Archived estimate. MobiMed confirmed both directly for Dec 27–31. Check fit before considering alternatives.",
     "checks": [
       {
         "kind": "calendar",
@@ -987,7 +987,7 @@
       "ada-mobility-scooter"
     ],
     "product": "Elite Traveller · two four-wheel mobility scooters together",
-    "status": "quote",
+    "status": "historical",
     "price": {
       "currency": "USD",
       "amount": 313,
@@ -999,7 +999,7 @@
     },
     "pro": "Both devices available for use on the first day if dispatched. A shared visit could save $59 vs separate fees.",
     "con": "One service fee assumed from the form. Final local fee and stock unconfirmed. No refund after payment for this start. Damage coverage optional at $47.90 for both.",
-    "next": "Get the Jan 1 pickup at 8 am in writing. Ask CJ for a fitting for both riders before payment, the all-in price, permission to decline a unit and an approved handoff.",
+    "next": "Archived estimate. MobiMed confirmed both directly for Dec 27–31. Check fit before considering alternatives.",
     "checks": [
       {
         "kind": "calendar",
@@ -1040,7 +1040,7 @@
       "ada-mobility-scooter"
     ],
     "product": "Elite Traveller · two scooters in separate visits",
-    "status": "quote",
+    "status": "historical",
     "price": {
       "currency": "USD",
       "amount": 372,
@@ -1053,7 +1053,7 @@
     },
     "pro": "One Saturday fitting allows a separate decision for the second rider. The Sunday selector accepted 8 am.",
     "con": "Two independent estimates, assuming $59 per visit. No guaranteed Sunday delivery or stock. Before tax, extras or adjustments. Nonrefundable once paid for these starts.",
-    "next": "Get the Jan 1 pickup at 8 am in writing. Request the second unit later Saturday or a written Sunday 8–9 am arrival guarantee before relying on split service. Confirm pickup for both.",
+    "next": "Archived estimate. MobiMed confirmed both directly for Dec 27–31. Check fit before considering alternatives.",
     "checks": [
       {
         "kind": "calendar",
@@ -1144,6 +1144,36 @@
         "checkedAt": "2026-12-26T18:02:00Z",
         "url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=33789",
         "note": "Functional criteria for a seated mobility scooter include transferring safely, using tiller steering and remaining seated with stability. Use for fit questions only. No coverage judgment."
+      }
+    ]
+  },
+  {
+    "id": "mobimed-booked",
+    "vendor": "MobiMed Rentals",
+    "modes": [
+      "ada-mobility-scooter"
+    ],
+    "product": "2 four-wheel mobility aids · paid · Sun 11 am–noon to Thu 4–5 pm",
+    "status": "booked",
+    "price": {
+      "currency": "USD",
+      "amount": 448,
+      "unit": "2 mobility scooters · Dec 27–31 · 4 nights · protection included",
+      "parts": {
+        "First unit": 199,
+        "Second unit": 199,
+        "Accidental damage protection for both": 50
+      }
+    },
+    "pro": "Direct confirmation supersedes the blocked calendar. Both units covered.",
+    "con": "Arrival and individual fit still need checking. Photo shows an example.",
+    "next": "Receive Sun 11 am–noon. Check controls, brakes, transfers and charging. Thu pickup 4–5 pm ET.",
+    "checks": [
+      {
+        "kind": "booking",
+        "url": "https://github.com/prateekarora090/fl-beach-stays-2026/blob/main/research/sunday-scooters.md",
+        "checkedAt": "2026-12-27T06:21:00Z",
+        "note": "Direct confirmation Sat Dec 26 at 7:03 pm ET. Paid for both through Thursday."
       }
     ]
   }

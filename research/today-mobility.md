@@ -1,5 +1,7 @@
 # Four-wheel mobility aids · Saturday Dec 26
 
+> **Dec 26 archive.** The [Sunday handoff](sunday-scooters.md) supersedes scooter availability, prices and actions here. Cloud confirmed one seated unit with times unresolved. MobiMed booked both four-wheel units directly.
+
 ## Current estimates · Jan 1 morning pickup
 
 For the 12:54 pm departure, the Elite has the better pickup time if it fits. The [Elite form](https://cjmobilityscooters.com/products/go-go-elite-traveller%C2%AE-4-wheel) accepted 8 am. The [Sport form](https://cjmobilityscooters.com/products/pride-go-go-sport-4-wheel) started at 10 am. Get dispatch agreement for an early handoff or arrange Dec 31 evening instead. No appointment established.
