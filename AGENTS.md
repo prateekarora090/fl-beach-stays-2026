@@ -4,6 +4,8 @@
 
 Check `git status -sb`, current `origin/main` and [open PRs](https://github.com/prateekarora090/fl-beach-stays-2026/pulls) before editing. Use a branch per task. Share the branch, affected option or destination IDs, evidence, checks and unresolved questions in the PR. Run `node tools/check-release.mjs` from the repository root with Node 22. Only `public/` deploys to Pages, but **all tracked files are public**.
 
+Activities for the week (boat day, Marriott day, New Year's Eve) live in `public/activities/`, one data module per page in `public/activities/data/`. Read [what was checked and how to edit](research/activities.md). `node tools/check-activities.mjs` covers them.
+
 ## Lodging and release rules
 
 Read [the approval rules and registration checklist](HOUSE_REGISTRATION.md) and [the maintainer guide](FAMILY_GUIDE.md) before editing the family guide. Check [the research handoff](HANDOFF.md) for prior searches.
