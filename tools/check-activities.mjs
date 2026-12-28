@@ -78,31 +78,53 @@ for (const l of LOOPS) {
 }
 for (const w of WAYS) assert.ok(['captain', 'self', 'tickets', 'all', 'bahia', 'wheel', 'ten'].includes(w.filter), `way filter ${w.filter}`)
 
-const { PLANS, EVENTS, ROWS: NYE_ROWS, TABLES } = counts.nye
-const eids = new Set()
-for (const e of EVENTS) {
-  assert.ok(!eids.has(e.id), `Duplicate event id ${e.id}`); eids.add(e.id)
-  assert.ok(['fll', 'mia'].includes(e.where), `${e.id}: where`)
-  assert.ok(['sale', 'few', 'sold', 'free', 'walkin', 'unknown', 'closed'].includes(e.status), `${e.id}: status ${e.status}`)
-  for (const k of ['name', 'kind', 'kindLabel', 'price', 'time', 'place']) assert.ok(e[k], `${e.id}: missing ${k}`)
-  if (!e.photos?.length) bare++
+// New Year's Eve: named acts, whole nights made of timed steps, dinner in two cities, the ways to Miami, and the full list.
+const { TOP, ACTS, NIGHTS, DINNER, ROUTES, ALL } = counts.nye
+const NYE_STATUS = ['sale', 'few', 'sold', 'free', 'walkin', 'ask', 'unknown', 'closed']
+assert.ok(TOP.frame && TOP.points.length >= 3 && TOP.points.length <= 5, 'NYE top: a frame sentence and three to five answers')
+const actIds = new Set()
+for (const a of ACTS) {
+  assert.ok(!actIds.has(a.id), `Duplicate act id ${a.id}`); actIds.add(a.id)
+  assert.ok(['mia', 'fll'].includes(a.city), `${a.id}: city`)
+  assert.ok(NYE_STATUS.includes(a.status), `${a.id}: status ${a.status}`)
+  for (const k of ['headline', 'kind', 'venue', 'what', 'price', 'hours', 'reach']) assert.ok(a[k], `${a.id}: missing ${k}`)
+  assert.ok(['free', 'dj', 'show'].includes(a.group), `${a.id}: group`)
+  assert.ok(a.url?.startsWith('https://'), `${a.id}: needs a link`)
+  if (!a.photos?.length) bare++
 }
-for (const e of NYE_ROWS) {
-  assert.ok(!eids.has(e.id), `Duplicate event id ${e.id}`); eids.add(e.id)
-  assert.ok(['sale', 'few', 'sold', 'free', 'walkin', 'unknown', 'closed'].includes(e.status), `${e.id}: status ${e.status}`)
+assert.ok(ACTS.length >= 20, 'Too few named acts')
+const nightIds = new Set()
+for (const n of NIGHTS) {
+  assert.ok(!nightIds.has(n.id), `Duplicate night ${n.id}`); nightIds.add(n.id)
+  for (const k of ['n', 'title', 'pitch', 'cost', 'catch']) assert.ok(n[k], `night ${n.id}: missing ${k}`)
+  assert.ok(n.cover?.src, `night ${n.id}: needs a cover photo`)
+  assert.ok(n.story.length >= 5, `night ${n.id}: too few steps`)
+  for (const m of n.story) {
+    assert.ok(['all', 'home', 'out'].includes(m.who), `night ${n.id}: who ${m.who}`)
+    assert.ok(m.t && m.title && m.line, `night ${n.id}: step incomplete: ${m.title}`)
+    if (m.book) { assert.ok(NYE_STATUS.includes(m.book.status) && m.book.label, `night ${n.id}: booking status on ${m.title}`); assert.ok(m.book.url?.startsWith('https://'), `night ${n.id}: booking link on ${m.title}`) }
+  }
+  assert.ok(n.story.filter(m => m.photo?.src).length >= 2, `night ${n.id}: needs photos of its steps`)
+  // The steps must read in three parts, in this order: everyone, the parents and the baby going home, the five who stay out.
+  const order = n.story.map(m => m.who).filter((w, i, a) => w !== a[i - 1]).join('>')
+  assert.equal(order, 'all>home>out', `night ${n.id}: steps must run everyone, then home, then out`)
+  for (const c of TOP.nightCols) assert.ok(n.row[c.key], `night ${n.id}: missing ${c.key}`)
+  for (const id of n.midnight?.ids || []) assert.ok(actIds.has(id), `night ${n.id}: unknown act ${id}`)
 }
-// The dinner-for-ten table: every row needs a distance, at least one time and an OpenTable link for ten people on Dec 31.
-assert.ok(TABLES.rows.length >= 100, 'Dinner table looks too short')
-for (const r of TABLES.rows) {
-  assert.ok(r.name && r.cuisine && Number.isFinite(r.mi) && r.times, `table row incomplete: ${r.name}`)
-  assert.ok(r.url.startsWith('https://www.opentable.com/') && r.url.includes('covers=10') && r.url.includes('2026-12-31'), `table row link: ${r.name}`)
+assert.equal(DINNER.cols.length, 2, 'Dinner compares two cities')
+let tables = 0
+for (const c of DINNER.cols) {
+  assert.ok(c.items.length >= 4, `dinner ${c.id}: too few restaurants`)
+  for (const r of c.items) { for (const k of ['name', 'cuisine', 'where', 'times', 'menu', 'veg']) assert.ok(r[k], `dinner ${r.name}: missing ${k}`); assert.ok(NYE_STATUS.includes(r.status), `dinner ${r.name}: status`) }
+  for (const r of c.rows) { assert.ok(r.name && r.times && r.url.startsWith('https://'), `dinner row: ${r.name}`); tables++ }
+  tables += c.items.length
 }
-assert.deepEqual(TABLES.rows.map(r => r.mi), TABLES.rows.map(r => r.mi).sort((a, b) => a - b), 'Dinner table should be nearest first')
-for (const p of PLANS) {
-  assert.ok(p.steps.length >= 4, `plan ${p.id}: too few steps`)
-  for (const s of p.steps) assert.ok(['all', 'home', 'five'].includes(s.who), `plan ${p.id}: who ${s.who}`)
-  for (const r of p.lanes.rows) for (const b of r.blocks) assert.ok(b.from >= p.lanes.start && b.to <= p.lanes.end && b.to > b.from, `plan ${p.id}: block outside the lane: ${b.label}`)
-}
+for (const r of DINNER.compare) assert.equal(r.cells.length, 2, `dinner comparison row ${r.label}`)
+assert.ok(ROUTES.ways.length >= 2, 'Ways to Miami')
+let listed = 0
+for (const g of ALL.groups) for (const r of g.items) { assert.ok(r.name && NYE_STATUS.includes(r.status), `list row: ${r.name}`); listed++ }
+assert.ok(listed >= 300, 'The full list looks too short')
+assert.ok(new Set(ALL.groups.flatMap(g => g.items.map(r => r.name))).size === listed, 'The full list has the same name twice')
 
 // Every image file in the section should be used, and stay a sensible size.
 const all = readdirSync(path.join(root, 'photos'), { recursive: true }).filter(f => /\.(webp|jpe?g|png)$/i.test(f))
@@ -111,4 +133,4 @@ for (const html of ['index.html', 'yacht/index.html', 'marriott/index.html', 'ny
   const text = readFileSync(path.join(root, html), 'utf8')
   assert.ok(text.includes('activities.css'), `${html}: stylesheet link`)
 }
-console.log(`Activities: ${BOATS.length} boats, ${SIGHTS.length} sights, ${PLANS.length} NYE plans, ${EVENTS.length + NYE_ROWS.length} NYE options, ${TABLES.rows.length} dinner tables, ${photos} photo references (${all.length} files), ${bare} cards without a photo, ${links} https links.`)
+console.log(`Activities: ${BOATS.length} boats, ${SIGHTS.length} sights, ${ACTS.length} NYE acts, ${NIGHTS.length} NYE nights, ${listed} NYE options listed, ${tables} dinner tables, ${photos} photo references (${all.length} files), ${bare} cards without a photo, ${links} https links.`)

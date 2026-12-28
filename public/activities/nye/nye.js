@@ -1,111 +1,129 @@
-import { $, $$, esc, icon, chip, hero, photoStrip, photoButton, lanes, cardGroups, fold, sourceList, wirePhotos, header, footer } from '../ui.js?v=a2'
-import { HERO, PLANS, EVENTS, ROWS, MIAMI_DAY, HOME_WAYS, TABLES, COVERAGE, CHECKED } from '../data/nye.js?v=a2'
+import { $, esc, icon, chip, LAZY, photoStrip, photoSet, fold, secFold, wireFolds, wirePhotos, header, footer } from '../ui.js?v=c1'
+import { TOP, ACTS, NIGHTS, DINNER, ROUTES, ALL, COVERAGE, CHECKED } from '../data/nye.js?v=c1'
 
-const WHO = { all: 'Everyone', home: 'Parents + baby', five: 'The five' }
-const STATUS = { sale: ['On sale', 'good'], few: ['Few left', 'warn'], sold: ['Sold out', 'bad'], free: ['Free, no ticket', 'good'], walkin: ['Walk in', 'good'], unknown: ['Not shown online', ''], closed: ['Closed that night', 'bad'] }
+// The three groups a night splits into, named the way the family would say them.
+const WHO = { all: 'Everyone', home: 'Our parents and the baby', out: 'The five who stay out' }
+const STATUS = { sale: ['On sale', 'good'], few: ['Few left', 'warn'], sold: ['Sold out', 'bad'], free: ['Free, no ticket', 'good'], walkin: ['No booking needed', 'good'], ask: ['By phone or email only', ''], unknown: ['Not on sale online', ''], closed: ['Closed that night', 'bad'] }
 const statusChip = (s, label) => { const [t, k] = STATUS[s] || STATUS.unknown; return chip(label || t, k, s === 'free' || s === 'walkin' ? 'check' : 'ticket') }
-const attrs = e => `data-kind="${esc(e.kind)}" data-where="${esc(e.where)}" data-early="${e.early ? 1 : 0}" data-late="${e.late ? 1 : 0}" data-free="${e.free ? 1 : 0}"`
+const link = (url, label) => url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(label)} ↗</a>` : ''
+const byId = Object.fromEntries(ACTS.map(a => [a.id, a]))
+const dollars = p => String(p).replace(/\$(\d+)\.(\d\d)/, (m, d, c) => '$' + Math.round(+(d + '.' + c)))
 
-function planBlock(p) {
-  const kpis = p.kpis.map(k => `<div class="kpi"><span>${esc(k.label)}</span><b>${k.value}</b>${k.sub ? `<small>${k.sub}</small>` : ''}</div>`).join('')
-  const steps = p.steps.map(s => `<div class="step ${s.cls || ''}"><div class="t">${esc(s.t)}${s.t2 ? `<small>${esc(s.t2)}</small>` : ''}</div><div class="c">
-      <span class="who2 ${esc(s.who)}">${WHO[s.who]}</span>
-      <div class="${s.photo ? 'row' : ''}">${s.photo ? photoButton(s.photo) : ''}<div><h4>${s.title}</h4><p>${s.line}</p>${s.chips?.length ? `<div class="chips">${s.chips.map(c => c.status ? statusChip(c.status, c.text) : chip(c.text, c.kind || '', c.ic || '')).join('')}</div>` : ''}${s.link ? `<p style="margin-top:6px"><a href="${esc(s.link.url)}" target="_blank" rel="noopener">${esc(s.link.label)} ↗</a></p>` : ''}</div></div>
-    </div></div>`).join('')
-  return `<article class="plan" id="plan-${esc(p.id)}">
-    <div class="plan-head"><img loading="lazy" src="${esc(p.photo.src)}" alt="${esc(p.photo.alt)}"><div class="in"><span class="letter">${esc(p.letter)}</span><h3>${esc(p.title)}</h3><p>${p.line}</p></div></div>
-    <div class="plan-body">
-      <div class="kpis">${kpis}</div>
-      ${lanes(p.lanes)}
-      ${p.note ? `<div class="note ${p.note.kind || ''}">${p.note.html}</div>` : ''}
-      <div class="steps">${steps}</div>
-      ${p.sources?.length ? `<details class="more"><summary>Sources and read times</summary>${sourceList(p.sources)}</details>` : ''}
+// The lineup: every act as a name and a price, grouped by what kind of night it is. A tap goes to its card.
+const lineup = items => `<div class="lineup">${TOP.actKinds.map(([k, label]) => { const xs = items.filter(a => a.group === k); return xs.length ? `<div class="lk"><span class="lbl">${esc(label)}</span>${xs.map(a => `<a class="lu ${esc(a.status)}" href="#act-${esc(a.id)}"><b>${esc(a.short || a.headline)}</b><span>${esc(dollars(a.price))}</span></a>`).join('')}</div>` : '' }).join('')}</div>`
+
+// One act: a real party, show or countdown with the performers named.
+function actCard(a) {
+  const facts = [['clock', a.hours], ['pin', a.reach], ['moon', a.home]].filter(f => f[1]).map(([ic, t]) => `<li>${icon(ic)}<span>${t}</span></li>`).join('')
+  return `<article class="act" id="act-${esc(a.id)}">
+    ${photoStrip(a.photos, { badges: statusChip(a.status, a.statusLabel) })}
+    <div class="body">
+      <p class="kind">${esc(a.kind)}</p>
+      <h3>${esc(a.headline)}</h3>
+      <p class="venue">${esc(a.venue)}</p>
+      <div class="price"><b>${esc(a.price)}</b><span>${a.priceNote || ''}</span></div>
+      ${a.what ? `<p class="what">${a.what}</p>` : ''}
+      <ul class="facts">${facts}</ul>
+      ${a.catch ? `<p class="catch"><b>Catch:</b> ${a.catch}</p>` : ''}
+      ${a.url ? `<p class="go">${link(a.url, a.urlLabel || 'Tickets')}</p>` : ''}
+    </div></article>`
+}
+
+// A small pointer to an act, used inside a night.
+function actPick(id) {
+  const a = byId[id]; if (!a) return ''
+  const p = a.photos?.[0]
+  return `<a class="pick" href="#act-${esc(a.id)}">${p ? `<img ${LAZY} src="${esc(p.src)}" alt="${esc(p.alt)}">` : '<span class="noimg"></span>'}<span><b>${esc(a.headline)}</b><small>${esc(a.venue)}</small><small class="p">${esc(a.price)}</small></span></a>`
+}
+
+// One night. Always visible: a photo, what it is, and four times that decide it. Opens into the whole evening,
+// step by step, grouped by who is there: everyone, then the parents and the baby going home, then the five who stay out.
+// A step that needs a ticket or a table carries what was on offer when checked, as a link.
+const NIGHT_FACTS = [['leave', 'Leave the house'], ['car', 'Baby in a car'], ['parents', 'Our parents and the baby home'], ['five', 'The five home']]
+function nightBlock(n) {
+  const withPhoto = n.story.filter(m => m.photo)
+  const shot = photoSet([n.cover, ...withPhoto.map(m => ({ ...m.photo, cap: `${m.t} · ${m.title}` }))])
+  const parts = []
+  for (const m of n.story) { const g = parts.at(-1); if (g && g.who === m.who) g.rows.push(m); else parts.push({ who: m.who, rows: [m] }) }
+  const booked = b => b ? `<a class="bk ${esc(b.status)}" href="${esc(b.url)}" target="_blank" rel="noopener">${icon(b.status === 'ask' ? 'alert' : 'check')}<span>${esc(b.label)} ↗</span></a>` : ''
+  const row = m => `<div class="r"><span class="t">${esc(m.t)}</span><span class="txt"><b>${esc(m.title)}</b><span>${m.line}</span>${booked(m.book)}</span></div>`
+  const timeline = parts.map(g => `<div class="ph ${esc(g.who)}"><p class="who">${WHO[g.who]}</p>${g.rows.map(row).join('')}</div>`).join('')
+  const film = `<div class="film">${withPhoto.map((m, i) => shot(i + 1, `<span><b>${esc(m.t)}</b>${esc(m.title)}</span>`)).join('')}</div>`
+  const mid = n.midnight ? `<div class="mid"><h4>${esc(n.midnight.title)}</h4>${n.midnight.note ? `<p>${n.midnight.note}</p>` : ''}<div class="picks">${n.midnight.ids.map(actPick).join('')}</div></div>` : ''
+  return `<article class="eve" id="night-${esc(n.id)}">
+    <div class="cover">${shot(0)}<span class="n">${esc(n.n)}</span></div>
+    <div class="in">
+      <header><h3>${esc(n.title)}</h3><p class="pitch">${n.pitch}</p></header>
+      <dl class="nf">${NIGHT_FACTS.map(([k, label]) => `<div><dt>${label}</dt><dd>${esc(n.row[k])}</dd></div>`).join('')}</dl>
+      <div class="gc"><p><b>Cost:</b> ${n.cost}</p><p class="catch"><b>Catch:</b> ${n.catch}</p></div>
+      <details class="hours"><summary><span class="closed">See this night hour by hour</span><span class="opened">Hide the hour by hour</span></summary>
+        ${film}
+        <div class="tl">${timeline}</div>
+        ${mid}
+        ${n.more?.length ? `<div class="mid know"><h4>Good to know</h4><ul>${n.more.map(x => `<li>${x}</li>`).join('')}</ul></div>` : ''}
+      </details>
     </div>
   </article>`
 }
 
-function eventCard(e) {
-  const badges = [statusChip(e.status, e.statusLabel), e.baby ? chip('Baby allowed early', 'good', 'baby') : ''].join('')
-  const facts = [['clock', e.time], ['pin', e.place], e.age ? ['id', e.age] : null, e.veg ? ['leaf', e.veg] : null, e.home ? ['moon', e.home] : null, e.access ? ['wheel', e.access] : null]
-    .filter(f => f && f[1]).map(([ic, t]) => `<li>${icon(ic)}<span>${t}</span></li>`).join('')
-  return `<article class="card" id="ev-${esc(e.id)}" ${attrs(e)}>
-    ${photoStrip(e.photos, { badges })}
-    <div class="body">
-      <div><h3>${esc(e.name)}</h3><p class="op">${esc(e.kindLabel || '')}</p></div>
-      <div class="price"><b>${esc(e.price)}</b><span>${e.priceNote || ''}</span></div>
-      <ul class="facts"><li>${icon('clock')}<span>${e.time || ''}</span></li><li>${icon('pin')}<span>${e.place || ''}</span></li></ul>
-      <div class="gc">${e.good ? `<p><b>Good:</b> ${e.good}</p>` : ''}${e.catch ? `<p class="catch"><b>Catch:</b> ${e.catch}</p>` : ''}</div>
-      <div class="cta">${e.book ? `<a class="btn" href="${esc(e.book)}" target="_blank" rel="noopener">${esc(e.bookLabel || 'Open the page')} ↗</a>` : ''}<span class="read">${esc(e.read || '')}</span></div>
-      <details class="more facts-fold"><summary>Ages, vegetarian food, getting home</summary><ul class="facts">${facts}</ul>${e.sources?.length ? sourceList(e.sources) : ''}</details>
-    </div></article>`
+function restaurant(r) {
+  const facts = [['clock', r.times], ['cash', r.menu], ['leaf', r.veg], ['baby', r.baby]].filter(f => f[1]).map(([ic, t]) => `<li>${icon(ic)}<span>${t}</span></li>`).join('')
+  return `<article class="tile eat">${photoStrip(r.photos, { badges: statusChip(r.status, r.statusLabel) })}<div class="body">
+      <h3>${esc(r.name)}</h3><p class="op">${esc(r.cuisine)} · ${esc(r.where)}</p>
+      <ul class="facts">${facts}</ul>
+      ${r.catch ? `<p class="catch"><b>Catch:</b> ${r.catch}</p>` : ''}
+      <p class="go">${link(r.url, r.urlLabel || 'See the table times')}</p></div></article>`
 }
-const miniRow = r => `<tr ${attrs(r)}><td class="k"><b>${esc(r.name)}</b><br><span class="read">${esc(r.kindLabel || '')}</span><span class="m">${r.price && r.price !== 'not shown' ? `<b>${esc(r.price)}</b> · ` : ''}${esc(r.place || '')}</span></td><td class="k">${statusChip(r.status, r.statusLabel)}</td><td><b class="p">${esc(r.price || '')}</b><br><span class="read">${esc(r.priceNote || '')}</span></td><td>${esc(r.time || '')}</td><td>${esc(r.place || '')}${r.veg ? `<br><span class="read">Vegetarian: ${esc(r.veg)}</span>` : ''}</td><td class="k">${r.book ? `<a href="${esc(r.book)}" target="_blank" rel="noopener">Open ↗</a>` : ''}</td></tr>`
+const eatRow = r => `<tr><td class="k"><b>${esc(r.name)}</b><span class="m">${esc(r.cuisine)} · ${esc(r.where)} · <b>${esc(r.times)}</b>${r.note ? ' · ' + esc(r.note) : ''}</span></td><td>${esc(r.cuisine)}</td><td>${esc(r.where)}</td><td><b>${esc(r.times)}</b></td><td>${esc(r.note || '')}</td><td class="k">${link(r.url, 'Open')}</td></tr>`
+const eatTable = rows => `<label class="flt"><span>Filter this list</span><input type="search" placeholder="Name, food or area" autocomplete="off"></label><div class="cmp stack tight"><table><thead><tr><th>Restaurant</th><th>Food</th><th>Where</th><th>Times for ten</th><th>That night</th><th></th></tr></thead><tbody>${rows.map(eatRow).join('')}</tbody></table></div>`
+const allRow = r => `<tr><td class="k"><b>${esc(r.name)}</b>${r.who ? `<br><span class="read">${esc(r.who)}</span>` : ''}<span class="m">${r.price ? `<b>${esc(r.price)}</b> · ` : ''}${esc(r.where || '')}${r.time ? ' · ' + esc(r.time) : ''}</span></td><td class="k">${statusChip(r.status, r.statusLabel)}</td><td><b class="p">${esc(r.price || '')}</b></td><td>${esc(r.time || '')}</td><td>${esc(r.where || '')}</td><td class="k">${link(r.url, 'Open')}</td></tr>`
+const vsTable = (heads, rows) => `<div class="vs"><table><thead><tr><th></th>${heads.map(h => `<th>${h}</th>`).join('')}</tr></thead><tbody>${rows.map(r => `<tr><th>${esc(r.label)}</th>${r.cells.map(c => `<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`
 
 function render() {
-  const answers = PLANS.map(p => `<a class="answer" href="#plan-${esc(p.id)}">
-      <div class="ph"><img src="${esc(p.photo.src)}" alt="${esc(p.photo.alt)}"><span class="tag">Plan ${esc(p.letter)} · ${esc(p.tag)}</span></div>
-      <div class="body"><h3>${esc(p.short)}</h3><div class="big">${esc(p.big)}<small>${p.small}</small></div><p>${p.card}</p><span class="go">See the night, hour by hour →</span></div></a>`).join('')
-  const filters = [['all', 'Everything'], ['early', 'Early, with parents + baby'], ['late', 'Midnight for the five'], ['free', 'Free'], ['fll', 'Fort Lauderdale'], ['mia', 'Miami'], ['dinner', 'Dinner'], ['party', 'Party'], ['cruise', 'On the water'], ['public', 'Public countdown'], ['show', 'Show'], ['family', 'For kids']]
-    .map(([id, label], i) => `<button type="button" data-f="${id}" aria-pressed="${i === 0}">${label}</button>`).join('')
-  const withPhoto = EVENTS.filter(e => e.photos?.length), noPhoto = EVENTS.filter(e => !e.photos?.length)
-  const walk = e => e.where === 'fll' && /\bmin walk\b/.test(e.place || '')
-  const groups = [
-    { title: 'A walk from the house', items: withPhoto.filter(walk) },
-    { title: 'Fort Lauderdale, a short ride', items: withPhoto.filter(e => e.where === 'fll' && !walk(e)) },
-    { title: 'Miami and Miami Beach', items: withPhoto.filter(e => e.where === 'mia') },
-  ]
-  const day = MIAMI_DAY.items.map(a => `<div class="tile">${photoStrip(a.photos, { badges: statusChip(a.status, a.status === 'closed' ? 'Closed Dec 31' : '') })}<div class="body"><h3>${esc(a.name)}</h3><p>${a.line}</p><ul class="facts">${a.facts.map(([ic, t]) => `<li>${icon(ic)}<span>${t}</span></li>`).join('')}</ul>${a.url ? `<p><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.urlLabel || 'Open')} ↗</a></p>` : ''}</div></div>`).join('')
-  const ways = HOME_WAYS.rows.map(r => `<tr><td><b>${esc(r.from)}</b><br><span class="read">${esc(r.sub || '')}</span></td>${r.cells.map(c => `<td>${c}</td>`).join('')}</tr>`).join('')
-  const near = TABLES.rows.filter(r => r.mi <= TABLES.near), far = TABLES.rows.filter(r => r.mi > TABLES.near)
-  const tRow = r => `<tr><td class="k"><b>${esc(r.name)}</b><span class="m">${r.mi.toFixed(1)} mi · ${esc(r.cuisine)} · ${esc(r.area)} · <b>${esc(r.times)}</b>${r.special ? ' · ' + esc(r.special) : ''}</span></td><td>${r.mi.toFixed(1)} mi</td><td>${esc(r.cuisine)}<br><span class="read">${esc(r.area)}</span></td><td><b>${esc(r.times)}</b></td><td>${esc(r.special || '')}</td><td class="k"><a href="${esc(r.url)}" target="_blank" rel="noopener">Open ↗</a></td></tr>`
-  const tTable = rows => `<div class="cmp stack tight"><table><thead><tr><th>Restaurant</th><th>From the house</th><th>Cuisine and area</th><th>Times for ten</th><th>Dec 31 note</th><th></th></tr></thead><tbody>${rows.map(tRow).join('')}</tbody></table></div>`
-  const table = (id, title, n, rows) => `<div class="grp" id="${id}"><h3>${title} <span class="cnt">${n}</span></h3><div class="cmp wide stack"><table><thead><tr><th>What</th><th>Status</th><th>Price</th><th>When</th><th>Where</th><th></th></tr></thead><tbody>${rows}</tbody></table></div></div>`
+  const actRows = TOP.actGroups.map(g => {
+    const items = ACTS.filter(a => g.cities.includes(a.city))
+    return `<div class="grp cards"><h3>${esc(g.title)} <span class="cnt">${items.length}</span></h3>${g.line ? `<p class="grpline">${g.line}</p>` : ''}${lineup(items)}<div class="acts swipe">${items.map(actCard).join('')}</div></div>`
+  }).join('')
+  const dinnerCols = DINNER.cols.map(c => `<div class="grp cards"><h3>${esc(c.title)} <span class="cnt">${c.items.length}</span></h3>${c.line ? `<p class="grpline">${c.line}</p>` : ''}<div class="tiles swipe">${c.items.map(restaurant).join('')}</div>${c.rows?.length ? fold(esc(c.rowsTitle), eatTable(c.rows)) : ''}</div>`).join('')
+  const ways = ROUTES.ways.map(w => `<article class="way">${photoStrip(w.photos, { badges: w.badge ? chip(w.badge.text, w.badge.kind || '', w.badge.ic || '') : '' })}<div class="body"><h3>${esc(w.name)}</h3><div class="price"><b>${esc(w.big)}</b><span>${w.bigSub}</span></div><table class="mini"><tbody>${w.rows.map(([k, v]) => `<tr><th>${esc(k)}</th><td>${v}</td></tr>`).join('')}</tbody></table>${w.catch ? `<p class="catch"><b>Catch:</b> ${w.catch}</p>` : ''}${w.url ? `<p>${link(w.url, w.urlLabel || 'Open')}</p>` : ''}</div></article>`).join('')
+  const allGroups = ALL.groups.map(g => fold(`<span>${esc(g.title)} <span class="cnt">${g.items.length}</span></span>`, `${g.line ? `<p>${g.line}</p>` : ''}<div class="cmp wide stack"><table><thead><tr><th>What</th><th>Tickets</th><th>Price</th><th>When</th><th>Where</th><th></th></tr></thead><tbody>${g.items.map(allRow).join('')}</tbody></table></div>`)).join('')
 
   $('#app').innerHTML = `${header('nye')}
-  ${hero(HERO, CHECKED)}
-  <div class="wrap"><div class="answers four">${answers}</div></div>
-  <nav class="pillnav" aria-label="On this page"><div class="wrap">${PLANS.map(p => `<a href="#plan-${esc(p.id)}">${esc(p.letter)} · ${esc(p.short)}</a>`).join('')}<a href="#home">Getting home</a><a href="#miami">Miami by day</a><a href="#events">All ${EVENTS.length + ROWS.length} options</a><a href="#tables">Dinner for ten</a><a href="#checked">What was checked</a></div></nav>
+  <div class="hero"><img src="${esc(TOP.photo.src)}" alt="${esc(TOP.photo.alt)}"><div class="wrap"><p class="eyebrow">${esc(TOP.eyebrow)}</p><h1>${esc(TOP.title)}</h1><p class="frame">${TOP.frame}</p><ul class="hero-points">${TOP.points.map(p => `<li>${p}</li>`).join('')}</ul><p class="stamp">${esc(CHECKED)}</p></div>${TOP.photo.credit ? `<span class="credit">Photo: ${esc(TOP.photo.credit)}</span>` : ''}</div>
+  <nav class="pillnav" aria-label="On this page"><div class="wrap"><a href="#playing">Playing</a><a href="#nights">Nights</a><a href="#dinner">Dinner</a><a href="#miami">To Miami</a><a href="#all">Full list</a></div></nav>
 
-  <section class="block" id="plans"><div class="wrap"><h2>${esc(HERO.plansTitle)}</h2><p class="kicker">${HERO.plansLine}</p>${PLANS.map(planBlock).join('')}</div></section>
+  <section class="block" id="playing"><div class="wrap"><h2>${esc(TOP.playingTitle)}</h2><p class="kicker">${TOP.playingLine}</p>${actRows}</div></section>
 
-  <section class="block" id="home"><div class="wrap"><h2>${esc(HOME_WAYS.title)}</h2><p class="kicker">${HOME_WAYS.line}</p>
-    <div class="cmp"><table><thead><tr><th>Coming from</th>${HOME_WAYS.heads.map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${ways}</tbody></table></div>
-    ${HOME_WAYS.notes?.length ? `<div class="rules">${HOME_WAYS.notes.map(n => `<div class="rule"><p style="margin-top:0;color:var(--ink)">${n}</p></div>`).join('')}</div>` : ''}</div></section>
+  <section class="block" id="nights"><div class="wrap"><h2>${esc(TOP.nightsTitle)}</h2><p class="kicker">${TOP.nightsLine}</p>
+    <div class="eves">${NIGHTS.map(nightBlock).join('')}</div></div></section>
 
-  <section class="block" id="miami"><div class="wrap"><h2>${esc(MIAMI_DAY.title)}</h2><p class="kicker">${MIAMI_DAY.line}</p><p class="swipehint">Swipe sideways for all ${MIAMI_DAY.items.length} →</p><div class="tiles swipe">${day}</div></div></section>
+  <section class="block" id="dinner"><div class="wrap"><h2>${esc(DINNER.title)}</h2><p class="kicker">${DINNER.line}</p>${vsTable(DINNER.cols.map(c => esc(c.name)), DINNER.compare)}<p class="kicker">${DINNER.cardRule}</p>${dinnerCols}</div></section>
 
-  <section class="block" id="events"><div class="wrap"><h2>Every option found, ${EVENTS.length + ROWS.length} in all</h2><p class="kicker">${HERO.eventsLine}</p>
-    <div class="filters" role="group" aria-label="Filter events">${filters}<span class="count" id="count"></span></div>
-    <div id="grid">${cardGroups(groups, eventCard)}</div>
-    ${table('nophoto', 'More that fit the night, listed without a photo', noPhoto.length, noPhoto.map(miniRow).join(''))}
-    ${table('rows', 'Farther away, sold out, or not a clear fit', ROWS.length, ROWS.map(miniRow).join(''))}
-  </div></section>
+  <section class="block" id="miami"><div class="wrap"><h2>${esc(ROUTES.title)}</h2><p class="kicker">${ROUTES.line}</p><p class="swipehint">Swipe sideways to compare →</p><div class="ways swipe">${ways}</div>${ROUTES.notes?.length ? fold(esc(ROUTES.notesTitle), `<ul>${ROUTES.notes.map(x => `<li>${x}</li>`).join('')}</ul>`) : ''}</div></section>
 
-  <section class="block" id="tables"><div class="wrap"><h2>${esc(TABLES.title)}</h2><p class="kicker">${TABLES.line}</p>
-    <div class="grp"><h3>Within ${TABLES.near} miles of the house <span class="cnt">${near.length}</span></h3>${tTable(near)}</div>
-    ${far.length ? `<details class="fold" style="margin-top:16px"><summary>${far.length} more, ${far[0].mi.toFixed(1)} to ${far[far.length - 1].mi.toFixed(1)} miles from the house</summary><div class="in">${tTable(far)}</div></details>` : ''}
-  </div></section>
+  ${secFold('all', ALL.title, ALL.sub, `<p class="kicker">${ALL.line}</p>${allGroups}`)}
 
-  <section class="block" id="checked"><div class="wrap"><h2>What was checked</h2>
-    ${fold('Searched: ' + esc(COVERAGE.searchedLine), `<ul>${COVERAGE.searched.map(s => `<li>${s}</li>`).join('')}</ul>`)}
-    ${fold('Not covered: ' + esc(COVERAGE.notLine), `<ul>${COVERAGE.not.map(s => `<li>${s}</li>`).join('')}</ul>`)}
+  <section class="block" id="checked"><div class="wrap">
+    ${fold('What was checked: ' + esc(COVERAGE.searchedLine), `<ul>${COVERAGE.searched.map(s => `<li>${s}</li>`).join('')}</ul>`)}
+    ${fold('What was not checked: ' + esc(COVERAGE.notLine), `<ul>${COVERAGE.not.map(s => `<li>${s}</li>`).join('')}</ul>`)}
   </div></section>
   ${footer('nye', CHECKED)}`
 
   wirePhotos()
-  const items = [...$$('#grid .card'), ...$$('#nophoto tbody tr'), ...$$('#rows tbody tr')]
-  const apply = f => {
-    let n = 0
-    items.forEach(c => {
-      const d = c.dataset
-      const ok = f === 'all' || d.kind === f || d.where === f || (f === 'early' && d.early === '1') || (f === 'late' && d.late === '1') || (f === 'free' && d.free === '1')
-      c.hidden = !ok; if (ok) n++
-    })
-    $$('#events .grp').forEach(g => { g.hidden = !$$('.card:not([hidden]), tbody tr:not([hidden])', g).length })
-    $$('.filters button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.f === f)))
-    $('#count').textContent = `${n} of ${items.length} shown`
-  }
-  $('.filters').addEventListener('click', e => { const b = e.target.closest('button[data-f]'); if (b) apply(b.dataset.f) })
-  apply('all')
+  wireFolds()
+  // Typing in a list's filter box hides the rows that do not match.
+  document.addEventListener('input', e => {
+    const box = e.target.closest('.flt input'); if (!box) return
+    const q = box.value.trim().toLowerCase()
+    for (const tr of box.closest('label').nextElementSibling.querySelectorAll('tbody tr')) tr.hidden = !!q && !tr.textContent.toLowerCase().includes(q)
+  })
+  // A link to an act that sits in a sideways row: bring the row into view, then the card.
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a[href^="#act-"]'); if (!a) return
+    const t = document.getElementById(a.getAttribute('href').slice(1)); if (!t) return
+    e.preventDefault()
+    t.closest('.acts')?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+    setTimeout(() => { t.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' }); t.classList.add('flash'); setTimeout(() => t.classList.remove('flash'), 1600) }, 450)
+  })
 }
 render()

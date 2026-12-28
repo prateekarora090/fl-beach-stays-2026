@@ -73,22 +73,30 @@ export function cardGroups(groups, renderCard) {
   return groups.filter(g => g.items.length).map(g => `<div class="grp cards"><h3>${esc(g.title)} <span class="cnt">${g.items.length}</span></h3><div class="grid swipe">${g.items.map(renderCard).join('')}</div></div>`).join('')
 }
 
+// Photos load as they come near the screen. Adding ?print to the address loads them all at once, for printing or a full-page capture.
+export const LAZY = new URLSearchParams(location.search).has('print') ? '' : 'loading="lazy"'
 // photos: [{ src, alt, credit, href }]
 let GROUPS = []
 export function photoStrip(photos = [], { badges = '', ratio = '' } = {}) {
   if (!photos.length) return badges ? `<div class="strip none"><div class="badge">${badges}</div></div>` : ''
   const g = GROUPS.push(photos) - 1
-  const slides = photos.map((p, i) => `<button type="button" data-g="${g}" data-i="${i}" aria-label="Open photo ${i + 1} of ${photos.length}: ${esc(p.alt)}"${ratio ? ` style="aspect-ratio:${ratio}"` : ''}><img ${i ? 'loading="lazy"' : ''} decoding="async" src="${esc(p.src)}" alt="${esc(p.alt)}"></button>`).join('')
+  const slides = photos.map((p, i) => `<button type="button" data-g="${g}" data-i="${i}" aria-label="Open photo ${i + 1} of ${photos.length}: ${esc(p.alt)}"${ratio ? ` style="aspect-ratio:${ratio}"` : ''}><img ${i ? LAZY : ''} decoding="async" src="${esc(p.src)}" alt="${esc(p.alt)}"></button>`).join('')
   const many = photos.length > 1
   return `<div class="strip"><div class="track">${slides}</div>${badges ? `<div class="badge">${badges}</div>` : ''}${many ? `<button type="button" class="nav prev" aria-label="Previous photo">‹</button><button type="button" class="nav next" aria-label="Next photo">›</button><span class="n">1 / ${photos.length}</span>` : ''}</div>`
 }
 export function photoButton(photo, extra = '') {
   const g = GROUPS.push([photo]) - 1
-  return `<button type="button" data-g="${g}" data-i="0" aria-label="Open photo: ${esc(photo.alt)}"><img loading="lazy" decoding="async" src="${esc(photo.src)}" alt="${esc(photo.alt)}">${extra}</button>`
+  return `<button type="button" data-g="${g}" data-i="0" aria-label="Open photo: ${esc(photo.alt)}"><img ${LAZY} decoding="async" src="${esc(photo.src)}" alt="${esc(photo.alt)}">${extra}</button>`
+}
+// Several photos that open as one slideshow but sit in different places on the page.
+// Returns a function: shot(i, extra) renders photo i as a button.
+export function photoSet(photos = []) {
+  const g = GROUPS.push(photos) - 1
+  return (i, extra = '') => `<button type="button" data-g="${g}" data-i="${i}" aria-label="Open photo: ${esc(photos[i].alt)}"><img ${LAZY} decoding="async" src="${esc(photos[i].src)}" alt="${esc(photos[i].alt)}">${extra}</button>`
 }
 export function mosaic(photos = []) {
   const g = GROUPS.push(photos) - 1
-  return `<div class="mosaic">${photos.map((p, i) => `<button type="button" data-g="${g}" data-i="${i}" aria-label="Open photo: ${esc(p.alt)}"><img loading="lazy" decoding="async" src="${esc(p.src)}" alt="${esc(p.alt)}"><span class="cap">${esc(p.cap || p.alt)}</span></button>`).join('')}</div>`
+  return `<div class="mosaic">${photos.map((p, i) => `<button type="button" data-g="${g}" data-i="${i}" aria-label="Open photo: ${esc(p.alt)}"><img ${LAZY} decoding="async" src="${esc(p.src)}" alt="${esc(p.alt)}"><span class="cap">${esc(p.cap || p.alt)}</span></button>`).join('')}</div>`
 }
 
 // Hour lanes. rows: [{ who, sub, blocks: [{ from, to, kind, label }] }], hours in 24h decimals; past midnight = 24+.
@@ -108,6 +116,21 @@ export function lanes({ start, end, rows, legend = [] }) {
 
 export function fold(title, inner, open = false) {
   return `<details class="fold"${open ? ' open' : ''}><summary>${title}</summary><div class="in">${inner}</div></details>`
+}
+// A whole section that starts closed. The heading is the button; `sub` is the one-line takeaway under it.
+export const secFold = (id, title, sub, inner, tag = 'section') => tag === 'section'
+  ? `<section class="block slim" id="${id}"><div class="wrap"><details class="fold sec"><summary><span><span class="t">${esc(title)}</span>${sub ? `<span class="s">${sub}</span>` : ''}</span></summary><div class="inn">${inner}</div></details></div></section>`
+  : `<details class="fold sec" id="${id}"><summary><span><span class="t">${esc(title)}</span>${sub ? `<span class="s">${sub}</span>` : ''}</span></summary><div class="inn">${inner}</div></details>`
+// A link that points at a closed section opens it first. Call once per page.
+export function wireFolds() {
+  const open = hash => {
+    if (!hash || hash.length < 2) return
+    const t = document.getElementById(decodeURIComponent(hash.slice(1)))
+    const d = t && (t.matches('details') ? t : t.querySelector(':scope > .wrap > details.fold.sec'))
+    if (d) d.open = true
+  }
+  open(location.hash)
+  document.addEventListener('click', e => { const a = e.target.closest('a[href^="#"]'); if (a) open(a.getAttribute('href')) })
 }
 export const sourceList = (items = []) => `<ul>${items.map(s => `<li>${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a>` : `<b>${esc(s.label)}</b>`}${s.note ? ` · ${esc(s.note)}` : ''}</li>`).join('')}</ul>`
 

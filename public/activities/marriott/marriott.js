@@ -1,5 +1,5 @@
-import { $, esc, icon, chip, hero, dayStrip, photoStrip, photoButton, lanes, fold, sourceList, wirePhotos, header, footer } from '../ui.js?v=a2'
-import { HERO, WAYS, PROOF, GETS, SPA, NIGHT, FITS, AMENITIES, DAYS2, WORK, WALK, REVIEWS, OTHERS, COVERAGE, CHECKED } from '../data/marriott.js?v=a2'
+import { $, esc, icon, chip, hero, dayStrip, photoStrip, photoButton, lanes, fold, secFold, wireFolds, sourceList, wirePhotos, header, footer } from '../ui.js?v=c1'
+import { HERO, WAYS, PROOF, GETS, SPA, NIGHT, FITS, AMENITIES, DAYS2, WORK, WALK, REVIEWS, OTHERS, COVERAGE, CHECKED } from '../data/marriott.js?v=c1'
 
 const priceTable = (head, rows) => `<table><thead><tr><th>${esc(head)}</th><th>Price</th></tr></thead><tbody>${rows.map(r => `<tr><td>${r.what}${r.note ? `<br><span class="read">${r.note}</span>` : ''}</td><td>${esc(r.price)}</td></tr>`).join('')}</tbody></table>`
 const bullets = items => `<ul class="facts" style="margin-top:12px">${items.map(t => `<li>${icon('check')}<span>${t}</span></li>`).join('')}</ul>`
@@ -46,15 +46,15 @@ function render() {
     <div class="proof">${photoButton(PROOF.photo)}<div><p class="kicker" style="margin-top:0">${PROOF.html}</p><p style="margin-top:12px">${PROOF.links.map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)} ↗</a>`).join(' &nbsp;·&nbsp; ')}</p></div></div>
   </div></section>
 
-  <section class="block" id="night"><div class="wrap"><h2>${esc(NIGHT.title)}</h2><p class="kicker">${NIGHT.line}</p>
-    <div class="pricebox" style="margin-top:18px"><div>${bullets(NIGHT.points)}</div><div>${priceTable('What it costs', NIGHT.rows)}</div></div></div></section>
+  ${secFold('night', NIGHT.title, 'What one room costs, and who it lets in', `<p class="kicker">${NIGHT.line}</p>
+    <div class="pricebox flat"><div>${bullets(NIGHT.points)}</div><div>${priceTable('What it costs', NIGHT.rows)}</div></div>`)}
 
-  <section class="block" id="walk"><div class="wrap"><h2>${esc(WALK.title)}</h2><p class="kicker">${WALK.line}</p><div class="rules">${qa(WALK.points)}</div></div></section>
+  ${secFold('walk', WALK.title, WALK.line, `<div class="rules" style="margin-top:0">${qa(WALK.points)}</div>`)}
 
-  <section class="block" id="reviews"><div class="wrap"><h2>${esc(REVIEWS.title)}</h2><p class="kicker">${REVIEWS.line}</p><div class="rules">${qa(REVIEWS.points)}</div></div></section>
+  ${secFold('reviews', REVIEWS.title, REVIEWS.line, `<div class="rules" style="margin-top:0">${qa(REVIEWS.points)}</div>`)}
 
-  <section class="block" id="table"><div class="wrap"><h2>${esc(OTHERS.title)}</h2><p class="kicker">${OTHERS.line}</p>
-    <div class="cmp wide stack"><table><thead><tr><th>Hotel</th><th>${esc(OTHERS.priceHead)}</th><th>Mon 28 to Fri 1</th><th>Pass includes</th><th>Catch</th><th></th></tr></thead><tbody>${others}</tbody></table></div></div></section>
+  ${secFold('table', OTHERS.title, `${OTHERS.rows.length} hotels, nearest first, with the days each pool pass was on sale`, `<p class="kicker">${OTHERS.line}</p>
+    <div class="cmp wide stack"><table><thead><tr><th>Hotel</th><th>${esc(OTHERS.priceHead)}</th><th>Mon 28 to Fri 1</th><th>Pass includes</th><th>Catch</th><th></th></tr></thead><tbody>${others}</tbody></table></div>`)}
 
   <section class="block" id="checked"><div class="wrap"><h2>What was checked</h2>
     ${fold('Searched: ' + esc(COVERAGE.searchedLine), `<ul>${COVERAGE.searched.map(s => `<li>${s}</li>`).join('')}</ul>`)}
@@ -63,5 +63,6 @@ function render() {
   </div></section>
   ${footer('marriott', CHECKED)}`
   wirePhotos()
+  wireFolds()
 }
 render()

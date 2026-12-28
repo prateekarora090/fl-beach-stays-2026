@@ -21,7 +21,7 @@ export const HERO = {
  },
  "seeTitle": "Exactly what you will see",
  "seeLine": "Choose a trip length. The numbers on the map match the list of stops. Times are our own estimate at 5 knots, a slow cruising speed; idle zones and bridge waits add to them, and a captain may change the order.",
- "boatsLine": "61 are shown as cards, Bahia Mar first. The other 49 are in a table underneath, one line each. Prices are for all ten unless the line under the price says otherwise.",
+ "boatsLine": "61 are shown as cards, Bahia Mar first. The other 49 are folded under them, one line each. Prices are for all ten unless the line under the price says otherwise.",
  "driveLine": "The law is easier than the rental desks. Here is each, in plain words.",
  "points": [
   "With a captain: $399 to $469 for 2 hours, all ten, tip extra",
