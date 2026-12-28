@@ -18,7 +18,7 @@ Images come from the public listing, hotel, operator or event page each option w
 | marriott/pool-from-above.webp | Marriott Harbor Beach | https://www.marriott.com/en-us/hotels/fllsb-fort-lauderdale-marriott-harbor-beach-resort-and-spa/photos/ |
 | marriott/pool-loungers.webp | Marriott Harbor Beach | https://www.marriott.com/en-us/hotels/fllsb-fort-lauderdale-marriott-harbor-beach-resort-and-spa/photos/ |
 | marriott/pool-sunset.webp | Marriott Harbor Beach | https://harborbeach.ipoolside.com/ |
-| marriott/proof-guest-only.webp | Screenshot of the resort booking form, harborbeach.ipoolside.com, Dec 27 2026 | https://harborbeach.ipoolside.com/seating/deckside-cabana |
+| marriott/proof-guest-only.webp | screenshot of harborbeach.ipoolside.com, Dec 27, 5:33 pm | https://harborbeach.ipoolside.com/seating/deckside-cabana |
 | marriott/sand-bar.webp | Marriott Harbor Beach | https://www.marriott.com/en-us/hotels/fllsb-fort-lauderdale-marriott-harbor-beach-resort-and-spa/photos/ |
 | marriott/sea-level-inside.webp | Marriott Harbor Beach | https://www.marriott.com/en-us/hotels/fllsb-fort-lauderdale-marriott-harbor-beach-resort-and-spa/photos/ |
 | marriott/sea-level.webp | Marriott Harbor Beach | https://www.marriott.com/en-us/hotels/fllsb-fort-lauderdale-marriott-harbor-beach-resort-and-spa/photos/ |
@@ -31,6 +31,76 @@ Images come from the public listing, hotel, operator or event page each option w
 | marriott/splash-pad.webp | Marriott Harbor Beach | https://www.marriott.com/en-us/hotels/fllsb-fort-lauderdale-marriott-harbor-beach-resort-and-spa/photos/ |
 | marriott/starbucks.webp | Marriott Harbor Beach | https://www.marriott.com/en-us/hotels/fllsb-fort-lauderdale-marriott-harbor-beach-resort-and-spa/photos/ |
 | marriott/yoga-terrace.webp | Marriott Harbor Beach | https://www.marriott.com/en-us/hotels/fllsb-fort-lauderdale-marriott-harbor-beach-resort-and-spa/photos/ |
+| nye/bollywood-1.webp | Eventbrite | https://www.eventbrite.com/e/bollywood-red-and-white-affair-new-years-eve-2027-tickets-2004250802102 |
+| nye/downtown-countdown-1.webp | City of Fort Lauderdale, Dec 31 2024 | https://www.parks.fortlauderdale.gov/special-events/special-events/downtown-countdown |
+| nye/downtown-countdown-2.webp | City of Fort Lauderdale, Dec 31 2024 | https://www.parks.fortlauderdale.gov/special-events/special-events/downtown-countdown |
+| nye/elbo-room-1.webp | Elbo Room | https://www.elboroom.com/ |
+| nye/midnight-mermaids-1.webp | B Ocean Resort | https://www.boceanresort.com/dining/the-wreck-bar/ |
+| nye2/afrojack.webp | The Countdown Miami | https://thecountdownmiami.com/2027/ |
+| nye2/bayfront-fireworks-2.webp | The Countdown Miami | https://thecountdownmiami.com/2027/ |
+| nye2/bayfront-fireworks.webp | The Countdown Miami | https://thecountdownmiami.com/2027/ |
+| nye2/bayfront-scene.webp | The Countdown Miami | https://thecountdownmiami.com/2027/ |
+| nye2/brightline-miami.webp | Phillip Pessar, CC BY 2.0, Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Brightline_Arriving_At_Miami_Station_(28432071368).jpg |
+| nye2/brightline-train-2.webp | Phillip Pessar, CC BY 2.0, Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Brightline_Train_Miami_Station_(28690078678).jpg |
+| nye2/brightline-train.webp | Phillip Pessar, CC BY 2.0, Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Brightline_Train_(46368579715).jpg |
+| nye2/chus-ceballos.webp | DICE event page | https://dice.fm/event/6ae7d9c71f1de20001d6a2d4 |
+| nye2/club-space.webp | Club Space | https://www.clubspace.com/ |
+| nye2/dabeull.webp | Resident Advisor event page | https://ra.co/events/2577208 |
+| nye2/daer-floor.webp | Hard Rock Nightlife | https://www.hardrocknightlife.com/gallery |
+| nye2/daer-stage.webp | Seminole Hard Rock Hollywood | https://casino.hardrock.com/hollywood/entertainment/daer |
+| nye2/e11even-room.webp | E11EVEN Miami | https://www.11miami.com/gallery |
+| nye2/eat-305.webp | 305 Peruvian Modern Cuisine, on OpenTable | https://www.opentable.com/r/305-peruvian-modern-cuisine-miami |
+| nye2/eat-barcelona.webp | Barcelona Wine Bar, on Resy | https://resy.com/cities/miami-fl/venues/barcelona-wine-bar-wynwood |
+| nye2/eat-bombay-darbar.webp | Bombay Darbar, on Toast | https://toast.app/r/bombay-darbar-las-olas-1521-e-las-olas-blvd |
+| nye2/eat-cafe-americano.webp | Cafe Americano, on OpenTable | https://www.opentable.com/r/ca-brickell-miami |
+| nye2/eat-casa-gianna.webp | Casa Gianna, on OpenTable | https://www.opentable.com/r/casa-gianna-miami |
+| nye2/eat-casa-neos.webp | Casa Neos | https://www.casa-neos.com/new-years-eve |
+| nye2/eat-claudie.webp | Claudie, on Resy | https://resy.com/cities/miami-fl/venues/claudie |
+| nye2/eat-fenicia.webp | OpenTable listing | https://www.opentable.com/r/cafe-fenicia-miami |
+| nye2/eat-ghee.webp | Ghee Indian Kitchen | https://www.gheeindiankitchen.com/ghee-wynwood-menus/ |
+| nye2/eat-ibiza.webp | OpenTable listing | https://www.opentable.com/r/cafe-ibiza-fort-lauderdale |
+| nye2/eat-it-italy.webp | OpenTable listing | https://www.opentable.com/r/it-italy-fort-lauderdale |
+| nye2/eat-jmarks.webp | J. Mark's, on OpenTable | https://www.opentable.com/r/j-marks-restaurant-fort-lauderdale |
+| nye2/eat-jon-vinnys.webp | Jon & Vinny's, on Resy | https://resy.com/cities/miami-fl/venues/jon-and-vinnys-allapattah |
+| nye2/eat-michelles.webp | Michelle's on the beach, on OpenTable | https://www.opentable.com/restaurant/profile/1571914 |
+| nye2/eat-moksha.webp | Moksha Indian Kitchen, on Resy | https://resy.com/cities/fort-lauderdale-fl/venues/moksha-indian-kitchen-and-bar |
+| nye2/eat-niu.webp | NIU Kitchen, on Resy | https://resy.com/cities/miami-fl/venues/niu-kitchen |
+| nye2/eat-reef76.webp | OpenTable listing | https://www.opentable.com/r/reef-76-kitchen-and-bar-fort-lauderdale |
+| nye2/eat-rishtedar.webp | Rishtedar | https://www.rishtedar.com/ |
+| nye2/epic-pool.webp | Kimpton EPIC Hotel | https://www.epichotel.com/ |
+| nye2/factory-town.webp | Factory Town | https://www.factorytown.com/gallery/ |
+| nye2/fisher-flyer.webp | Palm Tree Club, on Posh | https://posh.vip/e/fisher-nye-presented-by-palm-tree-club-miami |
+| nye2/galantis-stage.webp | Resident Advisor event page | https://ra.co/events/2608746 |
+| nye2/galantis.webp | DICE event page | https://dice.fm/event/vv37wg |
+| nye2/guetta.webp | Fontainebleau ticket page | https://www.universe.com/events/HDYJNF |
+| nye2/guitar-hotel-night.webp | Rob Olivera, CC BY 2.0, Wikimedia Commons | https://commons.wikimedia.org/wiki/File:The_Sexy_Hard_Rock_Casino_Hotel_-_Lasers_the_Night_(50627613972).jpg |
+| nye2/island-queen-boat.webp | Island Queen Cruises | https://islandqueencruises.com/ |
+| nye2/island-queen-sunset.webp | Island Queen Cruises | https://islandqueencruises.com/cruises/sunset-cruise-tours/ |
+| nye2/john-oliver.webp | Broward Center | https://www.browardcenter.org/events/detail/john-oliver-2026 |
+| nye2/lesh.webp | The Parker | https://www.parkerplayhouse.com/events/detail/grahame-lesh-and-friends |
+| nye2/lettuce.webp | Lettuce | https://www.lettucefunk.com/ |
+| nye2/lights-estate.webp | Sea Rocket Fort Lauderdale | https://searocket.com/fort-lauderdale/ |
+| nye2/lights-yacht.webp | Sea Rocket Fort Lauderdale | https://searocket.com/fort-lauderdale/ |
+| nye2/liv-dome.webp | LIV ticket page | https://www.universe.com/events/new-years-eve-2027-tickets-CQ1Y6J |
+| nye2/maikai-room.webp | The Mai-Kai | https://maikai.com/ |
+| nye2/maikai-show.webp | The Mai-Kai | https://maikai.com/ |
+| nye2/mangos-entrance.webp | Eventbrite event page | https://www.eventbrite.com/e/2004805835221 |
+| nye2/miamicentral.webp | Phillip Pessar, CC BY 2.0, Wikimedia Commons | https://commons.wikimedia.org/wiki/File:MiamiCentral_Brightline_Station_Miami_(46364865245).jpg |
+| nye2/mynt-floor.webp | Mynt Lounge | https://myntlounge.com/gallery/ |
+| nye2/orchestra-beach.webp | Orchestra Miami | https://www.orchestramiami.org/new-years-eve-2026 |
+| nye2/palm-tree-club.webp | Palm Tree Club Miami | https://www.palmtreeclubmiami.com/ |
+| nye2/popcaan.webp | Amerant Bank Arena | https://www.amerantbankarena.com/events/detail/popcaan-nye-2026 |
+| nye2/revolution-live.webp | Revolution Live | https://www.jointherevolution.net/ |
+| nye2/route-bayside.webp | Sharon Hahn Darlin, CC BY 2.0, Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Bayside,_Miami,_Florida_June_2021_-_03.jpg |
+| nye2/route-haulover.webp | Ines Hegedus-Garcia, CC BY 2.0, Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Biscayne_Bay_sandbar_North_Miami_-_Haulover.jpg |
+| nye2/route-port-everglades.webp | Yanjipy, CC BY-SA 4.0, Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Aerial_Shot_of_Cruise_Ships_at_Port_Everglades.jpg |
+| nye2/route-star-island.webp | Mspasojevic, CC BY-SA 4.0, Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Miami11.JPG |
+| nye2/sagamore-pool.webp | Greater Miami CVB | https://www.miamiandbeaches.com/event/new-years-eve-2027-at-the-sagamore/44309 |
+| nye2/seanpaul.webp | The Countdown Miami | https://thecountdownmiami.com/2027/ |
+| nye2/shorely.webp | Marina Village | https://www.marinavillageftl.com/ |
+| nye2/sparrow.webp | Eventbrite event page | https://www.eventbrite.com/e/2005604829033 |
+| nye2/steve-lawler.webp | DICE event page | https://dice.fm/event/6af6675d153c1d0001091ca1 |
+| nye2/yacht-searay-2.webp | Boat owner on Boatsetter | https://www.boatsetter.com/boats/cgqdm |
 | others/ac-hotel-fort-lauderdale-beach.webp | ResortPass listing | https://www.resortpass.com/hotels/ac-hotel-fort-lauderdale-beach |
 | others/b-ocean-resort.webp | ResortPass listing | https://www.resortpass.com/hotels/b-ocean-resort |
 | others/bahia-mar-beach.webp | ResortPass listing | https://www.resortpass.com/hotels/bahia-mar?date=2026-12-30 |
@@ -170,7 +240,7 @@ Images come from the public listing, hotel, operator or event page each option w
 | yacht/gmb-searay-38-luxury-1.webp | GetMyBoat | https://www.getmyboat.com/trips/vKBW4j1N/ |
 | yacht/gmb-searay-38-luxury-2.webp | GetMyBoat | https://www.getmyboat.com/trips/vKBW4j1N/ |
 | yacht/hero-bahia-mar.webp | Bahia Mar Yachting Center | https://bahiamaryachtingcenter.com/ |
-| yacht/hero-intracoastal.webp | Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Intracoastal_Waterway_Ft._Lauderdale.jpg |
+| yacht/hero-intracoastal.webp | Jessie Eastland, CC BY-SA 3.0, Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Intracoastal_Waterway_Ft._Lauderdale.jpg |
 | yacht/jungle-queen-dinner-show-1.webp | Jungle Queen Riverboat | https://fareharbor.com/embeds/book/junglequeen/items/751143/calendar/2026/12/?full-items=yes |
 | yacht/jungle-queen-dinner-show-2.webp | Jungle Queen Riverboat | https://fareharbor.com/embeds/book/junglequeen/items/751143/calendar/2026/12/?full-items=yes |
 | yacht/jungle-queen-dinner-show-3.webp | Jungle Queen Riverboat | https://fareharbor.com/embeds/book/junglequeen/items/751143/calendar/2026/12/?full-items=yes |
@@ -244,111 +314,3 @@ Images come from the public listing, hotel, operator or event page each option w
 | yacht/water-taxi-holiday-lights-1.webp | Shooters Waterfront | https://www.shooterswaterfront.com/ |
 | yacht/water-taxi-premier-sightseeing-1.webp | Shooters Waterfront | https://www.shooterswaterfront.com/ |
 | yacht/water-taxi-private-charter-1.webp | Shooters Waterfront | https://www.shooterswaterfront.com/ |
-| nye/american-social-1.webp | Eventbrite | https://www.eventbrite.com/e/now-showing-the-world-premiere-nye-at-american-social-ftl-tickets-2004881718189 |
-| nye/atlantic-sky-bar-1.webp | Eventbrite | https://www.eventbrite.com/e/new-years-eve-2027-celebration-dinner-under-the-stars-oceanfront-tickets-2006626967276 |
-| nye/babies-ballers-1.webp | Tarpon River Brewing | https://tarponriverbrewing.com/events |
-| nye/babies-ballers-2.webp | Tarpon River Brewing | https://tarponriverbrewing.com/ |
-| nye/boatyard-1.webp | Boatyard | https://boatyard.restaurant/new-years-menu/ |
-| nye/bollywood-1.webp | Eventbrite | https://www.eventbrite.com/e/bollywood-red-and-white-affair-new-years-eve-2027-tickets-2004250802102 |
-| nye/bollywood-2.webp | Eventbrite | https://www.eventbrite.com/e/bollywood-red-and-white-affair-new-years-eve-2027-tickets-2004250802102 |
-| nye/catch-cut-dinner-1.webp | Catch & Cut | https://catchandcut.com/happenings/ |
-| nye/catch-cut-dinner-2.webp | Catch & Cut | https://catchandcut.com/happenings/ |
-| nye/catch-cut-rooftop-1.webp | Catch & Cut | https://catchandcut.com/happenings/ |
-| nye/conrad-gatsby-1.webp | Discover FTL Beach | https://discoverftlbeach.com/event/gatsbys-nye-soiree-2026-at-conrad/ |
-| nye/day-frost-science-1.webp | Frost Science | https://www.frostscience.org/holiday-happenings/ |
-| nye/day-jungle-island-day-1.webp | Greater Miami visitor bureau | https://www.miamiandbeaches.com/event/luminosa-miami-reimagined-in-lights/18839 |
-| nye/day-little-havana-1.webp | Wikimedia Commons | https://commons.wikimedia.org/wiki/File:LittleHavanOct06CalleOchoDominoClub.jpg |
-| nye/day-little-havana-2.webp | Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Little_Havana_Domino_Club_Park_Calle_Ocho.JPG |
-| nye/day-luminosa-1.webp | Fever | https://feverup.com/m/788189 |
-| nye/day-luminosa-2.webp | Fever | https://feverup.com/m/788189 |
-| nye/day-metromover-loop-1.webp | Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Miami-Dade_Metromover.jpg |
-| nye/day-metromover-loop-2.webp | Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Metromover_double-unit_train_Omni_2012-04.jpg |
-| nye/day-nightgarden-1.webp | Fairchild Garden | https://fairchildgarden.org/nightgarden/ |
-| nye/day-nightgarden-2.webp | Fairchild Garden | https://fairchildgarden.org/nightgarden/ |
-| nye/day-nights-of-lights-1.webp | Nights of Lights | https://nightsoflightsmiami.com/ |
-| nye/day-nights-of-lights-2.webp | Nights of Lights | https://nightsoflightsmiami.com/ |
-| nye/day-noon-years-eve-1.webp | Eventbrite | https://www.eventbrite.com/e/miami-childrens-museum-noon-years-eve-celebration-tickets-2005658815508 |
-| nye/day-paradox-1.webp | Paradox Museum | https://www.paradoxmuseummiami.com/ |
-| nye/day-skyviews-1.webp | Skyviews Miami | https://skyviewsmiami.com/ |
-| nye/day-skyviews-2.webp | Skyviews Miami | https://skyviewsmiami.com/ |
-| nye/day-superblue-1.webp | Superblue | https://www.superblue.com/miami/ |
-| nye/day-superblue-2.webp | Superblue | https://www.superblue.com/miami/ |
-| nye/day-thriller-day-1.webp | FareHarbor | https://fareharbor.com/embeds/book/thrillermiami/items/2422/ |
-| nye/day-thriller-day-2.webp | FareHarbor | https://fareharbor.com/embeds/book/thrillermiami/items/2422/ |
-| nye/day-vizcaya-1.webp | Vizcaya | https://vizcaya.org/ |
-| nye/day-wynwood-walls-1.webp | Wynwood Walls | https://thewynwoodwalls.com/ |
-| nye/day-wynwood-walls-2.webp | Wynwood Walls | https://thewynwoodwalls.com/ |
-| nye/downtown-countdown-1.webp | City of Fort Lauderdale, Downtown Countdown gallery, Dec 31 2024 | https://www.parks.fortlauderdale.gov/special-events/special-events/downtown-countdown |
-| nye/downtown-countdown-2.webp | City of Fort Lauderdale, Downtown Countdown gallery, Dec 31 2024 | https://www.parks.fortlauderdale.gov/special-events/special-events/downtown-countdown |
-| nye/elbo-room-1.webp | Elbo Room | https://www.elboroom.com/ |
-| nye/escape-rooftop-1.webp | Eventbrite | https://www.eventbrite.com/e/celebrate-new-years-eve-at-escape-rooftop-tickets-2003750976109 |
-| nye/four-seasons-countdown-1.webp | OpenTable listing | https://www.opentable.com/r/fort-lauderdale-special-events-fort-lauderdale |
-| nye/house-river-countdown-1.webp | The House on the River | https://thehouseontheriver.com/new-year-2027 |
-| nye/house-river-countdown-2.webp | The House on the River | https://thehouseontheriver.com/ |
-| nye/house-river-sunset-1.webp | The House on the River | https://thehouseontheriver.com/new-year-2027 |
-| nye/house-river-sunset-2.webp | The House on the River | https://thehouseontheriver.com/ |
-| nye/jungle-queen-1.webp | Jungle Queen | https://junglequeen.com/ |
-| nye/jungle-queen-2.webp | Jungle Queen | https://junglequeen.com/ |
-| nye/kapow-1.webp | Eventbrite | https://www.eventbrite.com/e/sake-silk-new-years-eve-2026-at-kapow-fort-lauderdale-tickets-2007658213762 |
-| nye/lona-1.webp | Discover FTL Beach | https://discoverftlbeach.com/event/new-years-eve-at-lona/ |
-| nye/mia-amara-1.webp | OpenTable | https://www.opentable.com/r/amara-at-paraiso-miami-2 |
-| nye/mia-amara-2.webp | OpenTable | https://www.opentable.com/r/amara-at-paraiso-miami-2 |
-| nye/mia-amazonico-1.webp | The Miami Guide | https://themiamiguide.com/miami-new-years-eve/ |
-| nye/mia-amazonico-2.webp | The Miami Guide | https://themiamiguide.com/miami-new-years-eve/ |
-| nye/mia-aqua-party-boat-1.webp | Aqua Party Boat | https://aquapartyboat.com/offers/new-years-eve/ |
-| nye/mia-aqua-party-boat-2.webp | Aqua Party Boat | https://aquapartyboat.com/offers/new-years-eve/ |
-| nye/mia-attractions4us-1.webp | Eventbrite | https://www.eventbrite.com/e/miami-new-years-eve-fireworks-cruise-from-bayside-marketplace-tickets-2007018884511 |
-| nye/mia-ball-chain-1.webp | Ball & Chain | https://ballandchainmiami.com/ |
-| nye/mia-ball-chain-2.webp | Ball & Chain | https://ballandchainmiami.com/ |
-| nye/mia-bayfront-countdown-1.webp | Bayfront Park | https://www.bayfrontparkmiami.com/ |
-| nye/mia-bayfront-countdown-2.webp | Bayfront Park | https://www.bayfrontparkmiami.com/ |
-| nye/mia-casa-neos-1.webp | Casa Neos | https://casa-neos.com/new-years-eve |
-| nye/mia-casa-neos-2.webp | Casa Neos | https://casa-neos.com/new-years-eve |
-| nye/mia-christmas-wonderland-1.webp | Christmas Wonderland | https://miamiwonderland.com/ |
-| nye/mia-christmas-wonderland-2.webp | Christmas Wonderland | https://miamiwonderland.com/ |
-| nye/mia-do-not-sit-1.webp | DICE | https://dice.fm/event/g5vakb-do-not-sit-on-nye-ft-shai-t-31st-dec-do-not-sit-on-the-furniture-miami-beach-tickets |
-| nye/mia-e11even-1.webp | E11EVEN | https://11miami.com/events/nye-2027-2026-12-31 |
-| nye/mia-epic-rooftop-1.webp | DICE | https://dice.fm/event/aabavx-epic-nye-27-31st-dec-kimpton-epic-hotel-miami-tickets |
-| nye/mia-fontainebleau-family-1.webp | The Miami Guide | https://themiamiguide.com/miami-new-years-eve/ |
-| nye/mia-ghee-wynwood-1.webp | Greater Miami visitor bureau | https://www.miamiandbeaches.com/l/eat-and-drink/ghee-indian-kitchen-wynwood/22395 |
-| nye/mia-ghee-wynwood-2.webp | Greater Miami visitor bureau | https://www.miamiandbeaches.com/l/eat-and-drink/ghee-indian-kitchen-wynwood/22395 |
-| nye/mia-great-gatsby-1.webp | Great Gatsby Party | https://greatgatsbyparty.com/miami/ |
-| nye/mia-m2-devault-1.webp | DICE | https://dice.fm/event/bvlw8k-devault-m2-nightclub-new-years-eve-31st-dec-m2-miami-miami-beach-tickets |
-| nye/mia-mangos-1.webp | Eventbrite | https://www.eventbrite.com/e/miamis-hottest-nye-celebration-at-mangos-south-beach-turn-up-2027-tickets-2004832958347 |
-| nye/mia-mila-1.webp | MILA | https://mila-miami.com/new-years-eve |
-| nye/mia-mila-2.webp | MILA | https://mila-miami.com/new-years-eve |
-| nye/mia-motek-brickell-1.webp | Motek | https://motek.com/brickell/ |
-| nye/mia-motek-brickell-2.webp | Motek | https://motek.com/brickell/ |
-| nye/mia-ocean-drive-fireworks-1.webp | Eventbrite | https://www.eventbrite.com/e/miamis-hottest-nye-celebration-at-mangos-south-beach-turn-up-2027-tickets-2004832958347 |
-| nye/mia-orchestra-miami-1.webp | Orchestra Miami | https://www.orchestramiami.org/new-years-eve-2026 |
-| nye/mia-orchestra-miami-2.webp | Orchestra Miami | https://www.orchestramiami.org/new-years-eve-2026 |
-| nye/mia-pier5-nye-1.webp | Pier 5 | https://www.pier5.com/ |
-| nye/mia-queen-1.webp | DICE | https://dice.fm/event/2olmg7-crimson-ball-queen-nye-27-31st-dec-queen-miami-beach-miami-beach-tickets |
-| nye/mia-regatta-grove-1.webp | Eventbrite | https://www.eventbrite.com/e/nye-2027-celebration-fireworks-show-at-regatta-grove-tickets-2004658465434 |
-| nye/mia-rishtedar-1.webp | Resident magazine | https://resident.com/food-and-drink/2026/12/18/rishtedar-wynwood-christmas-new-years-eve-miami |
-| nye/mia-rishtedar-2.webp | Rishtedar | https://www.rishtedar.com/menu/ |
-| nye/mia-royal-palm-1.webp | Eventbrite | https://www.eventbrite.com/e/a-royal-new-years-eve-tickets-2005469831251 |
-| nye/mia-seafair-1.webp | Seafair | https://www.seafairyachts.com/new-years-eve-miami |
-| nye/mia-thriller-nye-1.webp | FareHarbor | https://fareharbor.com/embeds/book/thrillermiami/items/2422/ |
-| nye/mia-thriller-nye-2.webp | FareHarbor | https://fareharbor.com/embeds/book/thrillermiami/items/2422/ |
-| nye/mia-upside-moxy-1.webp | Eventbrite | https://www.eventbrite.com/e/new-years-eve-fireworks-viewing-party-at-the-upside-tickets-2005304174768 |
-| nye/mia-w-miami-1.webp | VIP Nightlife | https://vipnightlife.com/events/2027-w-hotel-miami-new-years-eve-party/ |
-| nye/mia-zaytinya-1.webp | Zaytinya | https://www.zaytinya.com/location/south-beach/ |
-| nye/mia-zaytinya-2.webp | Zaytinya | https://www.zaytinya.com/location/south-beach/ |
-| nye/midnight-mermaids-1.webp | B Ocean Resort | https://www.boceanresort.com/dining/the-wreck-bar/ |
-| nye/midnight-mermaids-2.webp | Eventbrite | https://www.eventbrite.com/e/midnight-mermaids-new-years-eve-celebration-tickets-2006336538596 |
-| nye/mods-noon-1.webp | Museum of Discovery and Science | https://mods.org/event/2026noon-years-eve/ |
-| nye/no-mans-land-1.webp | Eventbrite | https://www.eventbrite.com/e/gilded-age-of-cocktails-new-years-eve-at-no-mans-land-tickets-2005782670963 |
-| nye/p66-calusso-1.webp | OpenTable listing | https://www.opentable.com/r/calusso-fort-lauderdale |
-| nye/p66-garni-1.webp | OpenTable listing | https://www.opentable.com/r/garni-fort-lauderdale |
-| nye/revolution-live-1.webp | Eventbrite | https://www.eventbrite.com/e/new-years-eve-2026-at-revolution-livestache-nye-tickets-2004961257092 |
-| nye/rooftop-1wlo-1.webp | Eventbrite | https://www.eventbrite.com/e/new-years-eve-2026-general-admission-open-bar-tickets-2006344183462 |
-| nye/sea-rocket-lights-1.webp | Sea Rocket | https://searocket.com/fort-lauderdale/sea-rocket-new-years-fireworks-cruise/ |
-| nye/sea-rocket-lights-2.webp | Sea Rocket | https://searocket.com/fort-lauderdale/sea-rocket-new-years-fireworks-cruise/ |
-| nye/sea-rocket-private-lights-1.webp | Sea Rocket | https://searocket.com/fort-lauderdale/sea-rocket-new-years-fireworks-cruise/ |
-| nye/sea-rocket-private-lights-2.webp | Sea Rocket | https://searocket.com/fort-lauderdale/sea-rocket-new-years-fireworks-cruise/ |
-| nye/shooters-1.webp | Shooters Waterfront | https://www.shooterswaterfront.com/events-fort-lauderdale/new-years-eve |
-| nye/shorely-last-sail-1.webp | Marina Village | https://marinavillageftl.com/ |
-| nye/shorely-last-sail-2.webp | Eventbrite | https://www.eventbrite.com/e/the-last-sail-new-years-eve-2027-the-shorely-at-marina-village-tickets-2005305556902 |
-| nye/wharf-captains-ball-1.webp | The Wharf | https://wharfftl.com/ |
-| nye/wharf-captains-ball-2.webp | Eventbrite | https://www.eventbrite.com/e/captains-ball-new-years-eve-2027-tickets-2003779858497 |

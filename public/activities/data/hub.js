@@ -1,9 +1,9 @@
 // Landing page for the activities section. See research/activities.md.
-export const CHECKED = "Checked Sun Dec 27, 2026, 5 to 7 pm ET."
+export const CHECKED = "Boat and pool checked Sun Dec 27, 2026, 5 to 7 pm ET. New Year’s Eve checked that night until 1 am."
 export const HERO = {
  "eyebrow": "Mango Key · Mon Dec 28 to Fri Jan 1",
  "title": "Three things to do this week",
- "lede": "A boat day from the marina down the road, a pool day, and New Year’s Eve in two parts. Each price says who it covers, and every “on sale” was read on the seller’s own page on Sunday Dec 27.",
+ "lede": "A boat day from the marina down the road, a pool day, and six ways to spend New Year’s Eve. Each price says who it covers, and every “on sale” was read on the seller’s own page on Sunday Dec 27.",
  "photo": {
   "src": "photos/yacht/hero-intracoastal.webp",
   "alt": "Yachts docked behind homes on the Intracoastal Waterway in Fort Lauderdale",
@@ -13,7 +13,7 @@ export const HERO = {
  "points": [
   "Boat: $469 for 2 hours with a captain, all ten, tip extra",
   "Marriott: no pool day pass. Nearby pools $35 to $45 an adult",
-  "New Year’s Eve: four complete nights, free to $340 each for the late half"
+  "New Year’s Eve: all ten can reach Miami by train. Afrojack plays free there; deadmau5 is 19 minutes from the house"
  ]
 }
 export const CARDS = [
@@ -48,15 +48,15 @@ export const CARDS = [
  {
   "href": "nye/",
   "tag": "Thu Dec 31",
-  "title": "New Year’s Eve in two parts",
-  "big": "Free to $340",
-  "small": "per person for the late half · four complete nights",
-  "line": "A walk-home party at the marina, the free Downtown Countdown, Miami by train with a 1:00 am ride back, or a private yacht at midnight. 148 options in all, 104 of them on sale when read.",
-  "go": "See the four nights",
+  "title": "New Year’s Eve, six ways",
+  "big": "Free to $550",
+  "small": "a head for the midnight part · six whole nights",
+  "line": "All ten of us can reach Miami by train, where Afrojack and Sean Paul play free in the park by the station. Or stay near the house: a private boat through the holiday lights, then deadmau5. 28 named acts, and dinner for ten compared in both cities.",
+  "go": "See the six nights",
   "photo": {
-   "src": "photos/nye/downtown-countdown-1.webp",
-   "alt": "Fireworks over the Downtown Countdown crowd",
-   "credit": "City of Fort Lauderdale"
+   "src": "photos/nye2/bayfront-fireworks.webp",
+   "alt": "Fireworks over the palms at Bayfront Park in Miami",
+   "credit": "The Countdown Miami"
   }
  }
 ]
@@ -163,16 +163,16 @@ export const WEEK = {
       "label": "Yacht 11:30"
      },
      {
-      "from": 16.5,
-      "to": 20.5,
+      "from": 17.5,
+      "to": 22,
       "kind": "event",
       "label": "Everyone together"
      },
      {
-      "from": 20.5,
-      "to": 25.5,
+      "from": 22,
+      "to": 26,
       "kind": "party",
-      "label": "The five stay out"
+      "label": "Five of us stay out"
      }
     ]
    },
@@ -223,7 +223,7 @@ export const FACTS = {
   },
   {
    "q": "How much was read",
-   "a": "110 boat trips and rentals, 63 hotels for day passes on each of the five days, 148 New Year’s Eve options and 149 restaurants with a table for ten, nearly all on a dated calendar, checkout or ticket page."
+   "a": "110 boat trips and rentals, 63 hotels for day passes on each of the five days, 323 New Year’s Eve parties, shows and boats, and 313 restaurants with a table for ten online, nearly all on a dated calendar, checkout or ticket page."
   }
  ]
 }
