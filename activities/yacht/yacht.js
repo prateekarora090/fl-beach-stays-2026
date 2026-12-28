@@ -1,5 +1,5 @@
-import { $, $$, esc, icon, chip, hero, dayStrip, photoStrip, mosaic, cardGroups, fold, sourceList, wirePhotos, header, footer } from '../ui.js?v=a2'
-import { HERO, WAYS, BOATS, ROWS, SIGHTS, LOOPS, DOCK, HOME, RULES, DINE, VILLAGE, COVERAGE, CHECKED } from '../data/yacht.js?v=a2'
+import { $, $$, esc, icon, chip, hero, dayStrip, photoStrip, mosaic, cardGroups, fold, secFold, wireFolds, sourceList, wirePhotos, header, footer } from '../ui.js?v=c1'
+import { HERO, WAYS, BOATS, ROWS, SIGHTS, LOOPS, DOCK, HOME, RULES, DINE, VILLAGE, COVERAGE, CHECKED } from '../data/yacht.js?v=c1'
 
 const KIND = {
   captain: { label: 'Captain drives', chip: 'teal', ic: 'helm' },
@@ -40,7 +40,7 @@ function render() {
     { title: 'Buy tickets', items: BOATS.filter(b => b.kind === 'tickets') },
     { title: 'A captain drives, other docks nearby', items: BOATS.filter(b => b.kind === 'captain' && !b.bahia) },
   ]
-  const rules = RULES.map(r => `<div class="rule"><h3>${r.q}</h3><span class="ans">${chip(r.ans, r.kind, r.ic)}</span><p>${r.a}</p>${r.src ? `<p><a href="${esc(r.src.url)}" target="_blank" rel="noopener">${esc(r.src.label)} ↗</a></p>` : ''}</div>`).join('')
+  const rules = RULES.map(r => `<div class="rule"><h3>${r.q}</h3><span class="ans">${chip(r.ans, r.kind, r.ic)}</span><details class="more"><summary>Why</summary><p>${r.a}</p>${r.src ? `<p><a href="${esc(r.src.url)}" target="_blank" rel="noopener">${esc(r.src.label)} ↗</a></p>` : ''}</details></div>`).join('')
   const vendors = VILLAGE.vendors.map(v => `<div class="tile">${v.photo ? photoStrip([v.photo]) : ''}<div class="body"><h3>${esc(v.name)}</h3><p>${v.line}</p>${v.veg ? `<ul class="facts"><li>${icon('leaf')}<span><b>Vegetarian:</b> ${esc(v.veg)}</span></li></ul>` : ''}</div></div>`).join('')
   const dine = DINE.map(d => `<div class="tile">${d.photo ? photoStrip([d.photo]) : ''}<div class="body"><h3>${esc(d.name)}</h3><p>${d.line}</p><ul class="facts">${d.minutes_by_water || d.minutes_by_water === 0 ? `<li>${icon('boat')}<span>${esc(String(d.minutes_by_water))}${/min/.test(String(d.minutes_by_water)) ? '' : ' min'} by water from Bahia Mar</span></li>` : ''}${d.dock ? `<li>${icon('anchor')}<span>${esc(d.dock)}</span></li>` : ''}<li>${icon('leaf')}<span><b>Vegetarian:</b> ${esc(d.veg || 'menu not read')}</span></li>${d.hours_note ? `<li>${icon('clock')}<span>${esc(d.hours_note)}</span></li>` : ''}</ul></div></div>`).join('')
   const who = r => r.kind === 'captain' && r.wheel ? 'Captain, or you if the owner approves' : KIND[r.kind].label
@@ -59,17 +59,15 @@ function render() {
 
   <section class="block" id="drive"><div class="wrap"><h2>Who is allowed to drive</h2><p class="kicker">${HERO.driveLine}</p><div class="rules">${rules}</div></div></section>
 
-  <section class="block" id="village"><div class="wrap"><h2>${esc(VILLAGE.title)}</h2><p class="kicker">${VILLAGE.line}</p>
+  ${secFold('village', VILLAGE.title, `${VILLAGE.vendors.length} food counters on the same dock as the boats, with their vegetarian dishes`, `<p class="kicker">${VILLAGE.line}</p>
     ${mosaic(VILLAGE.photos)}
     <p class="swipehint">Swipe sideways for every vendor →</p><div class="tiles swipe">${vendors}</div>
-    ${VILLAGE.notes?.length ? `<div class="note" style="margin-top:16px">${VILLAGE.notes.join('<br>')}</div>` : ''}
-  </div></section>
+    ${VILLAGE.notes?.length ? `<div class="note" style="margin-top:16px">${VILLAGE.notes.join('<br>')}</div>` : ''}`)}
 
   <section class="block" id="boats"><div class="wrap"><h2>Every boat, with the days it is open</h2><p class="kicker">${HERO.boatsLine}</p>
     <div class="filters" role="group" aria-label="Filter boats">${filters}<span class="count" id="count"></span></div>
     <div id="grid">${cardGroups(groups, boatCard)}</div>
-    <div class="grp" id="rows"><h3>Other docks, one line each <span class="cnt">${ROWS.length}</span></h3>
-    <div class="cmp wide stack"><table><thead><tr><th>Boat</th><th>Who drives</th><th>For all ten</th><th>Dock and size</th><th>Mon 28 to Fri 1</th><th></th></tr></thead><tbody>${rows}</tbody></table></div></div>
+    ${secFold('rows', 'Other docks, one line each', `<span id="rowcount">${ROWS.length}</span> more boats that leave from farther away`, `<div class="cmp wide stack"><table><thead><tr><th>Boat</th><th>Who drives</th><th>For all ten</th><th>Dock and size</th><th>Mon 28 to Fri 1</th><th></th></tr></thead><tbody>${rows}</tbody></table></div>`, 'details')}
   </div></section>
 
   <section class="block" id="dine"><div class="wrap"><h2>Tie up and eat</h2><p class="kicker">Waterfront restaurants, with the dock rules and vegetarian dishes where they could be read.</p><p class="swipehint">Swipe sideways for all ${DINE.length} →</p><div class="tiles swipe">${dine}</div></div></section>
@@ -83,6 +81,7 @@ function render() {
   wirePhotos()
   wireFilters()
   wireMap()
+  wireFolds()
 }
 
 function wireFilters() {
@@ -94,9 +93,12 @@ function wireFilters() {
       const ok = f === 'all' || d.kind === f || (f === 'bahia' && d.bahia === '1') || (f === 'wheel' && (d.wheel === '1' || d.kind === 'self')) || (f === 'ten' && d.ten === '1')
       c.hidden = !ok; if (ok) n++
     })
-    $$('#boats .grp').forEach(g => { g.hidden = !$$('.card:not([hidden]), tbody tr:not([hidden])', g).length })
+    $$('#boats .grp').forEach(g => { g.hidden = !$$('.card:not([hidden])', g).length })
+    const more = $$('#rows tbody tr:not([hidden])').length
+    $('#rows').hidden = !more
+    $('#rowcount').textContent = String(more)
     $$('.filters button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.f === f)))
-    $('#count').textContent = `${n} of ${items.length} shown`
+    $('#count').textContent = f === 'all' ? `${items.length} boats` : `${n} of ${items.length} match`
   }
   $('.filters').addEventListener('click', e => { const b = e.target.closest('button[data-f]'); if (b) apply(b.dataset.f) })
   $$('a.answer[data-filter]').forEach(a => a.addEventListener('click', () => apply(a.dataset.filter)))
