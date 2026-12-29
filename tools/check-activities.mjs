@@ -60,28 +60,81 @@ for (const [name, dir] of Object.entries(pages)) {
 const hub = await import(pathToFileURL(path.resolve(root, 'data/hub.js')))
 for (const [key, value] of Object.entries(hub)) walk(value, `hub.${key}`, '.')
 
-const { BOATS, SIGHTS, LOOPS, WAYS } = counts.yacht
+const { BOATS, ROWS, SIGHTS, LOOPS, WAYS, OCEAN } = counts.yacht
 assert.ok(BOATS.length >= 8, 'Boat catalogue looks too short')
+// The ocean: a day-by-day sea forecast, and every boat says whether it goes out ('yes', 'ask', 'no' or '' for not stated).
+assert.ok(OCEAN.line && OCEAN.seas.length >= 3 && OCEAN.points.length >= 3, 'Ocean section: a line, the sea by day and the short answers')
+for (const d of OCEAN.seas) assert.ok(d.lo < d.hi && d.hi <= 10 && d.ft && d.word && ['good', 'warn', 'bad'].includes(d.kind), `Ocean forecast day ${d.dow}`)
+assert.ok(OCEAN.seasSrc?.url?.startsWith('https://'), 'Ocean forecast needs its source')
+const OCEAN_FLAGS = ['yes', 'ask', 'no', '']
 const ids = new Set()
+for (const r of ROWS) {
+  assert.ok(!ids.has(r.id), `Duplicate boat id ${r.id}`); ids.add(r.id)
+  assert.ok(OCEAN_FLAGS.includes(r.ocean), `${r.id}: ocean flag`)
+  assert.ok(r.name && r.price && r.book?.startsWith('https://'), `${r.id}: row needs a name, a price and a link`)
+}
+assert.ok([...BOATS, ...ROWS].filter(b => b.ocean === 'yes').length >= 10, 'Too few boats marked as going out on the ocean')
 for (const b of BOATS) {
   assert.ok(!ids.has(b.id), `Duplicate boat id ${b.id}`); ids.add(b.id)
+  assert.ok(OCEAN_FLAGS.includes(b.ocean), `${b.id}: ocean flag`)
+  if (b.ocean === 'yes' || b.ocean === 'ask') assert.ok(b.oceanNote, `${b.id}: says it goes out but gives no wording`)
   assert.ok(['captain', 'self', 'tickets'].includes(b.kind), `${b.id}: kind`)
   for (const k of ['name', 'operator', 'price', 'priceNote', 'drive', 'guests', 'dock', 'time', 'read']) assert.ok(b[k], `${b.id}: missing ${k}`)
   if (!b.photos?.length) bare++
   assert.ok(b.book || b.phone, `${b.id}: needs a booking link or phone`)
 }
 const sightIds = new Set(SIGHTS.map(s => s.id))
+assert.ok(LOOPS.some(l => l.area === 'ocean') && LOOPS.some(l => l.area === 'inside'), 'The map needs routes on the waterway and on the ocean')
 for (const l of LOOPS) {
   assert.ok(l.path.length >= 4, `${l.id}: route too short`)
+  for (const sid of l.stops) assert.ok((SIGHTS.find(x => x.id === sid)?.area || 'inside') === (l.area || 'inside'), `${l.id}: stop ${sid} is on the other side of the coast`)
   for (const [lng, lat] of l.path) assert.ok(lng < -80.0 && lng > -80.2 && lat > 25.9 && lat < 26.3, `${l.id}: point off the map ${lng},${lat}`)
   for (const s of l.stops) assert.ok(sightIds.has(s), `${l.id}: unknown stop ${s}`)
 }
-for (const w of WAYS) assert.ok(['captain', 'self', 'tickets', 'all', 'bahia', 'wheel', 'ten'].includes(w.filter), `way filter ${w.filter}`)
+for (const w of WAYS) assert.ok(['ocean', 'captain', 'self', 'tickets', 'all', 'bahia', 'wheel', 'ten'].includes(w.filter), `way filter ${w.filter}`)
 
 // New Year's Eve: named acts, whole nights made of timed steps, dinner in two cities, the ways to Miami, and the full list.
-const { TOP, ACTS, NIGHTS, DINNER, ROUTES, ALL } = counts.nye
+const { PLAN, FLL, TOP, ACTS, NIGHTS, DINNER, ROUTES, ALL } = counts.nye
 const NYE_STATUS = ['sale', 'few', 'sold', 'free', 'walkin', 'ask', 'unknown', 'closed']
-assert.ok(TOP.frame && TOP.points.length >= 3 && TOP.points.length <= 5, 'NYE top: a frame sentence and three to five answers')
+assert.ok(PLAN.frame && PLAN.points.length >= 3 && PLAN.points.length <= 5, 'NYE top: a frame sentence and three to five answers')
+// The day: the restaurant, each way of doing the day as timed steps, and every way to get there.
+assert.ok(PLAN.watr.options.length >= 2 && PLAN.watr.facts.length >= 3 && PLAN.watr.photos.length >= 2, 'Watr: ways to eat there, the facts and photos')
+for (const o of PLAN.watr.options) { assert.ok(o.label && o.time && o.price && NYE_STATUS.includes(o.status), `Watr option ${o.label}`); assert.ok(o.url?.startsWith('https://'), `Watr option ${o.label}: link`) }
+assert.ok(PLAN.dayPlans.length >= 2, 'The day needs at least two ways of doing it')
+for (const d of PLAN.dayPlans) {
+  for (const k of ['id', 'tab', 'tabSub', 'title', 'pitch', 'cost', 'catch']) assert.ok(d[k], `day ${d.id}: missing ${k}`)
+  assert.equal(d.facts.length, 4, `day ${d.id}: four facts`)
+  assert.ok(d.lanes.rows.length >= 1 && d.lanes.end > d.lanes.start, `day ${d.id}: hour lanes`)
+  for (const r of d.lanes.rows) for (const b of r.blocks) assert.ok(b.to > b.from && b.from >= d.lanes.start && b.to <= d.lanes.end, `day ${d.id}: block ${b.label} outside the lane`)
+  assert.ok(d.steps.length >= 5, `day ${d.id}: too few steps`)
+  for (const m of d.steps) { assert.ok(m.t && m.title && m.line, `day ${d.id}: step incomplete`); if (m.book) assert.ok(NYE_STATUS.includes(m.book.status) && m.book.label && m.book.url.startsWith('https://'), `day ${d.id}: booking on ${m.title}`) }
+}
+let wayCount = 0
+for (const g of PLAN.ways.groups) {
+  for (const w of g.items) { for (const k of ['id', 'name', 'big', 'catch']) assert.ok(w[k], `way ${w.id}: missing ${k}`); assert.ok(w.rows.length >= 3 && w.url?.startsWith('https://'), `way ${w.id}: rows and a link`); wayCount++ }
+  for (const t of g.tables || []) for (const r of t.rows) { assert.ok(r.name && r.allin && NYE_STATUS.includes(r.status) && r.url.startsWith('https://'), `boat row ${r.name}`); wayCount++ }
+}
+assert.ok(wayCount >= 50, 'Ways to Miami: the boat list looks too short')
+// The Fort Lauderdale night: cards and one-line rows, each with its drive from the house where known.
+let fllCount = 0
+const fllIds = new Set()
+for (const g of FLL.groups) {
+  assert.ok(g.id && g.title, 'Fort Lauderdale group needs a title')
+  for (const a of g.items) {
+    assert.ok(!fllIds.has(a.id), `Duplicate Fort Lauderdale card ${a.id}`); fllIds.add(a.id)
+    for (const k of ['name', 'venue', 'kind', 'price', 'hours', 'reach']) assert.ok(a[k], `night card ${a.id}: missing ${k}`)
+    assert.ok(NYE_STATUS.includes(a.status) && Number.isFinite(a.mins) && a.url?.startsWith('https://'), `night card ${a.id}: status, minutes and a link`)
+    if (!a.photos?.length) bare++
+    fllCount++
+  }
+  for (const t of g.tables) for (const r of t.rows) { assert.ok(r.name && NYE_STATUS.includes(r.status) && (r.mins === null || Number.isFinite(r.mins)), `night row ${r.name}`); assert.ok(!r.url || r.url.startsWith('https://'), `night row ${r.name}: link`); fllCount++ }
+}
+assert.ok(fllCount >= 150, 'The Fort Lauderdale night looks too short')
+for (const [f] of FLL.filters) assert.ok(['all', 'baby', 'free', 'seated', 'late'].includes(f) || /^\d+$/.test(f), `night filter ${f}`)
+assert.ok(FLL.after?.length >= 2 && FLL.baby?.length >= 3 && FLL.babyTitle, 'Fort Lauderdale night: what the Watr choice leaves, and taking the baby home')
+for (const g of FLL.groups) for (const c of g.items) assert.equal(typeof c.late, 'boolean', `night card ${c.id}: late`)
+assert.ok(FLL.groups.some(g => g.items.some(c => c.late)) && FLL.groups.some(g => g.items.some(c => !c.late)), 'Some night cards are still on after 9:30 pm and some are not')
+assert.ok(PLAN.dayNotes?.length >= 2 && PLAN.ways.callouts?.length >= 1 && PLAN.ways.trains?.lines?.length >= 2, 'The day: notes for every plan, open answers and the train table')
 const actIds = new Set()
 for (const a of ACTS) {
   assert.ok(!actIds.has(a.id), `Duplicate act id ${a.id}`); actIds.add(a.id)
@@ -97,6 +150,7 @@ const nightIds = new Set()
 for (const n of NIGHTS) {
   assert.ok(!nightIds.has(n.id), `Duplicate night ${n.id}`); nightIds.add(n.id)
   for (const k of ['n', 'title', 'pitch', 'cost', 'catch']) assert.ok(n[k], `night ${n.id}: missing ${k}`)
+  assert.ok(['mia', 'fll'].includes(n.city), `night ${n.id}: city`)
   assert.ok(n.cover?.src, `night ${n.id}: needs a cover photo`)
   assert.ok(n.story.length >= 5, `night ${n.id}: too few steps`)
   for (const m of n.story) {
@@ -123,7 +177,7 @@ for (const r of DINNER.compare) assert.equal(r.cells.length, 2, `dinner comparis
 assert.ok(ROUTES.ways.length >= 2, 'Ways to Miami')
 let listed = 0
 for (const g of ALL.groups) for (const r of g.items) { assert.ok(r.name && NYE_STATUS.includes(r.status), `list row: ${r.name}`); listed++ }
-assert.ok(listed >= 300, 'The full list looks too short')
+assert.ok(listed + fllCount >= 300, 'The two city lists together look too short')
 assert.ok(new Set(ALL.groups.flatMap(g => g.items.map(r => r.name))).size === listed, 'The full list has the same name twice')
 
 // Every image file in the section should be used, and stay a sensible size.
@@ -133,4 +187,4 @@ for (const html of ['index.html', 'yacht/index.html', 'marriott/index.html', 'ny
   const text = readFileSync(path.join(root, html), 'utf8')
   assert.ok(text.includes('activities.css'), `${html}: stylesheet link`)
 }
-console.log(`Activities: ${BOATS.length} boats, ${SIGHTS.length} sights, ${ACTS.length} NYE acts, ${NIGHTS.length} NYE nights, ${listed} NYE options listed, ${tables} dinner tables, ${photos} photo references (${all.length} files), ${bare} cards without a photo, ${links} https links.`)
+console.log(`Activities: ${BOATS.length + ROWS.length} boats (${[...BOATS, ...ROWS].filter(b => b.ocean === 'yes' || b.ocean === 'ask').length} go out on the ocean), ${SIGHTS.length} sights, ${wayCount} ways to Miami, ${fllCount} Fort Lauderdale NYE options, ${ACTS.length} NYE acts, ${NIGHTS.length} NYE nights, ${listed} Miami NYE options listed, ${tables} dinner tables, ${photos} photo references (${all.length} files), ${bare} cards without a photo, ${links} https links.`)

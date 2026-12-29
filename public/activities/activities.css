@@ -99,7 +99,7 @@ a.answer:hover { text-decoration: none; transform: translateY(-2px); transition:
 .chip svg { width: 14px; height: 14px; flex: none; }
 
 /* Day strip: Mon 28 .. Fri 1 */
-.days { display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px; }
+.days { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; }
 .day { border-radius: 10px; padding: 5px 2px 6px; text-align: center; border: 1px solid var(--mute-bd); background: var(--mute-bg); color: var(--mute-fg); min-width: 0; }
 .day b { display: block; font-size: 11px; letter-spacing: .04em; text-transform: uppercase; font-weight: 700; }
 .day i { display: block; font-style: normal; font-size: 16px; font-weight: 700; line-height: 1.1; }
@@ -641,4 +641,171 @@ body.night .pillnav { background: #0a1522; }
   .tiles.swipe { align-items: flex-start; }
   body.night .pillnav a { font-size: 13px; padding: 6px 9px; }
   body.night .pillnav .wrap { gap: 5px; }
+}
+
+/* ================= Round 3: ocean boats, the Watr day, the Fort Lauderdale night ================= */
+.acts[hidden], .lineup[hidden], details.fold[hidden], .daypanel[hidden], .act[hidden] { display: none !important; }
+
+/* Boat page: the ocean */
+.chip.sea { background: var(--sea); color: #fff; border-color: var(--sea); }
+.gc p.sea b { color: var(--sea); }
+.seas { display: grid; grid-template-columns: repeat(auto-fit, minmax(70px, 1fr)); gap: 10px; margin-top: 18px; max-width: 760px; }
+.seaday { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 12px 6px 10px; display: grid; justify-items: center; gap: 4px; text-align: center; }
+.seaday > b { font: 700 13px/1 -apple-system, Arial, sans-serif; letter-spacing: .04em; text-transform: uppercase; color: var(--sub); }
+.seaday > b i { font-style: normal; color: var(--ink); font-size: 15px; }
+.seaday .bar { position: relative; width: 30px; height: 92px; border-radius: 8px; background: repeating-linear-gradient(0deg, #e9eff0 0, #e9eff0 calc(10% - 1px), #d3dcde calc(10% - 1px), #d3dcde 10%); overflow: hidden; margin: 4px 0; }
+.seaday .bar span { position: absolute; left: 0; right: 0; border-radius: 5px; background: #2f8f7a; }
+.seaday.warn .bar span { background: #cf8a1c; } .seaday.bad .bar span { background: #b3261e; }
+.seaday strong { font: 750 16px/1.15 -apple-system, "Segoe UI", Arial, sans-serif; }
+.seaday > span { font-size: 13px; font-weight: 700; }
+.seaday.good > span { color: var(--good-fg); } .seaday.warn > span { color: var(--warn-fg); } .seaday.bad > span { color: var(--bad-fg); }
+.seaday small { font-size: 11.5px; color: var(--sub); line-height: 1.25; }
+.seaday.good { background: var(--good-bg); border-color: var(--good-bd); }
+.oceanpts { list-style: none; padding: 0; margin: 18px 0 0; display: grid; gap: 10px; max-width: 78ch; }
+.oceanpts li { display: grid; grid-template-columns: 22px 1fr; gap: 10px; align-items: start; font-size: 15.5px; }
+.oceanpts svg { width: 20px; height: 20px; color: var(--sea); margin-top: 2px; }
+#ocean .cta { margin-top: 16px; }
+.loopbtns { gap: 14px 26px; }
+.loopgrp { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.loopgrp .lbl { flex: 0 0 100%; font: 700 12px/1 -apple-system, Arial, sans-serif; letter-spacing: .07em; text-transform: uppercase; color: var(--sub); }
+.loopgrp.ocean button[aria-pressed="true"] { background: #b3541e; border-color: #b3541e; }
+.sight.nophoto { grid-template-columns: 1fr; } .sight.nophoto div { padding: 8px 10px; }
+@media (max-width: 700px) { .seas { gap: 6px; } .seaday strong { font-size: 14px; } .seaday small { display: none; } }
+
+/* New Year's Eve: the three parts, each tagged with its city */
+.partbar { margin: 38px 0 0; padding: 12px 0; border-top: 1px solid var(--line); font-size: 14.5px; color: var(--sub); }
+.partbar .wrap { display: block; }
+.partbar b { display: inline-block; font: 800 12px/1 -apple-system, Arial, sans-serif; letter-spacing: .08em; text-transform: uppercase; margin-right: 10px; padding: 6px 11px; border-radius: 999px; }
+.partbar.mia b, .city.mia { background: var(--gold); color: var(--night); }
+.partbar.fll b, .city.fll { background: #37c2b0; color: #06211f; }
+.partbar + .block { padding-top: 14px; }
+.city { display: inline-flex; padding: 5px 9px; border-radius: 999px; font: 800 11px/1 -apple-system, Arial, sans-serif; letter-spacing: .07em; text-transform: uppercase; }
+.eve .cover .city { position: absolute; right: 10px; top: 12px; box-shadow: 0 2px 10px rgba(0,0,0,.45); }
+
+/* Watr */
+.watr { display: grid; grid-template-columns: 1.15fr 1fr; gap: 20px; align-items: start; margin-top: 16px; }
+.watr > * { min-width: 0; }
+.watr .shots .strip { border-radius: var(--r); overflow: hidden; border: 1px solid var(--line); }
+.watr .shots .strip .track > button { aspect-ratio: 3 / 2; }
+.wbody { display: grid; gap: 10px; }
+.wbody h3 { font-size: clamp(24px, 3.4vw, 32px); }
+.wbody .venue { color: var(--sub); margin-top: -6px; }
+h3.sub { margin-top: 26px; font-size: 21px; }
+.wopts { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; margin-top: 12px; }
+.wopt { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px; display: grid; gap: 7px; align-content: start; min-width: 0; }
+.wopt .lbl { font: 800 11.5px/1.2 -apple-system, Arial, sans-serif; letter-spacing: .09em; text-transform: uppercase; color: var(--gold); }
+.wopt .when { font: 750 19px/1.2 -apple-system, "Segoe UI", Arial, sans-serif; }
+.wopt .price b { font-size: 22px; }
+.wopt .catch { font-size: 14px; padding-left: 10px; border-left: 3px solid var(--warn-bd); color: var(--sub); }
+.wopt .catch b { color: var(--ink); }
+.wopt .go { font-size: 14.5px; }
+.wopt.sold { opacity: .72; }
+ul.cols { columns: 2 280px; column-gap: 28px; } ul.cols li { break-inside: avoid; margin-bottom: 6px; }
+@media (max-width: 800px) { .watr { grid-template-columns: 1fr; } }
+
+/* The day, as tabs */
+.tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 16px; }
+.tabs button { padding: 10px 14px; border-radius: 12px; border: 1px solid var(--line); background: var(--card); color: inherit; text-align: left; line-height: 1.2; }
+.tabs button b { display: block; font-size: 15.5px; } .tabs button span { font-size: 12.5px; color: var(--sub); }
+.tabs button[aria-selected="true"] { background: var(--gold); color: var(--night); border-color: var(--gold); }
+.tabs button[aria-selected="true"] span { color: #4a3f14; }
+.daypanel { margin-top: 18px; display: grid; gap: 14px; }
+.daypanel > * { min-width: 0; }
+.daypanel h3 { font-size: clamp(22px, 3.2vw, 28px); }
+.daypanel .pitch { font-size: 16px; max-width: 74ch; margin-top: -6px; }
+.daypanel .nf { grid-template-columns: repeat(4, 1fr); }
+.daypanel .gc { display: grid; gap: 8px; }
+.daypanel .gc p { font-size: 14.5px; padding-left: 10px; border-left: 3px solid var(--good-bd); }
+.daypanel .gc p.catch { border-left-color: var(--warn-bd); }
+.daypanel .lanes { margin-top: 0; }
+.blk.boat { background: var(--sea); }
+@media (max-width: 700px) { .daypanel .nf { grid-template-columns: repeat(2, 1fr); } .tabs button { flex: 1 1 46%; } }
+
+/* Ways to Watr: cards in a sideways row at every width, like the acts */
+#ways .ways.swipe { display: flex; align-items: flex-start; overflow-x: auto; scroll-snap-type: x proximity; gap: 14px; padding-bottom: 10px; scrollbar-width: thin; margin-top: 0; }
+#ways .ways.swipe > .way { flex: 0 0 320px; scroll-snap-align: start; scroll-margin-top: 130px; outline: 3px solid transparent; transition: outline-color .3s; }
+#ways .way.flash { outline-color: var(--gold); }
+.way .op { color: var(--sub); font-size: 14px; margin-top: -6px; }
+.way .price b { font-size: 26px; }
+#ways .grp, #night .grp { margin-top: 26px; }
+@media (max-width: 700px) { #ways .ways.swipe > .way { flex: 0 0 86%; } }
+
+/* Fort Lauderdale night: minutes from the house on every card */
+.mins { display: inline-flex; align-items: center; gap: 4px; padding: 4px 9px; border-radius: 999px; font-size: 12.5px; font-weight: 750; border: 1px solid var(--mute-bd); background: #0c1a2b; color: #fff; }
+.mins svg { width: 14px; height: 14px; }
+.mins.near { background: #0f5c49; border-color: #1f8a6f; } .mins.mid { background: #7a5a12; border-color: #b08a2c; } .mins.far { background: #46505c; }
+#night .filters { position: sticky; top: 0; z-index: 4; background: #0a1522; padding: 10px 0; margin: 14px 0 0; }
+#night .filters button { font-size: 13.5px; padding: 7px 12px; }
+
+/* Boat cards: one sideways row per group at every width, so the page is a few screens long instead of thirty */
+@media (min-width: 701px) {
+  #boats .grid.swipe { display: flex; align-items: flex-start; overflow-x: auto; scroll-snap-type: x proximity; gap: 16px; padding-bottom: 12px; scrollbar-width: thin; }
+  #boats .grid.swipe > .card { flex: 0 0 340px; scroll-snap-align: start; }
+  #boats .grid.swipe > .card[hidden] { display: none; }
+  #boats .grp.cards > h3::after { content: "scroll sideways →"; margin-left: auto; white-space: nowrap; font: 600 12.5px/1 -apple-system, Arial, sans-serif; color: var(--sub); letter-spacing: 0; }
+}
+
+.waynotes { list-style: none; padding: 0; margin: 18px 0 0; display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+.waynotes li { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; font-size: 14.5px; line-height: 1.45; }
+.waynotes li b { display: block; margin-bottom: 3px; color: var(--gold); }
+
+.seaday .bar span.far { background: transparent; border: 2px solid #8da1a6; box-sizing: border-box; }
+.seaday.warn .bar span.far { border-color: #cf8a1c; background: transparent; } .seaday.bad .bar span.far { border-color: #b3261e; background: transparent; }
+.seaday .bar { width: 34px; }
+@media (max-width: 700px) { .seaday small { display: block; font-size: 10.5px; } .seaday small + small { display: none; } }
+
+/* A whole group that starts closed, and phone-width trims for the New Year's Eve page */
+details.grpfold { margin-top: 14px; } details.grpfold[hidden] { display: none; }
+details.grpfold > .in > .grp { margin-top: 4px; }
+details.fold .waynotes { margin-top: 0; }
+@media (max-width: 700px) {
+  .wopts { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 12px; padding: 0 4vw 8px 0; margin-right: -4vw; scrollbar-width: none; align-items: flex-start; }
+  .wopts::-webkit-scrollbar { display: none; }
+  .wopts > .wopt { flex: 0 0 84%; scroll-snap-align: start; }
+  h3.sub::after { content: " · swipe →"; font: 600 12px/1 -apple-system, Arial, sans-serif; color: var(--sub); }
+  .watr .wbody .facts li { font-size: 14px; }
+  .hero-points li { font-size: 15px; }
+}
+
+#night h3.sub::after { content: none; }
+#night .lanes .lane-axis, #night .lanes .lane { grid-template-columns: 112px 1fr; }
+#night .lanes .lane .trk { height: 34px; } #night .lanes .blk { font-size: 11.5px; }
+#night .lanes .inner { min-width: 760px; }
+@media (max-width: 700px) { #night .lanes .inner { min-width: 600px; } #night .lanes .lane-axis, #night .lanes .lane { grid-template-columns: 98px 1fr; } }
+/* A folded group must not push the page wider than the phone when it opens */
+details.grpfold > .in { display: block; }
+details.grpfold > .in > .grp { min-width: 0; }
+details.grpfold .swipe { margin-right: 0; padding-right: 0; }
+
+/* A comparison of four or more: side by side on a wide screen, one card each on a phone */
+.vsstack { display: none; }
+@media (max-width: 700px) {
+  .vs.many { display: none; }
+  .vsstack { display: grid; gap: 10px; margin-top: 16px; }
+  .vscard { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; }
+  .vscard h4 { margin: 0 0 8px; font: 700 16px/1.25 -apple-system, Arial, sans-serif; color: var(--gold); }
+  .vscard dl { margin: 0; display: grid; grid-template-columns: 96px 1fr; gap: 6px 10px; font-size: 14px; line-height: 1.4; }
+  .vscard dt { font: 700 10.5px/1.35 -apple-system, Arial, sans-serif; letter-spacing: .05em; text-transform: uppercase; color: var(--sub); padding-top: 2px; }
+  .vscard dd { margin: 0; } .vscard dd b { color: var(--teal-dark); }
+}
+
+.plainlist { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; font-size: 14.5px; line-height: 1.45; }
+.plainlist li { padding: 8px 0; border-bottom: 1px solid var(--line); } .plainlist li:last-child { border-bottom: 0; }
+
+/* Round 3, after the cold reads */
+.waynotes.open { margin-top: 16px; }
+.daynotes { list-style: none; margin: 14px 0 4px; padding: 0; display: grid; gap: 8px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); font-size: 14.5px; line-height: 1.45; }
+.daynotes li { border-left: 3px solid var(--gold); padding: 2px 0 2px 12px; }
+.plainlist.tight { margin-top: 8px; } .plainlist.tight li { padding: 6px 0; }
+h3.sub.nohint::after { content: none; }
+p.skip { margin: 18px 0 0; }
+.cnt .grpcnt { font: inherit; }
+
+.todaytbl { margin-top: 12px; } .todaytbl td b.p { white-space: nowrap; }
+/* The first screen now carries longer answers: keep the photo dark enough behind them */
+.hero::after { background: linear-gradient(180deg, rgba(8,24,36,.30) 0%, rgba(8,24,36,.46) 32%, rgba(8,24,36,.86) 100%); }
+.night .hero::after { background: linear-gradient(180deg, rgba(6,12,24,.35) 0%, rgba(6,12,24,.5) 32%, rgba(6,12,24,.92) 100%); }
+@media (max-width: 700px) {
+  .hero::after { background: linear-gradient(180deg, rgba(8,24,36,.42) 0%, rgba(8,24,36,.68) 22%, rgba(8,24,36,.9) 100%); }
+  .night .hero::after { background: linear-gradient(180deg, rgba(6,12,24,.45) 0%, rgba(6,12,24,.7) 22%, rgba(6,12,24,.94) 100%); }
 }

@@ -1,5 +1,5 @@
-import { $, esc, icon, chip, hero, dayStrip, photoStrip, photoButton, lanes, fold, secFold, wireFolds, sourceList, wirePhotos, header, footer } from '../ui.js?v=c1'
-import { HERO, WAYS, PROOF, GETS, SPA, NIGHT, FITS, AMENITIES, DAYS2, WORK, WALK, REVIEWS, OTHERS, COVERAGE, CHECKED } from '../data/marriott.js?v=c1'
+import { $, esc, icon, chip, hero, dayStrip, photoStrip, photoButton, lanes, fold, secFold, wireFolds, sourceList, wirePhotos, header, footer } from '../ui.js?v=d1'
+import { HERO, WAYS, PROOF, GETS, SPA, NIGHT, FITS, AMENITIES, DAYS2, WORK, WALK, REVIEWS, OTHERS, COVERAGE, CHECKED } from '../data/marriott.js?v=d1'
 
 const priceTable = (head, rows) => `<table><thead><tr><th>${esc(head)}</th><th>Price</th></tr></thead><tbody>${rows.map(r => `<tr><td>${r.what}${r.note ? `<br><span class="read">${r.note}</span>` : ''}</td><td>${esc(r.price)}</td></tr>`).join('')}</tbody></table>`
 const bullets = items => `<ul class="facts" style="margin-top:12px">${items.map(t => `<li>${icon('check')}<span>${t}</span></li>`).join('')}</ul>`
@@ -54,7 +54,7 @@ function render() {
   ${secFold('reviews', REVIEWS.title, REVIEWS.line, `<div class="rules" style="margin-top:0">${qa(REVIEWS.points)}</div>`)}
 
   ${secFold('table', OTHERS.title, `${OTHERS.rows.length} hotels, nearest first, with the days each pool pass was on sale`, `<p class="kicker">${OTHERS.line}</p>
-    <div class="cmp wide stack"><table><thead><tr><th>Hotel</th><th>${esc(OTHERS.priceHead)}</th><th>Mon 28 to Fri 1</th><th>Pass includes</th><th>Catch</th><th></th></tr></thead><tbody>${others}</tbody></table></div>`)}
+    <div class="cmp wide stack"><table><thead><tr><th>Hotel</th><th>${esc(OTHERS.priceHead)}</th><th>Tue 29 to Fri 1</th><th>Pass includes</th><th>Catch</th><th></th></tr></thead><tbody>${others}</tbody></table></div>`)}
 
   <section class="block" id="checked"><div class="wrap"><h2>What was checked</h2>
     ${fold('Searched: ' + esc(COVERAGE.searchedLine), `<ul>${COVERAGE.searched.map(s => `<li>${s}</li>`).join('')}</ul>`)}
