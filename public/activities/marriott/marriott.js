@@ -54,7 +54,7 @@ function render() {
   ${secFold('reviews', REVIEWS.title, REVIEWS.line, `<div class="rules" style="margin-top:0">${qa(REVIEWS.points)}</div>`)}
 
   ${secFold('table', OTHERS.title, `${OTHERS.rows.length} hotels, nearest first, with the days each pool pass was on sale`, `<p class="kicker">${OTHERS.line}</p>
-    <div class="cmp wide stack"><table><thead><tr><th>Hotel</th><th>${esc(OTHERS.priceHead)}</th><th>Mon 28 to Fri 1</th><th>Pass includes</th><th>Catch</th><th></th></tr></thead><tbody>${others}</tbody></table></div>`)}
+    <div class="cmp wide stack"><table><thead><tr><th>Hotel</th><th>${esc(OTHERS.priceHead)}</th><th>Tue 29 to Fri 1</th><th>Pass includes</th><th>Catch</th><th></th></tr></thead><tbody>${others}</tbody></table></div>`)}
 
   <section class="block" id="checked"><div class="wrap"><h2>What was checked</h2>
     ${fold('Searched: ' + esc(COVERAGE.searchedLine), `<ul>${COVERAGE.searched.map(s => `<li>${s}</li>`).join('')}</ul>`)}

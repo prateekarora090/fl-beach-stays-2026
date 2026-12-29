@@ -6,10 +6,10 @@ export const PLAN = {
  "frame": "Thursday in two parts: Miami by day for Watr, then Fort Lauderdale for fireworks, a show for our parents and the party.",
  "points": [
   "<b>Watr at 6 pm:</b> cannot be booked for ten online. Five places were left, at $275 a head, with fish and beef at every course. Leaving at 4 to 5 pm is too late for it by train: the 4:15 train means leaving the house at 3:35",
-  "<b>Lunch at Watr:</b> its booking page offers tables for five from 11:00 to 2:30, and everyone is home by 3:45. Its Google listing shows it opening at 6 pm that day, so only a confirmed booking settles it",
-  "<b>A private boat from Fort Lauderdale:</b> not settled. No owner has agreed to leave us in Miami Beach and no dock has agreed to take the boat. If both do: about $1,540 to $1,940 for an open 27 ft boat, or $2,160 to $2,960 for a yacht with a cabin, plus about $100 to land. That pays for eight hours, because the boat also has to come home. 3 to 4 hours down, and back by train. It would be the yacht day and the ride in one",
+  "<b>Lunch at Watr:</b> its booking page offers tables for five from 11:00 to 2:30. With a noon table everyone is home at about 3:45. Its Google listing shows it opening at 6 pm that day, so only a confirmed booking settles it",
+  "<b>A private boat from Fort Lauderdale:</b> not settled. No owner has agreed to leave us in Miami Beach and no dock has agreed to take the boat. Two boats sell a Miami trip in writing: an open 27 ft boat at about $1,540 before the booking site’s fee ($1,940 direct, with fees) and a 50 ft yacht at about $2,430 with the fee. The yacht from our earlier page is about $2,960. That buys eight hours, because the boat also has to come home, plus about $100 to land. 3 to 4 hours down, and back by train. It would be the yacht day and the ride in one",
   "<b>A private boat in Miami:</b> a two hour cruise on the bay that starts and ends across the street from Watr, $587 with a tip before the booking site’s fee, bookable online. Getting there is car, train and car, about 1 h 45. It is a cruise, not a ride to Miami",
-  "<b>The night in Fort Lauderdale:</b> fireworks are only at midnight, downtown, standing in a big crowd. Seated for our parents: a mentalist at 8 pm, a magician at 6:00 or 8:30, a Shah Rukh Khan film at 6:10. Two Bollywood dinners and deadmau5 are 19 to 40 minutes from the house. After the 6 pm dinner only the late ones are left"
+  "<b>The night in Fort Lauderdale:</b> fireworks downtown at midnight, about five minutes, in the city’s contract but not on its flyer, standing in a big crowd. Seated for our parents: a mentalist at 8 pm, 8 minutes away; a Shah Rukh Khan film at 6:10, 14 minutes; a magician at 6:00 or 8:30 in Boca Raton, 32 minutes. deadmau5 is 19 minutes away, and the two Bollywood dinners 22 to 40 and 35 to 55 minutes in evening traffic. After the 6 pm dinner only the late ones are left"
  ],
  "photo": {
   "src": "../photos/nye3/watr-sunset.webp",
@@ -513,7 +513,7 @@ export const PLAN = {
         "label": "Private boat on the bay"
        },
        {
-        "from": 12.1,
+        "from": 12.5,
         "to": 13.6,
         "kind": "eat",
         "label": "Lunch at Watr"
@@ -571,12 +571,12 @@ export const PLAN = {
      "line": "2 minutes from the listed address. Five lifts go up to the 18th floor."
     },
     {
-     "t": "12:15 pm",
+     "t": "12:30 pm",
      "title": "Lunch at Watr",
-     "line": "Two tables of five; the booking page offers every half hour but 1:00 pm.",
+     "line": "Two tables of five. Book the 12:30 tables, not noon: the boat docks at noon. That leaves about an hour at the table before the car at 1:35.",
      "book": {
       "status": "sale",
-      "label": "Tables for five offered at noon and 12:30 pm",
+      "label": "Tables for five offered at 12:30 pm",
       "url": "https://www.sevenrooms.com/explore/watrmiamibeach/reservations/create/search?date=2026-12-31"
      }
     },
@@ -709,7 +709,7 @@ export const PLAN = {
     {
      "t": "1:00 to 1:30",
      "title": "Land in Miami Beach",
-     "line": "The one dock with a published drop-off price is the Mondrian’s on West Avenue: $100 plus tax for a 40 to 60 ft boat, by reservation. No outside yacht can reach the docks beside the 1 Hotel: the bridges on that creek are 12 ft high.",
+     "line": "The one published drop-off price is $100 plus tax at the Mondrian’s dock on West Avenue, by reservation, and it is for boats of 40 to 60 ft; no price was found for a 27 ft boat. Tall yachts cannot pass the 12 ft bridges to the docks beside the 1 Hotel. Whether a low 27 ft boat could land there was not found out.",
      "book": {
       "status": "ask",
       "label": "Whether it takes a charter boat that day must be asked",
@@ -747,13 +747,13 @@ export const PLAN = {
      }
     }
    ],
-   "cost": "The boat: about $1,540 to $2,430 for the eight hours a drop-off needs, on the two boats that sell a Miami trip in writing, plus a landing fee of about $100. Lunch, and $211 for the train home.",
+   "cost": "The boat, on the two that sell a Miami trip in writing, for the eight hours a drop-off needs: about $1,540 before the booking site’s fee ($1,940 direct, with fees) for the open 27 ft boat, and about $2,430 with the fee for the 50 ft yacht. Plus a landing fee of about $100, lunch, and $211 for the train home.",
    "catch": "No owner has agreed to leave us in Miami, and no dock there has agreed to take the boat. To make the 6:00 dinner by boat instead, the boat would have to leave by 1 pm. Coming home by boat as well would be 3 to 4 hours more after lunch, home about 8 pm in the dark, and well over the eight hours priced; after the 6:00 dinner it is not allowed, because Miami Beach bars charter boats from its marina after 7 pm. Coming home at 5:45 misses the scooter collection."
   }
  ],
  "ways": {
   "title": "Every way to get ten of us to Watr",
-  "line": "Private boats from Fort Lauderdale cost about $1,540 to $2,430 for the eight hours a drop-off needs, against $3,000. No owner prices a one-way trip, and on Thursday they must take the slow sheltered route. On the Miami side a private boat is a two hour cruise on the bay, from about $207 on the Miami River (the owner must confirm the date) to $587 across the street from Watr (bookable online).",
+  "line": "Two boats from Fort Lauderdale sell a Miami trip in writing, for the eight hours a drop-off needs: about $1,540 before the booking site’s fee ($1,940 direct, with fees) and about $2,430 with the fee, against about $2,960 for the yacht on our earlier page. All are sold as round trips, no owner has agreed to a drop-off, and on Thursday they must take the slow sheltered route. On the Miami side a private boat is a two hour cruise on the bay, from about $207 on the Miami River (the owner must confirm the date) to $587 across the street from Watr (bookable online).",
   "compare": {
    "heads": [
     "Train and a car",
@@ -785,7 +785,7 @@ export const PLAN = {
      "cells": [
       "<b>$119 to $211</b> one way. Car rides not priced",
       "The train, plus <b>$587</b> for 2 hours on the boat with a tip, before the booking site’s fee",
-      "<b>About $1,540 to $2,430</b> for the 8 hours a drop-off needs, with a tip, plus about $100 to land",
+      "<b>About $1,540 to $2,430</b> on the two boats that sell a Miami trip, for the 8 hours a drop-off needs, with a tip, plus about $100 to land. Sold as round trips only",
       "Two cars, or a shuttle at $200 each way"
      ]
     },
@@ -793,7 +793,7 @@ export const PLAN = {
      "label": "Leave the house",
      "cells": [
       "10:00 am for lunch at noon · 3:35 pm for the 6:00 dinner",
-      "8:00 am for the boat at 10 and lunch at noon",
+      "8:00 am for the boat at 10 and lunch at 12:30",
       "9:15 am for lunch at 2:00 · 12:45 pm for the 6:00 dinner",
       "An hour and a half before the table"
      ]
@@ -810,7 +810,7 @@ export const PLAN = {
    ]
   },
   "callouts": [
-   "<b>Can the yacht day be the trip to Miami?</b> On Thursday, yes, by the slow sheltered route: 3 to 4 hours down, if an owner agrees to leave us there (the fourth plan above). By the ocean, about 2 hours, only on Tuesday, the day with the lowest waves: for scale, a 40 ft yacht that could be booked online for Tuesday was $1,400 for 8 hours with captain and fuel, before a tip, and whether its owner would run to Miami Beach would have to be asked that morning. Wednesday’s open-water forecast is 4 to 6 ft.",
+   "<b>Can the yacht day be the trip to Miami?</b> Not settled. On Thursday it could be, by the slow sheltered route, 3 to 4 hours down, but only if an owner agrees to leave us there and a Miami Beach dock agrees to take the boat (the fourth plan above); neither has been asked. By the ocean, about 1 h 40 to 2 hours, only on Tuesday, the day with the lowest waves: for scale, a 40 ft yacht that could be booked online for Tuesday was $1,400 for 8 hours with captain and fuel, before a tip, and whether its owner would run to Miami Beach would have to be asked that morning. Wednesday’s open-water forecast is 4 to 6 ft.",
    "<b>Is a one-way trip sold anywhere?</b> No boat from Fort Lauderdale prices one. One company there invites a call “if you want to be dropped off somewhere along the route” (the 27 ft Four Winns below). One app sells a one-way crossing from Hollywood for $1,057 on two boats, but says it has not opened. In Miami three companies sell rides from one dock to another across the bay, from $250."
   ],
   "trains": {
@@ -823,14 +823,14 @@ export const PLAN = {
   },
   "notesTitle": "Why Thursday’s boat is slow, the 7 pm rule, and how the prices were made comparable",
   "notes": [
-   "<b>Why Thursday’s boat takes the inside route.</b> The forecast for open water on Dec 31 is waves of 5 to 7 ft, now and then 9, with wind of 17 to 23 mph; even close to the beach it is 3 to 4 ft. By the ocean the trip would be about 1 h 40 min. Inside it is 25 to 28 miles, three quarters of it at idle or slow speed by law. <a href=\"https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/am/amz651.txt\" target=\"_blank\" rel=\"noopener\">The marine forecast ↗</a>",
-   "<b>The 7 pm rule.</b> Miami Beach bars charter boats from landing or boarding passengers at its public marina from 7 pm to 7 am, and from leaving a private dock after 7 pm (sections 82-72 and 66-116 of the city code as it stands; older articles still say 9 pm). So no hired boat can bring us home that night, and a sunset cruise has to be back at the dock by 7. <a href=\"https://library.municode.com/fl/miami_beach/codes/code_of_ordinances?nodeId=SPAGEOR_CH82PUPR\" target=\"_blank\" rel=\"noopener\">The city code ↗</a>",
+   "<b>Why Thursday’s boat takes the inside route.</b> The forecast for open water on Dec 31 is waves of 5 to 7 ft, now and then 9, with wind of 17 to 23 mph; even close to the beach it is 3 to 4 ft. By the ocean the trip would be about 1 h 40 to 2 hours. Inside it is 25 to 28 miles, three quarters of it at idle or slow speed by law. <a href=\"https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/am/amz651.txt\" target=\"_blank\" rel=\"noopener\">The marine forecast ↗</a>",
+   "<b>The 7 pm rule.</b> Miami Beach bars charter boats from landing or boarding passengers at its public marina from 7 pm to 7 am, and from leaving a private dock after 7 pm (sections 82-72 and 66-116 of the city code as it stands; older articles still say 9 pm). So no hired boat can leave Miami Beach with us after 7 pm, and a sunset cruise has to be back at the dock by 7. <a href=\"https://library.municode.com/fl/miami_beach/codes/code_of_ordinances?nodeId=SPAGEOR_CH82PUPR\" target=\"_blank\" rel=\"noopener\">The city code ↗</a>",
    "<b>How the prices were made comparable.</b> Each is the owner’s price for the hours, the captain if charged apart, fuel as the listing states it and a 15% tip, before the booking site’s own fee, which shows only at checkout. A “+” after a price means the captain or the fuel is extra and not counted. 8 hours are counted from Fort Lauderdale (down, and the boat’s empty run home), 6 from Hollywood, 4 from Haulover; where a boat sells only a shorter trip, the line says how many hours the price is for. Where a booking site’s fee could be read, on GetMyBoat, it added about 14%.",
    "<b>What gets signed.</b> Most yachts for 12 or 13 guests are let as a rental of the boat with the captain hired alongside, which is how they may carry more than six paying guests. One of us signs as the hirer. What that means for insurance was not read."
   ],
   "saidTitle": "What boaters say about the run to Miami, from 35 forum threads and pages",
   "said": [
-   "<b>Time on the sheltered route.</b> People who run it report 2 to 3 hours in a fast boat and 4 h 15 min in a slow cruiser. Our 3 to 3½ hours sits in between. <a href=\"https://www.thehulltruth.com/boating-forum/1158402-miami-ft-lauderdale-icw.html\" target=\"_blank\" rel=\"noopener\">The Hull Truth ↗</a>",
+   "<b>Time on the sheltered route.</b> People who run it report 2 to 3 hours in a fast boat and 4 h 15 min in a slow cruiser. Our 3 to 4 hours sits in between. <a href=\"https://www.thehulltruth.com/boating-forum/1158402-miami-ft-lauderdale-icw.html\" target=\"_blank\" rel=\"noopener\">The Hull Truth ↗</a>",
    "<b>A fast boat gains little.</b> Boats must go slowly on most of the route, and winter adds manatee slow zones in Broward from mid November to the end of March.",
    "<b>Bridges.</b> One regular in a boat tall enough to need openings: a third are hit on time, a third cost a few minutes, a third nearly half an hour. A low boat passes under most. <a href=\"https://www.cruisersforum.com/forums/f19/so-whats-the-logic-to-the-icw-bridges-between-miami-and-fort-lauderdale-148401.html\" target=\"_blank\" rel=\"noopener\">Cruisers Forum ↗</a>",
    "<b>Ocean or inside.</b> On a calm day one fast open boat did the ocean side in 45 minutes, and most who have done both prefer it. Passengers on the inside ride liked the houses and the yachts.",
@@ -12899,7 +12899,7 @@ export const PLAN = {
        ],
        [
         "Fares",
-        "$13.23 an adult on the 10:42 am, 12:18 and 1:43 pm trains down and on the 2:05 and 2:45 pm and the evening trains back; $23.43 on the others"
+        "$13.23 or $23.43 an adult, depending on the train"
        ],
        [
         "Gaps",
@@ -12993,7 +12993,7 @@ export const FLL = {
  "line": "Everything on in Fort Lauderdale and the towns around it on Dec 31: fireworks first, then seated shows, the Bollywood nights and the parties. The number on each card is the drive from the house on clear roads. Read again on Monday night, except the two older evenings and the restaurant tables in the folds, which are from Sunday.",
  "after": [
   "<b>After lunch at Watr</b> (home about 3:45 pm): everything below is possible.",
-  "<b>After the 6 pm dinner at Watr</b> (back at the Fort Lauderdale station at 9:18 pm): the shows that start between 6 and 8:30 pm, the film, the lights boats and the children’s countdowns are over. Still on: the downtown street party and its midnight fireworks, 11 minutes on foot from the station; the 10 pm shows; both Bollywood nights, if they take late arrivals, which neither states; and the parties. The filter “Still on after 9:30 pm” shows only those.",
+  "<b>After the 6 pm dinner at Watr</b> (back at the Fort Lauderdale station at 9:18 pm): the shows that start between 6 and 8:30 pm, the film, the lights boats and the children’s countdowns are over. Still on: the downtown street party and its midnight fireworks, 11 minutes on foot from the station; the 10 pm shows; the Grateful Dead concert at The Parker, which starts at 9 and runs past midnight; the Mai-Kai’s 9 pm seating, which runs to 1 am, and both Bollywood nights, if they take late arrivals, which none of the three states; and the parties. The filter “Still on after 9:30 pm” shows only those.",
   "<b>On foot that evening:</b> the rental company collects the two mobility scooters from the house between 4 and 5 pm on Thursday. The filter “With a seat” shows the options where everyone sits down."
  ],
  "babyTitle": "Taking the baby home and coming back",
@@ -16605,7 +16605,7 @@ export const TOP = {
  ],
  "miamiTitle": "If the night stays in Miami instead",
  "miamiSub": "16 named acts, four whole nights, dinner near the station and 166 more parties, as read on Sunday",
- "miamiLine": "Four Miami nights from Sunday’s page. They start from the house and do not include Watr. Prices and tickets were read on Sun Dec 27 and have not been read again."
+ "miamiLine": "Four Miami nights from Sunday’s page. They start from the house and do not include Watr. Prices and tickets were read on Sun Dec 27; only the price of the Bollywood night at Mango’s was read again on Monday."
 }
 export const ACTS = [
  {
@@ -17803,7 +17803,7 @@ export const NIGHTS = [
   "id": "miami-yacht",
   "n": "3",
   "title": "To Miami by private yacht, home by train",
-  "pitch": "A 55 foot yacht with a captain takes us down the sheltered waterway behind the beaches in 3 to 4 hours and lets us off beside Bayfront Park. Then dinner at Casa Gianna, the free Afrojack concert and the train home.",
+  "pitch": "Only if the owner agrees: a 55 foot yacht with a captain would take us down the sheltered waterway in 3 to 4 hours and leave us beside Bayfront Park. The listing sells round trips only, and nobody has asked. Then dinner at Casa Gianna, the free Afrojack concert and the train home.",
   "cover": {
    "src": "../photos/nye2/yacht-searay-2.webp",
    "alt": "The 55 ft Sea Ray that could be booked for Dec 31, in the owner's photo",
@@ -23203,7 +23203,7 @@ export const COVERAGE = {
  ],
  "notLine": "nobody was phoned or messaged, so every “must be asked” is still open",
  "not": [
-  "Nobody was phoned or messaged. Still open because of that: whether any boat owner will leave us in Miami Beach and at what price, whether a Miami Beach dock will take the boat, the Dec 31 date at three of the four boat companies by the hotel, whether Watr serves lunch on Dec 31 and a vegetarian set dinner, whether the Lauderhill party admits a one-year-old, and the Mai-Kai, which books only by phone.",
+  "Nobody was phoned or messaged. Still open because of that: whether any boat owner will leave us in Miami Beach and at what price, whether a Miami Beach dock will take the boat, the Dec 31 date at two of the four boat companies by the hotel, whether Watr serves lunch on Dec 31 and a vegetarian set dinner, whether the Lauderhill party admits a one-year-old, and the Mai-Kai, which books only by phone.",
   "The booking sites’ own fees on Boatsetter show only at checkout, which was not opened. GetMyBoat’s are included where shown.",
   "On GetMyBoat in Miami, 390 of 1,027 boats were priced for Dec 31; the other 637 were searched by their wording only, because most need four hours or cost more than about $1,300 for the shortest trip. 178 Sailo boats docked in Miami and 32 Boatsetter boats at Haulover were seen in lists and not opened.",
   "GetMyBoat, Samboat and YachtLife show nearly every boat as open on Dec 31, which says little: those lines are marked “owner must confirm”. Only an online booking button or a dated slot counts as bookable here.",

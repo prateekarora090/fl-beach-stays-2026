@@ -25,10 +25,10 @@ export const HERO = {
  "driveLine": "The law is easier than the rental desks. Here is each, in plain words.",
  "points": [
   "On the ocean: yes. 60 boats are sold as ocean trips and 45 more go if asked. Tuesday Dec 29 has the lowest waves: about 2 ft near the beach, 2 to 4 ft farther out",
-  "On Tuesday, for all ten: the reef boat at 10 am or 2 pm, $554; the sailing catamaran at noon or 4:30 pm, $1,007, booked online by 11 am or 3:30 pm; the open speedboat at 1 or 3 pm, about $301 with its required tip",
-  "With the baby and our parents: Tuesday is the gentlest day, but some people do get seasick. The catamaran has toilets and shade and asks you to bring a baby life jacket; the reef boat sits still for an hour and rocks; the speedboat is fast and open",
-  "With a captain on the sheltered waterway: $399 to $469 for 2 hours, all ten, tip extra",
-  "Driving yourselves: Florida asks for no licence, but the one company that allows the ocean asks for a driver’s licence and three years of boating"
+  "On Tuesday, for all ten: the reef boat, 2 hours, at 10 am or 2 pm, $554; the open speedboat, 1 hour, at 1 pm, about $301 with its required tip (the company’s own FAQ calls its 3 pm ride a waterway cruise); the sailing catamaran, $1,007, at noon (book by 11 am; nobody else had booked, and it needs a minimum number to sail) or at 4:30 pm (book by 3:30 pm)",
+  "With the baby and our parents: Tuesday is the gentlest day, but some people do get seasick. The catamaran has two toilets and shade and its crew helps people board, but it is not wheelchair accessible; bring a baby life jacket. The reef boat has a toilet and shade, and rocks while it sits over the reef for an hour. The speedboat is fast, open to the wind and takes no scooters",
+  "With a captain on the sheltered waterway, 2 hours, all ten, tip extra: $399 or $469. Their Tuesday times were seen on Sunday (9 am, 2 pm or 7 pm for the first, 9 am for the second), so check they are still open",
+  "Driving yourselves: Florida asks for no driver’s licence, but whoever signs, if born in 1988 or later, needs its online boating certificate, and the one company that allows the ocean asks for a driver’s licence and three years of boating"
  ]
 }
 export const OCEAN = {
@@ -113,7 +113,7 @@ export const OCEAN = {
    {
     "what": "Open speedboat, up to 30 mph",
     "note": "Sea Rocket · fast and open to the wind, with no scooters on board. One hour in all, and the seller does not say how many minutes are on the ocean; its own FAQ describes the 3 pm run as a waterway cruise, so ask. Life jackets for children are provided",
-    "when": "1 pm (98 seats) or 3 pm (122 seats), 1 hour",
+    "when": "1 pm (98 seats), 1 hour; a 3 pm run too (122 seats)",
     "price": "$301",
     "priceNote": "all ten: $267 with estimated tax and fees, and the 15% tip that groups of six or more must pay on the day",
     "where": "Bahia Mar, 17 minutes on foot",
@@ -121,7 +121,7 @@ export const OCEAN = {
    },
    {
     "what": "Sailing catamaran, sunset sail",
-    "note": "Spirit of Lauderdale · 34 seats left, so others have booked. Bring a baby life jacket. The one ocean trip after a working day",
+    "note": "Spirit of Lauderdale · 34 seats left, so others have booked. Bring a baby life jacket. Two toilets and a shaded lounge",
     "when": "4:30 to 6:30 pm · book by 3:30 pm",
     "price": "$1,007",
     "priceNote": "nine adults with tax and fees; baby free",
@@ -140,10 +140,10 @@ export const OCEAN = {
    {
     "private": true,
     "what": "Private 38 ft Axopar, ocean if asked",
-    "note": "Baymingo · “offshore capable” on this boat’s own page, at the captain’s say on the day; the company’s general rules page says no boat goes offshore",
+    "note": "Baymingo · “offshore capable” on this boat’s own page, at the captain’s say on the day; the company keeps its other boats inside. Price read on Sunday",
     "when": "Any hour from 8 am to 7 pm",
-    "price": "$457",
-    "priceNote": "one hour, taxes, fuel and captain included, before a tip; longer trips cost more",
+    "price": "$871",
+    "priceNote": "2 hours, about 70 minutes of it at sea; taxes, fuel and captain included, before a tip. One hour ($457) is too short to reach the ocean",
     "where": "1520 SE 15th St, 4 to 8 minutes by car; a reseller gives a second dock, so confirm at booking",
     "url": "https://fareharbor.com/embeds/book/baymingo/items/707241/calendar/2026/12/?full-items=yes"
    },
@@ -160,7 +160,7 @@ export const OCEAN = {
    {
     "private": true,
     "what": "Private 50 ft Fairline yacht, ocean if asked",
-    "note": "On Boatsetter · the same boat is $1,450 for 4 hours at Flamingo, with five start times",
+    "note": "On Boatsetter · what looks like the same boat is $1,450 for 4 hours at Flamingo, with five start times",
     "when": "Could be booked online for Tuesday when read at 12:50 am",
     "price": "$849",
     "priceNote": "2 hours with captain and fuel, before a tip and Boatsetter’s fee · 4 hours $1,099 · 8 hours $1,799",
@@ -209,7 +209,7 @@ export const OCEAN = {
    }
   ],
   "privateLine": "message the owner or company about the ocean before paying, because several give no refund if the captain stays inside, and a reply the same day is not certain. Out through the inlet and back is about 50 minutes, so two hours gives about 70 minutes at sea.",
-  "after": "The 5 pm Sea Rocket sunset boat (99 seats, $337 for ten) goes out only if the sea allows; its own pages disagree about that. More private boats that will go out if asked are under “The boats” below."
+  "after": "Later on Tuesday: the 5 pm Sea Rocket sunset boat (99 seats, about $380 for ten with its required 15% tip) goes out only if the sea allows; its own pages disagree about that. More private boats that will go out if asked are under “The boats” below."
  },
  "seasSrc": {
   "label": "National Weather Service: coastal waters forecast and the point forecast off the beach, issued Mon Dec 28",
@@ -3786,7 +3786,7 @@ export const BOATS = [
     "8 am to 10 pm"
    ]
   },
-  "time": "2, 3, 4 or 6 hours. Starts every half hour, 8 am to 10 pm, all five days.",
+  "time": "2, 3, 4 or 6 hours. Starts every half hour, 8 am to 10 pm, Tuesday to Friday.",
   "onboard": "Four cabins each with a toilet, air conditioning, shaded lounges front and back, fridge.",
   "access": "Not stated by the operator. One reviewer came with two grandmothers over 70 and five children and says there was plenty of room.",
   "good": "A 17 minute walk from the house, takes all ten, and has cabins and shade for the baby.",
@@ -4171,7 +4171,7 @@ export const BOATS = [
   "operator": "Private owner on Boatsetter",
   "boat": "Sun Tracker Party Barge, 2024",
   "price": "$345",
-  "priceNote": "3 hours for the whole boat with no captain, fuel included, on Dec 28, 29 and 30. $414 on Dec 31 and $411 on Jan 1. Boatsetter’s booking fee shows only at checkout and was not read.",
+  "priceNote": "3 hours for the whole boat with no captain, fuel included, on Dec 29 and 30. $414 on Dec 31 and $411 on Jan 1. Boatsetter’s booking fee shows only at checkout and was not read.",
   "drive": "You drive: the booking form offers “No captain” for a single day. The listing asks for prior boating experience, and anyone born in 1988 or later needs the Florida boating certificate.",
   "guests": "Up to 12, so all ten fit. The booking form accepted 10 passengers.",
   "dock": "Fort Lauderdale, exact dock shown after booking",
@@ -4215,11 +4215,11 @@ export const BOATS = [
     "url": "https://www.boatsetter.com/boats/trmhtxv"
    }
   ],
-  "daysNote": "Instant Book was offered for 10 passengers with no captain on all five days. 3-hour starts were listed every half hour from 8 am to 10 pm.",
+  "daysNote": "Instant Book was offered for 10 passengers with no captain from Tuesday to Friday. 3-hour starts were listed every half hour from 8 am to 10 pm.",
   "time": "3 hours at these prices. The listing also shows 4 hours at $395, 6 at $550 and 8 at $675.",
   "onboard": "Fuel is included. A 2024 Sun Tracker Party Barge with a shade top.",
   "access": "",
-  "good": "The group drives it: all five days could be booked on the spot for ten, with fuel included, and the owner has 4.9 from 30 ratings.",
+  "good": "The group drives it: Tuesday to Friday could be booked on the spot for ten, with fuel included, and the owner has 4.9 from 30 ratings.",
   "more": [
    "Cancellation policy: Flexible, as the listing puts it; cancelling inside 24 hours is not refunded",
    "Charter type: bareboat",
@@ -4352,7 +4352,7 @@ export const BOATS = [
   "time": "2, 4 or 6 hours. Start times are 9 am, 11 am, 1 pm, 1:30 pm and 3 pm.",
   "onboard": "Shade top, stereo, cooler and safety gear. No toilet is mentioned.",
   "access": "Nothing is published on limited mobility.",
-  "good": "A 17 minute walk from the house, with starts open on all five days.",
+  "good": "A 17 minute walk from the house, with starts open from Tuesday to Friday.",
   "more": [
    "Longer: 4 hours $480, 6 hours $564, tax and fee included, fuel extra",
    "A hired captain is arranged by phone; the rate is not published",
@@ -4448,7 +4448,7 @@ export const BOATS = [
   "time": "2, 4 or 6 hours. Start times are 9 am, 11 am, 1 pm, 1:30 pm and 3 pm.",
   "onboard": "Shade top, stereo, cooler and safety gear. No toilet is mentioned.",
   "access": "Nothing is published on limited mobility.",
-  "good": "A 17 minute walk from the house, with three of the five days fully open.",
+  "good": "A 17 minute walk from the house, with most days fully open.",
   "more": [
    "Longer: 4 hours $514, 6 hours $564, tax and fee included, fuel extra",
    "A hired captain is arranged by phone; the rate is not published",
@@ -4719,7 +4719,7 @@ export const BOATS = [
   "time": "2, 4 or 6 hours. Start times are 9 am, 11 am, 1 pm, 1:30 pm and 3 pm.",
   "onboard": "Shade top, stereo, cooler and safety gear. No toilet is mentioned.",
   "access": "Nothing is published on limited mobility.",
-  "good": "17 minutes on foot from the house, and open all five days.",
+  "good": "17 minutes on foot from the house, and open from Tuesday to Friday.",
   "more": [
    "Longer: 4 hours $492, 6 hours $564, tax and fee included, fuel extra",
    "A hired captain is arranged by phone; the rate is not published",
@@ -4820,7 +4820,7 @@ export const BOATS = [
    "22 ft boats at $299 for 2 hours before tax: Coastliner, Callisto, White Pearl",
    "19 ft boats at $290: Mini Star, Casper. Sea Chase console at $359",
    "No public price: Black Pearl, Unsinkable 2 (10 to 12 seats), Calypso, SeaHunt",
-   "White Pearl is sold out Dec 28 and 29; Coastliner on Dec 28; Sea Chase on Dec 29"
+   "White Pearl and Sea Chase are sold out on Dec 29"
   ],
   "catch": "Needs two licensed, experienced drivers, one for each boat.",
   "book": "https://fortlauderdaleboatrentals.com/reserve-your-boat-online/",
@@ -4869,14 +4869,14 @@ export const BOATS = [
   "time": "1 hour. Tue Dec 29 at 1 pm (98 seats) and 3 pm (122 seats); nothing Wed or Thu; Fri Jan 1 at 3 pm (121 seats).",
   "onboard": "Toilet on board. Drinks and light snacks for sale; no outside food or drink.",
   "access": "\"We cannot accommodate wheelchairs or mobility scooters onboard.\" Guests who can walk a short distance may ride.",
-  "good": "17 minutes on foot from the house, and the lowest priced boat trip from Bahia Mar for ten.",
+  "good": "17 minutes on foot from the house, and about $301 for all ten with the required tip.",
   "more": [
    "Adults $24.99, or $19.99 at 65 and over, before tax",
    "Groups of six or more pay at least 15% gratuity on the day",
    "Not on sale Wed Dec 30 or Thu Dec 31",
    "Final sale unless trip protection is bought"
   ],
-  "catch": "Fast ocean ride at up to 30 mph with a baby, and no scooters on board.",
+  "catch": "Fast and open, at up to 30 mph with a baby, and no scooters on board. The company’s own FAQ describes the 3 pm run as a waterway cruise, so ask which run goes out on the ocean.",
   "book": "https://fareharbor.com/embeds/book/searocketftlauderdale/items/537543/calendar/2026/12/?full-items=yes",
   "bookLabel": "Open the booking calendar",
   "read": "seats read again Tue Dec 29, 12:20 am",
@@ -5129,7 +5129,7 @@ export const BOATS = [
   "time": "5 to 6 pm, Tue Dec 29 to Thu Dec 31.",
   "onboard": "Toilet on board. Drinks and light snacks for sale; no outside food or drink.",
   "access": "\"We cannot accommodate wheelchairs or mobility scooters onboard.\" Guests who can walk a short distance may ride.",
-  "good": "A 17 minute walk from the house, with 76 or more seats open each evening through Dec 31.",
+  "good": "17 minutes on foot from the house, with 96 or more seats open each evening through Dec 31.",
   "more": [
    "Adults $29.99, or $24.99 at 65 and over, before tax",
    "Groups of six or more pay at least 15% gratuity on the day",
@@ -5344,7 +5344,7 @@ export const BOATS = [
    "01-01": "unknown"
   },
   "daysNote": "Jan 1 was not opened in the calendar.",
-  "time": "1 hour, at 10 am and 1:30 pm on Dec 28 and 30; 10 am only on Dec 29.",
+  "time": "1 hour, at 10 am and 1:30 pm on Dec 30; 10 am only on Dec 29.",
   "onboard": "Cooler on board. Bring your own food and drinks.",
   "access": "Not wheelchair accessible. A step from a floating dock, then two or three steps down.",
   "good": "A 17 minute walk from the house, and can be bought by the seat.",
@@ -6220,7 +6220,7 @@ export const BOATS = [
   "book": "https://fareharbor.com/embeds/book/baymingo/items/707241/availability/2016767825/book/?full-items=yes",
   "bookLabel": "Open the booking calendar",
   "phone": "786-616-4323",
-  "read": "read Sun Dec 27, 5 to 6 pm",
+  "read": "prices read Sun Dec 27; start times read again Tue Dec 29, 12:20 am",
   "photos": [
    {
     "src": "../photos/yacht/baymingo-axopar-1.webp",
@@ -6493,9 +6493,9 @@ export const BOATS = [
    "12-31": "open",
    "01-01": "open"
   },
-  "time": "90 minutes. All five days show open; start times were not read.",
+  "time": "90 minutes. Tuesday to Friday show open; start times were not read.",
   "onboard": "Bring your own drinks.",
-  "good": "Open on all five days, on the same road as the house.",
+  "good": "Open from Tuesday to Friday, on the same road as the house.",
   "more": [
    "One boat for six is $425, or $408 on Tue Dec 29",
    "5.0 from 8 reviews",
@@ -6555,7 +6555,7 @@ export const BOATS = [
    ]
   },
   "daysNote": "The owner approves each request before it is booked.",
-  "time": "3, 4 or 6 hours. All five days show open.",
+  "time": "3, 4 or 6 hours. Tuesday to Friday show open.",
   "onboard": "Toilet, shower, air conditioning, fridge and paddle boards. Drinks included; no red wine or glass.",
   "good": "Takes all ten, and the price includes captain, fuel and drinks.",
   "more": [
@@ -7401,7 +7401,7 @@ export const BOATS = [
   "access": "Strollers only when 20 or fewer are aboard. Nothing is published on wheelchairs.",
   "good": "A show made for children, with room for all ten on every date.",
   "more": [
-   "Without the pair deal it is $313 before tax (Dec 28 and Jan 1)",
+   "Without the pair deal it is $313 before tax (Jan 1)",
    "A private ship is $975",
    "Refund or new date until 24 hours before",
    "The 11:30 am sailing on Dec 29 has 3 places left"
@@ -7598,7 +7598,7 @@ export const BOATS = [
   "price": "$441",
   "priceNote": "90 minutes, nine adults, baby free; tax not stated",
   "drive": "The crew drives.",
-  "guests": "No sailing has nine adult seats left on any of the five dates.",
+  "guests": "No sailing has nine adult seats left on any date.",
   "dock": "Stop F1, 335 SE 6th Ave, 4.2 mi, 10 min by car",
   "days": {
    "12-28": "sold",
@@ -7615,7 +7615,7 @@ export const BOATS = [
    "A few seats remain at 8:30 pm on Dec 30 and Jan 1 for a smaller group",
    "Non-refundable"
   ],
-  "catch": "Sold out for nine adults on all five dates.",
+  "catch": "Sold out for nine adults on every date.",
   "book": "https://secure.rocket-rez.com/RocketWeb2/9684de8da51b9216",
   "bookLabel": "Open the ticket page",
   "phone": "954-467-6677",
@@ -7867,14 +7867,15 @@ export const BOATS = [
   "more": [
    "3 hours is $1,225 with captain and the group fee",
    "Running fast is $300 an hour extra",
-   "Full refund if cancelled 48 hours ahead"
+   "Full refund if cancelled 48 hours ahead",
+   "What looks like the same boat is on Boatsetter at $849 for 2 hours or $1,099 for 4, with captain and fuel, before a tip and that site’s fee"
   ],
   "catch": "The ocean part is by request, and its page does not say how long the boat stays outside.",
   "book": "https://fareharbor.com/embeds/book/flamingoyachtcharters/items/424511/calendar/2026/12/?full-items=yes",
   "phone": "786-758-7384",
   "tier": "card",
   "wheel": false,
-  "read": "read Mon Dec 28, 11 pm",
+  "read": "read Mon Dec 28, 11 pm; start times again Tue Dec 29, 12:20 am",
   "bookLabel": "Open the booking calendar",
   "sources": [
    {
@@ -9941,7 +9942,7 @@ export const ROWS = [
     "unavailable"
    ]
   },
-  "daysNote": "The booking button reads “Boat currently unavailable” on each of the five days.",
+  "daysNote": "The booking button reads “Boat currently unavailable” on every day.",
   "book": "https://www.boatsetter.com/boats/cmxblnb",
   "bookLabel": "Open on Boatsetter",
   "read": "read Sun Dec 27, 6:30 to 7 pm",
@@ -10276,7 +10277,7 @@ export const ROWS = [
   "operator": "100 Pro Boats and Golf Carts",
   "boat": "Rinker Q3, 23 ft, 200 hp",
   "price": "$327",
-  "priceNote": "2 hours on Dec 28 to 30, all ten, tax, fees and party-size charge included; fuel extra; $440 on Dec 31 and Jan 1",
+  "priceNote": "2 hours on Dec 29 and 30, all ten, tax, fees and party-size charge included; fuel extra; $440 on Dec 31 and Jan 1",
   "drive": "You drive, no driver's licence rule found. Age 21+, and \"a minimum of two years of experience\" with similar boats. Born in 1988 or later needs the Florida boating certificate. Otherwise a captain is $250 for up to 4 hours.",
   "guests": "12, so all ten fit",
   "dock": "904 NE 20th Ave, 4.4 mi, 12 min by car",
@@ -10339,7 +10340,7 @@ export const ROWS = [
   "operator": "100 Pro Boats and Golf Carts",
   "boat": "Starcraft EX 22, 150 hp",
   "price": "$327",
-  "priceNote": "2 hours on Dec 28 to 30, all ten, tax, fees and party-size charge included; fuel extra; Dec 31 is sold out and Jan 1 costs more",
+  "priceNote": "2 hours on Dec 29 and 30, all ten, tax, fees and party-size charge included; fuel extra; Dec 31 is sold out and Jan 1 costs more",
   "drive": "You drive, no driver's licence rule found. Age 21+, and \"a minimum of two years of experience\" with similar boats. Born in 1988 or later needs the Florida boating certificate. Otherwise a captain is $250 for up to 4 hours.",
   "guests": "12, so all ten fit",
   "dock": "904 NE 20th Ave, 4.4 mi, 12 min by car",
@@ -10444,7 +10445,7 @@ export const ROWS = [
   "operator": "100 Pro Boats and Golf Carts",
   "boat": "Rinker Q5, 25 ft, 350 hp",
   "price": "$440",
-  "priceNote": "2 hours on Dec 28 to 30, all ten, tax, fees and party-size charge included; fuel extra; $553 on Dec 31 and Jan 1",
+  "priceNote": "2 hours on Dec 29 and 30, all ten, tax, fees and party-size charge included; fuel extra; $553 on Dec 31 and Jan 1",
   "drive": "You drive, no driver's licence rule found. Age 21+, and \"a minimum of two years of experience\" with similar boats. Born in 1988 or later needs the Florida boating certificate. Otherwise a captain is $250 for up to 4 hours.",
   "guests": "11, so all ten fit",
   "dock": "904 NE 20th Ave, 4.4 mi, 12 min by car",
@@ -10605,7 +10606,7 @@ export const ROWS = [
   "operator": "100 Pro Boats and Golf Carts",
   "boat": "Greenline NEO, 36 ft, with toilet, shower and fridge",
   "price": "$1,005",
-  "priceNote": "2 hours on Dec 28 to 30, all ten, tax, fees and party-size charge included; fuel extra; captain $250 if nobody qualifies",
+  "priceNote": "2 hours on Dec 29 and 30, all ten, tax, fees and party-size charge included; fuel extra; captain $250 if nobody qualifies",
   "drive": "You drive, no driver's licence rule found. Age 21+, and \"a minimum of two years of experience\" with similar boats. Born in 1988 or later needs the Florida boating certificate. Otherwise a captain is $250 for up to 4 hours.",
   "guests": "13, so all ten fit",
   "dock": "904 NE 20th Ave, 4.4 mi, 12 min by car",
@@ -13304,7 +13305,7 @@ export const VILLAGE = {
  "notes": [
   "<b>Scooters:</b> Sidewalk condition for scooters is not known. Outdoor tables, first come. Accessible entrance, parking, seating and toilet are listed. The promenade is paved. Shade over the kiosk tables is not described.",
   "<b>Hours:</b> Dec 31 and Jan 1 are the regular Thursday and Friday hours; no holiday change is posted. Kiosk closing times are not posted.",
-  "<b>Live music:</b> at the Mainland Bar, 6 to 9 pm on Dec 28, Dec 29, Dec 30. No cover stated.",
+  "<b>Live music:</b> at the Mainland Bar, 6 to 9 pm on Dec 29 and Dec 30. No cover stated.",
   "<b>Arriving by boat:</b> Boats under 30 ft: $30 for 2 hours. Over 30 ft: $30 plus $1 per foot over 30. Jet skis $15. Free for take-out pick-up."
  ]
 }
@@ -13317,16 +13318,6 @@ export const COVERAGE = {
   "<b>Read a second time</b>: the Viator page and the operator’s own site for the 40 ft yacht at Bahia Mar, including its New Year’s Eve calendar.",
   "<b>Rules</b>: Florida Statutes 327.395 and 327.54, the wildlife commission’s temporary certificate page, the speed-zone rules, NOAA tides and the Weather Service marine forecast.",
   "<b>Second round, 6:30 to 7 pm</b>: the six boats and tickets that had no dated read were opened again. Four now have dates (Staying Afloat, the 24 ft pontoon you drive, the Miami Bayliners, and one listing that turned out to be unavailable); the two Water Taxi tickets carry no date at all.",
-  "<b>What people say</b>: 10 review pages and forum threads on going out on the ocean from Fort Lauderdale.",
-  "<b>What people say</b>: 10 review pages and forum threads on going out on the ocean from Fort Lauderdale.",
-  "<b>What people say</b>: 10 review pages and forum threads on going out on the ocean from Fort Lauderdale.",
-  "<b>What people say</b>: 10 review pages and forum threads on going out on the ocean from Fort Lauderdale.",
-  "<b>What people say</b>: 10 review pages and forum threads on going out on the ocean from Fort Lauderdale.",
-  "<b>What people say</b>: 10 review pages and forum threads on going out on the ocean from Fort Lauderdale.",
-  "<b>What people say</b>: 10 review pages and forum threads on going out on the ocean from Fort Lauderdale.",
-  "<b>What people say</b>: 10 review pages and forum threads on going out on the ocean from Fort Lauderdale.",
-  "<b>What people say</b>: 10 review pages and forum threads on going out on the ocean from Fort Lauderdale.",
-  "<b>What people say</b>: 10 review pages and forum threads on going out on the ocean from Fort Lauderdale.",
   "<b>Ocean, Monday night</b>: 68 private boats and charter companies that state or imply an ocean trip, 21 more that stay inside (listed in a fold under the forecast), 22 trips sold by the seat, and the ocean wording of every one of the 110 boats already here, from about 250 pages. Live calendars were read for Tue Dec 29, Wed Dec 30 and Thu Dec 31.",
   "<b>Ocean, read a second time</b>: seats left on every sailing of the catamaran, the ocean speedboat, the reef boat and the fishing boats for Tuesday to Friday, at 12:20 am on Tuesday, and Tuesday’s availability of 28 of the private boats around midnight.",
   "<b>What people say</b>: 10 review pages and forum threads on going out on the ocean from Fort Lauderdale."

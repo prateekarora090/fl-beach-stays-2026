@@ -11,7 +11,7 @@ export const HERO = {
   "href": "https://commons.wikimedia.org/wiki/File:Intracoastal_Waterway_Ft._Lauderdale.jpg"
  },
  "points": [
-  "Boat: boats do go out on the ocean, and Tuesday Dec 29 has the lowest waves. All ten on the sailing catamaran from Bahia Mar is $1,007 with tax and fees: at noon, booked online by 11 am, or at 4:30 pm. The noon sail had no other bookings and needs a minimum number to go. Bring a baby life jacket",
+  "Boat: boats do go out on the ocean, and Tuesday Dec 29 has the lowest waves. For all ten that day: the reef boat at 10 am or 2 pm, $554; the open speedboat at 1 pm, about $301 with its tip; the sailing catamaran, $1,007, at noon (book by 11 am; no other bookings yet, and it needs a minimum number to sail) or 4:30 pm (book by 3:30 pm). Bring a baby life jacket for the catamaran",
   "Marriott: no pool day pass. Nearby pools $35 to $45 an adult",
   "New Year’s Eve: Watr at 6 pm cannot be booked for ten online (five places left, $275 a head). Its booking page offers lunch tables, though Google has it opening at 6 pm that day. The train is 38 minutes, and a two hour private cruise from across the street from Watr is $587 with a tip, before the booking site’s fee"
  ]
@@ -21,8 +21,8 @@ export const CARDS = [
   "href": "yacht/",
   "tag": "On the water",
   "title": "A boat day, on the ocean or the waterway",
-  "big": "$1,007",
-  "small": "all ten on the sailing catamaran that goes out on the ocean, tax and fees included ($99 an adult before tax) · a private yacht on the waterway is $469 for all ten",
+  "big": "From $301",
+  "small": "all ten on the ocean on Tuesday: the open speedboat about $301 with its tip, the reef boat $554, the sailing catamaran $1,007 · a private yacht on the waterway is $469 for 2 hours for all ten, tip extra",
   "line": "Boats do go out on the ocean, and Tuesday has the lowest waves: about 2 ft near the beach, against 2 to 3 ft on Wednesday and 3 to 4 on Thursday. Of 187 boat trips read, 105 go out or will if asked. Of the boats you drive yourselves, one rental company allows the ocean on a flat day; six forbid it and the others do not say.",
   "go": "See the ocean boats and the map",
   "photo": {
@@ -49,9 +49,9 @@ export const CARDS = [
   "href": "nye/",
   "tag": "Thu Dec 31",
   "title": "New Year’s Eve: Watr, then Fort Lauderdale",
-  "big": "38 minutes",
-  "small": "to Miami by train, $13 to $23 an adult · a private cruise in Miami, 2 hours for $587 with a tip · a private boat from here to Miami: about $1,540 to $2,960 for the eight hour hire it needs, 3 to 4 hours one way, and no owner has yet agreed to leave us there",
-  "line": "Watr at 6 pm cannot be booked for ten online: five places were left at $275 a head, and no vegetarian dish is printed. Its booking page offers lunch tables, which would have everyone home by 3:45. Back in Fort Lauderdale: about five minutes of fireworks downtown at midnight, a mentalist, a Shah Rukh Khan film, two Bollywood dinners and deadmau5. 176 options, each with its drive from the house.",
+  "big": "About 1 h 45",
+  "small": "from the house to Watr: a car, a 38 minute train at $13 to $23 an adult, and another car · a private cruise in Miami, 2 hours for $587 with a tip, before the booking site’s fee · a private boat from here to Miami: about $1,540 to $2,960 before the booking site’s fee, for the eight hour hire it needs, 3 to 4 hours one way, and no owner has yet agreed to leave us there",
+  "line": "Watr at 6 pm cannot be booked for ten online: five places were left at $275 a head, and no vegetarian dish is printed. Its booking page offers lunch tables, which would have everyone home by 3:45, but Google says it opens at 6 pm that day, so confirm with Watr before buying train tickets. Back in Fort Lauderdale: about five minutes of fireworks downtown at midnight, in the city’s contract but not on its flyer, a mentalist, a Shah Rukh Khan film, two Bollywood dinners and deadmau5. 176 options, each with its drive from the house.",
   "go": "See the day and the night",
   "photo": {
    "src": "photos/nye3/watr-terrace-day.webp",
@@ -160,7 +160,7 @@ export const WEEK = {
       "from": 12,
       "to": 13.6,
       "kind": "maybe",
-      "label": "Lunch at Watr"
+      "label": "Lunch at Watr, if open"
      },
      {
       "from": 13.6,
@@ -254,7 +254,7 @@ export const FACTS = {
   },
   {
    "q": "Already sold out when read",
-   "a": "Pier Sixty-Six day passes on all five days, the Water Taxi lights cruise, and the parties at the W, the Conrad, the Riverside Hotel, the Omni and the 1WLO rooftop tables. The midnight fireworks cruise from Bahia Mar is waitlist only."
+   "a": "Pier Sixty-Six day passes on every day, the Water Taxi lights cruise, and the parties at the W, the Conrad, the Riverside Hotel, the Omni and the 1WLO rooftop tables. The midnight fireworks cruise from Bahia Mar is waitlist only."
   },
   {
    "q": "How much was read",
