@@ -1,9 +1,9 @@
 // Landing page for the activities section. See research/activities.md.
-export const CHECKED = "Boat and pool checked Sun Dec 27, 2026, 5 to 7 pm ET. New Year’s Eve checked that night until 1 am."
+export const CHECKED = "Pool day checked Sun Dec 27, 2026. Boat day and New Year’s Eve checked again Mon Dec 28, 10:40 pm, to Tue Dec 29, 1:00 am ET."
 export const HERO = {
- "eyebrow": "Mango Key · Mon Dec 28 to Fri Jan 1",
+ "eyebrow": "Mango Key · Tue Dec 29 to Fri Jan 1",
  "title": "Three things to do this week",
- "lede": "A boat day from the marina down the road, a pool day, and six ways to spend New Year’s Eve. Each price says who it covers, and every “on sale” was read on the seller’s own page on Sunday Dec 27.",
+ "lede": "A boat day from the marina down the road, a pool day, and New Year’s Eve: Watr in Miami by day, Fort Lauderdale by night. Each price says who it covers.",
  "photo": {
   "src": "photos/yacht/hero-intracoastal.webp",
   "alt": "Yachts docked behind homes on the Intracoastal Waterway in Fort Lauderdale",
@@ -11,24 +11,24 @@ export const HERO = {
   "href": "https://commons.wikimedia.org/wiki/File:Intracoastal_Waterway_Ft._Lauderdale.jpg"
  },
  "points": [
-  "Boat: $469 for 2 hours with a captain, all ten, tip extra",
+  "Boat: boats do go out on the ocean, and Tuesday Dec 29 has the lowest waves. All ten on the sailing catamaran from Bahia Mar is $1,007 with tax and fees: at noon, booked online by 11 am, or at 4:30 pm. The noon sail had no other bookings and needs a minimum number to go. Bring a baby life jacket",
   "Marriott: no pool day pass. Nearby pools $35 to $45 an adult",
-  "New Year’s Eve: all ten can reach Miami by train. Afrojack plays free there; deadmau5 is 19 minutes from the house"
+  "New Year’s Eve: Watr at 6 pm cannot be booked for ten online (five places left, $275 a head). Its booking page offers lunch tables, though Google has it opening at 6 pm that day. The train is 38 minutes, and a two hour private cruise from across the street from Watr is $587 with a tip, before the booking site’s fee"
  ]
 }
 export const CARDS = [
  {
   "href": "yacht/",
   "tag": "On the water",
-  "title": "A boat day",
-  "big": "$469",
-  "small": "2 hours · all ten · 40 ft yacht with captain, tip extra",
-  "line": "110 boat trips and rentals read; 29 board at Bahia Mar, 17 minutes on foot. You can drive one: the law needs no driver’s licence, but most rental desks want boating experience and two want a licence.",
-  "go": "See the boats and the route",
+  "title": "A boat day, on the ocean or the waterway",
+  "big": "$1,007",
+  "small": "all ten on the sailing catamaran that goes out on the ocean, tax and fees included ($99 an adult before tax) · a private yacht on the waterway is $469 for all ten",
+  "line": "Boats do go out on the ocean, and Tuesday has the lowest waves: about 2 ft near the beach, against 2 to 3 ft on Wednesday and 3 to 4 on Thursday. Of 187 boat trips read, 105 go out or will if asked. Of the boats you drive yourselves, one rental company allows the ocean on a flat day; six forbid it and the others do not say.",
+  "go": "See the ocean boats and the map",
   "photo": {
-   "src": "photos/yacht/hero-bahia-mar.webp",
-   "alt": "Yachts at Bahia Mar with the ocean behind",
-   "credit": "Bahia Mar Yachting Center"
+   "src": "photos/ocean/spirit-2.webp",
+   "alt": "The catamaran Spirit of Lauderdale under sail on open water, from above",
+   "credit": "Tropical Sailing"
   }
  },
  {
@@ -48,83 +48,83 @@ export const CARDS = [
  {
   "href": "nye/",
   "tag": "Thu Dec 31",
-  "title": "New Year’s Eve, six ways",
-  "big": "Free to $550",
-  "small": "a head for the midnight part · six whole nights",
-  "line": "All ten of us can reach Miami by train, where Afrojack and Sean Paul play free in the park by the station. Or stay near the house: a private boat through the holiday lights, then deadmau5. 28 named acts, and dinner for ten compared in both cities.",
-  "go": "See the six nights",
+  "title": "New Year’s Eve: Watr, then Fort Lauderdale",
+  "big": "38 minutes",
+  "small": "to Miami by train, $13 to $23 an adult · a private cruise in Miami, 2 hours for $587 with a tip · a private boat from here to Miami: about $1,540 to $2,960 for the eight hour hire it needs, 3 to 4 hours one way, and no owner has yet agreed to leave us there",
+  "line": "Watr at 6 pm cannot be booked for ten online: five places were left at $275 a head, and no vegetarian dish is printed. Its booking page offers lunch tables, which would have everyone home by 3:45. Back in Fort Lauderdale: about five minutes of fireworks downtown at midnight, a mentalist, a Shah Rukh Khan film, two Bollywood dinners and deadmau5. 176 options, each with its drive from the house.",
+  "go": "See the day and the night",
   "photo": {
-   "src": "photos/nye2/bayfront-fireworks.webp",
-   "alt": "Fireworks over the palms at Bayfront Park in Miami",
-   "credit": "The Countdown Miami"
+   "src": "photos/nye3/watr-terrace-day.webp",
+   "alt": "The Watr terrace by day: wooden tables under an open pergola, the sea behind",
+   "credit": "1 Hotel South Beach"
   }
  }
 ]
 export const WEEK = {
  "title": "Where each could sit in the week",
- "line": "Dashed blocks are openings that were on sale when read, not a plan. Tuesday has the calmest water; every day tops out between 71 and 75 degrees.",
+ "line": "Dashed blocks are openings that were on sale when read, not a plan. Tuesday has the lowest waves on the ocean and is also the coolest day: a high of 67. Wednesday to Friday reach 71 to 73.",
  "lanes": {
   "start": 8,
   "end": 26,
   "legend": [
    "work",
    "calm",
+   "travel",
    "event",
-   "party",
-   "travel"
+   "party"
   ],
   "rows": [
    {
-    "who": "Mon 28",
-    "sub": "71°, windy early",
-    "blocks": [
-     {
-      "from": 9,
-      "to": 17,
-      "kind": "work",
-      "label": "Work day for some"
-     },
-     {
-      "from": 19,
-      "to": 21,
-      "kind": "maybe",
-      "label": "Yacht 7 pm"
-     }
-    ]
-   },
-   {
     "who": "Tue 29",
-    "sub": "72°, calmest water",
+    "sub": "67°, waves about 2 ft",
     "blocks": [
      {
       "from": 9,
-      "to": 12.4,
+      "to": 11.9,
       "kind": "work",
       "label": "Work for some"
      },
      {
-      "from": 12.5,
-      "to": 14,
+      "from": 12,
+      "to": 15.5,
       "kind": "maybe",
-      "label": "Jungle Queen"
-     },
-     {
-      "from": 14.1,
-      "to": 16.4,
-      "kind": "work",
-      "label": "Work"
+      "label": "Ocean sail and swim, noon"
      },
      {
       "from": 16.5,
       "to": 18.5,
       "kind": "maybe",
-      "label": "Sunset sail"
+      "label": "Ocean sunset sail"
+     }
+    ]
+   },
+   {
+    "who": "Tue 29",
+    "sub": "other ocean trips",
+    "blocks": [
+     {
+      "from": 10,
+      "to": 12,
+      "kind": "maybe",
+      "label": "Reef boat 10 am"
+     },
+     {
+      "from": 13,
+      "to": 14,
+      "kind": "maybe",
+      "label": "Speedboat 1"
+     },
+     {
+      "from": 14,
+      "to": 16,
+      "kind": "maybe",
+      "label": "Reef boat 2 pm"
      }
     ]
    },
    {
     "who": "Wed 30",
-    "sub": "74°",
+    "sub": "71°, waves 2 to 3 ft",
     "blocks": [
      {
       "from": 10,
@@ -139,46 +139,82 @@ export const WEEK = {
       "label": "Yacht 4:30"
      },
      {
-      "from": 19,
-      "to": 21,
+      "from": 19.5,
+      "to": 21.2,
       "kind": "maybe",
-      "label": "Yacht 7 pm"
+      "label": "Snowshow 7:30"
      }
     ]
    },
    {
     "who": "Thu 31",
-    "sub": "75°, NYE",
+    "sub": "if lunch at Watr",
     "blocks": [
      {
-      "from": 9,
-      "to": 11,
-      "kind": "maybe",
-      "label": "Yacht 9:00"
+      "from": 10,
+      "to": 12,
+      "kind": "travel",
+      "label": "To Miami"
      },
      {
-      "from": 11.5,
-      "to": 13.5,
+      "from": 12,
+      "to": 13.6,
       "kind": "maybe",
-      "label": "Yacht 11:30"
+      "label": "Lunch at Watr"
      },
      {
-      "from": 17.5,
+      "from": 13.6,
+      "to": 15.75,
+      "kind": "travel",
+      "label": "Home"
+     },
+     {
+      "from": 18,
       "to": 22,
       "kind": "event",
-      "label": "Everyone together"
+      "label": "Fort Lauderdale: show or countdown"
      },
      {
       "from": 22,
       "to": 26,
       "kind": "party",
-      "label": "Five of us stay out"
+      "label": "The party"
+     }
+    ]
+   },
+   {
+    "who": "Thu 31",
+    "sub": "if the 6 pm dinner",
+    "blocks": [
+     {
+      "from": 15.6,
+      "to": 17.5,
+      "kind": "travel",
+      "label": "To Miami"
+     },
+     {
+      "from": 18,
+      "to": 20,
+      "kind": "maybe",
+      "label": "Dinner at Watr"
+     },
+     {
+      "from": 20,
+      "to": 21.4,
+      "kind": "travel",
+      "label": "Train back"
+     },
+     {
+      "from": 21.5,
+      "to": 26,
+      "kind": "party",
+      "label": "Fort Lauderdale: countdown or party"
      }
     ]
    },
    {
     "who": "Fri 1",
-    "sub": "75°",
+    "sub": "73°",
     "blocks": [
      {
       "from": 10.5,
@@ -191,19 +227,18 @@ export const WEEK = {
       "to": 16.4,
       "kind": "calm",
       "label": "Beach for those staying"
-     },
-     {
-      "from": 16.5,
-      "to": 18.5,
-      "kind": "maybe",
-      "label": "Yacht 4:30"
      }
     ]
    }
-  ]
+  ],
+  "labels": {
+   "event": "together",
+   "party": "the party",
+   "maybe": "was on sale when read"
+  }
  },
  "notes": [
-  "<b>Weather, from the National Weather Service on Dec 27:</b> highs 71 Mon, 72 Tue, 74 Wed, 75 Thu and Fri; nights 54 to 64. A small-craft advisory runs to Monday morning. Thursday night carries a 20 to 30% chance of a shower."
+  "<b>Weather, from the National Weather Service on Mon Dec 28:</b> highs 67 Tue, 71 Wed, 72 Thu, 73 Fri; nights 57 to 64. Wind on the water: 12 to 17 mph on Tuesday and Friday, 17 to 23 mph with gusts near 29 on Wednesday and Thursday. Ocean waves in open water 2 to 4 ft Tue, 4 to 6 Wed, 5 to 7 Thu; near the beach about 2, 2 to 3 and 3 to 4. A slight chance of a shower Wednesday night and early Thursday; Thursday night is mostly clear."
  ]
 }
 export const FACTS = {
@@ -219,11 +254,11 @@ export const FACTS = {
   },
   {
    "q": "Already sold out when read",
-   "a": "Pier Sixty-Six day passes on all five days, the Water Taxi lights cruise, the W and Riverside Hotel parties, and the Pier Top party at Pier Sixty-Six. The midnight fireworks cruise from Bahia Mar is waitlist only."
+   "a": "Pier Sixty-Six day passes on all five days, the Water Taxi lights cruise, and the parties at the W, the Conrad, the Riverside Hotel, the Omni and the 1WLO rooftop tables. The midnight fireworks cruise from Bahia Mar is waitlist only."
   },
   {
    "q": "How much was read",
-   "a": "110 boat trips and rentals, 63 hotels for day passes on each of the five days, 323 New Year’s Eve parties, shows and boats, and 313 restaurants with a table for ten online, nearly all on a dated calendar, checkout or ticket page."
+   "a": "187 boat trips and rentals, 63 hotels for day passes on each of the five days, 1151 boats and other ways to Miami listed one by one, 176 Fort Lauderdale options for New Year’s Eve read on Monday night and 166 Miami ones read on Sunday, nearly all on a dated calendar, checkout or ticket page."
   }
  ]
 }

@@ -1,13 +1,13 @@
 # This week from Mango Key: boat day, Marriott, New Year's Eve
 
-Boat day and Marriott day were checked Sunday Dec 27, 2026, about 5:00 to 7:00 pm Eastern, in two rounds. New Year's Eve was rebuilt from new research the same night, 9:45 pm to midnight (see the last section). Nothing was booked, held or paid for, and nobody was phoned or messaged. Each card on the pages links to the page it was read on.
+Boat day and Marriott day were checked Sunday Dec 27, 2026, about 5:00 to 7:00 pm Eastern, in two rounds. New Year's Eve was rebuilt from new research the same night, 9:45 pm to midnight. On Monday Dec 28, 10:40 pm, to Tuesday Dec 29, 12:40 am, a third round answered the family's feedback: ocean boats, Watr, every private boat to Miami and the Fort Lauderdale night (see the last section). Nothing was booked, held or paid for, and nobody was phoned or messaged. Each card on the pages links to the page it was read on.
 
 | Page | What it answers | Data |
 | --- | --- | --- |
 | [This week](https://prateekarora090.github.io/fl-beach-stays-2026/activities/) | The three activities at a glance and where each could sit in the week | [hub.js](../public/activities/data/hub.js) |
-| [Boat day](https://prateekarora090.github.io/fl-beach-stays-2026/activities/yacht/) | Captained boats, boats the family can drive, ticketed cruises, a map of what a trip from Bahia Mar passes, who may drive, Marina Village | [yacht.js](../public/activities/data/yacht.js) |
+| [Boat day](https://prateekarora090.github.io/fl-beach-stays-2026/activities/yacht/) | Which boats go out on the ocean and on which day, captained boats, boats the family can drive, ticketed cruises, a map of what a trip from Bahia Mar passes on the waterway and on the ocean, who may drive, Marina Village | [yacht.js](../public/activities/data/yacht.js) |
 | [Marriott day](https://prateekarora090.github.io/fl-beach-stays-2026/activities/marriott/) | Who is let into the Marriott Harbor Beach, the spa route, and every hotel day pass nearby for Dec 28 to Jan 1 | [marriott.js](../public/activities/data/marriott.js) |
-| [New Year's Eve](https://prateekarora090.github.io/fl-beach-stays-2026/activities/nye/) | Who is playing in Miami and near the house, six whole nights hour by hour, dinner for ten in both cities, and how ten people with a baby reach Miami (train, private yacht or car) | [nye.js](../public/activities/data/nye.js) |
+| [New Year's Eve](https://prateekarora090.github.io/fl-beach-stays-2026/activities/nye/) | Part 1, Miami by day: Watr on Dec 31, four ways to do the day hour by hour, and every way to get ten people there (train, a private boat on the Miami side, a private boat from Fort Lauderdale, car). Part 2: every Fort Lauderdale option for the night with its drive from the house. Part 3, folded: the Miami night from the earlier version | [nye.js](../public/activities/data/nye.js) |
 
 ## How to edit
 
@@ -66,5 +66,39 @@ What was not:
 - Menus were read for about 170 restaurants; the other tables for ten are listed without a menu.
 - Sailo's boat list (868 boats) would not open one by one. Reddit could not be opened; only Google's snippets of it were read.
 - Two price checks by readers started a short hold timer by accident (a hotel party on Tock and the lights boat). Both were left at once with nothing entered.
+
+## Round 3, Mon Dec 28, 10:40 pm, to Tue Dec 29, 12:40 am: the ocean, Watr, a boat to Miami, the Fort Lauderdale night
+
+The family's feedback on Dec 28: one of them strongly prefers the open ocean to the sheltered waterway and the map showed only the waterway; they want Watr in Miami by day and to be back in Fort Lauderdale for the night; they asked for every private boat to Miami that costs much less than the $3,000 yacht; and they want the Fort Lauderdale options (fireworks, a show for the parents, Bollywood, a party) made clear and kept apart from Miami. Nothing was removed from either page.
+
+How the pages changed:
+
+- **Boat day.** `OCEAN` holds a table of what all ten can board on Tuesday Dec 29, the sea forecast day by day, the short answers and two folds (what people say, and 21 companies that stay inside). The day boxes now run Tuesday to Friday. Every boat and row carries `ocean`: `yes` (the trip is on the ocean), `ask` (on request, if the sea allows), `no` (sold as a waterway trip or ruled out in writing) or empty (the seller does not say). The filter "Goes out on the ocean" shows `yes` and `ask`. Ocean routes and nine ocean sights were added to the map (`area: 'ocean'`).
+- **New Year's Eve.** `PLAN` is the top of the page: `watr` (the restaurant on Dec 31), `dayNotes`, `dayPlans` (four ways to do the day, each a lane and timed steps with a booking status) and `ways` (a comparison, two open answers, one train table, then folded groups of cards with one-line tables under them; long tables are drawn when their fold is opened). `FLL` is the Fort Lauderdale night: what each Watr plan leaves of the evening, taking the baby home and coming back, a clock of the named options, filters (minutes from the house, a baby can come, with a seat, still on after 9:30 pm, free), cards and one-line rows. The earlier Miami acts, nights and dinner are folded at the bottom, with their stale lines corrected by `build_nye3.py`.
+- The data modules are generated in the research folder by `build_nye2.py`, `build_nye3.py`, `apply_ocean.py`, `apply_round3.py` and `finish_photos.py`, in that order. Edit facts there or in the data modules directly.
+
+What was read:
+
+- **Readers.** 21 background readers in two groups (8 on the Fort Lauderdale night, 13 on boats, the ocean and Watr), each starting from nothing and none given a list of answers.
+- **Ocean.** 68 private boats and charter companies that state or imply an ocean trip, 21 that stay inside, 22 trips sold by the seat, and the ocean wording of all 110 boats already on the page (about 250 pages). National Weather Service coastal waters forecast for zone AMZ651 issued Mon Dec 28, 2:56 pm (unchanged when read again at 12:17 am Tue), the point forecast off the beach, and a wave buoy off Hollywood.
+- **Read again by the lead, Tue Dec 29, 12:20 am:** seats left on every sailing of the catamaran, the ocean speedboat, the reef boat and the fishing boats from Tuesday to Friday, from FareHarbor's public calendar data. They matched Monday's 11 pm read.
+- **Watr.** About 35 pages of the hotel and the restaurant, its SevenRooms page for parties of 2 to 11 on Dec 31, both menus, and reviews. Event and booking pages read again by the lead at 11:29 pm.
+- **Private boats from Fort Lauderdale to Miami.** Boatsetter from Fort Lauderdale and Dania Beach (138 listings opened) and from Hollywood to North Bay Village (93), GetMyBoat from Fort Lauderdale to North Miami Beach (235), and the own sites of 62 charter companies. No listing offers a one-way trip in writing. Prices were put on one sum: the owner's price for the hours, the captain if separate, fuel as stated and a 15% tip, before the booking site's own fee.
+- **Private boats on the Miami side.** 1,537 boats for ten on Boatsetter and GetMyBoat in Miami and Miami Beach searched, 900 listings opened, 7 Viator pages, 52 company sites. Several companies board at 2400 Collins Ave, 381 feet from the 1 Hotel. Read again by the lead at 12:10 am: Boatsetter listing lxvgrkv with Dec 31 set (Instant Book, 2 hours $510, 10 guests), 1 Life Boat Rental's questions page, Miami Boat Tours, WaveX, and the walk on Google Maps.
+- **Route and landing.** The waterway chart, drawbridge schedules (33 CFR 117), state speed zones, 20 docks and marinas, and the Miami Beach code. Two readers disagreed on the charter cut-off, so the lead read sections 82-72 and 66-116 in the code: all commercial vessel activity is barred at public marinas from 7 pm to 7 am, and commercial vessels may not leave a private marina after 7 pm.
+- **Trains.** Brightline for nine adults and a baby on Dec 31, all 18 trains each way, read by the lead at 11:49 pm and again, with the fare of every train, at about 12:40 am. The morning trains to Miami are $22.95 before the fee; only the 10:42 am, 12:18 and 1:43 pm are $12.75.
+- **Fort Lauderdale night.** All 157 entries from Sunday read again one by one (144 still on, 7 not, 6 unclear), fireworks on the pages of 23 cities and the casinos, 26 seated shows, and every Bollywood or Indian event within about 45 minutes. Drive minutes are from the public OSRM router, checked against four Google Maps reads.
+- **Other booking sites.** Sailo (195 boats for ten between Boca Raton and Haulover, all read), Anchor, YachtLife, Samboat, Viator, Isle Blue, Sea Lux and six smaller sites: 314 listings kept and 144 more set aside as dearer, too small or too short. None offers a one-way trip. Every listing opened is on the page, either in a list or in a "set aside" list with the reason.
+- **What people say.** 35 forum threads and pages on the boat run to Miami, 10 on going out on the ocean, 43 on New Year's Eve in Fort Lauderdale, and Tripadvisor reviews of Watr.
+- **Read again by the lead around 12:50 am on Tuesday:** five private yachts on Boatsetter with Tue Dec 29 set (all could be booked online), West Marine's store page (2401 S Andrews Ave, open 8 am to 8 pm on Tuesday) for a baby life jacket, and Sea Rocket's private fireworks page.
+- **Cold reads.** Four fresh readers, then three, then two, each given only the family's words and the text of the pages, none given the research. The first round raised 23 blockers and the second 5; the fixes are in the pages (what the Watr choice leaves of the evening, taking the baby home and coming back, a Tuesday table of ocean trips, one train table, a round-trip warning on every Fort Lauderdale boat).
+
+What was not:
+
+- Nobody was phoned or messaged. Open because of that: whether any owner will leave the group in Miami Beach and at what price, whether a Miami Beach dock will take the boat, the Dec 31 date at three of the four boat companies by the hotel, whether Watr serves lunch on Dec 31 and a vegetarian set dinner, whether the Lauderhill party admits a one-year-old, and the Mai-Kai.
+- Boatsetter's own fee shows only at checkout, which was not opened. On GetMyBoat in Miami 390 of 1,027 boats were priced for Dec 31; the rest were searched by their wording only.
+- No captain was asked at what wave height he stays inside. 46 of the boats on the page say nothing either way about the ocean. Sailo and SamBoat were read on their first pages only.
+- Reddit: "Claude cannot access this site". Yelp: "You have been blocked". Ticketmaster seat counts sit behind an "Accept & Continue" box that was not accepted. OpenTable was not opened this round, so twelve hotel and restaurant parties were not read again.
+- Accidents: three Sea Rocket booking pages started a ten-minute hold when a ticket count was chosen to read the fees; each was left at once with nothing entered and the seats showed as free again. Chrome saved a few flyer images to the Downloads folder when two readers opened image links; they were moved out.
 
 Photo sources are in [activities-photos.md](activities-photos.md).

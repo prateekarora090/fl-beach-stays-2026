@@ -3,15 +3,14 @@ export const $ = (s, r = document) => r.querySelector(s)
 export const $$ = (s, r = document) => [...r.querySelectorAll(s)]
 export const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]))
 
-// The five days still open for plans. Keys match the `days` maps in the data files.
+// The four days still open for plans (Monday Dec 28 has passed). Keys match the `days` maps in the data files.
 export const DAYS = [
-  { k: '12-28', dow: 'Mon', d: '28' },
   { k: '12-29', dow: 'Tue', d: '29' },
   { k: '12-30', dow: 'Wed', d: '30' },
   { k: '12-31', dow: 'Thu', d: '31' },
   { k: '01-01', dow: 'Fri', d: '1' },
 ]
-const DAY_WORD = { open: 'open', few: 'few left', sold: 'sold out', unknown: 'no read', closed: 'none', na: '' }
+const DAY_WORD = { open: 'open', few: 'few left', sold: 'sold out', unknown: 'not checked', closed: 'none', na: '' }
 
 // days: { '12-28': 'open' | 'few' | 'sold' | 'unknown' | 'closed' | ['open', '$1,150'] }
 export function dayStrip(days = {}, note = '', plain = false) {
@@ -21,7 +20,7 @@ export function dayStrip(days = {}, note = '', plain = false) {
     const word = (plain ? '' : label) || DAY_WORD[state] || ''
     return `<div class="day ${esc(state)}" title="${dow} ${d}: ${esc(label || word)}"><b>${dow}</b><i>${d}</i><span>${esc(word)}</span></div>`
   }).join('')
-  return `<div><div class="days" role="list" aria-label="Availability Mon Dec 28 to Fri Jan 1">${cells}</div>${note ? `<p class="daynote">${note}</p>` : ''}</div>`
+  return `<div><div class="days" role="list" aria-label="Availability Tue Dec 29 to Fri Jan 1">${cells}</div>${note ? `<p class="daynote">${note}</p>` : ''}</div>`
 }
 
 const P = {
@@ -70,7 +69,7 @@ export function hero(H, checked) {
 
 // Cards in named groups. On a phone each group is one row you swipe sideways; on a wide screen it wraps.
 export function cardGroups(groups, renderCard) {
-  return groups.filter(g => g.items.length).map(g => `<div class="grp cards"><h3>${esc(g.title)} <span class="cnt">${g.items.length}</span></h3><div class="grid swipe">${g.items.map(renderCard).join('')}</div></div>`).join('')
+  return groups.filter(g => g.items.length).map(g => `<div class="grp cards"><h3>${esc(g.title)} <span class="cnt">${g.items.length}</span></h3>${g.line ? `<p class="grpline">${esc(g.line)}</p>` : ''}<div class="grid swipe">${g.items.map(renderCard).join('')}</div></div>`).join('')
 }
 
 // Photos load as they come near the screen. Adding ?print to the address loads them all at once, for printing or a full-page capture.
@@ -100,7 +99,7 @@ export function mosaic(photos = []) {
 }
 
 // Hour lanes. rows: [{ who, sub, blocks: [{ from, to, kind, label }] }], hours in 24h decimals; past midnight = 24+.
-export function lanes({ start, end, rows, legend = [] }) {
+export function lanes({ start, end, rows, legend = [], labels = {} }) {
   const span = end - start
   const pct = h => ((h - start) / span * 100).toFixed(3) + '%'
   const hourLabel = h => { const x = ((h % 24) + 24) % 24; return x === 0 ? 'midnight' : x === 12 ? 'noon' : (x > 12 ? x - 12 : x) + (x >= 12 ? ' pm' : ' am') }
@@ -108,9 +107,9 @@ export function lanes({ start, end, rows, legend = [] }) {
   let ticks = ''
   for (let h = start; h <= end; h += step) ticks += `<span class="tick${h % 24 === 0 ? ' mid' : ''}" style="left:${pct(h)}">${hourLabel(h)}</span>`
   const body = rows.map(r => `<div class="lane"><div class="who">${esc(r.who)}${r.sub ? `<small>${esc(r.sub)}</small>` : ''}</div><div class="trk" style="--hours:${span}">${r.blocks.map(b => { const share = (b.to - b.from) / span; return `<div class="blk ${esc(b.kind)}${share < 0.05 ? ' tiny' : ''}" style="left:${pct(b.from)};width:calc(${(share * 100).toFixed(3)}% - 2px)" title="${esc(b.label)}">${share < 0.05 ? '' : esc(b.label)}</div>` }).join('')}</div></div>`).join('')
-  const KEY = { travel: ['#7a8b93', 'getting there'], eat: ['#c9742f', 'food'], event: ['#096660', 'everyone together'], party: ['#7a2f8f', 'midnight party'], home: ['#3c5a78', 'home'], calm: ['#2f8f7a', 'pool / beach'], work: ['#56646b', 'work'] }
+  const KEY = { travel: ['#7a8b93', 'getting there'], boat: ['#0b4f6c', 'on the boat'], eat: ['#c9742f', 'food'], event: ['#096660', 'everyone together'], party: ['#7a2f8f', 'midnight party'], home: ['#3c5a78', 'home'], calm: ['#2f8f7a', 'pool / beach'], work: ['#56646b', 'work'] }
   const dashed = rows.some(r => r.blocks.some(b => b.kind === 'maybe'))
-  const lg = legend.map(k => `<span><i style="background:${KEY[k][0]}"></i>${KEY[k][1]}</span>`).join('') + (dashed ? '<span><i style="border:1.5px dashed #9aa7ab"></i>was on sale when read</span>' : '')
+  const lg = legend.map(k => `<span><i style="background:${KEY[k][0]}"></i>${esc(labels[k] || KEY[k][1])}</span>`).join('') + (dashed ? `<span><i style="border:1.5px dashed #9aa7ab"></i>${esc(labels.maybe || 'was on sale when read')}</span>` : '')
   return `<div class="lanes"><div class="inner"><div class="lane-axis"><span></span><div class="ticks">${ticks}</div></div>${body}</div>${lg ? `<div class="legend">${lg}</div>` : ''}</div>`
 }
 

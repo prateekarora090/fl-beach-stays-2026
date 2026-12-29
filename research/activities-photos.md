@@ -73,7 +73,7 @@ Images come from the public listing, hotel, operator or event page each option w
 | nye2/galantis-stage.webp | Resident Advisor event page | https://ra.co/events/2608746 |
 | nye2/galantis.webp | DICE event page | https://dice.fm/event/vv37wg |
 | nye2/guetta.webp | Fontainebleau ticket page | https://www.universe.com/events/HDYJNF |
-| nye2/guitar-hotel-night.webp | Rob Olivera, CC BY 2.0, Wikimedia Commons | https://commons.wikimedia.org/wiki/File:The_Sexy_Hard_Rock_Casino_Hotel_-_Lasers_the_Night_(50627613972).jpg |
+| nye2/guitar-hotel-night.webp | Seminole Hard Rock Hollywood | https://casino.hardrock.com/hollywood |
 | nye2/island-queen-boat.webp | Island Queen Cruises | https://islandqueencruises.com/ |
 | nye2/island-queen-sunset.webp | Island Queen Cruises | https://islandqueencruises.com/cruises/sunset-cruise-tours/ |
 | nye2/john-oliver.webp | Broward Center | https://www.browardcenter.org/events/detail/john-oliver-2026 |
@@ -101,6 +101,52 @@ Images come from the public listing, hotel, operator or event page each option w
 | nye2/sparrow.webp | Eventbrite event page | https://www.eventbrite.com/e/2005604829033 |
 | nye2/steve-lawler.webp | DICE event page | https://dice.fm/event/6af6675d153c1d0001091ca1 |
 | nye2/yacht-searay-2.webp | Boat owner on Boatsetter | https://www.boatsetter.com/boats/cgqdm |
+| nye3/amso-flyer.webp | American Social, on Eventbrite | https://www.eventbrite.com/e/now-showing-the-world-premiere-nye-at-american-social-ftl-tickets-2004881718189 |
+| nye3/bavli-art.webp | Guy Bavli | https://tickets.masterofthemind.com/events/masterofthemind/1703807 |
+| nye3/bavli-stage.webp | Guy Bavli | https://www.guybavli.com/fll |
+| nye3/carrieb-boat.webp | Carrie B Cruises | https://fareharbor.com/embeds/book/carriebcruises/items/509344/availability/2007630914/book/?full-items=yes |
+| nye3/carrieb-poster.webp | Carrie B Cruises | https://fareharbor.com/embeds/book/carriebcruises/items/509344/availability/2007630914/book/?full-items=yes |
+| nye3/coral-springs-poster.webp | Punjabi StarLive Productions, on Sulekha | https://events.sulekha.com/grand-bollywood-new-year-s-eve-2027-celebration-dj-dhol-brazilian-dancers-dinner-coral-springs-fl_event-in_pompano-beach-fl_402406 |
+| nye3/gnjb-poster.webp | Good Night John Boy | https://secretmiami.com/what-to-do-this-new-years-eve-miami/ |
+| nye3/kimpton-flyer.webp | Kimpton Shorebreak, on Eventbrite | https://www.eventbrite.com/e/celebrate-new-years-eve-at-escape-rooftop-tickets-2003750976109 |
+| nye3/lights-boat.webp | Sea Rocket | https://fareharbor.com/embeds/book/searocketftlauderdale/items/672743/availability/1964961491/book/?full-items=yes |
+| nye3/lights-house.webp | Sea Rocket | https://fareharbor.com/embeds/book/searocketftlauderdale/items/672743/availability/1964961491/book/?full-items=yes |
+| nye3/maikai-dancers.webp | The Mai-Kai | https://maikai.com/entertainment/ |
+| nye3/maikai-fire.webp | The Mai-Kai | https://maikai.com/entertainment/ |
+| nye3/miramar-flyer.webp | City of Miramar, on Eventbrite | https://miramarnye.eventbrite.com |
+| nye3/murray-photo.webp | Ticketmaster | https://www.ticketmaster.com/murray-the-magician-boca-raton-florida-12-31-2026/event/0D00652EAAA47891 |
+| nye3/murray-poster.webp | The Studio at Mizner Park | https://thestudioatmiznerpark.org/events/murray-sawchuck-2026-6pm |
+| nye3/redwhite-room.webp | Tandoor Events | https://tandoorevents.com/ |
+| nye3/sparrow-floor.webp | Sparrow, on Eventbrite | https://www.eventbrite.com/e/sparrow-rooftop-ft-lauderdale-midnight-in-gold-new-year-celebration-2027-tickets-2005604829033 |
+| nye3/sparrow-terrace.webp | Sparrow, on Eventbrite | https://www.eventbrite.com/e/sparrow-rooftop-ft-lauderdale-midnight-in-gold-new-year-celebration-2027-tickets-2005604829033 |
+| nye3/symphony-flyer.webp | Gulfstream Park | https://www.gulfstreampark.com/event/entertainment/symphony-in-lights-holiday-celebration-dec-6-dec-31/ |
+| nye3/tarpon-river.webp | Tarpon River Brewing | https://tarponriverbrewing.com/ |
+| nye3/underwood.webp | Fort Lauderdale Improv | https://www.improvftl.com/shows/395360 |
+| nye3/watr-dusk.webp | Watr | https://www.watrrooftop.com/south-beach/happenings |
+| nye3/watr-group.webp | Watr | https://www.watrrooftop.com/south-beach/private-events |
+| nye3/watr-sunset.webp | Watr | https://www.watrrooftop.com/south-beach/happenings |
+| nye3/watr-terrace-day.webp | 1 Hotel South Beach | https://www.1hotels.com/south-beach/taste/watr-at-the-rooftop |
+| nye3/watr-terrace-sun.webp | 1 Hotel South Beach | https://www.1hotels.com/south-beach/taste/watr-at-the-rooftop |
+| ocean/catchmydrift-1.webp | Fishing Headquarters | https://www.fishheadquarters.com/ |
+| ocean/charm-1.webp | South Florida Sailing | https://book.peek.com/s/70282a54-ba14-47e6-9e55-673165bf1d7d/jPm9A |
+| ocean/charm-2.webp | South Florida Sailing | https://book.peek.com/s/70282a54-ba14-47e6-9e55-673165bf1d7d/jPm9A |
+| ocean/charm-3.webp | South Florida Sailing | https://book.peek.com/s/70282a54-ba14-47e6-9e55-673165bf1d7d/jPm9A |
+| ocean/flamingo-1.webp | Flamingo Yacht Charters | https://fareharbor.com/embeds/book/flamingoyachtcharters/items/424511/calendar/2026/12/?full-items=yes |
+| ocean/flamingo-2.webp | Flamingo Yacht Charters | https://fareharbor.com/embeds/book/flamingoyachtcharters/items/424511/calendar/2026/12/?full-items=yes |
+| ocean/flamingo-3.webp | Flamingo Yacht Charters | https://fareharbor.com/embeds/book/flamingoyachtcharters/items/424511/calendar/2026/12/?full-items=yes |
+| ocean/funinthesun-1.webp | Fun In The Sun Yacht Charters | https://funinthesunyachts.com/day-sails/ |
+| ocean/goodhit-1.webp | Good Hit Sport Fishing | https://fareharbor.com/embeds/book/goodhitsportfishing/items/314469/calendar/2026/12/?full-items=yes |
+| ocean/goodhit3-1.webp | Good Hit Sport Fishing | https://fareharbor.com/embeds/book/goodhitsportfishing/items/314469/calendar/2026/12/?full-items=yes |
+| ocean/maryb-1.webp | Fishing Headquarters | https://www.fishheadquarters.com/ |
+| ocean/maryb-2.webp | Fishing Headquarters | https://www.fishheadquarters.com/ |
+| ocean/sight-beach.webp | Jonathan Palombo, CC BY 2.0, Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Sailing_out_of_Port_Everglades_(15982691984).jpg |
+| ocean/sight-dania.webp | formulanone, CC BY-SA 2.0, Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Dania_Beach_Pier_Aerial.jpg |
+| ocean/sight-hillsboro.webp | Kryshaliburton, CC BY-SA 3.0, Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Hillsboro_Lighthouse.JPG |
+| ocean/sight-lbts.webp | Rob Olivera, CC BY 2.0, Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Lauderdale_By_The_Sea_-_Anglin%27s_Pier_9_of_9_(50661033743).jpg |
+| ocean/sight-pompano.webp | Quintin Soloviev, CC BY 4.0, Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Pompano_Beach,_Florida.jpg |
+| ocean/sight-ship.webp | Tunestoons, CC BY-SA 4.0, Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Celebrity_Xcel_at_Port_Everglades_2025-11-05.jpg |
+| ocean/sight-shore-air.webp | formulanone, CC BY-SA 2.0, Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Fort_Lauderdale_Beach_Aerial_(34477278135).jpg |
+| ocean/spirit-2.webp | Tropical Sailing | https://fareharbor.com/embeds/book/tropicalsailing/items/32190/calendar/2026/12/?full-items=yes |
 | others/ac-hotel-fort-lauderdale-beach.webp | ResortPass listing | https://www.resortpass.com/hotels/ac-hotel-fort-lauderdale-beach |
 | others/b-ocean-resort.webp | ResortPass listing | https://www.resortpass.com/hotels/b-ocean-resort |
 | others/bahia-mar-beach.webp | ResortPass listing | https://www.resortpass.com/hotels/bahia-mar?date=2026-12-30 |
@@ -138,6 +184,27 @@ Images come from the public listing, hotel, operator or event page each option w
 | others/the-ritz-carlton-fort-lauderdale.webp | ResortPass listing | https://www.resortpass.com/hotels/the-ritz-carlton-fort-lauderdale |
 | others/the-westin-fort-lauderdale-beach-resort.webp | ResortPass listing | https://www.resortpass.com/hotels/the-westin-fort-lauderdale-beach-resort |
 | others/w-fort-lauderdale.webp | ResortPass listing | https://www.resortpass.com/hotels/w-fort-lauderdale |
+| ways/bay-captainj-1.webp | Captain J Boat Tours | https://www.captainj-boattours.com/celebrity-homes-miami-skyline |
+| ways/bay-citytaxi-1.webp | City of Miami Beach | https://www.miamibeachfl.gov/city-hall/transportation/water-taxi/ |
+| ways/bay-lxvgrkv-1.webp | Boat owner on Boatsetter | https://www.boatsetter.com/boats/lxvgrkv?start_period=2026-12-31&end_period= |
+| ways/bay-miamiboat-1.webp | Miami Boat Tours | https://miami-boat.com/products/millionaires-row-boat-tour-miami |
+| ways/bay-onelife-1.webp | 1 Life Boat Rental | https://onelifemiamiboatrental.com/ |
+| ways/bay-watertaxi-1.webp | Water Taxi Miami | https://www.watertaximiami.com/ |
+| ways/bay-wavex-1.webp | WaveX | https://www.wavexcard.com/miami-yacht-water-taxi |
+| ways/baymingo-1.webp | Baymingo | https://baymingoboatrental.com/ |
+| ways/bs-djzrmvt-1.webp | Boat owner on Boatsetter | https://www.boatsetter.com/boats/djzrmvt?start_period=2026-12-31&end_period= |
+| ways/bs-djzrmvt-2.webp | Boat owner on Boatsetter | https://www.boatsetter.com/boats/djzrmvt?start_period=2026-12-31&end_period= |
+| ways/bs-hvwpmhc-1.webp | Boat owner on Boatsetter | https://www.boatsetter.com/boats/hvwpmhc?start_period=2026-12-31&end_period= |
+| ways/bs-hvwpmhc-2.webp | Boat owner on Boatsetter | https://www.boatsetter.com/boats/hvwpmhc?start_period=2026-12-31&end_period= |
+| ways/bs-pknrnzc-1.webp | Boat owner on Boatsetter | https://www.boatsetter.com/boats/pknrnzc?start_period=2026-12-31&end_period= |
+| ways/bs-pknrnzc-2.webp | Boat owner on Boatsetter | https://www.boatsetter.com/boats/pknrnzc?start_period=2026-12-31&end_period= |
+| ways/bs-shcrbkw-1.webp | Boat owner on Boatsetter | https://www.boatsetter.com/boats/shcrbkw?start_period=2026-12-31&end_period= |
+| ways/bs-shcrbkw-2.webp | Boat owner on Boatsetter | https://www.boatsetter.com/boats/shcrbkw?start_period=2026-12-31&end_period= |
+| ways/ftl-1.webp | Fort Lauderdale Boat Rental | https://www.ftlauderdaleboatrental.com/ |
+| ways/gmb-BN9j82Pa-1.webp | Boat owner on GetMyBoat | https://www.getmyboat.com/trips/BN9j82Pa/ |
+| ways/gmb-QY672pZK-1.webp | Boat owner on GetMyBoat | https://www.getmyboat.com/trips/QY672pZK/ |
+| ways/gmb-QY672pZK-2.webp | Boat owner on GetMyBoat | https://www.getmyboat.com/trips/QY672pZK/ |
+| ways/gmb-zKvlLRQa-1.webp | Boat owner on GetMyBoat | https://www.getmyboat.com/trips/zKvlLRQa/ |
 | yacht/100pro-mini-powerboat-4-1.webp | 100 Pro Boats and Golf Carts | https://fareharbor.com/embeds/book/100proboats/items/764237/ |
 | yacht/100pro-mini-powerboat-4-2.webp | 100 Pro Boats and Golf Carts | https://fareharbor.com/embeds/book/100proboats/items/764237/ |
 | yacht/baymingo-axopar-1.webp | Baymingo | https://fareharbor.com/embeds/book/baymingo/items/707241/availability/2016767825/book/?full-items=yes |
@@ -279,7 +346,6 @@ Images come from the public listing, hotel, operator or event page each option w
 | yacht/sight-bridge-17th.webp | Pier Sixty-Six | https://www.piersixtysixmarina.com/ |
 | yacht/sight-harbor-beach.webp | formulanone, CC BY-SA 2.0, Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Fort_Lauderdale_Intracoastal_Waterway_Aerial_%2830575885012%29.jpg |
 | yacht/sight-haulover.webp | Ines Hegedus-Garcia, CC BY 2.0, Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Biscayne_Bay_sandbar_North_Miami_-_Haulover.jpg |
-| yacht/sight-hillsboro.webp | Yanjipy, CC BY-SA 4.0, Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Aerial_Shot_of_Hillsboro_Inlet_Lighthouse.jpg |
 | yacht/sight-lake-sylvia.webp | Esri, Maxar, Earthstar Geographics | https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9 |
 | yacht/sight-las-olas-bridge.webp | Esri, Maxar, Earthstar Geographics | https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9 |
 | yacht/sight-las-olas-isles.webp | U+1F360, CC BY-SA 4.0, Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Fort_Lauderdale_Intracoastal_Waterway.jpg |
