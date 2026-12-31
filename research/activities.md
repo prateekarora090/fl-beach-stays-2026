@@ -126,3 +126,16 @@ The family chose Orange Blossom at 12:30 for brunch and asked for a short page t
 - **Corrections from two cold readers before publishing:** the B Ocean lobby party may be for ticket holders (21 and over on the ticket page); usual hours are labelled as usual hours; American Social's free list closes at 6 pm; the children's drop downtown is at 7 o'clock, when dinner ends; the public beach is a 26 minute walk from the house because the way onto the sand is past Bahia Mar; Gelato & Co closes at 7 pm tonight.
 - **Not done:** nobody was phoned; places with no page of their own; pavements and lighting on the ground.
 - **Build:** `apply_tonight.py` in the research folder, after `apply_brunch.py` and before `finish_photos.py`. New page `public/activities/tonight/`, data `public/activities/data/tonight.js`.
+
+## Round 6: tonight, by car (Thu Dec 31, 2026, 4:10 to 5:00 pm ET)
+
+The owner's reaction to the morning page: fewer options than he wanted, "especially if we're willing to drive", and nothing that stood out. The morning lists had covered only the beach strip, Las Olas and downtown, so everything further than about ten minutes by car was unread for tonight.
+
+- **Seven lists read from 4:10 pm**, each by one reader and then re-opened by a second: four by kind (fireworks and lights across 27 towns, shows with seats, things to do, local editors and ticket sites) and three by area (south, north, west), from Boca Raton to Aventura and west to Weston. 289 entries, 141 different things. Second readers: 126 confirmed, 84 corrected, 33 added, 7 sold out, 2 cancelled, 37 seen on a listing site only.
+- **Public celebrations found town by town:** Fort Lauderdale's Downtown Countdown, Miramar's fireworks, the Plantation Walk street party; Bal Harbour's fireworks are for residents and hotel guests. Flamingo Gardens' lights ended Dec 30.
+- **Read in Chrome this afternoon:** CBS Miami's 3:46 pm report quoting the city on fireworks over the river at midnight downtown; the deadmau5 ticket page ($182.57); the comedy club; the Mai-Kai; Symphony in Lights; Miramar's page; AMC Coral Ridge showtimes; the City of Hollywood calendar; Google's New Year's Eve hours for Jaxson's and Lucky Fish; 37 Google Maps drives from the dinner table and the house (4:17 to 4:32 pm).
+- **Boat seats by FareHarbor at 4:18 pm:** the lights boat has 7:30 pm (76) and 10:00 pm (69); the 8:45 pm sailing is no longer listed; the private boat has only 8:30 pm.
+- **Sites that refused to open:** Reddit (the browser extension would not open it; five thread titles read through Google), Dania Pointe's events page, Lucky Fish's own site, several city sites (403), Ticketmaster and SeatGeek pages.
+- **Page:** the Tonight page gains a "By car" section: 17 cards by minutes from the dinner table (4 to 39), a county map, and the remaining finds as one line each in five folded lists by area. The box of things to do before dinner became things to do from the table.
+- **Not done:** nobody was phoned; lanes, bays and seats left for ten were not counted; whether the lights park admits a hired car is not stated on its pages.
+- **Build:** `apply_car.py` in the research folder, after `apply_tonight.py` and before `finish_photos.py`.

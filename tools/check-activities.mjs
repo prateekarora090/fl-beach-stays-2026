@@ -198,8 +198,9 @@ for (const s of TONIGHT.starts) {
       tonightIds.add(c.id); tonightCards++
     }
   }
-  for (const p of s.map?.pins || []) { assert.ok(p.id, `tonight pin ${p.id} has no card`); assert.ok(p.lng < -80.0 && p.lng > -80.2 && p.lat > 26.0 && p.lat < 26.2, `tonight pin ${p.id} is off the map`) }
-  for (const r of s.rows || []) assert.ok(r.name && r.mins && (!r.url || r.url.startsWith('https://')), `tonight row ${r.name}`)
+  for (const p of s.map?.pins || []) { assert.ok(p.id, `tonight pin ${p.id} has no card`); assert.ok(p.lng < -80.0 && p.lng > -80.5 && p.lat > 25.85 && p.lat < 26.45, `tonight pin ${p.id} is off the map`) }
+  for (const r of [...(s.rows || []), ...(s.rowGroups || []).flatMap(g => g.rows)]) assert.ok(r.name && r.mins && (!r.url || r.url.startsWith('https://')), `tonight row ${r.name}`)
+  for (const g of s.rowGroups || []) assert.ok(g.title && g.rows.length, `tonight row group ${g.title}`)
 }
 for (const s of TONIGHT.starts) for (const p of s.map?.pins || []) assert.ok(tonightIds.has(p.id), `tonight pin ${p.id} has no card`)
 assert.ok(TONIGHT.clock.rows.length >= 6 && TONIGHT.home.ways.length >= 2 && TONIGHT.coverage.searched.length && TONIGHT.coverage.not.length, 'Tonight: the clock, the ways home and what was checked')
