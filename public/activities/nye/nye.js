@@ -1,5 +1,5 @@
-import { $, $$, esc, icon, chip, LAZY, photoStrip, photoSet, lanes, fold, secFold, wireFolds, wirePhotos, header, footer } from '../ui.js?v=d3'
-import { PLAN, BRUNCH, FLL, TOP, ACTS, NIGHTS, DINNER, ROUTES, ALL, COVERAGE, CHECKED } from '../data/nye.js?v=d3'
+import { $, $$, esc, icon, chip, LAZY, photoStrip, photoSet, lanes, fold, secFold, wireFolds, wirePhotos, header, footer } from '../ui.js?v=d4'
+import { PLAN, BRUNCH, FLL, TOP, ACTS, NIGHTS, DINNER, ROUTES, ALL, COVERAGE, CHECKED } from '../data/nye.js?v=d4'
 
 // The three groups an evening splits into, named the way the family would say them.
 const WHO = { all: 'Everyone', home: 'Our parents and the baby', out: 'The five who stay out' }
@@ -210,7 +210,7 @@ function render() {
   const allGroups = ALL.groups.map(g => fold(`<span>${esc(g.title)} <span class="cnt">${g.items.length}</span></span>`, `${g.line ? `<p>${g.line}</p>` : ''}<div class="cmp wide stack"><table><thead><tr><th>What</th><th>Tickets</th><th>Price</th><th>When</th><th>Where</th><th></th></tr></thead><tbody>${g.items.map(allRow).join('')}</tbody></table></div>`)).join('')
 
   $('#app').innerHTML = `${header('nye')}
-  <div class="hero"><img src="${esc(P.photo.src)}" alt="${esc(P.photo.alt)}"><div class="wrap"><p class="eyebrow">${esc(P.eyebrow)}</p><h1>${esc(P.title)}</h1><p class="frame">${P.frame}</p><ul class="hero-points">${P.points.map(p => `<li>${p}</li>`).join('')}</ul><p class="stamp">${esc(CHECKED)}</p></div>${P.photo.credit ? `<span class="credit">Photo: ${esc(P.photo.credit)}</span>` : ''}</div>
+  <div class="hero"><img src="${esc(P.photo.src)}" alt="${esc(P.photo.alt)}"><div class="wrap"><p class="eyebrow">${esc(P.eyebrow)}</p><h1>${esc(P.title)}</h1><p class="frame">${P.frame}</p><ul class="hero-points">${P.points.map(p => `<li>${p}</li>`).join('')}</ul>${P.tonightLink ? `<p class="herolink"><a class="btn" href="${esc(P.tonightLink.href)}">${esc(P.tonightLink.label)} →</a></p>` : ''}<p class="stamp">${esc(CHECKED)}</p></div>${P.photo.credit ? `<span class="credit">Photo: ${esc(P.photo.credit)}</span>` : ''}</div>
   <nav class="pillnav" aria-label="On this page"><div class="wrap"><a href="#brunch">The day</a>${BRUNCH.near.length ? '<a href="#near">Nearby</a>' : ''}<a href="#tables">Brunch tables</a><a href="#night">Fort Lauderdale night</a><a href="#earlier">Earlier plans</a><a href="#miami">Miami night</a></div></nav>
 
   <p class="partbar mia"><span class="wrap"><b>Part 1 · Miami, for brunch</b> the morning train, a table for ten in South Beach, and the 2:45 train back</span></p>
