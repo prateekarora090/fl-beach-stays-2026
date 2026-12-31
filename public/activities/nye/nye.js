@@ -1,5 +1,5 @@
-import { $, $$, esc, icon, chip, LAZY, photoStrip, photoSet, lanes, fold, secFold, wireFolds, wirePhotos, header, footer } from '../ui.js?v=d4'
-import { PLAN, BRUNCH, FLL, TOP, ACTS, NIGHTS, DINNER, ROUTES, ALL, COVERAGE, CHECKED } from '../data/nye.js?v=d4'
+import { $, $$, esc, icon, chip, LAZY, photoStrip, photoSet, lanes, fold, secFold, wireFolds, wirePhotos, header, footer } from '../ui.js?v=d5'
+import { PLAN, BRUNCH, FLL, TOP, ACTS, NIGHTS, DINNER, ROUTES, ALL, COVERAGE, CHECKED } from '../data/nye.js?v=d5'
 
 // The three groups an evening splits into, named the way the family would say them.
 const WHO = { all: 'Everyone', home: 'Our parents and the baby', out: 'The five who stay out' }

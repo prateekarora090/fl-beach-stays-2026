@@ -239,16 +239,25 @@ Images come from the public listing, hotel, operator or event page each option w
 | others/w-fort-lauderdale.webp | ResortPass listing | https://www.resortpass.com/hotels/w-fort-lauderdale |
 | tonight/b-ocean-aerial.webp | B Ocean Resort | https://www.boceanresort.com/ |
 | tonight/elbo-room.webp | Elbo Room | https://www.elboroom.com/ |
+| tonight/galuppis.webp | Galuppi’s | https://www.galuppis.com/event/the-grand-patio-party/ |
 | tonight/hula-kai.webp | Hula Kai | https://www.hulakaitikibar.com/ |
 | tonight/ice-cream-las-olas.webp | Kilwins | https://www.kilwins.com/pages/location/fort-lauderdale-kilwins-ice-cream-chocolate-fudge |
+| tonight/jaxsons-float.webp | Jaxson’s Ice Cream Parlor | https://www.jaxsonsicecream.com/about/ |
+| tonight/jaxsons.webp | Jaxson’s Ice Cream Parlor | https://www.jaxsonsicecream.com/about/ |
 | tonight/kapow.webp | Kapow, on Eventbrite | https://www.eventbrite.com/e/sake-silk-new-years-eve-2026-at-kapow-fort-lauderdale-tickets-2007658213762 |
+| tonight/lights-drive.webp | Holiday Fantasy of Lights | https://holidaylightsdrivethru.com/ |
+| tonight/lucky-strike.webp | Lucky Strike | https://www.luckystrikeent.com/location/lucky-strike-dania-beach/nye |
+| tonight/maikai-jazz.webp | The Mai-Kai | https://maikai.com/event/ginettas-vendetta-new-years-eve-12-31/ |
 | tonight/marina-village.webp | Marina Village | https://marinavillageftl.com/ |
 | tonight/olas-snowman.webp | Visit Lauderdale | https://www.visitlauderdale.com/blog/stories/post/olas-the-snowman-fort-lauderdale/ |
 | tonight/pelican-landing.webp | Pelican Landing | https://www.pelicanlandingrestaurant.com/ |
 | tonight/pier-sixty-six.webp | Pier Sixty-Six | https://piersixtysix.com/ |
+| tonight/plantation-walk.webp | Plantation Walk, on Eventbrite | https://www.eventbrite.com/e/rocking-new-year-2027-street-party-at-plantation-walk-free-admission-tickets-2000456842266 |
 | tonight/sea-rocket-lights.webp | Sea Rocket | https://searocket.com/fort-lauderdale/sea-rocket-nighttime-holiday-lights-cruise |
 | tonight/share.jpg | Pier Sixty-Six |  |
 | tonight/sip-stroll.webp | Las Olas Association | https://www.lasolasboulevard.com/event-details/las-olas-sip-stroll-2026-12-31-10-00 |
+| tonight/topgolf.webp | Topgolf | https://topgolf.com/us/pompano-beach/promo/new-years-eve/ |
+| tonight/xtreme.webp | Xtreme Action Park | https://xtremeactionpark.com/ |
 | ways/bay-captainj-1.webp | Captain J Boat Tours | https://www.captainj-boattours.com/celebrity-homes-miami-skyline |
 | ways/bay-citytaxi-1.webp | City of Miami Beach | https://www.miamibeachfl.gov/city-hall/transportation/water-taxi/ |
 | ways/bay-lxvgrkv-1.webp | Boat owner on Boatsetter | https://www.boatsetter.com/boats/lxvgrkv?start_period=2026-12-31&end_period= |
