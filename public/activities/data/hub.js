@@ -13,7 +13,7 @@ export const HERO = {
  "points": [
   "Boat: boats do go out on the ocean, and Tuesday Dec 29 has the lowest waves. For all ten that day: the reef boat at 10 am or 2 pm, $554; the open speedboat at 1 pm, about $301 with its tip; the sailing catamaran, $1,007, at noon (book by 11 am; no other bookings yet, and it needs a minimum number to sail) or 4:30 pm (book by 3:30 pm). Bring a baby life jacket for the catamaran",
   "Marriott: no pool day pass. Nearby pools $35 to $45 an adult",
-  "New Year’s Eve: no boat. Train to Miami at 9:17 or 9:43 am, brunch in South Beach (76 places show a table for ten at about 11:00), the 2:45 train back, dinner at 5:00 at Bombay Darbar on Las Olas"
+  "New Year’s Eve: no boat. Train to Miami at 9:17 or 9:43 am, brunch in South Beach (76 places show a table for ten, 54 of them before noon), the 2:45 train back, dinner at 5:00 at Bombay Darbar on Las Olas"
  ]
 }
 export const CARDS = [
@@ -51,7 +51,7 @@ export const CARDS = [
   "title": "New Year’s Eve: brunch in Miami, dinner at 5:00",
   "big": "9:17 am to 3:45 pm",
   "small": "house to South Beach and back: a car, a 38 minute train at $13 to $23 an adult, and another car, each way · about $330 in train fares for nine adults",
-  "line": "The plan changed on Wednesday night: no boat. 76 places in South Beach show a table for ten at about 11:00 am on Thursday; 49 of them have four or more vegetarian dishes on the posted menu. The 2:45 pm train is the last one back that makes the 5:00 pm table at Bombay Darbar. Then the night in Fort Lauderdale: fireworks, shows and the parties.",
+  "line": "The plan changed on Wednesday night: no boat. 76 places in South Beach show a table for ten on Thursday, 54 of them before noon; 47 are shown with a photo and their vegetarian dishes by name. The 2:45 pm train is the last one back that makes the 5:00 pm table at Bombay Darbar. Then the night in Fort Lauderdale: fireworks, shows and the parties.",
   "go": "See the brunch tables and the day",
   "photo": {
    "src": "photos/nye3/watr-terrace-day.webp",

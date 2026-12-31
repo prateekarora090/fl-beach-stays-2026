@@ -40,7 +40,6 @@ Images come from the public listing, hotel, operator or event page each option w
 | brunch/news-cafe-miami-beach-2.webp | News Cafe | https://www.opentable.com/r/news-cafe-miami-beach-2 |
 | brunch/oh-mexico-lincoln-road-miami-beach.webp | Oh Mexico on Lincoln Road | https://www.opentable.com/r/oh-mexico-lincoln-road-miami-beach |
 | brunch/oh-mexico-taco-shop-miami-beach.webp | Oh Mexico on Ocean Drive | https://www.opentable.com/r/oh-mexico-taco-shop-miami-beach |
-| brunch/ole-ole-steakhouse-miami-beach.webp | Olé Olé Steakhouse | https://www.opentable.com/r/ole-ole-steakhouse-miami-beach |
 | brunch/orange-blossom.webp | Orange Blossom | https://www.opentable.com/orange-blossom |
 | brunch/ot-1499647.webp | Romina's Ristorante Italiano | https://www.opentable.com/restaurant/profile/1499647 |
 | brunch/ot-1563076.webp | Caffé Milano | https://www.opentable.com/restaurant/profile/1563076 |
@@ -56,7 +55,6 @@ Images come from the public listing, hotel, operator or event page each option w
 | brunch/thats-amore-italian-restaurant-and-pizzeria-miam.webp | That's Amore | https://www.opentable.com/r/thats-amore-italian-restaurant-and-pizzeria-miami-beach |
 | brunch/the-restaurant-at-the-goodtime-hotel-miami-beach.webp | The Restaurant at the goodtime hotel | https://www.opentable.com/r/the-restaurant-at-the-goodtime-hotel-miami-beach |
 | brunch/the-social-club-surfcomber-south-beach.webp | The Social Club at the Surfcomber | https://www.opentable.com/the-social-club-surfcomber-south-beach |
-| brunch/veranda-faena-hotel-miami-beach.webp | Los Fuegos at the Faena Hotel | https://www.opentable.com/veranda-faena-hotel-miami-beach |
 | brunch/via-emilia-9-miami-beach.webp | Via Emilia 9 | https://www.opentable.com/r/via-emilia-9-miami-beach |
 | brunch/wilde-on-the-porch-miami-beach.webp | Wilde On the Porch | https://www.opentable.com/r/wilde-on-the-porch-miami-beach |
 | marriott/3030-ocean.webp | Marriott Harbor Beach | https://www.marriott.com/en-us/hotels/fllsb-fort-lauderdale-marriott-harbor-beach-resort-and-spa/photos/ |
