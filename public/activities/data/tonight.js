@@ -3,7 +3,7 @@
 export const TONIGHT = {
  "eyebrow": "Thursday Dec 31 · New Year’s Eve",
  "title": "Tonight, close by",
- "frame": "Dinner is at 5:00 at Bombay Darbar on Las Olas. Here is what is on tonight within a short walk of that table and of the house, and now by car as well: 17 places, from the beach 4 minutes away to fireworks 39 minutes away.",
+ "frame": "Dinner is at 5:00 at Bombay Darbar on Las Olas, and we are out the door at about 7:00. After that: 10 things within a walk and 17 within a car ride, by minutes.",
  "points": [],
  "quick": [
   {
@@ -22,12 +22,12 @@ export const TONIGHT = {
     [
      "12",
      "A free party with a countdown",
-     "free"
+     "free · 21+ after 11 pm"
     ],
     [
      "16",
-     "A mentalist’s show, seated",
-     "$88"
+     "A mentalist’s show at 8, seated",
+     "$88 each · not for the baby"
     ]
    ]
   },
@@ -46,8 +46,8 @@ export const TONIGHT = {
     ],
     [
      "18",
-     "A boat past the holiday lights",
-     "$25"
+     "A boat past the holiday lights, 7:30 or 10",
+     "$25 each"
     ]
    ]
   },
@@ -56,13 +56,13 @@ export const TONIGHT = {
    "items": [
     [
      "4",
-     "The beach: a 20 foot snowman, and a bar with a band",
-     "free"
+     "The beach: a 20 foot snowman, and a bar with a band from 9",
+     "free · the bar is 21+"
     ],
     [
      "8",
      "Downtown: the anchor drops at midnight, with fireworks",
-     "free"
+     "free · a standing crowd"
     ],
     [
      "10",
@@ -71,23 +71,23 @@ export const TONIGHT = {
     ],
     [
      "17",
-     "A 1956 tiki palace: jazz and a countdown",
+     "A 1956 tiki palace: jazz from 9 and a countdown",
      "walk in"
     ],
     [
      "20",
      "Bowling until 1 am",
-     ""
+     "book a lane"
     ],
     [
      "20",
-     "An ice cream parlor from 1956",
+     "An ice cream parlor from 1956, open to 11",
      ""
     ],
     [
      "21",
-     "Stand-up comedy at 7:30 or 10",
-     "from $40"
+     "Stand-up comedy at 10 (7:30 is tight)",
+     "from $40 · 18+"
     ],
     [
      "21",
@@ -101,37 +101,37 @@ export const TONIGHT = {
    "items": [
     [
      "27",
-     "A free street party with a confetti storm at midnight",
-     "free"
+     "A free street party from 8, confetti storm at midnight",
+     "free with a sign-up"
     ],
     [
      "27",
      "Topgolf from a heated bay, until 1 am",
-     ""
+     "$343 a bay of six from 9"
     ],
     [
      "28",
-     "The Hard Rock: the Guitar Hotel, and deadmau5 from 9",
-     "21 and over"
+     "The Hard Rock: deadmau5 from 9",
+     "$183 · 21+"
     ],
     [
      "31",
-     "A patio party with a brass band",
-     "from $49"
+     "A patio party with a brass band from 9",
+     "from $49 standing"
     ],
     [
      "32",
-     "Holiday lights you drive through",
-     "$34 a car"
+     "Holiday lights you drive through, until 10",
+     "$34 a car · needs our own car"
     ],
     [
      "33",
-     "Lights set to music, on the hour",
+     "Lights set to music, on the hour until 11",
      "free"
     ],
     [
      "33",
-     "A Bollywood night with dinner",
+     "A Bollywood night with dinner, from 9",
      "$115"
     ],
     [
@@ -142,7 +142,7 @@ export const TONIGHT = {
    ]
   }
  ],
- "quickNote": "The numbers are minutes. Car minutes were read in this afternoon’s traffic. A car from the table back to the house is 6 minutes.",
+ "quickNote": "The numbers are minutes. By car means two cars for ten, with the baby’s seat in one; ride prices were not checked. The table to the house is 6 minutes by car.",
  "photo": {
   "src": "../photos/tonight/pier-sixty-six.webp",
   "alt": "Pier Sixty-Six from the air at dusk: the hotel towers lit up above a marina full of yachts, nine minutes’ walk from the house",
@@ -166,9 +166,9 @@ export const TONIGHT = {
  "before": {
   "nav": "Do at dinner",
   "title": "Worth doing from the dinner table",
-  "line": "Three things close while you are eating, and four are easier with a call or a sign-up first. Nothing here is booked.",
+  "line": "Two things close at 6:00, while you are eating, and one at 7:15. The others are easier with a call or a sign-up first. Nothing here is booked.",
   "items": [
-   "<b>Closes at 6:00:</b> American Social’s free list, which is what gets the popcorn and champagne; walking in is free without it. <a href=\"https://www.eventbrite.com/e/now-showing-the-world-premiere-nye-at-american-social-ftl-tickets-2004881718189\" target=\"_blank\" rel=\"noopener\">The list ↗</a>",
+   "<b>Closes at 6:00:</b> American Social’s free list, which is what gets the popcorn and champagne; walking in is free without it. It takes four names an order, so ten people are three orders. <a href=\"https://www.eventbrite.com/e/now-showing-the-world-premiere-nye-at-american-social-ftl-tickets-2004881718189\" target=\"_blank\" rel=\"noopener\">The list ↗</a>",
    "<b>Closes at 6:00:</b> booking for the Ball Drop party at the bowling lanes. Ordinary lanes are booked separately. <a href=\"https://www.luckystrikeent.com/location/lucky-strike-dania-beach/nye\" target=\"_blank\" rel=\"noopener\">Lucky Strike ↗</a>",
    "<b>Closes at 7:15:</b> booking for the 7:30 pm lights boat. The 10:00 pm sailing is the other one left; the 8:45 is no longer listed. <a href=\"https://fareharbor.com/embeds/book/searocketftlauderdale/items/598844/availability/1638969075/book/?full-items=yes\" target=\"_blank\" rel=\"noopener\">Tonight’s sailings ↗</a>",
    "<b>A free sign-up:</b> the Plantation street party honors only Eventbrite sign-ups. <a href=\"https://www.eventbrite.com/e/rocking-new-year-2027-street-party-at-plantation-walk-free-admission-tickets-2000456842266\" target=\"_blank\" rel=\"noopener\">Sign up ↗</a>",
@@ -533,9 +533,9 @@ export const TONIGHT = {
    "id": "car",
    "nav": "By car",
    "eyebrow": "By car from the dinner table",
-   "eyebrowSub": "17 places with photos, then 107 more in one line each",
+   "eyebrowSub": "17 places with photos, then 112 more in one line each",
    "title": "With a car: 17 places, 4 to 39 minutes away",
-   "line": "The big number on each card is minutes by car from the table, read on Google Maps between 4:17 and 4:32 pm today, in holiday traffic. Each card also gives the minutes back to the house. Ten people are two cars.",
+   "line": "The big number on each card is minutes by car from the table, on Google Maps. The three nearest were read this morning in lighter traffic; the rest between 4:17 and 4:32 pm today. Most cards also give the minutes back to the house. Ten people are two cars, with the baby’s seat in one.",
    "map": {
     "label": "Map of Broward County from Boca Raton to Hallandale Beach with a pin for each place by car",
     "note": "Each green pin is the number of minutes by car from the dinner table. Tap a pin to jump to its card.",
@@ -633,7 +633,7 @@ export const TONIGHT = {
      },
      {
       "id": "guitar",
-      "name": "The Guitar Hotel",
+      "name": "The Guitar Hotel, lit up",
       "mins": 28,
       "by": "car",
       "lng": -80.211,
@@ -694,7 +694,7 @@ export const TONIGHT = {
      "big": "4 to 10",
      "unit": "min by car",
      "title": "The beach, the anchor drop, a tiki bar",
-     "line": "The three from this morning. Downtown now has fireworks confirmed for midnight.",
+     "line": "The closest three. These minutes were read this morning, in lighter traffic.",
      "items": [
       {
        "id": "beach",
@@ -764,7 +764,7 @@ export const TONIGHT = {
          "SW 2nd Street and parts of the avenues around it are closed and no drop-off point is named, so expect to walk the last blocks"
         ]
        ],
-       "catch": "The fireworks are new since this morning: “at 12 o’clock we’ll have the fireworks over the river,” the city’s program manager told <a href=\"https://www.cbsnews.com/miami/news/fort-lauderdale-new-years-eve-downtown-countdown-2026/\" target=\"_blank\" rel=\"noopener\">CBS Miami</a> at 3:46 pm today. Ry Rivers plays until just before midnight and again from 12:15 to about 1.",
+       "catch": "Fireworks at midnight: “at 12 o’clock we’ll have the fireworks over the river,” the city’s program manager told <a href=\"https://www.cbsnews.com/miami/news/fort-lauderdale-new-years-eve-downtown-countdown-2026/\" target=\"_blank\" rel=\"noopener\">CBS Miami</a> this afternoon. It is a standing crowd on closed streets, so expect to walk the last blocks and to wait for a car home after midnight.",
        "url": "https://www.parks.fortlauderdale.gov/special-events/special-events/downtown-countdown",
        "urlLabel": "The city’s page",
        "photos": [
@@ -822,7 +822,7 @@ export const TONIGHT = {
      "big": "17 to 21",
      "unit": "min by car",
      "title": "A tiki palace, bowling, ice cream, comedy, go-karts",
-     "line": "Four of the five are indoors and warm.",
+     "line": "All five are indoors.",
      "items": [
       {
        "id": "maikai",
@@ -940,10 +940,6 @@ export const TONIGHT = {
         [
          "people",
          "First come, first served. It asks groups of ten or more to call ahead: (954) 923-4445"
-        ],
-        [
-         "cash",
-         "Menu prices were not read"
         ]
        ],
        "url": "https://www.jaxsonsicecream.com/",
@@ -975,7 +971,7 @@ export const TONIGHT = {
        "facts": [
         [
          "clock",
-         "7:30 pm and 10:00 pm. Both shows were on sale at 4:16 pm"
+         "7:30 pm and 10:00 pm, both on sale at 4:16 pm. The 7:30 is tight after dinner: 21 minutes by car, and the group is seated only when everyone is there. The 10:00 is the easy one"
         ],
         [
          "cash",
@@ -987,7 +983,7 @@ export const TONIGHT = {
         ],
         [
          "people",
-         "First come, first seated, and a group is seated only once everyone has arrived"
+         "First come, first seated. Everyone sits at tables"
         ]
        ],
        "url": "https://www.improvftl.com/events/147209",
@@ -1013,7 +1009,7 @@ export const TONIGHT = {
        "facts": [
         [
          "clock",
-         "Its hours page lists Thu Dec 31 as 10 am to 10 pm, so after dinner this is about 7:15 to 10"
+         "Its hours page lists Thu Dec 31 as 10 am to 10 pm, so after dinner this is about 7:20 to 10"
         ],
         [
          "cash",
@@ -1091,7 +1087,7 @@ export const TONIGHT = {
        "tag": "Open until 1 am tonight · heated bays",
        "tagKind": "paid",
        "name": "Topgolf: hit golf balls from a heated bay",
-       "where": "Topgolf Pompano Beach · 27 minutes by car from the table",
+       "where": "Topgolf Pompano Beach · 27 minutes by car from the table; from the house was not read",
        "what": "A driving range on several levels where each group has its own covered, heated bay with sofas and a table, and the targets on the field light up. People who do not play can sit and eat while the others swing.",
        "facts": [
         [
@@ -1100,7 +1096,7 @@ export const TONIGHT = {
         ],
         [
          "cash",
-         "The package is $343.35 with fees for a bay of up to six, buffet included, so ten people are two bays. Online sales of it end at 5:00 pm today; the page also says it is “open to walk-in, standard reservations”. The ordinary bay price is not shown"
+         "The package is $343.35 with fees for a bay of up to six, buffet included, so ten people are two bays. Online sales of the package were due to end at 5:00 pm today; its page also says it is “open to walk-in, standard reservations”. The ordinary bay price is not shown"
         ],
         [
          "baby",
@@ -1127,14 +1123,14 @@ export const TONIGHT = {
        "id": "guitar",
        "mins": 28,
        "by": "car",
-       "tag": "Free to see · the 7:00 show clashes with dinner",
-       "name": "The Guitar Hotel",
+       "tag": "Free to look at · its 7:00 light show is too early for us",
+       "name": "The Guitar Hotel, lit up",
        "where": "Seminole Hard Rock, 1 Seminole Way, Hollywood · 28 minutes by car from the table, 22 from the house",
        "what": "A hotel tower shaped like a guitar and lit from top to bottom. During its light show the whole face of the building moves to music and six beams run up the strings into the sky. Inside are a casino, shops and restaurants.",
        "facts": [
         [
          "clock",
-         "The light show is at 7:00 pm on a Thursday, once, by the hotel’s standing schedule, which is “subject to change without notice”. From a 5:00 dinner that means leaving the table by about 6:25"
+         "The light show is at 7:00 pm on a Thursday, once, by the hotel’s standing schedule, which is “subject to change without notice”. Seeing it would mean leaving the table by about 6:25, so after a 5:00 dinner count on missing it. The tower itself stays lit"
         ],
         [
          "cash",
@@ -1344,7 +1340,7 @@ export const TONIGHT = {
         ],
         [
          "cash",
-         "$115 an adult, all inclusive, on Sulekha, where sales close at 10:15 pm tonight. $30 for ages 5 to 10, and $1,000 for a group of ten. Eventbrite stops selling at 5:00 pm today"
+         "$115 an adult, all inclusive, on Sulekha, where sales close at 10:15 pm tonight. $30 for ages 5 to 10, $50 for ages 10 to 15, and $1,000 for a group of ten. Its Eventbrite page was due to stop selling at 5:00 pm today"
         ],
         [
          "leaf",
@@ -1380,7 +1376,7 @@ export const TONIGHT = {
        "tag": "Confirmed for tonight · free",
        "name": "Fireworks at midnight in Miramar",
        "where": "Miramar Regional Park · 39 minutes by car from the table, 34 from the house",
-       "what": "A city countdown on a park field, with a stage and a ball drop, that ends in fireworks. People bring lawn chairs and blankets.",
+       "what": "A city countdown on a park field, with a stage, that ends in fireworks. People bring lawn chairs and blankets.",
        "facts": [
         [
          "clock",
@@ -1388,7 +1384,7 @@ export const TONIGHT = {
         ],
         [
          "cash",
-         "Free. Parking is $10 a car"
+         "Free; the city encourages a free sign-up on Eventbrite. Parking is $10 a car"
         ],
         [
          "baby",
@@ -1443,6 +1439,14 @@ export const TONIGHT = {
        "url": "https://www.fladragshow.com/reservations"
       },
       {
+       "name": "Grahame Lesh and Friends featuring The Wolfpack, The Parker",
+       "mins": "Fort Lauderdale, about 12 to 20 min",
+       "tonight": "9:00 pm",
+       "price": "Not stated",
+       "note": "Theatre concert of Grateful Dead music with horns and strings. Indoors",
+       "url": "https://www.parkerplayhouse.com/events/detail/grahame-lesh-and-friends-2026"
+      },
+      {
        "name": "Latin Thursdays New Year's Eve with DJ Katha, Harat's by the Sea",
        "mins": "Lauderdale-by-the-Sea, about 25 min",
        "tonight": "9:00 pm to 1:00 am",
@@ -1459,20 +1463,20 @@ export const TONIGHT = {
        "url": ""
       },
       {
-       "name": "New Year's Eve at The Field, The Field Irish Pub & Eatery",
-       "mins": "Fort Lauderdale, about 12 to 20 min",
-       "tonight": "Ian Millar 8:30 to 10:00 pm; The Banyans 10:30 pm to 12:30 am; toast at midnight",
-       "price": "$20 music fee per person; no fee in the quieter rooms or patio",
-       "note": "An Irish pub with a singer from The Irish Rovers, then a band, and a champagne toast at midnight",
-       "url": "https://www.thefieldfl.com/new-years-2026/"
-      },
-      {
        "name": "Blue Martini Countdown to 2027",
        "mins": "Fort Lauderdale, about 12 to 20 min",
        "tonight": "9:00 pm to 3:00 am",
        "price": "Free to $401.59",
        "note": "Dressy cocktail bar party with a midnight toast. 21 and over",
        "url": "https://www.eventbrite.com/e/nye-countdown-to-2027-tickets-2007244868435"
+      },
+      {
+       "name": "Gilded Age of Cocktails, No Man's Land",
+       "mins": "Fort Lauderdale, about 12 to 20 min",
+       "tonight": "8:00 pm to 2:00 am; open bar until 12:15 am",
+       "price": "From $75 shown; tables up to $1,602.45; online sales end 8:00 pm",
+       "note": "A cocktail lounge party with a vinyl DJ, an open cocktail bar and light bites. 21 and over. Indoors",
+       "url": "https://www.eventbrite.com/e/gilded-age-of-cocktails-new-years-eve-at-no-mans-land-tickets-2005782670963"
       },
       {
        "name": "NYE '27 Rhythm Machine, Eagle Wilton Manors",
@@ -1507,10 +1511,18 @@ export const TONIGHT = {
        "url": "https://www.shooterswaterfront.com/events-fort-lauderdale/new-years-eve"
       },
       {
+       "name": "The Afters, Roxanne's Liquor Bar and Kitchen",
+       "mins": "Fort Lauderdale, about 12 to 20 min",
+       "tonight": "8:00 pm to 4:00 am",
+       "price": "Free ticket; paid open bar tickets are mentioned, price not shown",
+       "note": "A bar that runs a late after-party once the countdown is over. Indoors",
+       "url": "https://www.eventbrite.com/e/the-afters-new-years-eve-party-roxannes-tickets-2005416025316"
+      },
+      {
        "name": "Titanium NYE 2027, The Manor",
        "mins": "Wilton Manors, about 12 min",
        "tonight": "10:00 pm onward",
-       "price": "From $27.55 with fees in advance (rises tonight)",
+       "price": "$44.08 with fees when last read; may be higher tonight",
        "note": "Large LGBTQ dance club party with international DJ Eliad Cohen, live acts and a balloon drop. 21 and over. Indoors",
        "url": "https://themanorcomplex.com/"
       }
@@ -1556,25 +1568,17 @@ export const TONIGHT = {
        "name": "Meet Me at Midnight pool countdown, The Hide Food Club",
        "mins": "Hollywood, about 24 to 34 min",
        "tonight": "5:00 pm to midnight",
-       "price": "$10.38 with fees; packages to $40.25 on AllEvents",
+       "price": "$10.38 with fees; online sales were due to end at 5:00 pm",
        "note": "Poolside countdown party at a food hall with DJs",
        "url": "https://www.eventbrite.com/e/meet-me-at-midnight-tickets-2004983244858"
       },
       {
-       "name": "Old Time Sailors - Stories From Overseas and New Year's Party",
+       "name": "Old Time Sailors - Stories From Overseas and New Year's Party, German American Society of Hollywood",
        "mins": "Hollywood, about 24 to 34 min",
        "tonight": "from 6:30 pm",
        "price": "Not stated",
        "note": "A music show by a sea-shanty group, followed by a New Year's party. Seen on a listing site only, so not confirmed",
        "url": "https://allevents.in/hollywood/new-year"
-      },
-      {
-       "name": "90s night at The Brooklyn Room",
-       "mins": "Hollywood, about 24 to 34 min",
-       "tonight": "Doors 7:00 pm; open bar 11:00 pm to 1:00 am; open until 2:00 am",
-       "price": "$59.06 with fees",
-       "note": "Small bar with a DJ playing hip-hop, disco and R&B; ticket gives a seat. 21 and over. Indoors",
-       "url": "https://www.eventbrite.com/e/new-years-eve-tickets-2008074023460"
       },
       {
        "name": "Chacal, New Year's Eve, Rooftop Live, Seminole Hard Rock Hollywood",
@@ -1583,6 +1587,14 @@ export const TONIGHT = {
        "price": "Not stated",
        "note": "Cuban reggaeton singer Chacal performs at the resort's rooftop venue. 21 and over",
        "url": "https://www.hardrocknightlife.com/nye"
+      },
+      {
+       "name": "New Year's Eve at The Field, The Field Irish Pub & Eatery",
+       "mins": "Dania Beach, about 20 to 26 min",
+       "tonight": "Ian Millar 8:30 to 10:00 pm; The Banyans 10:30 pm to 12:30 am; toast at midnight",
+       "price": "$20 music fee per person; no fee in the quieter rooms or patio; food extra",
+       "note": "An Irish pub with a singer from The Irish Rovers, then a band, and a champagne toast at midnight. Dinner reservations are required for the music rooms: 954-964-5979",
+       "url": "https://www.thefieldfl.com/new-years-2026/"
       },
       {
        "name": "New Year's Eve with Frankie Negron, Seminole Classic Casino, Stage Bar",
@@ -1629,7 +1641,7 @@ export const TONIGHT = {
        "mins": "Dania Beach, about 20 to 25 min",
        "tonight": "6:00 to 11:00 pm",
        "price": "$54.95; ages 6 to 14 $26.95; five and under free",
-       "note": "A buffet dinner with a free glass of champagne. All ages. Indoors",
+       "note": "A buffet dinner with a free glass of champagne. All ages. Indoors. Reservation required",
        "url": "https://www.opentable.com/r/luxe-buffet-reservations-dania-beach"
       },
       {
@@ -1649,7 +1661,7 @@ export const TONIGHT = {
        "url": "https://thebigeasycasino.com/"
       },
       {
-       "name": "Davidoff New Year's Eve Celebration, Davidoff Cigar Lounge",
+       "name": "Davidoff New Year's Eve Celebration, Davidoff Cigar Lounge, Seminole Hard Rock Hollywood",
        "mins": "Hollywood, about 24 to 34 min",
        "tonight": "10:00 pm to midnight",
        "price": "$144.70",
@@ -1701,7 +1713,7 @@ export const TONIGHT = {
        "mins": "Hallandale Beach, about 33 min",
        "tonight": "8:00 pm to 12:30 am; toast at midnight",
        "price": "$150 plus tax and service",
-       "note": "Sit-down buffet party with live entertainment at the racetrack restaurant. Indoors",
+       "note": "Sit-down buffet party with live entertainment at the racetrack restaurant. Indoors. Online sales are closed; tickets at the door",
        "url": "https://www.ticketmaster.com/nye-night-beneath-the-sea-hallandale-beach-florida-12-31-2026/event/0D00656C87FC42B4"
       },
       {
@@ -1716,7 +1728,7 @@ export const TONIGHT = {
        "name": "New Year's Eve dinner at Signor Sassi",
        "mins": "Hallandale Beach, about 33 min",
        "tonight": "8:00 pm to 2:00 am",
-       "price": "$250 per person, or $300 with champagne",
+       "price": "$250 per person, or $300 with champagne, plus tax and a 24% charge",
        "note": "A four-course Italian dinner with live music and a midnight toast",
        "url": "https://www.eventbrite.com/e/2005552261803"
       },
@@ -1753,14 +1765,6 @@ export const TONIGHT = {
        "url": "https://www.eventbrite.com/e/2007789438258"
       },
       {
-       "name": "Social Room Hollywood New Year's Eve",
-       "mins": "Hollywood, about 24 to 34 min",
-       "tonight": "from 5:00 pm past midnight",
-       "price": "Open bar ticket up to $53.36",
-       "note": "Cocktail bar party with a DJ, balloon drop and midnight toast. 21 and over",
-       "url": "https://www.eventbrite.com/e/new-years-eve-2026-tickets-2007318930958"
-      },
-      {
        "name": "Studio 54 New Year's Eve Party (no alcohol), Elixir Kava Bar",
        "mins": "Hollywood, about 24 to 34 min",
        "tonight": "8:00 pm to 3:00 am; countdown at midnight",
@@ -1783,6 +1787,22 @@ export const TONIGHT = {
        "price": "Free with RSVP; drinks extra",
        "note": "A hip-hop and R&B lounge night in downtown Hollywood. 21 and over. Seen on a listing site only, so not confirmed",
        "url": "https://allevents.in/hollywood/new-years-eve-tequila-thurs-hip-hop-and-randb-more/100002005519547955"
+      },
+      {
+       "name": "90s night at The Brooklyn Room",
+       "mins": "Hollywood, about 24 to 34 min",
+       "tonight": "Doors 7:00 pm; open bar 11:00 pm to 1:00 am; open until 2:00 am",
+       "price": "$59.06 with fees",
+       "note": "Small bar with a DJ playing hip-hop, disco and R&B; ticket gives a seat. 21 and over. Sold out online. Indoors",
+       "url": "https://www.eventbrite.com/e/new-years-eve-tickets-2008074023460"
+      },
+      {
+       "name": "Social Room Hollywood New Year's Eve",
+       "mins": "Hollywood, about 24 to 34 min",
+       "tonight": "from 5:00 pm past midnight",
+       "price": "Open bar ticket up to $53.36",
+       "note": "Cocktail bar party with a DJ, balloon drop and midnight toast. 21 and over. Sold out online",
+       "url": "https://www.eventbrite.com/e/new-years-eve-2026-tickets-2007318930958"
       }
      ],
      "line": "One line each, as the second reader left it. Minutes are from the dinner table for one measured place in that town, so treat them as rough. “Listing site only” means nobody could open the organiser’s own page."
@@ -1863,9 +1883,17 @@ export const TONIGHT = {
        "url": "https://www.eventbrite.com/e/butterflies-tickets-2006057687545"
       },
       {
+       "name": "G7 Rooftop New Year's Eve",
+       "mins": "Davie, about 26 min",
+       "tonight": "9:00 pm to 4:00 am",
+       "price": "$116.15 to $173.23 with fees",
+       "note": "Rooftop party beside the Hard Rock with drinks included all night. 21 and over. Outdoors",
+       "url": "https://www.eventbrite.com/e/new-years-eve-2027-at-g7-rooftop-tickets-2004914658715"
+      },
+      {
        "name": "NYE '27 at Round Up, The Round Up country nightclub",
        "mins": "Davie, about 26 min",
-       "tonight": "Doors 7:00 pm; line-dance lesson 7:30 pm; couples lesson 8:30 pm; balloon drop at midnight",
+       "tonight": "Doors 7:00 pm; line-dance lesson 7:30 pm; couples lesson 8:30 pm; balloon drop at midnight; open to 4:00 am",
        "price": "New Year's price not shown. Usual Thursday cover: $10 for 21+",
        "note": "A large country dance club with line-dance lessons, then dancing, a countdown and a balloon drop at midnight. 18 and over. Indoors",
        "url": "https://www.roundupnightclub.com/"
@@ -1949,7 +1977,7 @@ export const TONIGHT = {
        "url": "https://allevents.in/pompano-beach/just-duet-live-at-lucky-fish-pompano-beach/200031222973312"
       },
       {
-       "name": "NYE dinner and dance (members club, guests welcome)",
+       "name": "New Year’s Eve dinner and dance, Croatian American Cultural Center",
        "mins": "Deerfield Beach, about 34 min",
        "tonight": "6:00 pm to 1:00 am",
        "price": "$90 members, $100 guests and non-members, dinner included",
@@ -2008,7 +2036,7 @@ export const TONIGHT = {
        "name": "La Dolce Notte, Meat Market Boca Raton",
        "mins": "Boca Raton, about 39 min",
        "tonight": "9:00 pm to midnight toast",
-       "price": "$275 per person plus tax and tip (from a search copy of the",
+       "price": "$275 per person plus tax and tip (from a search copy of the county tourism page)",
        "note": "A four-course dinner with live music and a midnight champagne toast. Indoors",
        "url": "https://www.meatmarket.net/nye-boca-raton/"
       },
@@ -2077,18 +2105,10 @@ export const TONIGHT = {
        "url": "https://allevents.in/deerfield-beach/new-year"
       },
       {
-       "name": "Now Showing: The World Premiere, American Social Boca",
-       "mins": "Boca Raton, about 39 min",
-       "tonight": "6:00 pm to 2:00 am; free popcorn and champagne 8:00 to 11:30 pm",
-       "price": "Free entry; packages to $115.61",
-       "note": "Old Hollywood themed bar party with a red carpet. 21+ after 11 pm",
-       "url": "https://www.eventbrite.com/e/now-showing-the-world-premiere-nye-at-american-social-boca-tickets-2004881863624"
-      },
-      {
        "name": "Pier 6 Rooftop Masquerade Ball",
        "mins": "Pompano Beach, about 27 to 32 min",
        "tonight": "7:30 pm to 1:00 am",
-       "price": "From $59.06 (late entry after 10 pm) with fees",
+       "price": "From $59.06 (late entry after 10 pm) with fees; general about $116.15",
        "note": "Black and gold masked rooftop party by Pompano pier with DJ and toast. 21 and over. Outdoors",
        "url": "https://www.eventbrite.com/e/new-years-eve-rooftop-party-masquerade-ball-tickets-2002577446049"
       },
@@ -2096,7 +2116,7 @@ export const TONIGHT = {
        "name": "Revelry Rewind",
        "mins": "Pompano Beach, about 27 to 32 min",
        "tonight": "Doors 7:00 pm; 8:00 pm to 1:00 am; DJ from 9:00 pm",
-       "price": "$110.45 with fees for the open bar ticket",
+       "price": "$110.45 with fees for the open bar ticket; page also shows a $0 ticket type",
        "note": "Dance party where guests dress as their favourite decade. 21 and over. Indoors",
        "url": "https://www.eventbrite.com/e/new-years-eve-in-pompano-beach-is-officially-a-revelry-rewind-tickets-2004150734798"
       },
@@ -2123,6 +2143,14 @@ export const TONIGHT = {
        "price": "From $95 plus $6 fee",
        "note": "A theatre tribute to Liberace and Liza Minnelli. Sold out online. Indoors",
        "url": "https://delraybeachplayhouse.csstix.com/event-details.php?e=1444"
+      },
+      {
+       "name": "Now Showing: The World Premiere, American Social Boca",
+       "mins": "Boca Raton, about 39 min",
+       "tonight": "6:00 pm to 2:00 am; free popcorn and champagne 8:00 to 11:30 pm",
+       "price": "Free entry; packages to $115.61",
+       "note": "Old Hollywood themed bar party with a red carpet. 21+ after 11 pm. Sold out online. The popcorn and champagne are for people who signed up by 6:00 pm",
+       "url": "https://www.eventbrite.com/e/now-showing-the-world-premiere-nye-at-american-social-boca-tickets-2004881863624"
       }
      ],
      "line": "One line each, as the second reader left it. Minutes are from the dinner table for one measured place in that town, so treat them as rough. “Listing site only” means nobody could open the organiser’s own page."
@@ -2142,7 +2170,7 @@ export const TONIGHT = {
        "name": "Bal Harbour beach fireworks",
        "mins": "Bal Harbour, about 45 min",
        "tonight": "Midnight to 12:15 am",
-       "price": "Free for Bal Harbour residents and hotel guests",
+       "price": "Free for Bal Harbour residents and hotel guests; access for others unknown",
        "note": "A 15-minute fireworks show over the beach at midnight. Outdoors",
        "url": "https://www.balharbourflorida.com/events/new-years-eve-fireworks-display-4"
       },
@@ -2215,7 +2243,7 @@ export const TONIGHT = {
        "mins": "Miami Gardens, about 35 min",
        "tonight": "9:00 pm to 1:00 am",
        "price": "$343.35 per bay with fees, up to 6 people",
-       "note": "Same package as Pompano: a bay for six with golf games, buffet and DJ",
+       "note": "Same package as Pompano: a bay for six with golf games, buffet and DJ. Online sales of the package were due to end at 5:00 pm today",
        "url": "https://www.eventbrite.com/e/topgolf-miami-gardens-new-years-eve-2027-tickets-2005425639071"
       },
       {
@@ -2231,7 +2259,7 @@ export const TONIGHT = {
        "mins": "Miami Beach, about 50 min",
        "tonight": "10:00 pm to 1:00 am",
        "price": "$250 per person",
-       "note": "A three-hour boat trip over midnight that hopes to see fireworks from the water",
+       "note": "A three-hour boat trip over midnight that hopes to see fireworks from the water. The boat is not wheelchair accessible, and food is not included",
        "url": "https://feverup.com/m/846623"
       },
       {
@@ -2253,8 +2281,8 @@ export const TONIGHT = {
       {
        "name": "A Brilliant New Year, JW Marriott Miami Turnberry Resort & Spa",
        "mins": "Aventura, about 39 min",
-       "tonight": "from 8:00 pm; New York ball drop on screens at midnight (page prints the end as 12:30 PM",
-       "price": "From $306 adult (21+), $144 ages 13 to 20",
+       "tonight": "from 8:00 pm; New York ball drop on screens at midnight (page prints the end as 12:30 PM, probably 12:30 am)",
+       "price": "From $306 adult (21+), $144 ages 13 to 20, plus tax and service",
        "note": "A resort party with food, open bar, DJ and violin, plus a separate children's ballroom with a magician and mini golf. All ages. Indoors",
        "url": "https://www.exploretock.com/turnberryislemiami/event/630824/2026-new-years-eve-party-a-brilliant-new-year"
       },
@@ -2263,32 +2291,40 @@ export const TONIGHT = {
        "mins": "Coconut Creek, about 35 min",
        "tonight": "8:00 pm to 1:00 am; toast and countdown at midnight",
        "price": "$50 per person, tax included",
-       "note": "A ballroom dance evening with a professional dance show, all dance styles, party favors and a champagne toast. Indoors",
+       "note": "A ballroom dance evening with a professional dance show, all dance styles, party favors and a champagne toast. Indoors. Advance tickets only, not a walk-in. No food is served",
        "url": "https://www.goldcoastballroom.com/special-events"
+      },
+      {
+       "name": "Grand Bollywood New Year's Eve 2027, Punjabi Star Live, La Quinta Inn by Wyndham",
+       "mins": "Coral Springs, about 40 min",
+       "tonight": "Doors 7:30 pm; 8:00 pm to about 2:30 am",
+       "price": "$99.99 adult; $180 couple; table of 10 $1,199; ages 12 to 18 $49.99",
+       "note": "Bollywood party with DJ, dhol players, Brazilian dancers, buffet and a midnight countdown. All ages. Indoors. Online sales are closed; its page says tickets may still be sold at the door",
+       "url": "https://events.sulekha.com/grand-bollywood-new-year-s-eve-2027-celebration-dj-dhol-brazilian-dancers-dinner-coral-springs-fl_event-in_pompano-beach-fl_402406"
+      },
+      {
+       "name": "New Year's Eve Celebration Banquet, Crystal Lounge",
+       "mins": "Sunny Isles Beach, about 40 min",
+       "tonight": "8:30 pm to 4:00 am",
+       "price": "$588.73 for the 8:30 pm banquet; $161.90 for entry after midnight only",
+       "note": "A banquet and dance party with DJs, dancers and Father Frost and the Snow Maiden. 21 and over",
+       "url": "https://www.eventbrite.com/e/2006025908493"
+      },
+      {
+       "name": "The Grand Ball: A Jazz Age New Year's Eve, Astor Ballroom, The St. Regis Bal Harbour Resort",
+       "mins": "Bal Harbour, about 45 min",
+       "tonight": "8:00 pm to 12:30 am; fireworks at midnight",
+       "price": "Not stated",
+       "note": "A hotel ballroom party with a buffet, live jazz and dancing, then a terrace for the fireworks",
+       "url": "https://www.balharbourflorida.com/events/the-grand-ball-a-jazz-age-new-years-eve"
       },
       {
        "name": "Fiesta de Fin de Ano at Caminito, Caminito Weston",
        "mins": "Weston, about 40 min",
        "tonight": "10:00 pm to 11:30 pm",
        "price": "$104.73 with fees",
-       "note": "New Year's Eve event at a restaurant in Weston",
+       "note": "New Year's Eve event at a restaurant in Weston. Sold out online",
        "url": "https://www.eventbrite.com/e/new-year-eve-fiesta-de-fin-de-ano-tickets-2001783412072"
-      },
-      {
-       "name": "New Year's Eve Celebration Banquet, Crystal Lounge",
-       "mins": "Sunny Isles Beach, about 40 min",
-       "tonight": "8:30 pm to 4:00 am",
-       "price": "$588.73 for the 8:30 pm banquet; $161.90 for entry after",
-       "note": "A banquet and dance party with DJs, dancers and Father Frost and the Snow Maiden. 21 and over",
-       "url": "https://www.eventbrite.com/e/2006025908493"
-      },
-      {
-       "name": "The Grand Ball: A Jazz Age New Year's Eve, Astor Ballroom, The St",
-       "mins": "Bal Harbour, about 45 min",
-       "tonight": "8:00 pm to 12:30 am; fireworks at midnight",
-       "price": "Not stated",
-       "note": "A hotel ballroom party with a buffet, live jazz and dancing, then a terrace for the fireworks",
-       "url": "https://www.balharbourflorida.com/events/the-grand-ball-a-jazz-age-new-years-eve"
       },
       {
        "name": "New Year's Eve at Trump International Beach Resort",
@@ -2309,7 +2345,7 @@ export const TONIGHT = {
    "eyebrow": "From the house",
    "eyebrowSub": "1611 Seabreeze Blvd · if everyone goes home first",
    "title": "From the house: the marina is 9 minutes away",
-   "line": "Two things near the house without a big ticket price are listed for tonight: the lights boat, and the lobby party at B Ocean, whose entry rule is not stated. The others post their usual hours only.",
+   "line": "Two things near the house without a big ticket price are listed for tonight: the lights boat, and the lobby party at B Ocean, where coming in without a ticket is not confirmed. The others post their usual hours only.",
    "map": {
     "label": "Map of the beach road from the house north to Bahia Mar and Las Olas, and west over the 17th Street bridge",
     "note": "Each pin is the number of minutes from the house: gold on foot, green by car. Tap a pin to jump to its card.",
@@ -3147,7 +3183,7 @@ export const TONIGHT = {
     "url": "https://www.eventbrite.com/e/captains-ball-new-years-eve-2027-tickets-2003779858497"
    },
    {
-    "name": "Throwback party with a laser show, War Memorial Auditorium",
+    "name": "Throwback party with a balloon drop, War Memorial Auditorium",
     "mins": "about 8 min by car from the table",
     "tonight": "Doors 8 pm, balloon drop at midnight",
     "price": "$50",
@@ -3184,10 +3220,10 @@ export const TONIGHT = {
  "coverage": {
   "searchedLine": "near the table and the house this morning; a car ride away this afternoon",
   "searched": [
-   "<b>By car, read Thu Dec 31 from 4:10 pm:</b> seven lists covering Boca Raton down to Aventura and west to Weston. Four went by kind of thing (fireworks and lights, shows with seats, things to do, and what local editors and ticket sites list) and three went town by town (south, north, west). Together they hold 289 entries, which are 141 different things once the same thing in two lists is counted once. A second reader then went back to each source: 126 entries were confirmed as written, 84 were corrected, 33 were added, 7 were found sold out, 2 were cancelled or not on tonight, and 37 could be read only on a listing site.",
-   "<b>Every town’s own New Year’s Eve event:</b> 27 towns were checked one by one for a public celebration. Fort Lauderdale’s Downtown Countdown, Miramar’s fireworks and the Plantation street party were the ones found; Bal Harbour has fireworks for its residents and hotel guests.",
+   "<b>By car, read Thu Dec 31 from 4:10 pm:</b> seven readers covered Boca Raton down to Aventura and west to Weston, four by kind of thing (fireworks and lights, shows with seats, things to do, what local editors and ticket sites list) and three town by town. They found 141 different things. A second reader then went back to every source: of 289 entries, 126 were confirmed as written, 84 were corrected, 33 were added, 7 were sold out, 2 were cancelled, and 37 could be read only on a listing site.",
+   "<b>Each town’s own celebration:</b> the towns from Boca Raton to Bal Harbour were checked one by one for a public New Year’s Eve event. Found: Fort Lauderdale’s Downtown Countdown, Miramar’s fireworks, and the street party at Plantation Walk, which is the shopping street’s own event. Bal Harbour’s fireworks are for its residents and hotel guests, and Miami Beach has two free fireworks shows about 50 minutes away.",
    "<b>Opened again by hand this afternoon:</b> the deadmau5 ticket page, the comedy club, the Mai-Kai, Symphony in Lights, Miramar’s page, the cinema’s showtimes, the Hollywood city calendar, Google’s hours for Jaxson’s and Lucky Fish, and the lights boat’s seats.",
-   "<b>Drive times:</b> Google Maps, from the dinner table and from the house, 37 trips read between 4:17 and 4:32 pm today.",
+   "<b>Drive times:</b> Google Maps, from the dinner table and from the house, about 40 trips read between 4:17 and 4:32 pm today.",
    "<b>Five lists, read Thu Dec 31 from 8:55 am:</b> around the house, the beach at Las Olas, Las Olas from the table, downtown, and rides, roads, weather and news: 145 entries in all, with some places in two lists. A second reader then went back to the sources: 79 entries were confirmed as written, 52 were corrected, and 14 were added by the second reader and so read once.",
    "<b>Walking and driving times</b> are Google Maps’, read this morning in light traffic. Times marked “about” may be up to five minutes short.",
    "<b>Today’s hours:</b> Google’s listing for the ice cream shops, the gelato shops and the Elbo Room.",
@@ -3199,12 +3235,12 @@ export const TONIGHT = {
    "<b>Sites that refused to open:</b> Dania Pointe’s own events page, Lucky Fish’s own site, the city sites of Davie, Sunrise, Lauderhill, Coral Springs, Weston and Sunny Isles Beach, and Ticketmaster and SeatGeek pages. Those places were read through other pages where possible; where not, they are unread, not ruled out.",
    "<b>Not checked:</b> how many bowling lanes, Topgolf bays or comedy seats are left for ten; whether the lights park lets a hired car drive through; the Guitar Hotel’s show for tonight.",
    "<b>Reddit</b> could not be opened; only the titles and first lines of five local threads were read through Google.",
-   "<b>Drive times</b> will be different later tonight. In the one-line lists the minutes are for one measured place in each town; Tamarac, Weston, Sunny Isles Beach, Bal Harbour, Delray Beach and Miami Beach were not measured.",
+   "<b>Drive times</b> will be different later tonight. In the one-line lists the minutes are rough: one measured place stands for its whole town, and about a dozen towns were not measured at all.",
    "<b>Not asked:</b> whether the B Ocean lobby party is open to people without a ticket, and whether Pier Sixty-Six, the Marriott bars and Marina Village keep their usual hours tonight. Nobody was phoned or messaged.",
    "<b>The baby:</b> where a card says “not stated”, the place’s page says nothing either way.",
    "<b>The free shuttle and the Water Taxi:</b> neither page mentions New Year’s Eve.",
    "<b>Pavements, lighting and seats</b> along the walks were not checked on the ground.",
-   "<b>Not searched:</b> places with no page of their own, and anything announced after about 10 this morning.",
+   "<b>Not searched:</b> places with no page of their own.",
    "<b>Fireworks:</b> confirmed downtown at midnight (the city, on CBS Miami today) and in Miramar. Over Fort Lauderdale beach they are advertised by hotels and a boat company and confirmed by nobody."
   ]
  },
