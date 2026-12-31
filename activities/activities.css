@@ -837,3 +837,5 @@ details.fold.sec > .inn > section.block > .wrap { width: auto; }
 .brunchday .cmp table.traintbl td:nth-child(2) { white-space: nowrap; }
 .brunchday .cmp table.traintbl tr.last td { background: rgba(240,180,41,.2); }
 .brunchday .cmp { margin-top: 14px; }
+#tables .filters { margin: 14px 0 6px; }
+#tables tr[hidden], #tables .tile[hidden], #tables .grp[hidden], #tables details[hidden], #tables .tiles[hidden] { display: none !important; }

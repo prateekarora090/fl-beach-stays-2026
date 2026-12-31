@@ -1,5 +1,5 @@
-import { $, $$, esc, icon, chip, hero, dayStrip, photoStrip, mosaic, cardGroups, fold, secFold, wireFolds, sourceList, wirePhotos, header, footer } from '../ui.js?v=d2'
-import { HERO, WAYS, BOATS, ROWS, SIGHTS, LOOPS, DOCK, HOME, RULES, DINE, VILLAGE, OCEAN, COVERAGE, CHECKED } from '../data/yacht.js?v=d2'
+import { $, $$, esc, icon, chip, hero, dayStrip, photoStrip, mosaic, cardGroups, fold, secFold, wireFolds, sourceList, wirePhotos, header, footer } from '../ui.js?v=d3'
+import { HERO, WAYS, BOATS, ROWS, SIGHTS, LOOPS, DOCK, HOME, RULES, DINE, VILLAGE, OCEAN, COVERAGE, CHECKED } from '../data/yacht.js?v=d3'
 
 const KIND = {
   captain: { label: 'Captain drives', chip: 'teal', ic: 'helm' },

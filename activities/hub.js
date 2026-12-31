@@ -1,5 +1,5 @@
-import { $, esc, hero, lanes, wirePhotos, header, footer } from './ui.js?v=d2'
-import { HERO, CARDS, WEEK, FACTS, CHECKED } from './data/hub.js?v=d2'
+import { $, esc, hero, lanes, wirePhotos, header, footer } from './ui.js?v=d3'
+import { HERO, CARDS, WEEK, FACTS, CHECKED } from './data/hub.js?v=d3'
 
 const cards = CARDS.map(c => `<a class="answer" href="${esc(c.href)}">
     <div class="ph"><img src="${esc(c.photo.src)}" alt="${esc(c.photo.alt)}"><span class="tag">${esc(c.tag)}</span></div>
