@@ -23191,7 +23191,7 @@ export const ALL = {
  ]
 }
 export const COVERAGE = {
- "searchedLine": "Watr’s own pages, about 1,800 boat listings on both sides of the trip, 114 charter companies, the trains, and every Fort Lauderdale option, from Monday night to 1 am on Tuesday",
+ "searchedLine": "on Wednesday night, 175 OpenTable and 46 Resy results for a table for ten, the trains, Watr and 13 places nearby; the Fort Lauderdale night and the boats on Monday night",
  "searched": [
   "<b>Things near the table:</b> Dec 31 opening hours for 13 places in South Beach and by the Miami station, each from its own site or the city’s.",
   "<b>Brunch on Thursday (read Wed Dec 30, 11:15 pm to midnight):</b> OpenTable for ten people at 11:00 am, all 175 results within about ten miles of South Beach. All 74 on Miami Beach were opened one by one and their posted menus read; the 26 nearest ones across the bay too. For the 30 that post no menu there, the restaurant’s own site was tried: 19 read, 11 not. Resy for ten at 11:00 am, 46 South Beach results: four had a table, two of them not on OpenTable.",
