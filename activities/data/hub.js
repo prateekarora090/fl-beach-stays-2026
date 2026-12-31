@@ -1,9 +1,9 @@
 // Landing page for the activities section. See research/activities.md.
-export const CHECKED = "Pool day checked Sun Dec 27, 2026. Boat day checked Mon Dec 28 to Tue Dec 29. Thursday’s trains read Thu Dec 31, 8:54 am; tonight’s options read Thu Dec 31, 8:55 to 10:15 am ET."
+export const CHECKED = "Pool day checked Sun Dec 27, 2026. Boat day checked Mon Dec 28 to Tue Dec 29. Thursday’s trains read Thu Dec 31, 8:54 am; tonight’s options read Thu Dec 31, the walks in the morning and the car options from 4:10 pm ET."
 export const HERO = {
  "eyebrow": "Mango Key · Tue Dec 29 to Fri Jan 1",
  "title": "Three things to do this week",
- "lede": "A boat day from the marina down the road, a pool day, and New Year’s Eve. For tonight, <a href=\"./tonight/\">Tonight, close by</a> shows what is a short walk from the dinner table and from the house.",
+ "lede": "A boat day from the marina down the road, a pool day, and New Year’s Eve. For tonight, <a href=\"./tonight/\">Tonight, close by</a> shows what is a short walk from the dinner table and from the house, and what is a car ride away.",
  "photo": {
   "src": "photos/yacht/hero-intracoastal.webp",
   "alt": "Yachts docked behind homes on the Intracoastal Waterway in Fort Lauderdale",

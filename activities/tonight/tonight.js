@@ -1,5 +1,5 @@
-import { $, esc, icon, photoStrip, lanes, fold, secFold, wireFolds, wirePhotos, header, footer } from '../ui.js?v=d4'
-import { TONIGHT, CHECKED } from '../data/tonight.js?v=d4'
+import { $, esc, icon, photoStrip, lanes, fold, secFold, wireFolds, wirePhotos, header, footer } from '../ui.js?v=d5'
+import { TONIGHT, CHECKED } from '../data/tonight.js?v=d5'
 
 // Tonight, close by: what is a short walk from the dinner table or from the house on New Year's Eve.
 const link = (url, label) => url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(label)} ↗</a>` : ''
@@ -25,6 +25,7 @@ const startBlock = s => `<section class="block start" id="from-${esc(s.id)}"><di
     ${s.map ? `<div class="map small" id="map-${esc(s.id)}" role="img" aria-label="${esc(s.map.label)}"></div><p class="read mapnote">${s.map.note}</p>` : ''}
     ${s.rings.map(ring).join('')}
     ${s.rows?.length ? fold(`<span>${esc(s.rowsTitle)} <span class="cnt">${s.rows.length}</span></span>`, rowsTable(s.rows)) : ''}
+    ${(s.rowGroups || []).map(g => fold(`<span>${esc(g.title)} <span class="cnt">${g.rows.length}</span></span>`, `${g.line ? `<p class="read">${g.line}</p>` : ''}${rowsTable(g.rows)}`)).join('')}
   </div></section>`
 
 function render() {
@@ -32,7 +33,7 @@ function render() {
   const quick = T.quick?.length ? `<div class="quick">${T.quick.map(q => `<div class="qcol"><p class="qh">${esc(q.title)}</p><ul>${q.items.map(([m, t, p]) => `<li><b>${esc(m)}</b><span>${esc(t)}${p ? ` <em>${esc(p)}</em>` : ''}</span></li>`).join('')}</ul></div>`).join('')}</div><p class="quicknote">${esc(T.quickNote || '')}</p>` : ''
   $('#app').innerHTML = `${header('tonight')}
   <div class="hero tonight"><img src="${esc(T.photo.src)}" alt="${esc(T.photo.alt)}"><div class="wrap"><p class="eyebrow">${esc(T.eyebrow)}</p><h1>${esc(T.title)}</h1><p class="frame">${T.frame}</p>${quick}${T.points?.length ? `<ul class="hero-points">${T.points.map(p => `<li>${p}</li>`).join('')}</ul>` : ''}<p class="stamp">${esc(CHECKED)}</p></div>${T.photo.credit ? `<span class="credit">Photo: ${esc(T.photo.credit)}</span>` : ''}</div>
-  <nav class="pillnav" aria-label="On this page"><div class="wrap">${T.before ? '<a href="#before">Before 5:00</a>' : ''}${T.starts.map(s => `<a href="#from-${esc(s.id)}">${esc(s.nav)}</a>`).join('')}<a href="#clock">By the clock</a><a href="#home">Getting home</a><a href="#more">A bigger night</a></div></nav>
+  <nav class="pillnav" aria-label="On this page"><div class="wrap">${T.before ? `<a href="#before">${esc(T.before.nav || 'Before 5:00')}</a>` : ''}${T.starts.map(s => `<a href="#from-${esc(s.id)}">${esc(s.nav)}</a>`).join('')}<a href="#clock">By the clock</a><a href="#home">Getting home</a><a href="#more">A bigger night</a></div></nav>
 
   ${T.weather ? `<section class="block slim" id="weather"><div class="wrap"><ul class="wx">${T.weather.items.map(([ic, big, small]) => `<li>${icon(ic)}<b>${esc(big)}</b><span>${small}</span></li>`).join('')}</ul></div></section>` : ''}
 
