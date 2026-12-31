@@ -809,3 +809,31 @@ p.skip { margin: 18px 0 0; }
   .hero::after { background: linear-gradient(180deg, rgba(8,24,36,.42) 0%, rgba(8,24,36,.68) 22%, rgba(8,24,36,.9) 100%); }
   .night .hero::after { background: linear-gradient(180deg, rgba(6,12,24,.45) 0%, rgba(6,12,24,.7) 22%, rgba(6,12,24,.94) 100%); }
 }
+
+/* Thursday by day: the steps beside the trains, then one card per brunch table */
+.brunchday { display: grid; gap: 24px; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); margin-top: 20px; align-items: start; }
+.brunchday .trains h3.sub { margin-top: 0; font-size: 18px; }
+.traintbl { width: 100%; border-collapse: collapse; font-size: 14.5px; }
+.traintbl td { padding: 8px 10px; border-top: 1px solid var(--line); }
+.traintbl tr:first-child td { border-top: 0; }
+.traintbl td:nth-child(2) { color: var(--sub); }
+.traintbl td:last-child { text-align: right; }
+.traintbl tr.sold td { opacity: .55; }
+.traintbl tr.last td { background: rgba(240,180,41,.18); font-weight: 650; color: inherit; }
+.traincap { margin: 14px 0 -10px; font: 700 12px/1 -apple-system, Arial, sans-serif; letter-spacing: .07em; text-transform: uppercase; color: var(--sub); }
+.brunchday .trains .read { margin-top: 10px; font-size: 13px; line-height: 1.45; }
+#tables .grp + .grp { margin-top: 30px; }
+#tables .tile.eat .body { gap: 7px; }
+#tables .vegnote { margin: 18px 0 0; max-width: 78ch; font-size: 13px; }
+.tiles.one { grid-template-columns: minmax(0, 560px); }
+.tile.near .op { color: var(--sub); font-size: 13.5px; margin-top: -2px; }
+details.fold.sec > .inn > section.block { padding: 20px 0 0; }
+details.fold.sec > .inn > section.block > .wrap { width: auto; }
+@media (max-width: 860px) { .brunchday { grid-template-columns: minmax(0, 1fr); } }
+.brunchday > * { min-width: 0; }
+.brunchday .cmp::before { content: none; display: none; }
+.brunchday .cmp table.traintbl { min-width: 0; width: 100%; }
+.brunchday .cmp table.traintbl td:first-child { min-width: 0; width: 32%; white-space: nowrap; }
+.brunchday .cmp table.traintbl td:nth-child(2) { white-space: nowrap; }
+.brunchday .cmp table.traintbl tr.last td { background: rgba(240,180,41,.2); }
+.brunchday .cmp { margin-top: 14px; }

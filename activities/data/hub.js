@@ -1,9 +1,9 @@
 // Landing page for the activities section. See research/activities.md.
-export const CHECKED = "Pool day checked Sun Dec 27, 2026. Boat day and New Year’s Eve checked again Mon Dec 28, 10:40 pm, to Tue Dec 29, 1:00 am ET."
+export const CHECKED = "Pool day checked Sun Dec 27, 2026. Boat day checked Mon Dec 28 to Tue Dec 29. Thursday’s brunch, trains and Watr checked Wed Dec 30, 11:15 pm to midnight ET."
 export const HERO = {
  "eyebrow": "Mango Key · Tue Dec 29 to Fri Jan 1",
  "title": "Three things to do this week",
- "lede": "A boat day from the marina down the road, a pool day, and New Year’s Eve: Watr in Miami by day, Fort Lauderdale by night. Each price says who it covers.",
+ "lede": "A boat day from the marina down the road, a pool day, and New Year’s Eve: brunch in Miami, dinner at 5:00 at Bombay Darbar, then the night in Fort Lauderdale. Each price says who it covers.",
  "photo": {
   "src": "photos/yacht/hero-intracoastal.webp",
   "alt": "Yachts docked behind homes on the Intracoastal Waterway in Fort Lauderdale",
@@ -13,7 +13,7 @@ export const HERO = {
  "points": [
   "Boat: boats do go out on the ocean, and Tuesday Dec 29 has the lowest waves. For all ten that day: the reef boat at 10 am or 2 pm, $554; the open speedboat at 1 pm, about $301 with its tip; the sailing catamaran, $1,007, at noon (book by 11 am; no other bookings yet, and it needs a minimum number to sail) or 4:30 pm (book by 3:30 pm). Bring a baby life jacket for the catamaran",
   "Marriott: no pool day pass. Nearby pools $35 to $45 an adult",
-  "New Year’s Eve: Watr at 6 pm cannot be booked for ten online (five places left, $275 a head). Its booking page offers lunch tables, though Google has it opening at 6 pm that day. The train is 38 minutes, and a two hour private cruise from across the street from Watr is $587 with a tip, before the booking site’s fee"
+  "New Year’s Eve: no boat. Train to Miami at 9:17 or 9:43 am, brunch in South Beach (76 places show a table for ten at about 11:00), the 2:45 train back, dinner at 5:00 at Bombay Darbar on Las Olas"
  ]
 }
 export const CARDS = [
@@ -48,11 +48,11 @@ export const CARDS = [
  {
   "href": "nye/",
   "tag": "Thu Dec 31",
-  "title": "New Year’s Eve: Watr, then Fort Lauderdale",
-  "big": "About 1 h 45",
-  "small": "from the house to Watr: a car, a 38 minute train at $13 to $23 an adult, and another car · a private cruise in Miami, 2 hours for $587 with a tip, before the booking site’s fee · a private boat from here to Miami: about $1,540 to $2,960 before the booking site’s fee, for the eight hour hire it needs, 3 to 4 hours one way, and no owner has yet agreed to leave us there",
-  "line": "Watr at 6 pm cannot be booked for ten online: five places were left at $275 a head, and no vegetarian dish is printed. Its booking page offers lunch tables, which would have everyone home by 3:45, but Google says it opens at 6 pm that day, so confirm with Watr before buying train tickets. Back in Fort Lauderdale: about five minutes of fireworks downtown at midnight, in the city’s contract but not on its flyer, a mentalist, a Shah Rukh Khan film, two Bollywood dinners and deadmau5. 176 options, each with its drive from the house.",
-  "go": "See the day and the night",
+  "title": "New Year’s Eve: brunch in Miami, dinner at 5:00",
+  "big": "9:17 am to 3:45 pm",
+  "small": "house to South Beach and back: a car, a 38 minute train at $13 to $23 an adult, and another car, each way · about $330 in train fares for nine adults",
+  "line": "The plan changed on Wednesday night: no boat. 76 places in South Beach show a table for ten at about 11:00 am on Thursday; 49 of them have four or more vegetarian dishes on the posted menu. The 2:45 pm train is the last one back that makes the 5:00 pm table at Bombay Darbar. Then the night in Fort Lauderdale: fireworks, shows and the parties.",
+  "go": "See the brunch tables and the day",
   "photo": {
    "src": "photos/nye3/watr-terrace-day.webp",
    "alt": "The Watr terrace by day: wooden tables under an open pergola, the sea behind",
@@ -148,19 +148,19 @@ export const WEEK = {
    },
    {
     "who": "Thu 31",
-    "sub": "if lunch at Watr",
+    "sub": "72°, brunch in Miami",
     "blocks": [
      {
-      "from": 10,
-      "to": 12,
+      "from": 8.6,
+      "to": 10.4,
       "kind": "travel",
       "label": "To Miami"
      },
      {
-      "from": 12,
-      "to": 13.6,
+      "from": 11,
+      "to": 12.75,
       "kind": "maybe",
-      "label": "Lunch at Watr, if open"
+      "label": "Brunch, South Beach"
      },
      {
       "from": 13.6,
@@ -169,46 +169,16 @@ export const WEEK = {
       "label": "Home"
      },
      {
-      "from": 18,
-      "to": 22,
+      "from": 17,
+      "to": 19,
       "kind": "event",
-      "label": "Fort Lauderdale: show or countdown"
+      "label": "Dinner, 5:00"
      },
      {
-      "from": 22,
+      "from": 19.5,
       "to": 26,
       "kind": "party",
-      "label": "The party"
-     }
-    ]
-   },
-   {
-    "who": "Thu 31",
-    "sub": "if the 6 pm dinner",
-    "blocks": [
-     {
-      "from": 15.6,
-      "to": 17.5,
-      "kind": "travel",
-      "label": "To Miami"
-     },
-     {
-      "from": 18,
-      "to": 20,
-      "kind": "maybe",
-      "label": "Dinner at Watr"
-     },
-     {
-      "from": 20,
-      "to": 21.4,
-      "kind": "travel",
-      "label": "Train back"
-     },
-     {
-      "from": 21.5,
-      "to": 26,
-      "kind": "party",
-      "label": "Fort Lauderdale: countdown or party"
+      "label": "Fort Lauderdale night"
      }
     ]
    },
