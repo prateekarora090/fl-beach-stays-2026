@@ -102,3 +102,16 @@ What was not:
 - Accidents: three Sea Rocket booking pages started a ten-minute hold when a ticket count was chosen to read the fees; each was left at once with nothing entered and the seats showed as free again. Chrome saved a few flyer images to the Downloads folder when two readers opened image links; they were moved out.
 
 Photo sources are in [activities-photos.md](activities-photos.md).
+
+## Round 4: brunch in Miami around a 5:00 pm dinner (Wed Dec 30, 2026, 11:15 pm to midnight ET)
+
+The plan for Thursday Dec 31 changed: no boat. The family holds a 5:00 pm table at Bombay Darbar, 1521 E Las Olas Blvd, Fort Lauderdale, and wants brunch in South Beach before it.
+
+- **Trains (Brightline booking page, nine adults and an infant, read 11:18 pm):** to Miami 8:38, 9:17 and 9:43 am at $22.95 plus a 48 cent fee; the 10:42 am is sold out for ten. Back at 1:00, 2:05 and 2:45 pm at $12.75 plus the fee. Nothing leaves Miami between 2:45 and 4:45 pm, so 2:45 (arrives 3:18) is the last train that makes a 5:00 dinner.
+- **Tables (OpenTable, ten people, 11:00 am, sorted by distance from South Beach):** 175 results. The 74 on Miami Beach and the 26 nearest across the bay were opened one by one in Chrome and their posted menus read; all 100 showed a time for ten. The other 75 (Brickell, Wynwood, Coral Gables and beyond) were listed and not opened.
+- **Resy, ten people, 11:00 am, "South Beach":** 46 results, four with a table: Abbalé, Avalon by Day (both also on OpenTable), Oliver's Bistro and La Côte.
+- **Vegetarian dishes:** 44 of the 74 post a menu on OpenTable. For the 30 that do not, plus the two Resy-only places, the restaurant's own site was tried: 19 read, 13 not. A dish is counted when its name and description name no meat, fish or seafood; eggs are counted in. Ambiguous names (tacos, enchiladas, burrito with no filling given, Caesar, Benedict, anything with dashi) are left out.
+- **Watr (SevenRooms, read 11:27 pm):** lunch for five as lounge seating only, 11:00 am to 1:30 pm; nothing for ten.
+- **Near the table:** Dec 31 hours for 13 places from their own sites or the city's. Ocean Drive is car free from 5 Street to 14 Place, Dec 24 to Jan 18 (city release of Dec 23).
+- **Not done:** places with no online booking, other booking sites, whether a restaurant seats a baby at a table for ten. Nobody was contacted; nothing is booked or held.
+- **Build:** `apply_brunch.py` in the research folder, run after `apply_round3.py` and before `finish_photos.py`. It adds the `BRUNCH` block to `data/nye.js`, rewrites the hero and the hub line, and folds the Monday plans (Watr for dinner, the boats) under "Earlier plans".

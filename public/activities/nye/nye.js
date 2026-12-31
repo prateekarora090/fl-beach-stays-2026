@@ -1,5 +1,5 @@
-import { $, $$, esc, icon, chip, LAZY, photoStrip, photoSet, lanes, fold, secFold, wireFolds, wirePhotos, header, footer } from '../ui.js?v=d1'
-import { PLAN, FLL, TOP, ACTS, NIGHTS, DINNER, ROUTES, ALL, COVERAGE, CHECKED } from '../data/nye.js?v=d1'
+import { $, $$, esc, icon, chip, LAZY, photoStrip, photoSet, lanes, fold, secFold, wireFolds, wirePhotos, header, footer } from '../ui.js?v=d2'
+import { PLAN, BRUNCH, FLL, TOP, ACTS, NIGHTS, DINNER, ROUTES, ALL, COVERAGE, CHECKED } from '../data/nye.js?v=d2'
 
 // The three groups an evening splits into, named the way the family would say them.
 const WHO = { all: 'Everyone', home: 'Our parents and the baby', out: 'The five who stay out' }
@@ -149,6 +149,32 @@ const eatTable = rows => `<label class="flt"><span>Filter this list</span><input
 const allRow = r => `<tr><td class="k"><b>${esc(r.name)}</b>${r.who ? `<br><span class="read">${esc(r.who)}</span>` : ''}<span class="m">${r.price ? `<b>${esc(r.price)}</b> · ` : ''}${esc(r.where || '')}${r.time ? ' · ' + esc(r.time) : ''}</span></td><td class="k">${statusChip(r.status, r.statusLabel)}</td><td><b class="p">${esc(r.price || '')}</b></td><td>${esc(r.time || '')}</td><td>${esc(r.where || '')}</td><td class="k">${link(r.url, 'Open')}</td></tr>`
 const dinnerCol = c => `<div class="grp cards"><h3>${esc(c.title)} <span class="cnt">${c.items.length}</span></h3>${c.line ? `<p class="grpline">${c.line}</p>` : ''}<div class="tiles swipe">${c.items.map(restaurant).join('')}</div>${c.rows?.length ? fold(esc(c.rowsTitle), eatTable(c.rows)) : ''}</div>`
 
+// ---------- Thursday by day: brunch in South Beach, built around the 5:00 pm dinner in Fort Lauderdale ----------
+const brunchRow = r => `<tr><td class="k"><b>${esc(r.name)}</b><span class="m">${esc(r.cuisine)} · ${esc(r.where)} · <b>${esc(r.times)}</b>${r.note ? ' · ' + esc(r.note) : ''}</span></td><td>${esc(r.cuisine)}</td><td>${esc(r.where)}</td><td><b>${esc(r.times)}</b></td><td>${esc(r.note || '')}</td><td class="k">${link(r.url, 'Open')}</td></tr>`
+const brunchTable = rows => `<div class="cmp stack tight"><table><thead><tr><th>Restaurant</th><th>Food</th><th>Where</th><th>Ten at</th><th>Vegetarian dishes named</th><th></th></tr></thead><tbody>${rows.map(brunchRow).join('')}</tbody></table></div>`
+function brunchBlock(B) {
+  const group = g => `<div class="grp cards" id="tables-${esc(g.id)}"><h3>${esc(g.title)} <span class="cnt">${g.items.length + g.rows.length}</span></h3><p class="grpline">${g.line}</p>${g.items.length ? `<div class="tiles swipe">${g.items.map(restaurant).join('')}</div>` : ''}${g.rows.length ? fold(esc(g.rowsTitle), brunchTable(g.rows)) : ''}</div>`
+  const step = s => `<div class="r"><span class="t">${esc(s[0])}</span><span class="txt"><b>${esc(s[1])}</b><span>${s[2]}</span></span></div>`
+  const train = t => `<tr class="${esc(t[4])}"><td><b>${esc(t[1])}</b></td><td>${esc(t[2])}</td><td>${esc(t[3])}</td></tr>`
+  const trainSet = (dir, cap) => `<p class="traincap">${esc(cap)}</p><div class="cmp tight"><table class="traintbl"><tbody>${B.trains.filter(t => t[0] === dir).map(train).join('')}</tbody></table></div>`
+  const nearCard = x => `<article class="tile eat near">${photoStrip(x.photos || [])}<div class="body"><h3>${esc(x.name)}</h3><p class="op">${esc(x.where)}</p>${factList(x.facts || [])}${x.url ? `<p class="go">${link(x.url, x.urlLabel || 'Open')}</p>` : ''}</div></article>`
+  return `<section class="block" id="brunch"><div class="wrap"><h2>${esc(B.title)}</h2><p class="kicker">${B.line}</p>
+    ${lanes(B.lane)}
+    <div class="brunchday">
+      <div class="tl"><div class="ph all">${B.steps.map(step).join('')}</div></div>
+      <div class="trains"><h3 class="sub nohint">${esc(B.trainsTitle)}</h3>${trainSet('To Miami', 'To Miami, 38 minutes')}${trainSet('Back', 'Back to Fort Lauderdale, 33 minutes')}<p class="read"><b>Highlighted:</b> the last train back that makes a 5:00 dinner. ${B.trainsLine} ${link(B.trainsUrl, 'Brightline')}</p></div>
+    </div>
+    <ul class="daynotes">${B.notes.map(x => `<li>${x}</li>`).join('')}</ul>
+  </div></section>
+  <section class="block" id="tables"><div class="wrap"><h2>${esc(B.tablesTitle)}</h2><p class="kicker">${B.tablesLine}</p>
+    ${B.groups.map(group).join('')}
+    <p class="read vegnote">${B.vegNote}</p>
+    <div class="grp cards" id="tables-watr"><h3>${esc(B.watrTitle)}</h3><div class="tiles one">${restaurant(B.watr)}</div></div>
+    ${B.elsewhere.length ? fold(`<span>${esc(B.elsewhereTitle)}</span>`, `<p>${B.elsewhereLine}</p>${brunchTable(B.elsewhere)}`) : ''}
+  </div></section>
+  ${B.near.length ? `<section class="block" id="near"><div class="wrap"><h2>${esc(B.nearTitle)}</h2><p class="kicker">${B.nearLine}</p><div class="tiles swipe">${B.near.map(nearCard).join('')}</div>${B.nearMore?.length ? `<h3 class="sub nohint">Also read</h3><ul class="plainlist tight">${B.nearMore.map(x => `<li>${x}</li>`).join('')}</ul>` : ''}</div></section>` : ''}`
+}
+
 function render() {
   const P = PLAN
   // --- the day ---
@@ -184,9 +210,25 @@ function render() {
 
   $('#app').innerHTML = `${header('nye')}
   <div class="hero"><img src="${esc(P.photo.src)}" alt="${esc(P.photo.alt)}"><div class="wrap"><p class="eyebrow">${esc(P.eyebrow)}</p><h1>${esc(P.title)}</h1><p class="frame">${P.frame}</p><ul class="hero-points">${P.points.map(p => `<li>${p}</li>`).join('')}</ul><p class="stamp">${esc(CHECKED)}</p></div>${P.photo.credit ? `<span class="credit">Photo: ${esc(P.photo.credit)}</span>` : ''}</div>
-  <nav class="pillnav" aria-label="On this page"><div class="wrap"><a href="#watr">Watr</a><a href="#day">The day</a><a href="#ways">To Miami</a><a href="#night">Fort Lauderdale night</a><a href="#miami">Miami night</a></div></nav>
+  <nav class="pillnav" aria-label="On this page"><div class="wrap"><a href="#brunch">The day</a><a href="#tables">Brunch tables</a>${BRUNCH.near.length ? '<a href="#near">Nearby</a>' : ''}<a href="#night">Fort Lauderdale night</a><a href="#earlier">Earlier plans</a><a href="#miami">Miami night</a></div></nav>
 
-  <p class="partbar mia"><span class="wrap"><b>Part 1 · Miami, by day</b> Watr, and every way to get there and back</span></p>
+  <p class="partbar mia"><span class="wrap"><b>Part 1 · Miami, for brunch</b> the morning train, a table for ten in South Beach, and the 2:45 train back</span></p>
+  ${brunchBlock(BRUNCH)}
+
+  <p class="partbar fll"><span class="wrap"><b>Part 2 · Fort Lauderdale, after dinner</b> fireworks, shows for our parents, and the party</span></p>
+  <section class="block" id="night"><div class="wrap"><h2>${esc(FLL.title)}</h2><p class="kicker">${FLL.line}</p>
+    ${FLL.after?.length ? `<ul class="waynotes open">${FLL.after.map(x => `<li>${x}</li>`).join('')}</ul>` : ''}
+    ${FLL.baby?.length ? `<h3 class="sub nohint">${esc(FLL.babyTitle)}</h3><ul class="plainlist tight">${FLL.baby.map(x => `<li>${x}</li>`).join('')}</ul>` : ''}
+    ${FLL.clock ? `<h3 class="sub nohint">${esc(FLL.clockTitle)}</h3><p class="grpline" style="margin:2px 0 0">${FLL.clockLine}</p>${lanes(FLL.clock)}` : ''}
+    ${FLL.said?.length ? fold(esc(FLL.saidTitle), `<ul class="waynotes">${FLL.said.map(x => `<li>${x}</li>`).join('')}</ul>`) : ''}
+    ${flDinner ? fold(`<span>${esc(FLL.dinnerTitle)} <span class="cnt">${flDinner.items.length + flDinner.rows.length} tables</span></span>`, `<p>${FLL.dinnerLine}</p><div class="tiles swipe">${flDinner.items.map(restaurant).join('')}</div>${eatTable(flDinner.rows)}`) : ''}
+    <div class="filters" role="group" aria-label="Filter the Fort Lauderdale options">${flFilters}<span class="count" id="flcount"></span></div>
+    ${flGroups}
+    ${flNights.length ? fold(`<span>${esc(FLL.nightsTitle)} <span class="cnt">${flNights.length} evenings</span></span>`, `<p>${FLL.nightsLine}</p><div class="eves">${flNights.map(nightBlock).join('')}</div>`) : ''}
+  </div></section>
+
+  <p class="partbar mia"><span class="wrap"><b>Kept from Monday</b> the plans this one replaced</span></p>
+  ${secFold('earlier', P.earlierTitle, P.earlierSub, `
   ${watrBlock(P.watr)}
 
   <section class="block" id="day"><div class="wrap"><h2>${esc(P.daysTitle)}</h2><p class="kicker">${P.daysLine}</p>
@@ -205,25 +247,14 @@ function render() {
     ${ways}
     ${P.ways.trains ? fold(esc(P.ways.trains.title), `<ul class="waynotes">${P.ways.trains.lines.map(x => `<li>${x}</li>`).join('')}</ul>`) : ''}
   </div></section>
-
-  <p class="partbar fll"><span class="wrap"><b>Part 2 · Fort Lauderdale, the night</b> fireworks, shows for our parents, and the party</span></p>
-  <section class="block" id="night"><div class="wrap"><h2>${esc(FLL.title)}</h2><p class="kicker">${FLL.line}</p>
-    ${FLL.after?.length ? `<ul class="waynotes open">${FLL.after.map(x => `<li>${x}</li>`).join('')}</ul>` : ''}
-    ${FLL.baby?.length ? `<h3 class="sub nohint">${esc(FLL.babyTitle)}</h3><ul class="plainlist tight">${FLL.baby.map(x => `<li>${x}</li>`).join('')}</ul>` : ''}
-    ${FLL.clock ? `<h3 class="sub nohint">${esc(FLL.clockTitle)}</h3><p class="grpline" style="margin:2px 0 0">${FLL.clockLine}</p>${lanes(FLL.clock)}` : ''}
-    ${FLL.said?.length ? fold(esc(FLL.saidTitle), `<ul class="waynotes">${FLL.said.map(x => `<li>${x}</li>`).join('')}</ul>`) : ''}
-    ${flDinner ? fold(`<span>${esc(FLL.dinnerTitle)} <span class="cnt">${flDinner.items.length + flDinner.rows.length} tables</span></span>`, `<p>${FLL.dinnerLine}</p><div class="tiles swipe">${flDinner.items.map(restaurant).join('')}</div>${eatTable(flDinner.rows)}`) : ''}
-    <div class="filters" role="group" aria-label="Filter the Fort Lauderdale options">${flFilters}<span class="count" id="flcount"></span></div>
-    ${flGroups}
-    ${flNights.length ? fold(`<span>${esc(FLL.nightsTitle)} <span class="cnt">${flNights.length} evenings</span></span>`, `<p>${FLL.nightsLine}</p><div class="eves">${flNights.map(nightBlock).join('')}</div>`) : ''}
-  </div></section>
+  `)}
 
   <p class="partbar mia"><span class="wrap"><b>Part 3 · Miami at night</b> kept from Sunday, in case the night stays there</span></p>
   ${secFold('miami', TOP.miamiTitle, TOP.miamiSub, `<p class="kicker">${TOP.miamiLine}</p>
     <div class="grp cards"><h3>${esc(TOP.playingTitle)} <span class="cnt">${miaActs.length}</span></h3><p class="grpline">${TOP.playingLine}</p>${lineup(miaActs)}<div class="acts swipe">${miaActs.map(actCard).join('')}</div></div>
     <div class="grp cards"><h3>${esc(TOP.nightsTitle)} <span class="cnt">${miaNights.length}</span></h3><p class="grpline">${TOP.nightsLine}</p><div class="eves">${miaNights.map(nightBlock).join('')}</div></div>
     ${miaDinner ? dinnerCol(miaDinner) : ''}
-    <p class="grpline">How to get there and back: see <a href="#ways">Every way to get ten of us to Watr</a> in Part 1. For a midnight in Miami, a 1:00 am train home was on sale when read on Sunday.</p>
+    <p class="grpline">How to get there and back: see <a href="#ways">Every way to get ten of us to Watr</a> under Earlier plans. For a midnight in Miami, a 1:00 am train home was on sale when read on Sunday.</p>
     <div class="grp cards"><h3>${esc(ALL.title)} <span class="cnt">${ALL.groups.reduce((n, g) => n + g.items.length, 0)}</span></h3><p class="grpline">${ALL.line}</p>${allGroups}</div>`)}
 
   <section class="block" id="checked"><div class="wrap">
