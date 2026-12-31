@@ -115,3 +115,14 @@ The plan for Thursday Dec 31 changed: no boat. The family holds a 5:00 pm table 
 - **Near the table:** Dec 31 hours for 13 places from their own sites or the city's. Ocean Drive is car free from 5 Street to 14 Place, Dec 24 to Jan 18 (city release of Dec 23).
 - **Not done:** places with no online booking, other booking sites, whether a restaurant seats a baby at a table for ten. Nobody was contacted; nothing is booked or held.
 - **Build:** `apply_brunch.py` in the research folder, run after `apply_round3.py` and before `finish_photos.py`. It adds the `BRUNCH` block to `data/nye.js`, rewrites the hero and the hub line, and folds the Monday plans (Watr for dinner, the boats) under "Earlier plans".
+
+## Round 5: tonight, close by (Thu Dec 31, 2026, 8:55 to 10:30 am ET)
+
+The family chose Orange Blossom at 12:30 for brunch and asked for a short page that makes going out after the 5:00 pm dinner easy: what is a short walk from the table (Bombay Darbar, 1521 E Las Olas Blvd) and from the house, by minutes.
+
+- **Trains (Brightline, nine adults and an infant, read 8:54 am):** to Miami 9:17 and 9:43 am, the 10:42 sold out (also for five), 12:18 pm arrives 12:56. Back 1:00, 2:05, 2:45 pm, then 4:45.
+- **Five lists read today** by five readers and then five checkers who re-opened the sources: around the house (36 entries), the beach at Las Olas (24), Las Olas from the table (22), downtown (32), rides, roads, weather and news (31). 79 confirmed, 52 corrected, 14 added by the checkers.
+- **Read in Chrome:** 29 Google Maps legs (walking and driving) from the house and the table; Google's hours for today for the ice cream and gelato shops and the Elbo Room; the booking calendars of the lights boat, the Christmas ship and the Water Taxi lights cruise; the city's Downtown Countdown page; the free shuttle's page and zone map; B Ocean's holiday page; Pier Top on OpenTable.
+- **Corrections from two cold readers before publishing:** the B Ocean lobby party may be for ticket holders (21 and over on the ticket page); usual hours are labelled as usual hours; American Social's free list closes at 6 pm; the children's drop downtown is at 7 o'clock, when dinner ends; the public beach is a 26 minute walk from the house because the way onto the sand is past Bahia Mar; Gelato & Co closes at 7 pm tonight.
+- **Not done:** nobody was phoned; places with no page of their own; pavements and lighting on the ground.
+- **Build:** `apply_tonight.py` in the research folder, after `apply_brunch.py` and before `finish_photos.py`. New page `public/activities/tonight/`, data `public/activities/data/tonight.js`.

@@ -169,8 +169,8 @@ export function wirePhotos(root = document) {
 }
 
 export function header(current) {
-  const nav = [['../', 'This week', 'hub'], ['../yacht/', 'Boat day', 'yacht'], ['../marriott/', 'Marriott day', 'marriott'], ['../nye/', 'New Year’s Eve', 'nye']]
-  const base = current === 'hub' ? { '../': './', '../yacht/': 'yacht/', '../marriott/': 'marriott/', '../nye/': 'nye/' } : null
+  const nav = [['../', 'This week', 'hub'], ['../yacht/', 'Boat day', 'yacht'], ['../marriott/', 'Marriott day', 'marriott'], ['../nye/', 'New Year’s Eve', 'nye'], ['../tonight/', 'Tonight, close by', 'tonight']]
+  const base = current === 'hub' ? { '../': './', '../yacht/': 'yacht/', '../marriott/': 'marriott/', '../nye/': 'nye/', '../tonight/': 'tonight/' } : null
   return `<header class="site-header"><div class="wrap bar">
     <a class="brand" href="${base ? './' : '../'}" aria-label="Mango Key, this week">
       <svg width="36" height="32" viewBox="0 0 45 40" fill="none" aria-hidden="true"><path d="M8 20a14 14 0 1 1 28 0z" fill="#e19b62"/><path d="M1 24q5-3 10 0t10 0 10 0 11 0M1 30q5-3 10 0t10 0 10 0 11 0" stroke="#14635f" stroke-width="2.4" stroke-linecap="round"/></svg>

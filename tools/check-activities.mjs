@@ -7,14 +7,14 @@ import path from 'node:path'
 import { pathToFileURL } from 'node:url'
 
 const root = 'public/activities'
-const pages = { yacht: 'yacht', marriott: 'marriott', nye: 'nye' }
+const pages = { yacht: 'yacht', marriott: 'marriott', nye: 'nye', tonight: 'tonight' }
 const DAY_KEYS = new Set(['12-28', '12-29', '12-30', '12-31', '01-01'])
 const DAY_STATES = new Set(['open', 'few', 'sold', 'unknown', 'closed', 'na'])
 let photos = 0, links = 0, bare = 0
 
-for (const f of ['index.html', 'hub.js', 'ui.js', 'activities.css', 'yacht/index.html', 'yacht/yacht.js', 'marriott/index.html', 'marriott/marriott.js', 'nye/index.html', 'nye/nye.js', 'data/hub.js', 'data/yacht.js', 'data/marriott.js', 'data/nye.js'])
+for (const f of ['index.html', 'hub.js', 'ui.js', 'activities.css', 'yacht/index.html', 'yacht/yacht.js', 'marriott/index.html', 'marriott/marriott.js', 'nye/index.html', 'nye/nye.js', 'tonight/index.html', 'tonight/tonight.js', 'data/hub.js', 'data/yacht.js', 'data/marriott.js', 'data/nye.js', 'data/tonight.js'])
   assert.ok(existsSync(path.join(root, f)), `Missing ${root}/${f}`)
-for (const f of ['hub.js', 'ui.js', 'yacht/yacht.js', 'marriott/marriott.js', 'nye/nye.js', 'data/hub.js', 'data/yacht.js', 'data/marriott.js', 'data/nye.js'])
+for (const f of ['hub.js', 'ui.js', 'yacht/yacht.js', 'marriott/marriott.js', 'nye/nye.js', 'tonight/tonight.js', 'data/hub.js', 'data/yacht.js', 'data/marriott.js', 'data/nye.js', 'data/tonight.js'])
   execFileSync(process.execPath, ['--check', path.join(root, f)], { stdio: 'inherit' })
 assert.ok(!existsSync(path.join(root, '_geo.html')), 'Remove the local map probe before publishing')
 
@@ -181,9 +181,33 @@ assert.ok(listed + fllCount >= 300, 'The two city lists together look too short'
 assert.ok(new Set(ALL.groups.flatMap(g => g.items.map(r => r.name))).size === listed, 'The full list has the same name twice')
 
 // Every image file in the section should be used, and stay a sensible size.
+// Tonight, close by: two starting points, each a few rings of cards with minutes, a clock, and the ways home.
+const { TONIGHT } = counts.tonight
+assert.ok(TONIGHT.title && TONIGHT.frame && TONIGHT.quick.length >= 2 && TONIGHT.quick.every(q => q.title && q.items.length >= 2), 'Tonight: a title, a frame sentence and the short lists of minutes')
+assert.ok(TONIGHT.starts.length >= 2 && TONIGHT.before?.items?.length >= 2, 'Tonight: the dinner table, the house, and what to do before dinner')
+let tonightCards = 0
+const tonightIds = new Set()
+for (const s of TONIGHT.starts) {
+  assert.ok(s.title && s.line && s.rings.length >= 1, `tonight start ${s.id}: title and rings`)
+  for (const r of s.rings) {
+    assert.ok(r.big && r.unit && r.title && r.items.length, `tonight ring ${r.title}`)
+    for (const c of r.items) {
+      assert.ok(c.id && c.name && c.where && c.what && c.tag && Number.isFinite(c.mins) && c.facts?.length >= 2, `tonight card ${c.id}: name, place, minutes and facts`)
+      assert.ok(c.photos?.length, `tonight card ${c.id}: needs a photo`)
+      assert.ok(!c.url || c.url.startsWith('https://'), `tonight card ${c.id}: link`)
+      tonightIds.add(c.id); tonightCards++
+    }
+  }
+  for (const p of s.map?.pins || []) { assert.ok(p.id, `tonight pin ${p.id} has no card`); assert.ok(p.lng < -80.0 && p.lng > -80.2 && p.lat > 26.0 && p.lat < 26.2, `tonight pin ${p.id} is off the map`) }
+  for (const r of s.rows || []) assert.ok(r.name && r.mins && (!r.url || r.url.startsWith('https://')), `tonight row ${r.name}`)
+}
+for (const s of TONIGHT.starts) for (const p of s.map?.pins || []) assert.ok(tonightIds.has(p.id), `tonight pin ${p.id} has no card`)
+assert.ok(TONIGHT.clock.rows.length >= 6 && TONIGHT.home.ways.length >= 2 && TONIGHT.coverage.searched.length && TONIGHT.coverage.not.length, 'Tonight: the clock, the ways home and what was checked')
+assert.ok(existsSync(path.join(root, 'photos/tonight/share.jpg')), 'Tonight: the link preview picture is missing')
+
 const all = readdirSync(path.join(root, 'photos'), { recursive: true }).filter(f => /\.(webp|jpe?g|png)$/i.test(f))
 for (const f of all) assert.ok(statSync(path.join(root, 'photos', f)).size < 900_000, `Photo over 900 KB: ${f}`)
-for (const html of ['index.html', 'yacht/index.html', 'marriott/index.html', 'nye/index.html']) {
+for (const html of ['index.html', 'yacht/index.html', 'marriott/index.html', 'nye/index.html', 'tonight/index.html']) {
   const text = readFileSync(path.join(root, html), 'utf8')
   assert.ok(text.includes('activities.css'), `${html}: stylesheet link`)
 }
