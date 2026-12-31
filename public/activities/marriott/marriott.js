@@ -1,5 +1,5 @@
-import { $, esc, icon, chip, hero, dayStrip, photoStrip, photoButton, lanes, fold, secFold, wireFolds, sourceList, wirePhotos, header, footer } from '../ui.js?v=d2'
-import { HERO, WAYS, PROOF, GETS, SPA, NIGHT, FITS, AMENITIES, DAYS2, WORK, WALK, REVIEWS, OTHERS, COVERAGE, CHECKED } from '../data/marriott.js?v=d2'
+import { $, esc, icon, chip, hero, dayStrip, photoStrip, photoButton, lanes, fold, secFold, wireFolds, sourceList, wirePhotos, header, footer } from '../ui.js?v=d3'
+import { HERO, WAYS, PROOF, GETS, SPA, NIGHT, FITS, AMENITIES, DAYS2, WORK, WALK, REVIEWS, OTHERS, COVERAGE, CHECKED } from '../data/marriott.js?v=d3'
 
 const priceTable = (head, rows) => `<table><thead><tr><th>${esc(head)}</th><th>Price</th></tr></thead><tbody>${rows.map(r => `<tr><td>${r.what}${r.note ? `<br><span class="read">${r.note}</span>` : ''}</td><td>${esc(r.price)}</td></tr>`).join('')}</tbody></table>`
 const bullets = items => `<ul class="facts" style="margin-top:12px">${items.map(t => `<li>${icon('check')}<span>${t}</span></li>`).join('')}</ul>`

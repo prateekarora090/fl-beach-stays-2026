@@ -1,5 +1,5 @@
-import { $, $$, esc, icon, chip, LAZY, photoStrip, photoSet, lanes, fold, secFold, wireFolds, wirePhotos, header, footer } from '../ui.js?v=d2'
-import { PLAN, BRUNCH, FLL, TOP, ACTS, NIGHTS, DINNER, ROUTES, ALL, COVERAGE, CHECKED } from '../data/nye.js?v=d2'
+import { $, $$, esc, icon, chip, LAZY, photoStrip, photoSet, lanes, fold, secFold, wireFolds, wirePhotos, header, footer } from '../ui.js?v=d3'
+import { PLAN, BRUNCH, FLL, TOP, ACTS, NIGHTS, DINNER, ROUTES, ALL, COVERAGE, CHECKED } from '../data/nye.js?v=d3'
 
 // The three groups an evening splits into, named the way the family would say them.
 const WHO = { all: 'Everyone', home: 'Our parents and the baby', out: 'The five who stay out' }
@@ -138,7 +138,7 @@ function nightBlock(n) {
 
 function restaurant(r) {
   const facts = [['clock', r.times], ['cash', r.menu], ['leaf', r.veg], ['baby', r.baby]]
-  return `<article class="tile eat">${photoStrip(r.photos, { badges: statusChip(r.status, r.statusLabel) })}<div class="body">
+  return `<article class="tile eat"${r.early === undefined ? '' : ` data-early="${r.early ? 1 : 0}" data-day="${r.day ? 1 : 0}"`}>${photoStrip(r.photos, { badges: statusChip(r.status, r.statusLabel) })}<div class="body">
       <h3>${esc(r.name)}</h3><p class="op">${esc(r.cuisine)} · ${esc(r.where)}</p>
       ${factList(facts)}
       ${r.catch ? `<p class="catch"><b>Catch:</b> ${r.catch}</p>` : ''}
@@ -150,7 +150,7 @@ const allRow = r => `<tr><td class="k"><b>${esc(r.name)}</b>${r.who ? `<br><span
 const dinnerCol = c => `<div class="grp cards"><h3>${esc(c.title)} <span class="cnt">${c.items.length}</span></h3>${c.line ? `<p class="grpline">${c.line}</p>` : ''}<div class="tiles swipe">${c.items.map(restaurant).join('')}</div>${c.rows?.length ? fold(esc(c.rowsTitle), eatTable(c.rows)) : ''}</div>`
 
 // ---------- Thursday by day: brunch in South Beach, built around the 5:00 pm dinner in Fort Lauderdale ----------
-const brunchRow = r => `<tr><td class="k"><b>${esc(r.name)}</b><span class="m">${esc(r.cuisine)} · ${esc(r.where)} · <b>${esc(r.times)}</b>${r.note ? ' · ' + esc(r.note) : ''}</span></td><td>${esc(r.cuisine)}</td><td>${esc(r.where)}</td><td><b>${esc(r.times)}</b></td><td>${esc(r.note || '')}</td><td class="k">${link(r.url, 'Open')}</td></tr>`
+const brunchRow = r => `<tr${r.early === undefined ? '' : ` data-early="${r.early ? 1 : 0}" data-day="${r.day ? 1 : 0}"`}><td class="k"><b>${esc(r.name)}</b><span class="m">${esc(r.cuisine)} · ${esc(r.where)} · <b>${esc(r.times)}</b>${r.note ? ' · ' + esc(r.note) : ''}</span></td><td>${esc(r.cuisine)}</td><td>${esc(r.where)}</td><td><b>${esc(r.times)}</b></td><td>${esc(r.note || '')}</td><td class="k">${link(r.url, 'Open')}</td></tr>`
 const brunchTable = rows => `<div class="cmp stack tight"><table><thead><tr><th>Restaurant</th><th>Food</th><th>Where</th><th>Ten at</th><th>Vegetarian dishes named</th><th></th></tr></thead><tbody>${rows.map(brunchRow).join('')}</tbody></table></div>`
 function brunchBlock(B) {
   const group = g => `<div class="grp cards" id="tables-${esc(g.id)}"><h3>${esc(g.title)} <span class="cnt">${g.items.length + g.rows.length}</span></h3><p class="grpline">${g.line}</p>${g.items.length ? `<div class="tiles swipe">${g.items.map(restaurant).join('')}</div>` : ''}${g.rows.length ? fold(esc(g.rowsTitle), brunchTable(g.rows)) : ''}</div>`
@@ -166,13 +166,14 @@ function brunchBlock(B) {
     </div>
     <ul class="daynotes">${B.notes.map(x => `<li>${x}</li>`).join('')}</ul>
   </div></section>
+  ${B.near.length ? `<section class="block" id="near"><div class="wrap"><h2>${esc(B.nearTitle)}</h2><p class="kicker">${B.nearLine}</p><div class="tiles swipe">${B.near.map(nearCard).join('')}</div>${B.nearMore?.length ? `<h3 class="sub nohint">Also read</h3><ul class="plainlist tight">${B.nearMore.map(x => `<li>${x}</li>`).join('')}</ul>` : ''}</div></section>` : ''}
   <section class="block" id="tables"><div class="wrap"><h2>${esc(B.tablesTitle)}</h2><p class="kicker">${B.tablesLine}</p>
+    <div class="filters" role="group" aria-label="Filter the brunch tables">${B.filters.map(([id, label], i) => `<button type="button" data-f="${esc(id)}" aria-pressed="${i === 0}">${esc(label)}</button>`).join('')}</div>
     ${B.groups.map(group).join('')}
     <p class="read vegnote">${B.vegNote}</p>
     <div class="grp cards" id="tables-watr"><h3>${esc(B.watrTitle)}</h3><div class="tiles one">${restaurant(B.watr)}</div></div>
     ${B.elsewhere.length ? fold(`<span>${esc(B.elsewhereTitle)}</span>`, `<p>${B.elsewhereLine}</p>${brunchTable(B.elsewhere)}`) : ''}
-  </div></section>
-  ${B.near.length ? `<section class="block" id="near"><div class="wrap"><h2>${esc(B.nearTitle)}</h2><p class="kicker">${B.nearLine}</p><div class="tiles swipe">${B.near.map(nearCard).join('')}</div>${B.nearMore?.length ? `<h3 class="sub nohint">Also read</h3><ul class="plainlist tight">${B.nearMore.map(x => `<li>${x}</li>`).join('')}</ul>` : ''}</div></section>` : ''}`
+  </div></section>`
 }
 
 function render() {
@@ -210,7 +211,7 @@ function render() {
 
   $('#app').innerHTML = `${header('nye')}
   <div class="hero"><img src="${esc(P.photo.src)}" alt="${esc(P.photo.alt)}"><div class="wrap"><p class="eyebrow">${esc(P.eyebrow)}</p><h1>${esc(P.title)}</h1><p class="frame">${P.frame}</p><ul class="hero-points">${P.points.map(p => `<li>${p}</li>`).join('')}</ul><p class="stamp">${esc(CHECKED)}</p></div>${P.photo.credit ? `<span class="credit">Photo: ${esc(P.photo.credit)}</span>` : ''}</div>
-  <nav class="pillnav" aria-label="On this page"><div class="wrap"><a href="#brunch">The day</a><a href="#tables">Brunch tables</a>${BRUNCH.near.length ? '<a href="#near">Nearby</a>' : ''}<a href="#night">Fort Lauderdale night</a><a href="#earlier">Earlier plans</a><a href="#miami">Miami night</a></div></nav>
+  <nav class="pillnav" aria-label="On this page"><div class="wrap"><a href="#brunch">The day</a>${BRUNCH.near.length ? '<a href="#near">Nearby</a>' : ''}<a href="#tables">Brunch tables</a><a href="#night">Fort Lauderdale night</a><a href="#earlier">Earlier plans</a><a href="#miami">Miami night</a></div></nav>
 
   <p class="partbar mia"><span class="wrap"><b>Part 1 · Miami, for brunch</b> the morning train, a table for ten in South Beach, and the 2:45 train back</span></p>
   ${brunchBlock(BRUNCH)}
@@ -266,6 +267,7 @@ function render() {
   wirePhotos()
   wireFolds()
   wireTabs()
+  wireBrunchFilters()
   wireNightFilters(nItems)
   document.addEventListener('toggle', e => { if (e.target.open) fillLazy(e.target) }, true)
   // Typing in a list's filter box hides the rows that do not match.
@@ -285,6 +287,27 @@ function render() {
     ;(t.closest('.acts') || t.closest('.ways') || t).scrollIntoView({ behavior: 'smooth', block: 'start' })
     setTimeout(() => { t.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' }); t.classList.add('flash'); setTimeout(() => t.classList.remove('flash'), 1600) }, 450)
   })
+}
+
+// Brunch tables: show only the places with a table before noon, or only those that also post a breakfast or brunch menu.
+function wireBrunchFilters() {
+  const bar = $('#tables .filters'); if (!bar) return
+  const apply = f => {
+    bar.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.f === f)))
+    for (const el of $$('#tables [data-early]')) el.hidden = (f !== 'all' && el.dataset.early !== '1') || (f === 'brunch' && el.dataset.day !== '1')
+    for (const g of $$('#tables .grp[id^="tables-"]')) {
+      if (g.id === 'tables-watr') continue
+      const cards = [...g.querySelectorAll('.tile[data-early]')].filter(x => !x.hidden).length
+      const fold = g.querySelector('details.fold')
+      const rows = fold ? [...fold.querySelectorAll('tr[data-early]')].filter(x => !x.hidden).length : 0
+      if (fold) fold.hidden = !rows
+      const strip = g.querySelector('.tiles'); if (strip) strip.hidden = !cards
+      g.hidden = !(cards + rows)
+      const c = g.querySelector('h3 .cnt'); if (c) c.textContent = cards + rows
+    }
+    for (const d of $$('#tables .wrap > details.fold')) d.hidden = ![...d.querySelectorAll('tr[data-early]')].some(x => !x.hidden)
+  }
+  bar.addEventListener('click', e => { const b = e.target.closest('button[data-f]'); if (b) apply(b.dataset.f) })
 }
 
 function wireTabs() {

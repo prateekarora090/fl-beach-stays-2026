@@ -3,11 +3,11 @@ export const CHECKED = "Brunch tables, trains and Watr read Wed Dec 30, 2026, 11
 export const PLAN = {
  "eyebrow": "Thursday Dec 31",
  "title": "Brunch in Miami, then dinner at 5:00 at Bombay Darbar",
- "frame": "The plan changed on Wednesday night: no boat. A morning train to Miami, brunch in South Beach, back by 3:45 for the 5:00 pm table on Las Olas, then the night in Fort Lauderdale.",
+ "frame": "The plan changed on Wednesday night: no boat. A morning train to Miami, brunch in South Beach, back by 3:45 for the 5:00 pm table on Las Olas, then the night in Fort Lauderdale. No brunch table or train is booked yet: the two things to decide are the table and the train down.",
  "points": [
   "<b>Trains:</b> to Miami at 9:17 or 9:43 am, $23 an adult; the 10:42 is sold out for ten. Back at 2:05 or 2:45 pm, $13. The 2:45 is the last train that makes a 5:00 dinner",
-  "<b>Brunch:</b> 76 places in South Beach show a table for ten at about 11:00 am. 49 have four or more vegetarian dishes on the posted menu and are shown with photos, street by street",
-  "<b>Watr:</b> lunch for five on couches only, 11:00 am to 1:30 pm. Nothing for ten, and vegetarian is thin",
+  "<b>Brunch:</b> 76 places in South Beach show a table for ten: 54 before noon, 20 at noon only. 47 are shown with a photo and their vegetarian dishes by name, street by street, with a filter for breakfast and brunch menus",
+  "<b>Watr:</b> online it seats five at most for lunch, on low couches, 11:00 am to 1:30 pm, and nothing for ten. Its Google listing has it opening at 6 pm that day, so lunch is unconfirmed. Vegetarian is thin",
   "<b>Home by about 3:45:</b> the scooters are collected between 4 and 5 pm, and Bombay Darbar is 2.7 miles from the house",
   "<b>After dinner:</b> the Fort Lauderdale night in Part 2, with the midnight fireworks downtown, the 8 pm shows and the parties"
  ],
@@ -23209,7 +23209,10 @@ export const COVERAGE = {
  "notLine": "nobody was phoned or messaged, so every “must be asked” is still open",
  "not": [
   "<b>Brunch:</b> places that take no online booking, and booking sites other than OpenTable and Resy, were not searched. The 75 OpenTable results further away (Brickell beyond a mile from the station, Wynwood, Coral Gables and beyond) were listed but not opened. Whether a restaurant will seat a baby at a table for ten, or split ten across two tables, was not asked. Nobody was contacted and nothing is held.",
+  "<b>Dec 31 at each restaurant:</b> whether a place runs a special menu, a minimum spend or different hours on New Year’s Eve by day was not checked, beyond the table it offers.",
   "<b>Vegetarian dishes:</b> counted from the menu each restaurant posts on OpenTable or on its own site, which can lag the menu in the dining room. For 13 places with a table no menu could be read at all. What beans, rice and soups are cooked in is not stated on any of them.",
+  "<b>Dec 31 at each restaurant:</b> whether a place runs a special menu, a minimum spend or different hours on New Year’s Eve by day was not checked, beyond the table it offers.",
+  "<b>Dec 31 at each restaurant:</b> whether a place runs a special menu, a minimum spend or different hours on New Year’s Eve by day was not checked, beyond the table it offers.",
   "Nobody was phoned or messaged. Still open because of that: whether any boat owner will leave us in Miami Beach and at what price, whether a Miami Beach dock will take the boat, the Dec 31 date at two of the four boat companies by the hotel, whether Watr serves lunch on Dec 31 and a vegetarian set dinner, whether the Lauderhill party admits a one-year-old, and the Mai-Kai, which books only by phone.",
   "The booking sites’ own fees on Boatsetter show only at checkout, which was not opened. GetMyBoat’s are included where shown.",
   "On GetMyBoat in Miami, 390 of 1,027 boats were priced for Dec 31; the other 637 were searched by their wording only, because most need four hours or cost more than about $1,300 for the shortest trip. 178 Sailo boats docked in Miami and 32 Boatsetter boats at Haulover were seen in lists and not opened.",
@@ -23246,7 +23249,7 @@ export const BRUNCH = {
     "who": "All ten",
     "blocks": [
      {
-      "from": 8.6,
+      "from": 8.4,
       "to": 10.4,
       "kind": "travel",
       "label": "Car, 9:17 train, car"
@@ -23299,9 +23302,9 @@ export const BRUNCH = {
  },
  "steps": [
   [
-   "8:40 am",
+   "8:25 am",
    "Leave the house",
-   "Two cars to the Fort Lauderdale station, 10 to 28 minutes."
+   "Two cars to the Fort Lauderdale station, 10 to 28 minutes, for the 9:17 train."
   ],
   [
    "9:17 am",
@@ -23316,7 +23319,7 @@ export const BRUNCH = {
   [
    "11:00 am",
    "Brunch",
-   "Most tables for ten are offered at 10:45, 11:00 and 11:15. A noon table leaves about an hour and a half before the car back."
+   "Most tables for ten are offered at 10:45, 11:00 and 11:15. A noon table leaves about an hour and a half before the cars back. A 10:30 table needs the 8:38 train."
   ],
   [
    "12:45 pm",
@@ -23331,12 +23334,12 @@ export const BRUNCH = {
   [
    "2:45 pm",
    "Train to Fort Lauderdale",
-   "Arrives 3:18. It is the last train that makes the dinner: the next one leaves at 4:45 and arrives at 5:18. The 2:05 (arrives 2:38) gives 40 minutes more at home."
+   "Arrives 3:18. It is the last train that makes the dinner: the next one leaves at 4:45 and arrives at 5:18, so buy the seats back together with the seats down. The 2:05 (arrives 2:38) gives 40 minutes more at home and means leaving South Beach by about 1:05."
   ],
   [
    "3:45 pm",
    "Home",
-   "The two mobility scooters are collected from the house between 4 and 5 pm, so someone has to be there."
+   "The two mobility scooters are collected from the house between 4 and 5 pm, so someone has to be there. If the collection comes near 5:00, one adult waits for it and follows to dinner."
   ],
   [
    "5:00 pm",
@@ -23406,13 +23409,27 @@ export const BRUNCH = {
  "trainsLine": "Read on Brightline’s booking page at 11:18 pm on Wednesday. Fares are with the 48 cent fee. Nine adult fares both ways come to about $330; the baby’s fare is not counted here.",
  "trainsUrl": "https://www.gobrightline.com/booking?from=FBT&to=EKW&adults=9&infants=1&start_date=2026-12-31&trip=0",
  "notes": [
-  "<b>The scooters:</b> the rental company collects the two mobility scooters from the house between 4 and 5 pm on Thursday. The 2:45 train has everyone home at about 3:45. After that our two parents are without them, and Bombay Darbar is a car ride from the house either way.",
-  "<b>Our two parents in Miami:</b> a scooter goes on the train only if it folds. Ocean Drive is closed to cars from 5th to 14th Street, so a car stops on Collins Ave and it is one block on foot to those tables.",
+  "<b>The scooters:</b> the rental company collects the two mobility scooters from the house between 4 and 5 pm on Thursday. The 2:45 train has everyone home at about 3:45. The window ends at 5:00, when the table starts seven minutes away, so one adult may have to wait for the collection and follow. After that our two parents are without the scooters.",
+  "<b>Our two parents in Miami:</b> a scooter goes on the train only if it folds; whether the rented ones fold was not checked. Ocean Drive is closed to cars from 5th Street to 14th Place, so a car stops on Collins Ave and it is one block on foot to those tables. Everywhere else a car can stop at the door.",
   "<b>The baby’s car seat:</b> bring it. In Florida the parent provides it, even in a hired car.",
-  "<b>Cars:</b> ten people are two cars for each ride, four rides in the day. Those fares are not priced here."
+  "<b>Cars:</b> ten people are two cars for each ride: four rides for Miami and two more for dinner. Those fares are not priced here. One shuttle company publishes $200 each way for 8 to 10 people for the whole drive."
  ],
- "tablesTitle": "76 places in South Beach with a table for ten on Thursday morning",
- "tablesLine": "Every place that showed a table for ten at about 11:00 am on OpenTable or Resy when read on Wednesday night. 44 of them post a menu on OpenTable and for 19 more the menu on the restaurant’s own site was read, in each case for dishes that name no meat and no fish, eggs counted in. Inside each street the places with more such dishes come first. It is a count from the posted menu, not a ranking, and no table is held.",
+ "tablesTitle": "76 places in South Beach with a table for ten on Thursday",
+ "filters": [
+  [
+   "all",
+   "All 76"
+  ],
+  [
+   "early",
+   "A table before noon (54)"
+  ],
+  [
+   "brunch",
+   "Before noon, with a breakfast or brunch menu (24)"
+  ]
+ ],
+ "tablesLine": "Every place that showed a table for ten when OpenTable and Resy were searched for 11:00 am on Wednesday night: 54 before noon, 20 at noon only, one at 1:15 pm, and one whose 10:30 table is a breakfast buffet. 44 of them post a menu on OpenTable and for 19 more the menu on the restaurant’s own site was read, in each case for dishes that name no meat and no fish, eggs counted in. Inside each street the places with more such dishes come first. It is a count from the posted menu, not a ranking. No table is held, and whether a place runs a special menu on Dec 31 was not checked.",
  "vegNote": "The menus do not say what the beans, rice and soups are cooked in, or whether cheese is made with animal rennet. A dish is listed when its name and description name no meat, fish or seafood.",
  "groups": [
   {
@@ -23422,6 +23439,8 @@ export const BRUNCH = {
    "items": [
     {
      "id": "ot-1563076",
+     "early": true,
+     "day": true,
      "name": "Caffé Milano",
      "cuisine": "Italian",
      "where": "850 Ocean Dr · no ratings yet",
@@ -23429,7 +23448,7 @@ export const BRUNCH = {
      "statusLabel": "Ten at 10:45 · 11:00 · 11:15",
      "times": "A table for ten at 10:45, 11:00 or 11:15 am",
      "menu": "Its site: opens 9:30 am; breakfast and lunch menus",
-     "veg": "<b>24 dishes with no meat or fish</b> on its own site: Garden Omelet $13, Avocado Toast $14, Brioche French Toast $13, Classic Pancakes $12, Belgian Waffle $12, Veggie Burger $19.50, Four Cheese Gnocchi $23.50, and 17 more",
+     "veg": "<b>24 dishes that name no meat or fish</b>, from the menu on its website: Garden Omelet $13, Avocado Toast $14, Brioche French Toast $13, Classic Pancakes $12, Belgian Waffle $12, Veggie Burger $19.50, Four Cheese Gnocchi $23.50, and 17 more",
      "url": "https://www.opentable.com/restaurant/profile/1563076?covers=10&dateTime=2026-12-31T11%3A00",
      "urlLabel": "See the table times",
      "photos": [
@@ -23444,6 +23463,8 @@ export const BRUNCH = {
     },
     {
      "id": "pelican-italian-restaurant-in-miami-beach",
+     "early": true,
+     "day": true,
      "name": "Pelican",
      "cuisine": "Italian",
      "where": "826 Ocean Dr · 4.0 on OpenTable, 66 reviews",
@@ -23451,7 +23472,7 @@ export const BRUNCH = {
      "statusLabel": "Ten at 10:45 · 11:00 · 11:15",
      "times": "A table for ten at 10:45, 11:00 or 11:15 am",
      "menu": "Vegetarian plates $12 to $22",
-     "veg": "<b>19 dishes with no meat or fish</b> on its brunch menu: Veggie Burger $16, Greek Salad $17, Spaghetti al Pomodoro e Basilico $18, Gnocchi alla Sorrentina $22, Fettuccine Alfredo $20, Huevos Rancheros $18, Create Your Own Omelette $20, and 12 more",
+     "veg": "<b>19 dishes that name no meat or fish</b>, on its brunch menu: Veggie Burger $16, Greek Salad $17, Spaghetti al Pomodoro e Basilico $18, Gnocchi alla Sorrentina $22, Fettuccine Alfredo $20, Huevos Rancheros $18, Create Your Own Omelette $20, and 12 more",
      "url": "https://www.opentable.com/r/pelican-italian-restaurant-in-miami-beach?covers=10&dateTime=2026-12-31T11%3A00",
      "urlLabel": "See the table times",
      "photos": [
@@ -23466,6 +23487,8 @@ export const BRUNCH = {
     },
     {
      "id": "avalon-by-day-miami-beach",
+     "early": true,
+     "day": true,
      "name": "Avalon By Day",
      "cuisine": "American",
      "where": "700 Ocean Dr · 5.0 on OpenTable, 30 reviews",
@@ -23473,7 +23496,7 @@ export const BRUNCH = {
      "statusLabel": "Ten at 10:45 · 11:00 · 11:15",
      "times": "A table for ten at 10:45, 11:00 or 11:15 am",
      "menu": "Vegetarian plates $12 to $22",
-     "veg": "<b>13 dishes with no meat or fish</b> on its breakfast and brunch menus: Baked French Toast $16, Open-Faced Omelette $17, Vegetarian Omelette $16, Avocado Toast $16, Breakfast Burrito $14, Fruit and Yogurt Bowl $14, Acai Bowl $12, and 6 more",
+     "veg": "<b>13 dishes that name no meat or fish</b>, on its breakfast and brunch menus: Baked French Toast $16, Open-Faced Omelette $17, Vegetarian Omelette $16, Avocado Toast $16, Breakfast Burrito $14, Fruit and Yogurt Bowl $14, Acai Bowl $12, and 6 more",
      "url": "https://www.opentable.com/r/avalon-by-day-miami-beach?covers=10&dateTime=2026-12-31T11%3A00",
      "urlLabel": "See the table times",
      "photos": [
@@ -23488,6 +23511,8 @@ export const BRUNCH = {
     },
     {
      "id": "news-cafe-miami-beach-2",
+     "early": true,
+     "day": true,
      "name": "News Cafe",
      "cuisine": "American",
      "where": "800 Ocean Dr · 4.9 on OpenTable, 147 reviews",
@@ -23495,7 +23520,7 @@ export const BRUNCH = {
      "statusLabel": "Ten at 10:45 · 11:00 · 11:15",
      "times": "A table for ten at 10:45, 11:00 or 11:15 am",
      "menu": "Vegetarian plates $16 to $23",
-     "veg": "<b>11 dishes with no meat or fish</b> on its breakfast menu: Yogurt Berry Bowl $21, Avocado Toast $19, Burrata Caprese Toast $21, Cafe Con Leche French Toast $22, Belgian Waffle $18, Buttermilk Pancakes $18, Tony's Tomato Soup (Signature) $16, and 4 more",
+     "veg": "<b>11 dishes that name no meat or fish</b>, on its breakfast menu: Yogurt Berry Bowl $21, Avocado Toast $19, Burrata Caprese Toast $21, Cafe Con Leche French Toast $22, Belgian Waffle $18, Buttermilk Pancakes $18, Tony's Tomato Soup (Signature) $16, and 4 more",
      "url": "https://www.opentable.com/r/news-cafe-miami-beach-2?covers=10&dateTime=2026-12-31T11%3A00",
      "urlLabel": "See the table times",
      "photos": [
@@ -23510,6 +23535,8 @@ export const BRUNCH = {
     },
     {
      "id": "montanas-miami-beach",
+     "early": true,
+     "day": false,
      "name": "Montana's",
      "cuisine": "Seafood",
      "where": "736 Ocean Dr · 5.0 on OpenTable, 917 reviews",
@@ -23517,7 +23544,7 @@ export const BRUNCH = {
      "statusLabel": "Ten at 10:45 · 11:00 · 11:15",
      "times": "A table for ten at 10:45, 11:00 or 11:15 am",
      "menu": "Vegetarian plates $16 to $33",
-     "veg": "<b>10 dishes with no meat or fish</b> on its menu: Florentine $33, Waffles $18, French Toast $16, Pancakes $16, Chunky Monkey Pancakes $21, Granola and Berries $16, Quinoa $20, and 3 more",
+     "veg": "<b>10 dishes that name no meat or fish</b>, on its menu: Florentine $33, Waffles $18, French Toast $16, Pancakes $16, Chunky Monkey Pancakes $21, Granola and Berries $16, Quinoa $20, and 3 more",
      "url": "https://www.opentable.com/r/montanas-miami-beach?covers=10&dateTime=2026-12-31T11%3A00",
      "urlLabel": "See the table times",
      "photos": [
@@ -23532,6 +23559,8 @@ export const BRUNCH = {
     },
     {
      "id": "dalia-miami-beach",
+     "early": true,
+     "day": true,
      "name": "Meet Dalia",
      "cuisine": "Mediterranean",
      "where": "640 Ocean Dr · 4.0 on OpenTable, 973 reviews",
@@ -23539,7 +23568,7 @@ export const BRUNCH = {
      "statusLabel": "Ten at 10:45 · 11:00 · 11:15",
      "times": "A table for ten at 10:45, 11:00 or 11:15 am",
      "menu": "Vegetarian plates $15 to $32",
-     "veg": "<b>10 dishes with no meat or fish</b> on its brunch menu: Dip Trio $19, Vegan Avocado Toast $15, Egg Avocado Toast $21, Greek Omelette $19, Shakshuka $20, Fettucini Alfredo $19, Mushroom Truffle Risotto $32, and 3 more",
+     "veg": "<b>10 dishes that name no meat or fish</b>, on its brunch menu: Dip Trio $19, Vegan Avocado Toast $15, Egg Avocado Toast $21, Greek Omelette $19, Shakshuka $20, Fettucini Alfredo $19, Mushroom Truffle Risotto $32, and 3 more",
      "url": "https://www.opentable.com/r/dalia-miami-beach?covers=10&dateTime=2026-12-31T11%3A00",
      "urlLabel": "See the table times",
      "photos": [
@@ -23554,6 +23583,8 @@ export const BRUNCH = {
     },
     {
      "id": "cafe-americano-ocean-miami-beach",
+     "early": true,
+     "day": true,
      "name": "Café Americano Ocean",
      "cuisine": "Contemporary American",
      "where": "1144 Ocean Dr · 4.5 on OpenTable, 208 reviews",
@@ -23561,7 +23592,7 @@ export const BRUNCH = {
      "statusLabel": "Ten at 11:00 · 11:15",
      "times": "A table for ten at 11:00 or 11:15 am",
      "menu": "Vegetarian plates $16 to $25",
-     "veg": "<b>10 dishes with no meat or fish</b> on its breakfast and brunch menus: Seasonal Fruit Platter $22, Berry Bowl $20, Avocado Toast $17, Buttermilk Pancakes $18, Belgian Waffle $18, Guacamole & Chips $16, Caprese $19, and 3 more",
+     "veg": "<b>10 dishes that name no meat or fish</b>, on its breakfast and brunch menus: Seasonal Fruit Platter $22, Berry Bowl $20, Avocado Toast $17, Buttermilk Pancakes $18, Belgian Waffle $18, Guacamole & Chips $16, Caprese $19, and 3 more",
      "url": "https://www.opentable.com/r/cafe-americano-ocean-miami-beach?covers=10&dateTime=2026-12-31T11%3A00",
      "urlLabel": "See the table times",
      "photos": [
@@ -23576,6 +23607,8 @@ export const BRUNCH = {
     },
     {
      "id": "havana-1957-ocean-drive-and-14th-street-miami-be",
+     "early": false,
+     "day": true,
      "name": "Havana 1957 at 14th St",
      "cuisine": "Cuban",
      "where": "1410 Ocean Dr · 4.5 on OpenTable, 1,780 reviews",
@@ -23583,7 +23616,7 @@ export const BRUNCH = {
      "statusLabel": "Ten at 12:00",
      "times": "A table for ten at 12:00 pm",
      "menu": "Vegetarian plates $11 to $15",
-     "veg": "<b>10 dishes with no meat or fish</b> on its breakfast menu: Tortilla de Claras / Egg White Omelette $14, Sandwich de Huevo y Vegetales $14, Pan con Tortilla $15, Guava and Cheese French Toast $14, Classic French Toast $13, Pancakes $12, Fresh Fruit / Greek Yogurt & Granola $12, and 3 more",
+     "veg": "<b>10 dishes that name no meat or fish</b>, on its breakfast menu: Tortilla de Claras / Egg White Omelette $14, Sandwich de Huevo y Vegetales $14, Pan con Tortilla $15, Guava and Cheese French Toast $14, Classic French Toast $13, Pancakes $12, Fresh Fruit / Greek Yogurt & Granola $12, and 3 more",
      "url": "https://www.opentable.com/r/havana-1957-ocean-drive-and-14th-street-miami-beach?covers=10&dateTime=2026-12-31T12%3A00",
      "urlLabel": "See the table times",
      "photos": [
@@ -23598,6 +23631,8 @@ export const BRUNCH = {
     },
     {
      "id": "thats-amore-italian-restaurant-and-pizzeria-miam",
+     "early": false,
+     "day": false,
      "name": "That's Amore",
      "cuisine": "Italian",
      "where": "620 Ocean Dr · 4.3 on OpenTable, 336 reviews",
@@ -23605,7 +23640,7 @@ export const BRUNCH = {
      "statusLabel": "Ten at 12:00",
      "times": "A table for ten at 12:00 pm",
      "menu": "Vegetarian plates $19 to $55",
-     "veg": "<b>8 dishes with no meat or fish</b> on its menu: That’s Amore salad $19, Caprese $22, Margherita Classica $20, Fettuccine Alfredo $22, Gnocchi Alla Sorrentina $30, Risotto Mushrooms $30, Gnocchi Cacio e Pepe & Truffle $35, and 1 more",
+     "veg": "<b>8 dishes that name no meat or fish</b>, on its menu: That’s Amore salad $19, Caprese $22, Margherita Classica $20, Fettuccine Alfredo $22, Gnocchi Alla Sorrentina $30, Risotto Mushrooms $30, Gnocchi Cacio e Pepe & Truffle $35, and 1 more",
      "url": "https://www.opentable.com/r/thats-amore-italian-restaurant-and-pizzeria-miami-beach?covers=10&dateTime=2026-12-31T12%3A00",
      "urlLabel": "See the table times",
      "photos": [
@@ -23620,6 +23655,8 @@ export const BRUNCH = {
     },
     {
      "id": "call-me-cuban-by-yuca-miami-beach",
+     "early": true,
+     "day": true,
      "name": "Call Me Cuban by YUCA",
      "cuisine": "Cuban",
      "where": "1300 Ocean Dr · 4.7 on OpenTable, 99 reviews",
@@ -23627,7 +23664,7 @@ export const BRUNCH = {
      "statusLabel": "Ten at 10:45 · 11:00 · 11:15",
      "times": "A table for ten at 10:45, 11:00 or 11:15 am",
      "menu": "No prices on the posted menu",
-     "veg": "<b>5 dishes with no meat or fish</b> on its breakfast menu: Avocado Toast, Spinach Omelette, Pancakes, Fruit & Yogurt Parfait, Seasonal Fruit Salad",
+     "veg": "<b>5 dishes that name no meat or fish</b>, on its breakfast menu: Avocado Toast, Spinach Omelette, Pancakes, Fruit & Yogurt Parfait, Seasonal Fruit Salad",
      "url": "https://www.opentable.com/r/call-me-cuban-by-yuca-miami-beach?covers=10&dateTime=2026-12-31T11%3A00",
      "urlLabel": "See the table times",
      "photos": [
@@ -23642,6 +23679,8 @@ export const BRUNCH = {
     },
     {
      "id": "oh-mexico-taco-shop-miami-beach",
+     "early": true,
+     "day": false,
      "name": "Oh Mexico on Ocean Drive",
      "cuisine": "Mexican",
      "where": "804 Ocean Dr · 4.3 on OpenTable, 22 reviews",
@@ -23649,7 +23688,7 @@ export const BRUNCH = {
      "statusLabel": "Ten at 11:00 · 11:15",
      "times": "A table for ten at 11:00 or 11:15 am",
      "menu": "Vegetarian plates $11 to $26",
-     "veg": "<b>5 dishes with no meat or fish</b> on its all day menu: Chipotle Chopped Salad $17, Esquites $11, Quesadillas $17, Queso Fundido $15, Vegetable Fajitas $26",
+     "veg": "<b>5 dishes that name no meat or fish</b>, on its all day menu: Chipotle Chopped Salad $17, Esquites $11, Quesadillas $17, Queso Fundido $15, Vegetable Fajitas $26",
      "url": "https://www.opentable.com/r/oh-mexico-taco-shop-miami-beach?covers=10&dateTime=2026-12-31T11%3A00",
      "urlLabel": "See the table times",
      "photos": [
@@ -23664,6 +23703,8 @@ export const BRUNCH = {
     },
     {
      "id": "palace-restaurant-bar-miami-beach",
+     "early": true,
+     "day": false,
      "name": "Palace Bar & Restaurant",
      "cuisine": "Contemporary American",
      "where": "1052 Ocean Dr · 4.8 on OpenTable, 5,028 reviews",
@@ -23671,7 +23712,7 @@ export const BRUNCH = {
      "statusLabel": "Ten at 10:45 · 11:15",
      "times": "A table for ten at 10:45 or 11:15 am",
      "menu": "Vegetarian plates $10 to $19",
-     "veg": "<b>4 dishes with no meat or fish</b> on its menu: Cauliflower Bites $10.50, Chips & Guac $9.50, Impossible Burger $17, Alfredo Pasta $19",
+     "veg": "<b>4 dishes that name no meat or fish</b>, on its menu: Cauliflower Bites $10.50, Chips & Guac $9.50, Impossible Burger $17, Alfredo Pasta $19",
      "url": "https://www.opentable.com/r/palace-restaurant-bar-miami-beach?covers=10&dateTime=2026-12-31T11%3A00",
      "urlLabel": "See the table times",
      "photos": [
@@ -23692,7 +23733,9 @@ export const BRUNCH = {
      "where": "650 Ocean Dr",
      "times": "10:45, 11:00 or 11:15 am",
      "note": "8 named on its own site: Veggie Tacos, Quesadilla, Pasta Alfredo, Penne Alla Vodka. From its dinner menu; its breakfast menu could not be read",
-     "url": "https://www.opentable.com/r/alma-cubana-miami-beach?covers=10&dateTime=2026-12-31T11%3A00"
+     "url": "https://www.opentable.com/r/alma-cubana-miami-beach?covers=10&dateTime=2026-12-31T11%3A00",
+     "early": true,
+     "day": false
     },
     {
      "name": "Mercato Ocean Drive",
@@ -23700,7 +23743,9 @@ export const BRUNCH = {
      "where": "1144 Ocean Dr",
      "times": "12:00 pm",
      "note": "3 named: Caprese Salad $19, Cheese pizza $23, Linguini Alfredo $25",
-     "url": "https://www.opentable.com/r/mercato-di-mare-ocean-drive-miami-beach?covers=10&dateTime=2026-12-31T12%3A00"
+     "url": "https://www.opentable.com/r/mercato-di-mare-ocean-drive-miami-beach?covers=10&dateTime=2026-12-31T12%3A00",
+     "early": false,
+     "day": false
     },
     {
      "name": "Kanoli",
@@ -23708,7 +23753,9 @@ export const BRUNCH = {
      "where": "1236 Ocean Dr",
      "times": "10:45, 11:00 or 11:15 am",
      "note": "2 named: Bruschetta $18, Margherita $25",
-     "url": "https://www.opentable.com/r/kanoli-miami-beach?covers=10&dateTime=2026-12-31T11%3A00"
+     "url": "https://www.opentable.com/r/kanoli-miami-beach?covers=10&dateTime=2026-12-31T11%3A00",
+     "early": true,
+     "day": false
     },
     {
      "name": "Havana 1957 at 9th St (Latin on the Ocean Drive)",
@@ -23716,7 +23763,9 @@ export const BRUNCH = {
      "where": "940 Ocean Dr",
      "times": "11:00 or 11:15 am",
      "note": "2 named: Classic Guacamole & Chips $16.50, Cheese Quesadilla $16",
-     "url": "https://www.opentable.com/r/latin-on-ocean-drive-by-havana-1957-miami-beach?covers=10&dateTime=2026-12-31T11%3A00"
+     "url": "https://www.opentable.com/r/latin-on-ocean-drive-by-havana-1957-miami-beach?covers=10&dateTime=2026-12-31T11%3A00",
+     "early": true,
+     "day": false
     },
     {
      "name": "Il Bolognese",
@@ -23724,18 +23773,22 @@ export const BRUNCH = {
      "where": "1400 Ocean Dr",
      "times": "10:45, 11:00 or 11:15 am",
      "note": "No menu found. One listing calls it permanently closed, though it shows tables",
-     "url": "https://www.opentable.com/r/il-bolognese-miami-beach-2?covers=10&dateTime=2026-12-31T11%3A00"
+     "url": "https://www.opentable.com/r/il-bolognese-miami-beach-2?covers=10&dateTime=2026-12-31T11%3A00",
+     "early": true,
+     "day": false
     }
    ],
-   "rowsTitle": "5 more here with a table for ten: few or no vegetarian dishes on the posted menu"
+   "rowsTitle": "5 more here with a table for ten: few vegetarian dishes named, or no menu that could be read"
   },
   {
    "id": "park",
    "title": "Collins Ave, 15th to 21st St",
-   "line": "Hotel restaurants and terraces. The 1 Hotel, where Watr is, is two to eight blocks further up Collins.",
+   "line": "Hotel restaurants and terraces. The 1 Hotel, where Watr is, is three to eight blocks further up Collins.",
    "items": [
     {
      "id": "santorini-by-georgios-miami-beach",
+     "early": true,
+     "day": false,
      "name": "Santorini By Georgios",
      "cuisine": "Greek",
      "where": "1690 Collins Ave · 4.6 on OpenTable, 3,072 reviews",
@@ -23743,7 +23796,7 @@ export const BRUNCH = {
      "statusLabel": "Ten at 10:45 · 11:00 · 11:15",
      "times": "A table for ten at 10:45, 11:00 or 11:15 am",
      "menu": "Vegetarian plates $10 to $28",
-     "veg": "<b>39 dishes with no meat or fish</b> on its menu: Portobello Burger $18, Falafel Wrap $15, Caprese Sandwich $19, Classic Thin Crust Cheese Pizza $19, Margherita Caprese Pizza $26, Fresh Garden Veggie Pizza $22, Greek Pizza $28, and 32 more",
+     "veg": "<b>39 dishes that name no meat or fish</b>, on its menu: Portobello Burger $18, Falafel Wrap $15, Caprese Sandwich $19, Classic Thin Crust Cheese Pizza $19, Margherita Caprese Pizza $26, Fresh Garden Veggie Pizza $22, Greek Pizza $28, and 32 more",
      "url": "https://www.opentable.com/r/santorini-by-georgios-miami-beach?covers=10&dateTime=2026-12-31T11%3A00",
      "urlLabel": "See the table times",
      "photos": [
@@ -23758,6 +23811,8 @@ export const BRUNCH = {
     },
     {
      "id": "la-vie-belle-miami-beach",
+     "early": true,
+     "day": true,
      "name": "La Vie Belle",
      "cuisine": "European",
      "where": "334 20th St · 4.2 on OpenTable, 30 reviews",
@@ -23765,7 +23820,7 @@ export const BRUNCH = {
      "statusLabel": "Ten at 10:45 · 11:00 · 11:15",
      "times": "A table for ten at 10:45, 11:00 or 11:15 am",
      "menu": "Vegetarian plates $7 to $33",
-     "veg": "<b>35 dishes with no meat or fish</b> on its breakfast and brunch menus: Mediterranean Garden Plate $19.95, Breakfast Croissant $15.95, La Vie Shakshuka $17.95, Avocado Toast $13.95, Burrata Avocado Toast $18.95, Classic Cheese Omelette $17.95, Mediterranean Omelette $19.95, and 28 more",
+     "veg": "<b>35 dishes that name no meat or fish</b>, on its breakfast and brunch menus: Mediterranean Garden Plate $19.95, Breakfast Croissant $15.95, La Vie Shakshuka $17.95, Avocado Toast $13.95, Burrata Avocado Toast $18.95, Classic Cheese Omelette $17.95, Mediterranean Omelette $19.95, and 28 more",
      "url": "https://www.opentable.com/r/la-vie-belle-miami-beach?covers=10&dateTime=2026-12-31T11%3A00",
      "urlLabel": "See the table times",
      "photos": [
@@ -23780,6 +23835,8 @@ export const BRUNCH = {
     },
     {
      "id": "backyard-miami-miami-beach",
+     "early": true,
+     "day": true,
      "name": "Backyard Miami",
      "cuisine": "Contemporary American",
      "where": "1741 Collins Ave · 4.0 on OpenTable, 18 reviews",
@@ -23787,7 +23844,7 @@ export const BRUNCH = {
      "statusLabel": "Ten at 10:45 · 11:00 · 11:15",
      "times": "A table for ten at 10:45, 11:00 or 11:15 am",
      "menu": "Its site: breakfast 7:30 am to 3 pm, lunch all day",
-     "veg": "<b>29 dishes with no meat or fish</b> on its own site: Veg' Omelet $13.95, Medi' Omelet $16.95, Truffle Egg $19.95, Turkish Egg (Cilbir) $12.95, Eggs & Avocado $14.95, Labneh Toast $15.95, French Toast & Berries $15.95, and 22 more",
+     "veg": "<b>29 dishes that name no meat or fish</b>, from the menu on its website: Veg' Omelet $13.95, Medi' Omelet $16.95, Truffle Egg $19.95, Turkish Egg (Cilbir) $12.95, Eggs & Avocado $14.95, Labneh Toast $15.95, French Toast & Berries $15.95, and 22 more",
      "url": "https://www.opentable.com/r/backyard-miami-miami-beach?covers=10&dateTime=2026-12-31T11%3A00",
      "urlLabel": "See the table times",
      "photos": [
@@ -23802,6 +23859,8 @@ export const BRUNCH = {
     },
     {
      "id": "maxines-bistro-and-bar-miami-beach",
+     "early": true,
+     "day": false,
      "name": "Maxine's Bistro & Bar",
      "cuisine": "American",
      "where": "1756 Collins Ave · 4.3 on OpenTable, 58 reviews",
@@ -23809,7 +23868,7 @@ export const BRUNCH = {
      "statusLabel": "Ten at 10:45 · 11:00 · 11:15",
      "times": "A table for ten at 10:45, 11:00 or 11:15 am",
      "menu": "Vegetarian plates $12 to $24",
-     "veg": "<b>28 dishes with no meat or fish</b> on its menu: Oasis Fruit Bowl $12, French Toast $14, Sunrise Granola Bowl $14, Florida Avocado Toast $16, Classic Waffle $16, Island Fruit Waffle $16, Chocolate Banana Waffle $16, and 21 more",
+     "veg": "<b>28 dishes that name no meat or fish</b>, on its menu: Oasis Fruit Bowl $12, French Toast $14, Sunrise Granola Bowl $14, Florida Avocado Toast $16, Classic Waffle $16, Island Fruit Waffle $16, Chocolate Banana Waffle $16, and 21 more",
      "url": "https://www.opentable.com/r/maxines-bistro-and-bar-miami-beach?covers=10&dateTime=2026-12-31T11%3A00",
      "urlLabel": "See the table times",
      "photos": [
@@ -23824,6 +23883,8 @@ export const BRUNCH = {
     },
     {
      "id": "orange-blossom",
+     "early": true,
+     "day": true,
      "name": "Orange Blossom",
      "cuisine": "American",
      "where": "2000 Collins Ave · 4.8 on OpenTable, 3,109 reviews",
@@ -23831,7 +23892,7 @@ export const BRUNCH = {
      "statusLabel": "Ten at 10:30 · 11:30",
      "times": "A table for ten at 10:30 or 11:30 am",
      "menu": "Vegetarian plates $9 to $24",
-     "veg": "<b>17 dishes with no meat or fish</b> on its breakfast and brunch menus: Huevos Rancheros $22, Vegan avocado toast $19, Avocado toast with poached eggs $19, Nutella French Toast $19, Belgian Waffle $17, Yogurt Parfait $9, The Collins Park $19, and 10 more",
+     "veg": "<b>17 dishes that name no meat or fish</b>, on its breakfast and brunch menus: Huevos Rancheros $22, Vegan avocado toast $19, Avocado toast with poached eggs $19, Nutella French Toast $19, Belgian Waffle $17, Yogurt Parfait $9, The Collins Park $19, and 10 more",
      "url": "https://www.opentable.com/orange-blossom?covers=10&dateTime=2026-12-31T11%3A00",
      "urlLabel": "See the table times",
      "photos": [
@@ -23846,6 +23907,8 @@ export const BRUNCH = {
     },
     {
      "id": "cave305-miami-beach",
+     "early": true,
+     "day": true,
      "name": "Cave305",
      "cuisine": "Steakhouse",
      "where": "1560 Collins Ave · 4.9 on OpenTable, 893 reviews",
@@ -23853,7 +23916,7 @@ export const BRUNCH = {
      "statusLabel": "Ten at 10:45 · 11:00 · 11:15",
      "times": "A table for ten at 10:45, 11:00 or 11:15 am",
      "menu": "Vegetarian plates $16 to $54",
-     "veg": "<b>17 dishes with no meat or fish</b> on its breakfast and lunch menus: Waffles, Dubai waffle $26, Pancakes, French Toast, Avocado Toast & Arugula Salad $20, Florentine (Vegetarian) $22, Greek Yogurt Parfait $16, and 10 more",
+     "veg": "<b>17 dishes that name no meat or fish</b>, on its breakfast and lunch menus: Waffles, Dubai waffle $26, Pancakes, French Toast, Avocado Toast & Arugula Salad $20, Florentine (Vegetarian) $22, Greek Yogurt Parfait $16, and 10 more",
      "url": "https://www.opentable.com/r/cave305-miami-beach?covers=10&dateTime=2026-12-31T11%3A00",
      "urlLabel": "See the table times",
      "photos": [
@@ -23868,6 +23931,8 @@ export const BRUNCH = {
     },
     {
      "id": "taco-taco-miami-beach",
+     "early": true,
+     "day": false,
      "name": "Taco Taco",
      "cuisine": "Mexican",
      "where": "1720 Collins Ave · 4.0 on OpenTable, 18 reviews",
@@ -23875,7 +23940,7 @@ export const BRUNCH = {
      "statusLabel": "Ten at 10:45 · 11:00 · 11:15",
      "times": "A table for ten at 10:45, 11:00 or 11:15 am",
      "menu": "Vegetarian plates $6 to $22",
-     "veg": "<b>14 dishes with no meat or fish</b> on its menu: Avocado & Cucumber Hand Roll $6, Tamago (Egg Cake) Hand Roll $6, Tortilla Chips & Guacamole $12, Tortilla Chips, Guacamole, and Salsa $15, Tortilla Chips and Queso $10, Roasted Street Style Corn $10, Cheese Nachos $16, and 7 more",
+     "veg": "<b>14 dishes that name no meat or fish</b>, on its menu: Avocado & Cucumber Hand Roll $6, Tamago (Egg Cake) Hand Roll $6, Tortilla Chips & Guacamole $12, Tortilla Chips, Guacamole, and Salsa $15, Tortilla Chips and Queso $10, Roasted Street Style Corn $10, Cheese Nachos $16, and 7 more",
      "url": "https://www.opentable.com/r/taco-taco-miami-beach?covers=10&dateTime=2026-12-31T11%3A00",
      "urlLabel": "See the table times",
      "photos": [
@@ -23890,14 +23955,16 @@ export const BRUNCH = {
     },
     {
      "id": "jaya-at-the-setai-miami-beach-2",
+     "early": true,
+     "day": true,
      "name": "Jaya at The Setai",
      "cuisine": "Asian",
      "where": "2001 Collins Ave · 4.5 on OpenTable, 7,153 reviews",
      "status": "sale",
      "statusLabel": "Ten at 10:30",
      "times": "A table for ten at 10:30 am",
-     "menu": "Vegetarian plates $12 to $44",
-     "veg": "<b>9 dishes with no meat or fish</b> on its breakfast and lunch menus: The Setai Grand Breakfast $44, Avocado Toast $16, Buttermilk Pancakes or Belgian Waffle $18, Belgian Waffles $18, Oatmeal $12, French Toast $20, Greek Salad $18, and 2 more",
+     "menu": "Vegetarian plates $12 to $28",
+     "veg": "<b>8 dishes that name no meat or fish</b>, on its breakfast and lunch menus: Avocado Toast $16, Buttermilk Pancakes or Belgian Waffle $18, Belgian Waffles $18, Oatmeal $12, French Toast $20, Greek Salad $18, Margherita Pizza $21, and 1 more",
      "url": "https://www.opentable.com/r/jaya-at-the-setai-miami-beach-2?covers=10&dateTime=2026-12-31T11%3A00",
      "urlLabel": "See the table times",
      "photos": [
@@ -23908,10 +23975,13 @@ export const BRUNCH = {
        "href": "https://www.opentable.com/r/jaya-at-the-setai-miami-beach-2"
       }
      ],
-     "n": 9
+     "n": 8,
+     "catch": "A 10:30 table needs the 8:38 am train. The 9:17 reaches South Beach at about 10:25 at best."
     },
     {
      "id": "wilde-on-the-porch-miami-beach",
+     "early": true,
+     "day": true,
      "name": "Wilde On the Porch",
      "cuisine": "American",
      "where": "1700 Collins Ave · 4.4 on OpenTable, 159 reviews",
@@ -23919,7 +23989,7 @@ export const BRUNCH = {
      "statusLabel": "Ten at 10:45 · 11:00 · 11:15",
      "times": "A table for ten at 10:45, 11:00 or 11:15 am",
      "menu": "Vegetarian plates $12 to $22",
-     "veg": "<b>9 dishes with no meat or fish</b> on its breakfast and brunch menus: Granola $12, Belgian Waffle $15, Buttermilk Pancakes $15, Avocado Toast $18, Belgian Waffles $15, Miami Greek Salad $19, Margherita Flat Bread $18, and 2 more",
+     "veg": "<b>8 dishes that name no meat or fish</b>, on its breakfast and brunch menus: Granola $12, Belgian Waffle $15, Buttermilk Pancakes $15, Avocado Toast $18, Miami Greek Salad $19, Margherita Flat Bread $18, Hummus Plater $18, and 1 more",
      "url": "https://www.opentable.com/r/wilde-on-the-porch-miami-beach?covers=10&dateTime=2026-12-31T11%3A00",
      "urlLabel": "See the table times",
      "photos": [
@@ -23930,10 +24000,12 @@ export const BRUNCH = {
        "href": "https://www.opentable.com/r/wilde-on-the-porch-miami-beach"
       }
      ],
-     "n": 9
+     "n": 8
     },
     {
      "id": "the-social-club-surfcomber-south-beach",
+     "early": true,
+     "day": true,
      "name": "The Social Club at the Surfcomber",
      "cuisine": "Contemporary American",
      "where": "1717 Collins Ave · 4.7 on OpenTable, 863 reviews",
@@ -23941,7 +24013,7 @@ export const BRUNCH = {
      "statusLabel": "Ten at 10:45 · 11:00 · 11:15",
      "times": "A table for ten at 10:45, 11:00 or 11:15 am",
      "menu": "Vegetarian plates $16 to $24",
-     "veg": "<b>8 dishes with no meat or fish</b> on its brunch menu: Açaí Bowl $19, Avocado Toast $19, Jardinère Omelet $22, Saint Tropez Omelet $21, World Famous Short Stack $19, Spanish Toast $22, Ricotta Donuts $16, and 1 more",
+     "veg": "<b>8 dishes that name no meat or fish</b>, on its brunch menu: Açaí Bowl $19, Avocado Toast $19, Jardinère Omelet $22, Saint Tropez Omelet $21, World Famous Short Stack $19, Spanish Toast $22, Ricotta Donuts $16, and 1 more",
      "url": "https://www.opentable.com/the-social-club-surfcomber-south-beach?covers=10&dateTime=2026-12-31T11%3A00",
      "urlLabel": "See the table times",
      "photos": [
@@ -23956,6 +24028,8 @@ export const BRUNCH = {
     },
     {
      "id": "cafe-americano-collins-miami-beach",
+     "early": true,
+     "day": true,
      "name": "Café Americano Collins",
      "cuisine": "Contemporary American",
      "where": "1776 Collins Ave · 3.9 on OpenTable, 141 reviews",
@@ -23963,7 +24037,7 @@ export const BRUNCH = {
      "statusLabel": "Ten at 10:45 · 11:00 · 11:15",
      "times": "A table for ten at 10:45, 11:00 or 11:15 am",
      "menu": "Vegetarian plates $17 to $25",
-     "veg": "<b>8 dishes with no meat or fish</b> on its breakfast and brunch menus: Seasonal Fruit Platter $22, Berry Bowl $20, Avocado Toast $17, Buttermilk Pancakes $18, Belgian Waffle $18, Caprese $19, Cheese Pizza $23, and 1 more",
+     "veg": "<b>8 dishes that name no meat or fish</b>, on its breakfast and brunch menus: Seasonal Fruit Platter $22, Berry Bowl $20, Avocado Toast $17, Buttermilk Pancakes $18, Belgian Waffle $18, Caprese $19, Cheese Pizza $23, and 1 more",
      "url": "https://www.opentable.com/r/cafe-americano-collins-miami-beach?covers=10&dateTime=2026-12-31T11%3A00",
      "urlLabel": "See the table times",
      "photos": [
@@ -23978,6 +24052,8 @@ export const BRUNCH = {
     },
     {
      "id": "el-nogal-miami-beach",
+     "early": true,
+     "day": true,
      "name": "El Nogal",
      "cuisine": "Colombian",
      "where": "318 20th St · 3.7 on OpenTable, 19 reviews",
@@ -23985,7 +24061,7 @@ export const BRUNCH = {
      "statusLabel": "Ten at 10:45 · 11:00 · 11:15",
      "times": "A table for ten at 10:45, 11:00 or 11:15 am",
      "menu": "Its site: a breakfast menu dated 2024, no hours",
-     "veg": "<b>6 dishes with no meat or fish</b> on its own site: Popeye's Omelette $14, Avocado Toast $14, Fresh Seasonal Pancakes $16, Spring Toast $14, Natural Yogurt $12, Strawberry Yogurt $12",
+     "veg": "<b>6 dishes that name no meat or fish</b>, from the menu on its website: Popeye's Omelette $14, Avocado Toast $14, Fresh Seasonal Pancakes $16, Spring Toast $14, Natural Yogurt $12, Strawberry Yogurt $12",
      "url": "https://www.opentable.com/r/el-nogal-miami-beach?covers=10&dateTime=2026-12-31T11%3A00",
      "urlLabel": "See the table times",
      "photos": [
@@ -24006,10 +24082,12 @@ export const BRUNCH = {
      "where": "1677 Collins Ave",
      "times": "10:45 am",
      "note": "3 named: Spanish Cheese Board $25, Patatas Bravas $15, Kale Salad $18",
-     "url": "https://www.opentable.com/r/mareva-1939-miami-beach?covers=10&dateTime=2026-12-31T11%3A00"
+     "url": "https://www.opentable.com/r/mareva-1939-miami-beach?covers=10&dateTime=2026-12-31T11%3A00",
+     "early": true,
+     "day": false
     }
    ],
-   "rowsTitle": "1 more here with a table for ten: few or no vegetarian dishes on the posted menu"
+   "rowsTitle": "1 more here with a table for ten: few vegetarian dishes named, or no menu that could be read"
   },
   {
    "id": "back",
@@ -24018,6 +24096,8 @@ export const BRUNCH = {
    "items": [
     {
      "id": "rakija-lounge-miami-beach",
+     "early": true,
+     "day": true,
      "name": "Rakija Lounge",
      "cuisine": "Balkan style",
      "where": "1131 Collins Ave · 5.0 on OpenTable, 912 reviews",
@@ -24025,7 +24105,7 @@ export const BRUNCH = {
      "statusLabel": "Ten at 10:45 · 11:00 · 11:15",
      "times": "A table for ten at 10:45, 11:00 or 11:15 am",
      "menu": "Its site: a breakfast and lunch section, open from 7 am",
-     "veg": "<b>27 dishes with no meat or fish</b> on its own site: Easy Breakfast, Omelette, Avocado Toast, Burek (cheese or spinach), Granola and Berries, Shopska Salad, Margherita Pizza, and 20 more",
+     "veg": "<b>26 dishes that name no meat or fish</b>, from the menu on its website: Omelette, Avocado Toast, Burek (cheese or spinach), Granola and Berries, Shopska Salad, Margherita Pizza, Penne à la Vodka, and 19 more",
      "url": "https://www.opentable.com/r/rakija-lounge-miami-beach?covers=10&dateTime=2026-12-31T11%3A00",
      "urlLabel": "See the table times",
      "photos": [
@@ -24036,10 +24116,12 @@ export const BRUNCH = {
        "href": "https://www.opentable.com/r/rakija-lounge-miami-beach"
       }
      ],
-     "n": 27
+     "n": 26
     },
     {
      "id": "limonada-bar-and-brunch-miami-beach",
+     "early": true,
+     "day": true,
      "name": "Limonada Bar + Brunch",
      "cuisine": "Contemporary American",
      "where": "825 Washington Ave · 4.9 on OpenTable, 1,895 reviews",
@@ -24047,7 +24129,7 @@ export const BRUNCH = {
      "statusLabel": "Ten at 10:45 · 11:00 · 11:15",
      "times": "A table for ten at 10:45, 11:00 or 11:15 am",
      "menu": "Vegetarian plates $6 to $19",
-     "veg": "<b>15 dishes with no meat or fish</b> on its breakfast and brunch menus: The Veggie Omelette $18, Vegan Avocado $16, Morning Delight $15, Nutella French Toast $19, Dulce de Leche Pancakes $19, Nutella Pancakes $19, Limonada Pancakes $19, and 8 more",
+     "veg": "<b>15 dishes that name no meat or fish</b>, on its breakfast and brunch menus: The Veggie Omelette $18, Vegan Avocado $16, Morning Delight $15, Nutella French Toast $19, Dulce de Leche Pancakes $19, Nutella Pancakes $19, Limonada Pancakes $19, and 8 more",
      "url": "https://www.opentable.com/r/limonada-bar-and-brunch-miami-beach?covers=10&dateTime=2026-12-31T11%3A00",
      "urlLabel": "See the table times",
      "photos": [
@@ -24062,6 +24144,8 @@ export const BRUNCH = {
     },
     {
      "id": "sola-miami-beach",
+     "early": true,
+     "day": true,
      "name": "Sola",
      "cuisine": "Mexican",
      "where": "1000 Collins Ave · 4.4 on OpenTable, 358 reviews",
@@ -24069,7 +24153,7 @@ export const BRUNCH = {
      "statusLabel": "Ten at 10:45 · 11:00 · 11:15",
      "times": "A table for ten at 10:45, 11:00 or 11:15 am",
      "menu": "Its site: brunch daily 10 am to 4 pm",
-     "veg": "<b>11 dishes with no meat or fish</b> on its own site: Omelet, Huevos Rancheros, Veggie Burrito, Loaded Chilaquiles, Avocado Toast Elevado, Scrambled Eggs Plate, Waffles & Berries, and 4 more",
+     "veg": "<b>11 dishes that name no meat or fish</b>, from the menu on its website: Omelet, Huevos Rancheros, Veggie Burrito, Loaded Chilaquiles, Avocado Toast Elevado, Scrambled Eggs Plate, Waffles & Berries, and 4 more",
      "url": "https://www.opentable.com/r/sola-miami-beach?covers=10&dateTime=2026-12-31T11%3A00",
      "urlLabel": "See the table times",
      "photos": [
@@ -24084,6 +24168,8 @@ export const BRUNCH = {
     },
     {
      "id": "the-restaurant-at-the-goodtime-hotel-miami-beach",
+     "early": true,
+     "day": true,
      "name": "The Restaurant at the goodtime hotel",
      "cuisine": "American",
      "where": "601 Washington Ave · 4.5 on OpenTable, 210 reviews",
@@ -24091,7 +24177,7 @@ export const BRUNCH = {
      "statusLabel": "Ten at 10:45 · 11:00 · 11:30",
      "times": "A table for ten at 10:45, 11:00 or 11:30 am",
      "menu": "Vegetarian plates $12 to $26",
-     "veg": "<b>11 dishes with no meat or fish</b> on its breakfast and brunch menus: Tropical sunshine salad $12, Coconut yogurt parfait $16, Island overnight oats $16, Dulce de leche waffle $19, Omelette $19, Guac & salsa $16, Dirty nachos $21, and 4 more",
+     "veg": "<b>11 dishes that name no meat or fish</b>, on its breakfast and brunch menus: Tropical sunshine salad $12, Coconut yogurt parfait $16, Island overnight oats $16, Dulce de leche waffle $19, Omelette $19, Guac & salsa $16, Dirty nachos $21, and 4 more",
      "url": "https://www.opentable.com/r/the-restaurant-at-the-goodtime-hotel-miami-beach?covers=10&dateTime=2026-12-31T11%3A00",
      "urlLabel": "See the table times",
      "photos": [
@@ -24106,6 +24192,8 @@ export const BRUNCH = {
     },
     {
      "id": "azteca-south-beach-miami-beach",
+     "early": true,
+     "day": true,
      "name": "Azteca",
      "cuisine": "Mexican",
      "where": "1058 Collins Ave · 4.2 on OpenTable, 70 reviews",
@@ -24113,7 +24201,7 @@ export const BRUNCH = {
      "statusLabel": "Ten at 10:45 · 11:00 · 11:15",
      "times": "A table for ten at 10:45, 11:00 or 11:15 am",
      "menu": "Vegetarian plates $7 to $15",
-     "veg": "<b>9 dishes with no meat or fish</b> on its breakfast menu: Huevos Rancheros $14.99, Feta cheese & tomato scrambled eggs $11.49, Avocado toast $11.49, Chocolate chips pancakes $12.99, Belgium waffles $11.99, Acaï bowl $7.49, Oatmeal $8.99, and 2 more",
+     "veg": "<b>9 dishes that name no meat or fish</b>, on its breakfast menu: Huevos Rancheros $14.99, Feta cheese & tomato scrambled eggs $11.49, Avocado toast $11.49, Chocolate chips pancakes $12.99, Belgium waffles $11.99, Acaï bowl $7.49, Oatmeal $8.99, and 2 more",
      "url": "https://www.opentable.com/r/azteca-south-beach-miami-beach?covers=10&dateTime=2026-12-31T11%3A00",
      "urlLabel": "See the table times",
      "photos": [
@@ -24128,6 +24216,8 @@ export const BRUNCH = {
     },
     {
      "id": "limoncello-miami-beach-miami-beach",
+     "early": false,
+     "day": false,
      "name": "Limoncello",
      "cuisine": "Italian",
      "where": "1334 Washington Ave · 4.3 on OpenTable, 1,003 reviews",
@@ -24135,7 +24225,7 @@ export const BRUNCH = {
      "statusLabel": "Ten at 12:00",
      "times": "A table for ten at 12:00 pm",
      "menu": "Vegetarian plates $15 to $48",
-     "veg": "<b>9 dishes with no meat or fish</b> on its menu: Burrata $18, Parmigiana di melanzane $17, Cacio e pepe w/ shaved truffle $48, Fettuccine Alfredo $25, Bucatini Cacio e Pepe $28, Pappardelle Funghi e Tartufo $30, Arugula salad $16, and 2 more",
+     "veg": "<b>9 dishes that name no meat or fish</b>, on its menu: Burrata $18, Parmigiana di melanzane $17, Cacio e pepe w/ shaved truffle $48, Fettuccine Alfredo $25, Bucatini Cacio e Pepe $28, Pappardelle Funghi e Tartufo $30, Arugula salad $16, and 2 more",
      "url": "https://www.opentable.com/r/limoncello-miami-beach-miami-beach?covers=10&dateTime=2026-12-31T12%3A00",
      "urlLabel": "See the table times",
      "photos": [
@@ -24150,6 +24240,8 @@ export const BRUNCH = {
     },
     {
      "id": "cafe-del-mar-miami-miami-beach",
+     "early": false,
+     "day": false,
      "name": "Cafe del Mar",
      "cuisine": "Mediterranean",
      "where": "1228 Collins Ave · 4.4 on OpenTable, 19 reviews",
@@ -24157,7 +24249,7 @@ export const BRUNCH = {
      "statusLabel": "Ten at 12:00",
      "times": "A table for ten at 12:00 pm",
      "menu": "Its site: open from noon",
-     "veg": "<b>7 dishes with no meat or fish</b> on its own site: Fettuccine Alfredo $24, Pappardelle Mushroom $28, Spaghetti with 3 Tomatoes $27, Eggplant Parmigiana $16, Fiori di Zucca $16, Burrata $17, Greek $18",
+     "veg": "<b>7 dishes that name no meat or fish</b>, from the menu on its website: Fettuccine Alfredo $24, Pappardelle Mushroom $28, Spaghetti with 3 Tomatoes $27, Eggplant Parmigiana $16, Fiori di Zucca $16, Burrata $17, Greek $18",
      "url": "https://www.opentable.com/r/cafe-del-mar-miami-miami-beach?covers=10&dateTime=2026-12-31T12%3A00",
      "urlLabel": "See the table times",
      "photos": [
@@ -24172,6 +24264,8 @@ export const BRUNCH = {
     },
     {
      "id": "casa-mexicana-miami-miami-beach",
+     "early": false,
+     "day": false,
      "name": "Casa Mexicana",
      "cuisine": "Mexican",
      "where": "1238 Collins Ave · 4.0 on OpenTable, 3 reviews",
@@ -24179,7 +24273,7 @@ export const BRUNCH = {
      "statusLabel": "Ten at 12:00",
      "times": "A table for ten at 12:00 pm",
      "menu": "Its site: open from noon",
-     "veg": "<b>4 dishes with no meat or fish</b> on its own site: Quesadilla de Queso $12, Guacamole $13, Elotes $12, Avocado Salad $16",
+     "veg": "<b>4 dishes that name no meat or fish</b>, from the menu on its website: Quesadilla de Queso $12, Guacamole $13, Elotes $12, Avocado Salad $16",
      "url": "https://www.opentable.com/r/casa-mexicana-miami-miami-beach?covers=10&dateTime=2026-12-31T12%3A00",
      "urlLabel": "See the table times",
      "photos": [
@@ -24194,6 +24288,8 @@ export const BRUNCH = {
     },
     {
      "id": "casa-cubana-miami-miami-beach",
+     "early": false,
+     "day": false,
      "name": "Casa Cubana",
      "cuisine": "Cuban",
      "where": "1342 Washington Ave · 4.3 on OpenTable, 55 reviews",
@@ -24201,7 +24297,7 @@ export const BRUNCH = {
      "statusLabel": "Ten at 12:00",
      "times": "A table for ten at 12:00 pm",
      "menu": "Its site: open from noon, and it asks vegetarians to confirm ingredients",
-     "veg": "<b>4 dishes with no meat or fish</b> on its own site: Paella del Campo $32, Guacamole Mariquitas $15, Tostones de Yuca $15, Avocado Salad $19",
+     "veg": "<b>4 dishes that name no meat or fish</b>, from the menu on its website: Paella del Campo $32, Guacamole Mariquitas $15, Tostones de Yuca $15, Avocado Salad $19",
      "url": "https://www.opentable.com/r/casa-cubana-miami-miami-beach?covers=10&dateTime=2026-12-31T12%3A00",
      "urlLabel": "See the table times",
      "photos": [
@@ -24222,7 +24318,9 @@ export const BRUNCH = {
      "where": "820 Collins Ave",
      "times": "12:00 pm",
      "note": "11 named on its own site: Mexican Omelet, Huevos Divorciados, Avocado Toast, Chilaquiles. Its site gives no prices or hours",
-     "url": "https://www.opentable.com/r/abuelas-tacos-miami-beach?covers=10&dateTime=2026-12-31T12%3A00"
+     "url": "https://www.opentable.com/r/abuelas-tacos-miami-beach?covers=10&dateTime=2026-12-31T12%3A00",
+     "early": false,
+     "day": false
     },
     {
      "name": "La Ventana",
@@ -24230,7 +24328,9 @@ export const BRUNCH = {
      "where": "710 Washington Ave",
      "times": "10:45, 11:00 or 11:15 am",
      "note": "5 named on its own site: Huevo Rancheros, Avocado Arepa Toast, Arepa Eggs, Avocado Salad. From a menu page that the restaurant does not link to",
-     "url": "https://www.opentable.com/r/la-ventana-colombian-restaurant-miami-beach?covers=10&dateTime=2026-12-31T11%3A00"
+     "url": "https://www.opentable.com/r/la-ventana-colombian-restaurant-miami-beach?covers=10&dateTime=2026-12-31T11%3A00",
+     "early": true,
+     "day": false
     },
     {
      "name": "Bacon Bitch",
@@ -24238,7 +24338,9 @@ export const BRUNCH = {
      "where": "1001 Collins Ave",
      "times": "10:45 or 11:15 am",
      "note": "2 named: Almond butter toast $12, Avocado toast $12",
-     "url": "https://www.opentable.com/r/bacon-bitch-sobe-miami-beach?covers=10&dateTime=2026-12-31T11%3A00"
+     "url": "https://www.opentable.com/r/bacon-bitch-sobe-miami-beach?covers=10&dateTime=2026-12-31T11%3A00",
+     "early": true,
+     "day": false
     },
     {
      "name": "Little Havana",
@@ -24246,7 +24348,9 @@ export const BRUNCH = {
      "where": "1050 Collins Ave",
      "times": "11:30 am",
      "note": "1 named on its own site: Avocado Salad. Its site: opens 11:30 am on Thursdays",
-     "url": "https://www.opentable.com/r/little-havana-miami-beach?covers=10&dateTime=2026-12-31T11%3A00"
+     "url": "https://www.opentable.com/r/little-havana-miami-beach?covers=10&dateTime=2026-12-31T11%3A00",
+     "early": true,
+     "day": false
     },
     {
      "name": "Havana Vieja",
@@ -24254,7 +24358,9 @@ export const BRUNCH = {
      "where": "944 Washington Ave",
      "times": "10:45, 11:00 or 11:15 am",
      "note": "No menu on OpenTable, and its own site could not be read",
-     "url": "https://www.opentable.com/r/havana-vieja-miami-beach?covers=10&dateTime=2026-12-31T11%3A00"
+     "url": "https://www.opentable.com/r/havana-vieja-miami-beach?covers=10&dateTime=2026-12-31T11%3A00",
+     "early": true,
+     "day": false
     },
     {
      "name": "Garden House",
@@ -24262,7 +24368,9 @@ export const BRUNCH = {
      "where": "710 Washington Ave",
      "times": "10:45, 11:00 or 11:15 am",
      "note": "No menu on OpenTable; its own site loads empty",
-     "url": "https://www.opentable.com/r/garden-house-latin-restaurant-miami-beach?covers=10&dateTime=2026-12-31T11%3A00"
+     "url": "https://www.opentable.com/r/garden-house-latin-restaurant-miami-beach?covers=10&dateTime=2026-12-31T11%3A00",
+     "early": true,
+     "day": false
     },
     {
      "name": "Esquina Cubana",
@@ -24270,7 +24378,9 @@ export const BRUNCH = {
      "where": "710 Washington Ave",
      "times": "10:45, 11:00 or 11:15 am",
      "note": "No menu on OpenTable or on its own site",
-     "url": "https://www.opentable.com/r/esquina-cubana-miami-beach?covers=10&dateTime=2026-12-31T11%3A00"
+     "url": "https://www.opentable.com/r/esquina-cubana-miami-beach?covers=10&dateTime=2026-12-31T11%3A00",
+     "early": true,
+     "day": false
     },
     {
      "name": "La Mulata",
@@ -24278,7 +24388,9 @@ export const BRUNCH = {
      "where": "1443 Washington Ave",
      "times": "10:45, 11:00 or 11:15 am",
      "note": "No menu on OpenTable, and its own site could not be read",
-     "url": "https://www.opentable.com/r/la-mulata-cuban-restaurant-miami-beach?covers=10&dateTime=2026-12-31T11%3A00"
+     "url": "https://www.opentable.com/r/la-mulata-cuban-restaurant-miami-beach?covers=10&dateTime=2026-12-31T11%3A00",
+     "early": true,
+     "day": false
     },
     {
      "name": "Mama's Tacos",
@@ -24286,7 +24398,9 @@ export const BRUNCH = {
      "where": "710 Washington Ave",
      "times": "11:00 or 11:15 am",
      "note": "No menu on OpenTable, and its own site could not be read",
-     "url": "https://www.opentable.com/r/mamas-tacos-miami-beach?covers=10&dateTime=2026-12-31T11%3A00"
+     "url": "https://www.opentable.com/r/mamas-tacos-miami-beach?covers=10&dateTime=2026-12-31T11%3A00",
+     "early": true,
+     "day": false
     },
     {
      "name": "Coyote Taqueria",
@@ -24294,7 +24408,9 @@ export const BRUNCH = {
      "where": "1351 Collins Ave",
      "times": "11:00 or 11:15 am",
      "note": "No menu on OpenTable, and its own site could not be read",
-     "url": "https://www.opentable.com/r/coyotes-taqueria-miami-beach?covers=10&dateTime=2026-12-31T11%3A00"
+     "url": "https://www.opentable.com/r/coyotes-taqueria-miami-beach?covers=10&dateTime=2026-12-31T11%3A00",
+     "early": true,
+     "day": false
     },
     {
      "name": "Esquina Mexicana",
@@ -24302,7 +24418,9 @@ export const BRUNCH = {
      "where": "1361 Washington Ave",
      "times": "11:00 or 11:15 am",
      "note": "No menu on OpenTable, and its own site could not be read",
-     "url": "https://www.opentable.com/r/esquina-mexicana-miami-beach?covers=10&dateTime=2026-12-31T11%3A00"
+     "url": "https://www.opentable.com/r/esquina-mexicana-miami-beach?covers=10&dateTime=2026-12-31T11%3A00",
+     "early": true,
+     "day": false
     },
     {
      "name": "Don Sombrero",
@@ -24310,7 +24428,9 @@ export const BRUNCH = {
      "where": "808 Collins Ave",
      "times": "12:00 pm",
      "note": "No menu on OpenTable, and its own site could not be read",
-     "url": "https://www.opentable.com/r/don-sombrero-miami-beach?covers=10&dateTime=2026-12-31T12%3A00"
+     "url": "https://www.opentable.com/r/don-sombrero-miami-beach?covers=10&dateTime=2026-12-31T12%3A00",
+     "early": false,
+     "day": false
     },
     {
      "name": "Il Pastaiolo",
@@ -24318,7 +24438,9 @@ export const BRUNCH = {
      "where": "1130 Collins Ave",
      "times": "12:00 pm",
      "note": "No menu on OpenTable, and its own site could not be read",
-     "url": "https://www.opentable.com/r/il-pastaiolo-miami-beach?covers=10&dateTime=2026-12-31T12%3A00"
+     "url": "https://www.opentable.com/r/il-pastaiolo-miami-beach?covers=10&dateTime=2026-12-31T12%3A00",
+     "early": false,
+     "day": false
     },
     {
      "name": "Osteria Positano",
@@ -24326,18 +24448,22 @@ export const BRUNCH = {
      "where": "1200 Collins Ave",
      "times": "12:00 pm",
      "note": "No menu on OpenTable, and its own site could not be read",
-     "url": "https://www.opentable.com/r/osteria-positano-miami-beach?covers=10&dateTime=2026-12-31T12%3A00"
+     "url": "https://www.opentable.com/r/osteria-positano-miami-beach?covers=10&dateTime=2026-12-31T12%3A00",
+     "early": false,
+     "day": false
     }
    ],
-   "rowsTitle": "14 more here with a table for ten: few or no vegetarian dishes on the posted menu"
+   "rowsTitle": "14 more here with a table for ten: few vegetarian dishes named, or no menu that could be read"
   },
   {
    "id": "walk",
-   "title": "Española Way and Lincoln Road",
-   "line": "Two streets for walking only, about a mile apart, lined with terraces.",
+   "title": "Española Way, Lincoln Road and around",
+   "line": "Two streets for walking only, lined with terraces, two blocks from each other. Via Emilia 9 is on 15th St, further west.",
    "items": [
     {
      "id": "hosteria-romana-miami-beach",
+     "early": false,
+     "day": false,
      "name": "Hosteria Romana",
      "cuisine": "Italian",
      "where": "429 Espanola Way · 4.8 on OpenTable, 252 reviews",
@@ -24345,14 +24471,16 @@ export const BRUNCH = {
      "statusLabel": "Ten at 12:00",
      "times": "A table for ten at 12:00 pm",
      "menu": "No prices on the posted menu",
-     "veg": "<b>25 dishes with no meat or fish</b> on its dinner menu, the only one it posts: Burrata Fresca, Caprese co` A` Mozzarella de Bufala e pomidori, Piattino de verdure grijata miste, Minestrone de verdure senza pasta, Pasta e Fascioli, Insalata Mista- co` li pomidori, maise e finocchietti, Rughetta, parmiggiano, e pomidoro, and 18 more",
+     "veg": "<b>24 dishes that name no meat or fish</b>, on its dinner menu, the only one it posts, which may not be what is served late in the morning: Burrata Fresca, Caprese co` A` Mozzarella de Bufala e pomidori, Piattino de verdure grijata miste, Minestrone de verdure senza pasta, Insalata Mista- co` li pomidori, maise e finocchietti, Rughetta, parmiggiano, e pomidoro, Insalata Greca co'li pomidori, formaggio feta, cetriolini, e olive, and 17 more",
      "url": "https://www.opentable.com/r/hosteria-romana-miami-beach?covers=10&dateTime=2026-12-31T12%3A00",
      "urlLabel": "See the table times",
      "photos": [],
-     "n": 25
+     "n": 24
     },
     {
      "id": "ot-1499647",
+     "early": true,
+     "day": false,
      "name": "Romina's Ristorante Italiano",
      "cuisine": "Italian",
      "where": "833 Lincoln Rd · 4.0 on OpenTable, 14 reviews",
@@ -24360,7 +24488,7 @@ export const BRUNCH = {
      "statusLabel": "Ten at 11:00 · 11:15",
      "times": "A table for ten at 11:00 or 11:15 am",
      "menu": "No prices on the posted menu",
-     "veg": "<b>20 dishes with no meat or fish</b> on its menu: Burrata E Pomodori, Whipped Ricotta, Croquettes, Greek Salad, Mango Avocado Salad, Farro Salad, Vegan Burger, and 13 more",
+     "veg": "<b>20 dishes that name no meat or fish</b>, on its menu: Burrata E Pomodori, Whipped Ricotta, Croquettes, Greek Salad, Mango Avocado Salad, Farro Salad, Vegan Burger, and 13 more",
      "url": "https://www.opentable.com/restaurant/profile/1499647?covers=10&dateTime=2026-12-31T11%3A00",
      "urlLabel": "See the table times",
      "photos": [
@@ -24375,6 +24503,8 @@ export const BRUNCH = {
     },
     {
      "id": "via-emilia-9-miami-beach",
+     "early": false,
+     "day": false,
      "name": "Via Emilia 9",
      "cuisine": "Italian",
      "where": "1120 15th St · 4.7 on OpenTable, 754 reviews",
@@ -24382,7 +24512,7 @@ export const BRUNCH = {
      "statusLabel": "Ten at 12:00",
      "times": "A table for ten at 12:00 pm",
      "menu": "Vegetarian plates $18 to $32",
-     "veg": "<b>9 dishes with no meat or fish</b> on its menu: Burrata e Pomodorini $21, Parmigiana di Melanzane $21, Carciofi e Parmigiano $24, Mediterranea $18, Modenese $18, Ravioli di Spinaci $26, Gramigna Burrata e pomodorini $26, and 2 more",
+     "veg": "<b>9 dishes that name no meat or fish</b>, on its menu: Burrata e Pomodorini $21, Parmigiana di Melanzane $21, Carciofi e Parmigiano $24, Mediterranea $18, Modenese $18, Ravioli di Spinaci $26, Gramigna Burrata e pomodorini $26, and 2 more",
      "url": "https://www.opentable.com/r/via-emilia-9-miami-beach?covers=10&dateTime=2026-12-31T12%3A00",
      "urlLabel": "See the table times",
      "photos": [
@@ -24397,6 +24527,8 @@ export const BRUNCH = {
     },
     {
      "id": "mercato-della-pescheria-espanola-way-miami-beach",
+     "early": false,
+     "day": false,
      "name": "Mercato della Pescheria",
      "cuisine": "Italian",
      "where": "412 Espanola Way · 4.2 on OpenTable, 1,373 reviews",
@@ -24404,7 +24536,7 @@ export const BRUNCH = {
      "statusLabel": "Ten at 12:00",
      "times": "A table for ten at 12:00 pm",
      "menu": "Vegetarian plates $19 to $33",
-     "veg": "<b>7 dishes with no meat or fish</b> on its menu: Gnocchi Bianco $29, Truffle Mushroom Risotto $30, Cacio e Pepe alla Ruota $33, Amalfi Limone Fettuccine $29, Burrata Board $26, Arugula $20, Caprese $19",
+     "veg": "<b>7 dishes that name no meat or fish</b>, on its menu: Gnocchi Bianco $29, Truffle Mushroom Risotto $30, Cacio e Pepe alla Ruota $33, Amalfi Limone Fettuccine $29, Burrata Board $26, Arugula $20, Caprese $19",
      "url": "https://www.opentable.com/r/mercato-della-pescheria-espanola-way-miami-beach?covers=10&dateTime=2026-12-31T12%3A00",
      "urlLabel": "See the table times",
      "photos": [
@@ -24419,6 +24551,8 @@ export const BRUNCH = {
     },
     {
      "id": "tapelia",
+     "early": true,
+     "day": false,
      "name": "Tapelia",
      "cuisine": "Seafood",
      "where": "630 Lincoln Rd · 4.5 on OpenTable, 1,048 reviews",
@@ -24426,7 +24560,7 @@ export const BRUNCH = {
      "statusLabel": "Ten at 10:45 · 11:00 · 11:15",
      "times": "A table for ten at 10:45, 11:00 or 11:15 am",
      "menu": "Vegetarian plates $12 to $40",
-     "veg": "<b>6 dishes with no meat or fish</b> on its menu: Tortilla Espanola / Spanish Omelette $14, Griega / Greek Salad $11.95, Italiana / Italian Salad $11.95, Griega $15.95, Caprese $14.95, Vegetariana / Vegetarian Paella $39.90",
+     "veg": "<b>6 dishes that name no meat or fish</b>, on its menu: Tortilla Espanola / Spanish Omelette $14, Griega / Greek Salad $11.95, Italiana / Italian Salad $11.95, Griega $15.95, Caprese $14.95, Vegetariana / Vegetarian Paella $39.90",
      "url": "https://www.opentable.com/tapelia?covers=10&dateTime=2026-12-31T11%3A00",
      "urlLabel": "See the table times",
      "photos": [
@@ -24441,6 +24575,8 @@ export const BRUNCH = {
     },
     {
      "id": "oh-mexico-lincoln-road-miami-beach",
+     "early": false,
+     "day": false,
      "name": "Oh Mexico on Lincoln Road",
      "cuisine": "Mexican",
      "where": "836 Lincoln Rd · 4.3 on OpenTable, 170 reviews",
@@ -24448,7 +24584,7 @@ export const BRUNCH = {
      "statusLabel": "Ten at 12:00",
      "times": "A table for ten at 12:00 pm",
      "menu": "Vegetarian plates $11 to $26",
-     "veg": "<b>5 dishes with no meat or fish</b> on its all day menu: Chipotle Chopped Salad $17, Esquites $11, Quesadillas $17, Queso Fundido $15, Vegetable Fajitas $26",
+     "veg": "<b>5 dishes that name no meat or fish</b>, on its all day menu: Chipotle Chopped Salad $17, Esquites $11, Quesadillas $17, Queso Fundido $15, Vegetable Fajitas $26",
      "url": "https://www.opentable.com/r/oh-mexico-lincoln-road-miami-beach?covers=10&dateTime=2026-12-31T12%3A00",
      "urlLabel": "See the table times",
      "photos": [
@@ -24460,39 +24596,28 @@ export const BRUNCH = {
       }
      ],
      "n": 5
-    },
-    {
-     "id": "ole-ole-steakhouse-miami-beach",
-     "name": "Olé Olé Steakhouse",
-     "cuisine": "Steakhouse",
-     "where": "626 Lincoln Rd · 4.9 on OpenTable, 1,129 reviews",
-     "status": "sale",
-     "statusLabel": "Ten at 1:15",
-     "times": "A table for ten at 1:15 pm",
-     "menu": "No prices on the posted menu",
-     "veg": "<b>4 dishes with no meat or fish</b> on its menu: Guacamole and Chips, Burrata, Capresse Pizza, Vegetarian Paella",
-     "url": "https://www.opentable.com/r/ole-ole-steakhouse-miami-beach?covers=10&dateTime=2026-12-31T12%3A00",
-     "urlLabel": "See the table times",
-     "photos": [
-      {
-       "src": "../photos/brunch/ole-ole-steakhouse-miami-beach.webp",
-       "alt": "Olé Olé Steakhouse, from its OpenTable listing",
-       "credit": "Olé Olé Steakhouse",
-       "href": "https://www.opentable.com/r/ole-ole-steakhouse-miami-beach"
-      }
-     ],
-     "n": 4,
-     "catch": "A 1:15 pm table is too late for the 2:45 train back, which means leaving South Beach by 1:45."
     }
    ],
    "rows": [
+    {
+     "name": "Olé Olé Steakhouse",
+     "cuisine": "Steakhouse",
+     "where": "626 Lincoln Rd",
+     "times": "1:15 pm",
+     "note": "1:15 pm only, which is too late for the 2:45 train back. 4 named: Guacamole and chips, Burrata, Caprese pizza, Vegetarian paella",
+     "url": "https://www.opentable.com/r/ole-ole-steakhouse-miami-beach?covers=10&dateTime=2026-12-31T12%3A00",
+     "early": false,
+     "day": false
+    },
     {
      "name": "Havana 1957 on Española Way",
      "cuisine": "Cuban",
      "where": "405 Espanola Way",
      "times": "11:00 or 11:15 am",
      "note": "1 named: Truffle Yuca Fries $12",
-     "url": "https://www.opentable.com/havana-1957?covers=10&dateTime=2026-12-31T11%3A00"
+     "url": "https://www.opentable.com/havana-1957?covers=10&dateTime=2026-12-31T11%3A00",
+     "early": true,
+     "day": false
     },
     {
      "name": "Paperfish Sushi",
@@ -24500,10 +24625,12 @@ export const BRUNCH = {
      "where": "432 Española Way",
      "times": "12:00 pm",
      "note": "1 named: Veggie Roll $14",
-     "url": "https://www.opentable.com/r/paperfish-sushi-south-beach-miami-beach?covers=10&dateTime=2026-12-31T12%3A00"
+     "url": "https://www.opentable.com/r/paperfish-sushi-south-beach-miami-beach?covers=10&dateTime=2026-12-31T12%3A00",
+     "early": false,
+     "day": false
     }
    ],
-   "rowsTitle": "2 more here with a table for ten: few or no vegetarian dishes on the posted menu"
+   "rowsTitle": "3 more here with a table for ten: few vegetarian dishes named, or no menu that could be read"
   },
   {
    "id": "sofi",
@@ -24512,6 +24639,8 @@ export const BRUNCH = {
    "items": [
     {
      "id": "motek-south-beach-miami-beach",
+     "early": false,
+     "day": true,
      "name": "Motek",
      "cuisine": "Mediterranean",
      "where": "100 Collins Ave · 4.8 on OpenTable, 201 reviews",
@@ -24519,7 +24648,7 @@ export const BRUNCH = {
      "statusLabel": "Ten at 12:00",
      "times": "A table for ten at 12:00 pm",
      "menu": "Its site: opens at noon on Thursdays; all day brunch dishes on the lunch menu",
-     "veg": "<b>38 dishes with no meat or fish</b> on its own site: Shakshuka $22, Hummus Shakshuka $27, Motek Breakfast $24, Malawach Yemenite Pancake $15, Avocado Toast $15, Jerusalem Grilled Cheese $14, Artichoke Oven Pita $24, and 31 more",
+     "veg": "<b>38 dishes that name no meat or fish</b>, from the menu on its website: Shakshuka $22, Hummus Shakshuka $27, Motek Breakfast $24, Malawach Yemenite Pancake $15, Avocado Toast $15, Jerusalem Grilled Cheese $14, Artichoke Oven Pita $24, and 31 more",
      "url": "https://www.opentable.com/r/motek-south-beach-miami-beach?covers=10&dateTime=2026-12-31T12%3A00",
      "urlLabel": "See the table times",
      "photos": [
@@ -24534,6 +24663,8 @@ export const BRUNCH = {
     },
     {
      "id": "abbale-telavivian-kitchen-south-beach-miami-beac",
+     "early": true,
+     "day": true,
      "name": "Abbalé Telavivian Kitchen",
      "cuisine": "Mediterranean",
      "where": "864 Commerce St · 4.7 on OpenTable, 470 reviews",
@@ -24541,7 +24672,7 @@ export const BRUNCH = {
      "statusLabel": "Ten at 10:30",
      "times": "A table for ten at 10:30 am",
      "menu": "Its site: weekday breakfast until 11:30 am, then lunch",
-     "veg": "<b>22 dishes with no meat or fish</b> on its own site: The Abbalé Breakfast $26, Shakshuka $20, Three Egg Omelette $21, Scrambled Egg Pita $18, Soft Egg & Avocado $15, Banana-Date Labneh Bowl $16, Sesame Bureka $14, and 15 more",
+     "veg": "<b>22 dishes that name no meat or fish</b>, from the menu on its website: The Abbalé Breakfast $26, Shakshuka $20, Three Egg Omelette $21, Scrambled Egg Pita $18, Soft Egg & Avocado $15, Banana-Date Labneh Bowl $16, Sesame Bureka $14, and 15 more",
      "url": "https://www.opentable.com/r/abbale-telavivian-kitchen-south-beach-miami-beach?covers=10&dateTime=2026-12-31T11%3A00",
      "urlLabel": "See the table times",
      "photos": [
@@ -24552,10 +24683,13 @@ export const BRUNCH = {
        "href": "https://www.opentable.com/r/abbale-telavivian-kitchen-south-beach-miami-beach"
       }
      ],
-     "n": 22
+     "n": 22,
+     "catch": "A 10:30 table needs the 8:38 am train. The 9:17 reaches South Beach at about 10:25 at best."
     },
     {
      "id": "fratelli-la-bufala",
+     "early": true,
+     "day": false,
      "name": "Fratelli La Bufala",
      "cuisine": "Italian",
      "where": "437 Washington Ave · 4.4 on OpenTable, 709 reviews",
@@ -24563,7 +24697,7 @@ export const BRUNCH = {
      "statusLabel": "Ten at 11:00 · 11:15",
      "times": "A table for ten at 11:00 or 11:15 am",
      "menu": "Its site gives one menu and no hours",
-     "veg": "<b>20 dishes with no meat or fish</b> on its own site: Margherita $18, Contadina $21, 5 Formaggi $22, Pizza Parmigiana $25, Gnocchi $24, Tonarrelli Cacio e Pepe $24, Spaghettone Casa Bufala $26, and 13 more",
+     "veg": "<b>20 dishes that name no meat or fish</b>, from the menu on its website: Margherita $18, Contadina $21, 5 Formaggi $22, Pizza Parmigiana $25, Gnocchi $24, Tonarrelli Cacio e Pepe $24, Spaghettone Casa Bufala $26, and 13 more",
      "url": "https://www.opentable.com/fratelli-la-bufala?covers=10&dateTime=2026-12-31T11%3A00",
      "urlLabel": "See the table times",
      "photos": [
@@ -24578,6 +24712,8 @@ export const BRUNCH = {
     },
     {
      "id": "prime-italian",
+     "early": false,
+     "day": false,
      "name": "Prime Italian",
      "cuisine": "Italian",
      "where": "101 Ocean Dr · 4.7 on OpenTable, 3,454 reviews",
@@ -24585,7 +24721,7 @@ export const BRUNCH = {
      "statusLabel": "Ten at 12:00",
      "times": "A table for ten at 12:00 pm",
      "menu": "Its site: opens at noon. The menu file there is from 2019, so prices may be old",
-     "veg": "<b>16 dishes with no meat or fish</b> on its own site: Margherita pizza $14, Truffle Mac N Cheese pizza $16, Brick Oven Baked Eggplant Parmesan $28, Eggplant Parmesan Hero $19, Fettucine Alfredo $29, Angel Hair $27, Parmesan Risotto $35, and 9 more",
+     "veg": "<b>16 dishes that name no meat or fish</b>, from the menu on its website: Margherita pizza $14, Truffle Mac N Cheese pizza $16, Brick Oven Baked Eggplant Parmesan $28, Eggplant Parmesan Hero $19, Fettucine Alfredo $29, Angel Hair $27, Parmesan Risotto $35, and 9 more",
      "url": "https://www.opentable.com/prime-italian?covers=10&dateTime=2026-12-31T12%3A00",
      "urlLabel": "See the table times",
      "photos": [
@@ -24600,6 +24736,8 @@ export const BRUNCH = {
     },
     {
      "id": "laurel-miami-beach",
+     "early": true,
+     "day": false,
      "name": "Laurel",
      "cuisine": "Mediterranean",
      "where": "350 Ocean Dr · 4.4 on OpenTable, 16 reviews",
@@ -24607,7 +24745,7 @@ export const BRUNCH = {
      "statusLabel": "Ten at 10:45 · 11:00 · 11:15",
      "times": "A table for ten at 10:45, 11:00 or 11:15 am",
      "menu": "Vegetarian plates $8 to $23",
-     "veg": "<b>9 dishes with no meat or fish</b> on its dinner menu, the only one it posts: Moutabel $8, Hummus $8, Crispy Cauliflower $9, Falafel $8, Greek Salad $15, Watermelon & Feta Salad $14, Mushroom Platter $23, and 2 more",
+     "veg": "<b>9 dishes that name no meat or fish</b>, on its dinner menu, the only one it posts, which may not be what is served late in the morning: Moutabel $8, Hummus $8, Crispy Cauliflower $9, Falafel $8, Greek Salad $15, Watermelon & Feta Salad $14, Mushroom Platter $23, and 2 more",
      "url": "https://www.opentable.com/r/laurel-miami-beach?covers=10&dateTime=2026-12-31T11%3A00",
      "urlLabel": "See the table times",
      "photos": [
@@ -24622,6 +24760,8 @@ export const BRUNCH = {
     },
     {
      "id": "lolos-surf-cantina-miami-beach",
+     "early": true,
+     "day": true,
      "name": "Lolo's Surf Cantina",
      "cuisine": "Mexican",
      "where": "161 Ocean Dr · 4.1 on OpenTable, 106 reviews",
@@ -24629,7 +24769,7 @@ export const BRUNCH = {
      "statusLabel": "Ten at 11:00 · 11:15",
      "times": "A table for ten at 11:00 or 11:15 am",
      "menu": "Vegetarian plates $10 to $21",
-     "veg": "<b>7 dishes with no meat or fish</b> on its breakfast menu: Huevos Rancheros $16, Egg White Frittata $19, Steel Cut Oat Meal $10, Seasonal Fruit Plate $14, Toasted Granola Parfait $17, Lolo's Pancake $19, French Toast $21",
+     "veg": "<b>7 dishes that name no meat or fish</b>, on its breakfast menu: Huevos Rancheros $16, Egg White Frittata $19, Steel Cut Oat Meal $10, Seasonal Fruit Plate $14, Toasted Granola Parfait $17, Lolo's Pancake $19, French Toast $21",
      "url": "https://www.opentable.com/r/lolos-surf-cantina-miami-beach?covers=10&dateTime=2026-12-31T11%3A00",
      "urlLabel": "See the table times",
      "photos": [
@@ -24644,6 +24784,8 @@ export const BRUNCH = {
     },
     {
      "id": "prime-112",
+     "early": false,
+     "day": false,
      "name": "Prime 112",
      "cuisine": "Steak",
      "where": "112 Ocean Dr · 4.7 on OpenTable, 1,018 reviews",
@@ -24651,7 +24793,7 @@ export const BRUNCH = {
      "statusLabel": "Ten at 12:00",
      "times": "A table for ten at 12:00 pm",
      "menu": "Its site: opens at noon. The menu file there is from 2019",
-     "veg": "<b>6 dishes with no meat or fish</b> on its own site: Truffle Provolone Cheese Fondue $25, Tomato Basil soup w/ mini Fontina grilled cheese $15, Beefsteak Tomato & Onion $19, Arugula Salad $19, Organic Field Greens $21, and 1 more",
+     "veg": "<b>6 dishes that name no meat or fish</b>, from the menu on its website: Truffle Provolone Cheese Fondue $25, Tomato Basil soup w/ mini Fontina grilled cheese $15, Beefsteak Tomato & Onion $19, Arugula Salad $19, Organic Field Greens $21, and 1 more",
      "url": "https://www.opentable.com/prime-112?covers=10&dateTime=2026-12-31T12%3A00",
      "urlLabel": "See the table times",
      "photos": [
@@ -24672,7 +24814,9 @@ export const BRUNCH = {
      "where": "1 Washington Ave",
      "times": "12:00 pm",
      "note": "3 named: Burrata $20, Tomato & onion salad $16, Greek spinach salad $18",
-     "url": "https://www.opentable.com/r/smith-and-wollensky-steakhouse-miami-miami-beach?covers=10&dateTime=2026-12-31T12%3A00"
+     "url": "https://www.opentable.com/r/smith-and-wollensky-steakhouse-miami-miami-beach?covers=10&dateTime=2026-12-31T12%3A00",
+     "early": false,
+     "day": false
     },
     {
      "name": "Bentley Beach Club",
@@ -24680,7 +24824,9 @@ export const BRUNCH = {
      "where": "101 Ocean Dr",
      "times": "10:45, 11:00 or 11:15 am",
      "note": "2 named: Shishito Pepper $16, Greek Salad $24",
-     "url": "https://www.opentable.com/r/bentley-beach-club-miami-beach?covers=10&dateTime=2026-12-31T11%3A00"
+     "url": "https://www.opentable.com/r/bentley-beach-club-miami-beach?covers=10&dateTime=2026-12-31T11%3A00",
+     "early": true,
+     "day": false
     },
     {
      "name": "Fogo de Chão",
@@ -24688,10 +24834,14 @@ export const BRUNCH = {
      "where": "836 1st St",
      "times": "11:30 am",
      "note": "2 named: Roasted Veggie Power Bowl $20, Seared Tofu and Sesame Black Bean Pasta $22",
-     "url": "https://www.opentable.com/r/fogo-de-chao-brazilian-steakhouse-miami-miami-beach?covers=10&dateTime=2026-12-31T11%3A00"
+     "url": "https://www.opentable.com/r/fogo-de-chao-brazilian-steakhouse-miami-miami-beach?covers=10&dateTime=2026-12-31T11%3A00",
+     "early": true,
+     "day": false
     },
     {
      "name": "Oliver’s Bistro",
+     "early": true,
+     "day": false,
      "cuisine": "European and American",
      "where": "959 West Ave",
      "times": "10:15, 10:30 or 10:45 am",
@@ -24699,7 +24849,7 @@ export const BRUNCH = {
      "url": "https://resy.com/cities/miami-fl/venues/olivers-bistro?date=2026-12-31&seats=10"
     }
    ],
-   "rowsTitle": "4 more here with a table for ten: few or no vegetarian dishes on the posted menu"
+   "rowsTitle": "4 more here with a table for ten: few vegetarian dishes named, or no menu that could be read"
   },
   {
    "id": "mid",
@@ -24708,6 +24858,8 @@ export const BRUNCH = {
    "items": [
     {
      "id": "bon-bouquet-cafe-miami-beach-mid-beach",
+     "early": true,
+     "day": true,
      "name": "Bon Bouquet Cafe Mid Beach",
      "cuisine": "Café",
      "where": "3865 Indian Creek Dr · 4.0 on OpenTable, 204 reviews",
@@ -24715,7 +24867,7 @@ export const BRUNCH = {
      "statusLabel": "Ten at 10:45 · 11:00 · 11:15",
      "times": "A table for ten at 10:45, 11:00 or 11:15 am",
      "menu": "Its site: one menu all day, open 7 am to 5 pm",
-     "veg": "<b>16 dishes with no meat or fish</b> on its own site: Avocado Toast $18.99, Caprese Toast $16.99, Florentine Benedict $18.99, Veggie Sandwich $17.99, Veggie Crepe $18.99, Caprese Panini $18.99, Blueberry Ricotta Pancakes $20.99, and 9 more",
+     "veg": "<b>16 dishes that name no meat or fish</b>, from the menu on its website: Avocado Toast $18.99, Caprese Toast $16.99, Florentine Benedict $18.99, Veggie Sandwich $17.99, Veggie Crepe $18.99, Caprese Panini $18.99, Blueberry Ricotta Pancakes $20.99, and 9 more",
      "url": "https://www.opentable.com/r/bon-bouquet-cafe-miami-beach-mid-beach?covers=10&dateTime=2026-12-31T11%3A00",
      "urlLabel": "See the table times",
      "photos": [
@@ -24727,33 +24879,23 @@ export const BRUNCH = {
       }
      ],
      "n": 16
-    },
-    {
-     "id": "veranda-faena-hotel-miami-beach",
-     "name": "Los Fuegos at the Faena Hotel",
-     "cuisine": "Argentinean",
-     "where": "3201 Collins Ave · 4.8 on OpenTable, 1,614 reviews",
-     "status": "sale",
-     "statusLabel": "Ten at 10:30",
-     "times": "A table for ten at 10:30 am",
-     "menu": "Its site: a $75 breakfast buffet until 11:00, lunch from noon; these are lunch dishes",
-     "veg": "<b>7 dishes with no meat or fish</b> on its own site: Pizza Margherita $28, Cauliflower $39, Artichokes $39, Beets Carpaccio $32, Alan's Salad $29, Organic Heirloom Tomato Salad $32, Wood-Oven Empanada (cheese) $12",
-     "url": "https://www.opentable.com/veranda-faena-hotel-miami-beach?covers=10&dateTime=2026-12-31T11%3A00",
-     "urlLabel": "See the table times",
-     "photos": [
-      {
-       "src": "../photos/brunch/veranda-faena-hotel-miami-beach.webp",
-       "alt": "Los Fuegos at the Faena Hotel, from its OpenTable listing",
-       "credit": "Los Fuegos at the Faena Hotel",
-       "href": "https://www.opentable.com/veranda-faena-hotel-miami-beach"
-      }
-     ],
-     "n": 7
     }
    ],
    "rows": [
     {
+     "name": "Los Fuegos at the Faena Hotel",
+     "cuisine": "Argentinean",
+     "where": "3201 Collins Ave",
+     "times": "10:30 am",
+     "note": "The 10:30 am table is its $75 breakfast buffet, which ends at 11:00; lunch starts at noon. The lunch menu on its website has 7 dishes that name no meat or fish",
+     "url": "https://www.opentable.com/veranda-faena-hotel-miami-beach?covers=10&dateTime=2026-12-31T11%3A00",
+     "early": false,
+     "day": false
+    },
+    {
      "name": "La Côte at the Fontainebleau",
+     "early": true,
+     "day": false,
      "cuisine": "Mediterranean",
      "where": "4441 Collins Ave",
      "times": "11:00, 11:15 or 11:30 am",
@@ -24761,7 +24903,7 @@ export const BRUNCH = {
      "url": "https://resy.com/cities/miami-fl/venues/la-cote?date=2026-12-31&seats=10"
     }
    ],
-   "rowsTitle": "1 more here with a table for ten: few or no vegetarian dishes on the posted menu"
+   "rowsTitle": "2 more here with a table for ten: few vegetarian dishes named, or no menu that could be read"
   }
  ],
  "watr": {
@@ -24770,7 +24912,7 @@ export const BRUNCH = {
   "where": "1 Hotel South Beach, 2341 Collins Ave, 18th floor",
   "status": "ask",
   "statusLabel": "Five at a time, on couches",
-  "times": "Its booking page shows lunch for five as lounge seating only, low couches, from 11:00 am to 1:30 pm. Nothing for ten.",
+  "times": "Its booking page offers lunch for five at most, as lounge seating on low couches, from 11:00 am to 1:30 pm. Nothing for ten online.",
   "menu": "Parties of 9 to 11 take a set menu at $95 to $165 a person or a $1,000 minimum, by phone or email",
   "veg": "<b>Thin for vegetarians at lunch:</b> charred maitake and avocado roll $23, carrot-ginger salad $25, watercress and cucumber salad $24, shishito peppers $17, truffle fries $19, edamame $15",
   "catch": "Its Google listing shows it opening at 6 pm on Dec 31. Only the restaurant can say which is right.",
@@ -24971,7 +25113,9 @@ export const BRUNCH = {
    "where": "601 NE 1st Ave",
    "times": "10:45, 11:00 or 11:15 am",
    "note": "22 named: Classic Omelet $26, Açaí Chia Overnight Oats $21, French Toast $26, Fruit Bowl $23",
-   "url": "https://www.opentable.com/r/casa-gianna-miami?covers=10&dateTime=2026-12-31T11%3A00"
+   "url": "https://www.opentable.com/r/casa-gianna-miami?covers=10&dateTime=2026-12-31T11%3A00",
+   "early": true,
+   "day": false
   },
   {
    "name": "Rodeo Grill",
@@ -24979,7 +25123,9 @@ export const BRUNCH = {
    "where": "Bayside Marketplace, 401 Biscayne Blvd",
    "times": "12:00 pm",
    "note": "18 named: Caprese tart, Spinach tart, Pickled eggplant, Provençal mushrooms",
-   "url": "https://www.opentable.com/r/rodeo-grill-miami?covers=10&dateTime=2026-12-31T12%3A00"
+   "url": "https://www.opentable.com/r/rodeo-grill-miami?covers=10&dateTime=2026-12-31T12%3A00",
+   "early": false,
+   "day": false
   },
   {
    "name": "Caña Restaurant and Lounge - Hyatt Centric Brickell",
@@ -24987,7 +25133,9 @@ export const BRUNCH = {
    "where": "1102 Brickell Bay Dr",
    "times": "10:45, 11:00 or 11:15 am",
    "note": "13 named: Original Acai Bowl $10, Yogurt Griego $13, Avena Organica $12, Tostada de Aguacate $16",
-   "url": "https://www.opentable.com/r/cana-restaurant-and-lounge-hyatt-centric-brickell-miami?covers=10&dateTime=2026-12-31T11%3A00"
+   "url": "https://www.opentable.com/r/cana-restaurant-and-lounge-hyatt-centric-brickell-miami?covers=10&dateTime=2026-12-31T11%3A00",
+   "early": true,
+   "day": false
   },
   {
    "name": "Gold Coast Kitchen + Cocktails - Miami Marriott Biscayne Bay",
@@ -24995,7 +25143,9 @@ export const BRUNCH = {
    "where": "1633 north bayshore drive",
    "times": "10:45 or 11:30 am",
    "note": "13 named: Huevos rancheros, Mascarpone pancakes (v), Belgian waffle (v), Egg white frittata",
-   "url": "https://www.opentable.com/r/gold-coast-kitchen-and-cocktails-miami-marriott-biscayne-bay-miami?covers=10&dateTime=2026-12-31T11%3A00"
+   "url": "https://www.opentable.com/r/gold-coast-kitchen-and-cocktails-miami-marriott-biscayne-bay-miami?covers=10&dateTime=2026-12-31T11%3A00",
+   "early": true,
+   "day": false
   },
   {
    "name": "La Cañita at Bayside",
@@ -25003,7 +25153,9 @@ export const BRUNCH = {
    "where": "401 Biscayne Blvd",
    "times": "11:00 or 11:30 am",
    "note": "13 named: Mushroom croquetas $14, Spinach croquetas $13, Spinach empanadas $13, Ensalada verde $18",
-   "url": "https://www.opentable.com/r/la-canita-at-bayside-miami?covers=10&dateTime=2026-12-31T11%3A00"
+   "url": "https://www.opentable.com/r/la-canita-at-bayside-miami?covers=10&dateTime=2026-12-31T11%3A00",
+   "early": true,
+   "day": false
   },
   {
    "name": "Fratelli Milano Downtown",
@@ -25011,7 +25163,9 @@ export const BRUNCH = {
    "where": "213 SE 1st Street",
    "times": "1:00 pm",
    "note": "12 named: Melanzane alla Parmigiana $19, Burrata Caprese $24, Mediterranea $18, Cacio e Peppe $18",
-   "url": "https://www.opentable.com/fratelli-milano-downtown-miami?covers=10&dateTime=2026-12-31T12%3A00"
+   "url": "https://www.opentable.com/fratelli-milano-downtown-miami?covers=10&dateTime=2026-12-31T12%3A00",
+   "early": false,
+   "day": false
   },
   {
    "name": "Truluck's - Ocean's Finest Seafood & Crab",
@@ -25019,7 +25173,9 @@ export const BRUNCH = {
    "where": "777 Brickell Ave",
    "times": "11:30 am",
    "note": "8 named: Sautéed Spinach $12, Creamed Spinach $14, Pan-Seared Broccoli $14, Mushrooms $14",
-   "url": "https://www.opentable.com/r/trulucks-oceans-finest-seafood-and-crab-miami?covers=10&dateTime=2026-12-31T11%3A00"
+   "url": "https://www.opentable.com/r/trulucks-oceans-finest-seafood-and-crab-miami?covers=10&dateTime=2026-12-31T11%3A00",
+   "early": true,
+   "day": false
   },
   {
    "name": "Rosaluna",
@@ -25027,7 +25183,9 @@ export const BRUNCH = {
    "where": "200 S Biscayne Blvd",
    "times": "11:30 am",
    "note": "6 named: Bufala e Pomodoro $24, Fritto romano $23, Parmigiana di Melanzane $23, Carciofi $20",
-   "url": "https://www.opentable.com/r/rosaluna-miami?covers=10&dateTime=2026-12-31T11%3A00"
+   "url": "https://www.opentable.com/r/rosaluna-miami?covers=10&dateTime=2026-12-31T11%3A00",
+   "early": true,
+   "day": false
   },
   {
    "name": "Sixty Vines",
@@ -25035,7 +25193,9 @@ export const BRUNCH = {
    "where": "150 NE 8th St unit 135",
    "times": "11:00 or 11:15 am",
    "note": "6 named: Margherita Pizza $17, Mushroom Pizza $21, Mediterranean Artichoke Pizza $18, Rigatoni $17",
-   "url": "https://www.opentable.com/r/sixty-vines-miami-2?covers=10&dateTime=2026-12-31T11%3A00"
+   "url": "https://www.opentable.com/r/sixty-vines-miami-2?covers=10&dateTime=2026-12-31T11%3A00",
+   "early": true,
+   "day": false
   },
   {
    "name": "Toro Toro",
@@ -25043,23 +25203,19 @@ export const BRUNCH = {
    "where": "100 Chopin Plaza",
    "times": "12:00 pm",
    "note": "5 named: Cheese Tequeños $10, Sweet Corn Empanada $18, Heirloom Tomato & Burrata $18, Rainbow Quinoa Solterito $24",
-   "url": "https://www.opentable.com/toro-toro?covers=10&dateTime=2026-12-31T12%3A00"
+   "url": "https://www.opentable.com/toro-toro?covers=10&dateTime=2026-12-31T12%3A00",
+   "early": false,
+   "day": false
   },
   {
    "name": "Ikigai",
    "cuisine": "Japanese",
    "where": "615 Brickell Key Dr",
    "times": "12:00 pm",
-   "note": "4 named: Seaweed salad $8, Veggie yakimeshi $10, MISO SOUP (seaweed, tofu, and scallions) $8, Smoked kampachi $23",
-   "url": "https://www.opentable.com/r/ikigai-miami?covers=10&dateTime=2026-12-31T12%3A00"
-  },
-  {
-   "name": "Sushi Sake Biscayne",
-   "cuisine": "Sushi",
-   "where": "900 Biscayne Blvd",
-   "times": "11:00 or 11:15 am",
-   "note": "3 named: Cheese Maki $6, Yasai Itame $6, Krab Stick Salad $8",
-   "url": "https://www.opentable.com/r/sushi-sake-biscayne-miami?covers=10&dateTime=2026-12-31T11%3A00"
+   "note": "2 named: Seaweed salad $8, Veggie yakimeshi $10",
+   "url": "https://www.opentable.com/r/ikigai-miami?covers=10&dateTime=2026-12-31T12%3A00",
+   "early": false,
+   "day": false
   },
   {
    "name": "Nusr-Et Steakhouse",
@@ -25067,7 +25223,19 @@ export const BRUNCH = {
    "where": "999 Brickell Ave",
    "times": "12:00 pm",
    "note": "2 named: Nusr-et Salad, Avocado Salad",
-   "url": "https://www.opentable.com/r/nusr-et-steakhouse-miami?covers=10&dateTime=2026-12-31T12%3A00"
+   "url": "https://www.opentable.com/r/nusr-et-steakhouse-miami?covers=10&dateTime=2026-12-31T12%3A00",
+   "early": false,
+   "day": false
+  },
+  {
+   "name": "Sushi Sake Biscayne",
+   "cuisine": "Sushi",
+   "where": "900 Biscayne Blvd",
+   "times": "11:00 or 11:15 am",
+   "note": "2 named: Cheese Maki $6, Yasai Itame $6",
+   "url": "https://www.opentable.com/r/sushi-sake-biscayne-miami?covers=10&dateTime=2026-12-31T11%3A00",
+   "early": true,
+   "day": false
   },
   {
    "name": "Fleming's Steakhouse - Brickell",
@@ -25075,7 +25243,9 @@ export const BRUNCH = {
    "where": "600 Brickell Ave",
    "times": "11:00 or 11:15 am",
    "note": "1 named: Fleming's Salad $16",
-   "url": "https://www.opentable.com/r/flemings-steakhouse-brickell-miami?covers=10&dateTime=2026-12-31T11%3A00"
+   "url": "https://www.opentable.com/r/flemings-steakhouse-brickell-miami?covers=10&dateTime=2026-12-31T11%3A00",
+   "early": true,
+   "day": false
   },
   {
    "name": "Amara at Paraiso",
@@ -25083,7 +25253,9 @@ export const BRUNCH = {
    "where": "3101 NE 7th Ave",
    "times": "11:30 am",
    "note": "No menu on OpenTable, and its own site could not be read",
-   "url": "https://www.opentable.com/r/amara-at-paraiso-miami-2?covers=10&dateTime=2026-12-31T11%3A00"
+   "url": "https://www.opentable.com/r/amara-at-paraiso-miami-2?covers=10&dateTime=2026-12-31T11%3A00",
+   "early": true,
+   "day": false
   },
   {
    "name": "Bacon Bitch Bayside",
@@ -25091,7 +25263,9 @@ export const BRUNCH = {
    "where": "401 Biscayne Blvd",
    "times": "10:45, 11:00 or 11:15 am",
    "note": "No menu on OpenTable, and its own site could not be read",
-   "url": "https://www.opentable.com/r/bacon-bitch-bayside-miami?covers=10&dateTime=2026-12-31T11%3A00"
+   "url": "https://www.opentable.com/r/bacon-bitch-bayside-miami?covers=10&dateTime=2026-12-31T11%3A00",
+   "early": true,
+   "day": false
   },
   {
    "name": "Earls Kitchen + Bar Miami Worldcenter",
@@ -25099,7 +25273,9 @@ export const BRUNCH = {
    "where": "150 NE 8th St",
    "times": "11:30 am",
    "note": "No menu on OpenTable, and its own site could not be read",
-   "url": "https://www.opentable.com/r/earls-kitchen-bar-miami-worldcenter-miami?covers=10&dateTime=2026-12-31T11%3A00"
+   "url": "https://www.opentable.com/r/earls-kitchen-bar-miami-worldcenter-miami?covers=10&dateTime=2026-12-31T11%3A00",
+   "early": true,
+   "day": false
   },
   {
    "name": "Gordon Ramsay Hell's Kitchen",
@@ -25107,7 +25283,9 @@ export const BRUNCH = {
    "where": "333 Biscayne Blvd Way",
    "times": "12:00 pm",
    "note": "No menu on OpenTable, and its own site could not be read",
-   "url": "https://www.opentable.com/r/gordon-ramsay-hells-kitchen-miami?covers=10&dateTime=2026-12-31T12%3A00"
+   "url": "https://www.opentable.com/r/gordon-ramsay-hells-kitchen-miami?covers=10&dateTime=2026-12-31T12%3A00",
+   "early": false,
+   "day": false
   },
   {
    "name": "Lolailo Taberna",
@@ -25115,7 +25293,9 @@ export const BRUNCH = {
    "where": "266 NE 1st St",
    "times": "11:30 am",
    "note": "No menu on OpenTable, and its own site could not be read",
-   "url": "https://www.opentable.com/r/lolailo-taberna-miami?covers=10&dateTime=2026-12-31T11%3A00"
+   "url": "https://www.opentable.com/r/lolailo-taberna-miami?covers=10&dateTime=2026-12-31T11%3A00",
+   "early": true,
+   "day": false
   },
   {
    "name": "Meraki Greek Bistro",
@@ -25123,7 +25303,9 @@ export const BRUNCH = {
    "where": "190 SE 1st Ave",
    "times": "11:00 or 11:15 am",
    "note": "No menu on OpenTable, and its own site could not be read",
-   "url": "https://www.opentable.com/r/meraki-greek-bistro-miami?covers=10&dateTime=2026-12-31T11%3A00"
+   "url": "https://www.opentable.com/r/meraki-greek-bistro-miami?covers=10&dateTime=2026-12-31T11%3A00",
+   "early": true,
+   "day": false
   },
   {
    "name": "Motek Brickell",
@@ -25131,7 +25313,9 @@ export const BRUNCH = {
    "where": "701 S Miami Ave unit 412a",
    "times": "11:00 or 11:15 am",
    "note": "No menu on OpenTable, and its own site could not be read",
-   "url": "https://www.opentable.com/r/motek-brickell-miami?covers=10&dateTime=2026-12-31T11%3A00"
+   "url": "https://www.opentable.com/r/motek-brickell-miami?covers=10&dateTime=2026-12-31T11%3A00",
+   "early": true,
+   "day": false
   },
   {
    "name": "Rusty Pelican",
@@ -25139,7 +25323,9 @@ export const BRUNCH = {
    "where": "3201 Rickenbacker Causeway",
    "times": "12:00 pm",
    "note": "No menu on OpenTable, and its own site could not be read",
-   "url": "https://www.opentable.com/r/rusty-pelican-miami-key-biscayne?covers=10&dateTime=2026-12-31T12%3A00"
+   "url": "https://www.opentable.com/r/rusty-pelican-miami-key-biscayne?covers=10&dateTime=2026-12-31T12%3A00",
+   "early": false,
+   "day": false
   },
   {
    "name": "Seia",
@@ -25147,7 +25333,9 @@ export const BRUNCH = {
    "where": "830 Brickell Plaza",
    "times": "11:30 am",
    "note": "No menu on OpenTable, and its own site could not be read",
-   "url": "https://www.opentable.com/restaurant/profile/1490320?covers=10&dateTime=2026-12-31T11%3A00"
+   "url": "https://www.opentable.com/restaurant/profile/1490320?covers=10&dateTime=2026-12-31T11%3A00",
+   "early": true,
+   "day": false
   },
   {
    "name": "Serafina Downtown",
@@ -25155,7 +25343,9 @@ export const BRUNCH = {
    "where": "652 NE 2nd Ave",
    "times": "10:45, 11:00 or 11:15 am",
    "note": "No menu on OpenTable, and its own site could not be read",
-   "url": "https://www.opentable.com/r/serafina-downtown-miami?covers=10&dateTime=2026-12-31T11%3A00"
+   "url": "https://www.opentable.com/r/serafina-downtown-miami?covers=10&dateTime=2026-12-31T11%3A00",
+   "early": true,
+   "day": false
   },
   {
    "name": "The Capital Grille",
@@ -25163,7 +25353,9 @@ export const BRUNCH = {
    "where": "444 Brickell Ave",
    "times": "11:30 am",
    "note": "No menu on OpenTable, and its own site could not be read",
-   "url": "https://www.opentable.com/the-capital-grille-miami?covers=10&dateTime=2026-12-31T11%3A00"
+   "url": "https://www.opentable.com/the-capital-grille-miami?covers=10&dateTime=2026-12-31T11%3A00",
+   "early": true,
+   "day": false
   },
   {
    "name": "Zuma Japanese Restaurant",
@@ -25171,13 +25363,15 @@ export const BRUNCH = {
    "where": "270 Biscayne Boulevard Way",
    "times": "12:00 pm",
    "note": "Its posted menu names no dish without meat or fish",
-   "url": "https://www.opentable.com/zuma-japanese-restaurant-miami?covers=10&dateTime=2026-12-31T12%3A00"
+   "url": "https://www.opentable.com/zuma-japanese-restaurant-miami?covers=10&dateTime=2026-12-31T12%3A00",
+   "early": false,
+   "day": false
   }
  ],
  "counts": {
   "southBeach": 76,
-  "cards": 49,
-  "rows": 27,
+  "cards": 47,
+  "rows": 29,
   "withMenu": 44,
   "station": 26
  }
