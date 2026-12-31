@@ -127,6 +127,7 @@ export function wireFolds() {
     const t = document.getElementById(decodeURIComponent(hash.slice(1)))
     const d = t && (t.matches('details') ? t : t.querySelector(':scope > .wrap > details.fold.sec'))
     if (d) d.open = true
+    for (let p = t && t.parentElement && t.parentElement.closest('details'); p; p = p.parentElement && p.parentElement.closest('details')) p.open = true
   }
   open(location.hash)
   document.addEventListener('click', e => { const a = e.target.closest('a[href^="#"]'); if (a) open(a.getAttribute('href')) })

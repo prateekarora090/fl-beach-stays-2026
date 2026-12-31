@@ -4,6 +4,61 @@ Images come from the public listing, hotel, operator or event page each option w
 
 | File under `public/activities/photos/` | Credit | Source page |
 | --- | --- | --- |
+| brunch/abbale-telavivian-kitchen-south-beach-miami-beac.webp | Abbalé Telavivian Kitchen | https://www.opentable.com/r/abbale-telavivian-kitchen-south-beach-miami-beach |
+| brunch/avalon-by-day-miami-beach.webp | Avalon By Day | https://www.opentable.com/r/avalon-by-day-miami-beach |
+| brunch/azteca-south-beach-miami-beach.webp | Azteca | https://www.opentable.com/r/azteca-south-beach-miami-beach |
+| brunch/backyard-miami-miami-beach.webp | Backyard Miami | https://www.opentable.com/r/backyard-miami-miami-beach |
+| brunch/bon-bouquet-cafe-miami-beach-mid-beach.webp | Bon Bouquet Cafe Mid Beach | https://www.opentable.com/r/bon-bouquet-cafe-miami-beach-mid-beach |
+| brunch/cafe-americano-collins-miami-beach.webp | Café Americano Collins | https://www.opentable.com/r/cafe-americano-collins-miami-beach |
+| brunch/cafe-americano-ocean-miami-beach.webp | Café Americano Ocean | https://www.opentable.com/r/cafe-americano-ocean-miami-beach |
+| brunch/cafe-del-mar-miami-miami-beach.webp | Cafe del Mar | https://www.opentable.com/r/cafe-del-mar-miami-miami-beach |
+| brunch/call-me-cuban-by-yuca-miami-beach.webp | Call Me Cuban by YUCA | https://www.opentable.com/r/call-me-cuban-by-yuca-miami-beach |
+| brunch/casa-cubana-miami-miami-beach.webp | Casa Cubana | https://www.opentable.com/r/casa-cubana-miami-miami-beach |
+| brunch/casa-mexicana-miami-miami-beach.webp | Casa Mexicana | https://www.opentable.com/r/casa-mexicana-miami-miami-beach |
+| brunch/cave305-miami-beach.webp | Cave305 | https://www.opentable.com/r/cave305-miami-beach |
+| brunch/dalia-miami-beach.webp | Meet Dalia | https://www.opentable.com/r/dalia-miami-beach |
+| brunch/el-nogal-miami-beach.webp | El Nogal | https://www.opentable.com/r/el-nogal-miami-beach |
+| brunch/fratelli-la-bufala.webp | Fratelli La Bufala | https://www.opentable.com/fratelli-la-bufala |
+| brunch/havana-1957-ocean-drive-and-14th-street-miami-be.webp | Havana 1957 at 14th St | https://www.opentable.com/r/havana-1957-ocean-drive-and-14th-street-miami-beach |
+| brunch/jaya-at-the-setai-miami-beach-2.webp | Jaya at The Setai | https://www.opentable.com/r/jaya-at-the-setai-miami-beach-2 |
+| brunch/la-vie-belle-miami-beach.webp | La Vie Belle | https://www.opentable.com/r/la-vie-belle-miami-beach |
+| brunch/laurel-miami-beach.webp | Laurel | https://www.opentable.com/r/laurel-miami-beach |
+| brunch/limonada-bar-and-brunch-miami-beach.webp | Limonada Bar + Brunch | https://www.opentable.com/r/limonada-bar-and-brunch-miami-beach |
+| brunch/limoncello-miami-beach-miami-beach.webp | Limoncello | https://www.opentable.com/r/limoncello-miami-beach-miami-beach |
+| brunch/lolos-surf-cantina-miami-beach.webp | Lolo's Surf Cantina | https://www.opentable.com/r/lolos-surf-cantina-miami-beach |
+| brunch/maxines-bistro-and-bar-miami-beach.webp | Maxine's Bistro & Bar | https://www.opentable.com/r/maxines-bistro-and-bar-miami-beach |
+| brunch/mercato-della-pescheria-espanola-way-miami-beach.webp | Mercato della Pescheria | https://www.opentable.com/r/mercato-della-pescheria-espanola-way-miami-beach |
+| brunch/montanas-miami-beach.webp | Montana's | https://www.opentable.com/r/montanas-miami-beach |
+| brunch/motek-south-beach-miami-beach.webp | Motek | https://www.opentable.com/r/motek-south-beach-miami-beach |
+| brunch/near-bass.webp | P. Hughes, CC BY 4.0, Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Miami_Beach_-_Bass_Museum_of_Art_Building.jpg |
+| brunch/near-espanola.webp | Phillip Pessar, CC BY 4.0, Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Espanola_Way_South_Beach%2C_Miami_Beach_Florida_January_2026_-_04.jpg |
+| brunch/near-garden.webp | Daderot, Public domain, Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Miami_Beach_Botanical_Garden_-_IMG_8027.JPG |
+| brunch/near-lifeguard.webp | Dan Lundberg, CC BY-SA 2.0, Wikimedia Commons | https://commons.wikimedia.org/wiki/File:20130820_Miami_Beach_3373_lifeguard_stand_%288th_Street%29.jpg |
+| brunch/near-lincoln.webp | Hugh Millward, CC BY 2.0, Wikimedia Commons | https://commons.wikimedia.org/wiki/File:05_Lincoln_St_pedestrian_mall_%285681246260%29.jpg |
+| brunch/near-ocean-drive.webp | Phillip Pessar, CC BY 4.0, Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Art_Deco_Hotels_Ocean_Drive_South_Beach.jpg |
+| brunch/near-south-pointe.webp | M McBey, CC BY 2.0, Wikimedia Commons | https://commons.wikimedia.org/wiki/File:South_Beach%2C_Miami22.jpg |
+| brunch/news-cafe-miami-beach-2.webp | News Cafe | https://www.opentable.com/r/news-cafe-miami-beach-2 |
+| brunch/oh-mexico-lincoln-road-miami-beach.webp | Oh Mexico on Lincoln Road | https://www.opentable.com/r/oh-mexico-lincoln-road-miami-beach |
+| brunch/oh-mexico-taco-shop-miami-beach.webp | Oh Mexico on Ocean Drive | https://www.opentable.com/r/oh-mexico-taco-shop-miami-beach |
+| brunch/ole-ole-steakhouse-miami-beach.webp | Olé Olé Steakhouse | https://www.opentable.com/r/ole-ole-steakhouse-miami-beach |
+| brunch/orange-blossom.webp | Orange Blossom | https://www.opentable.com/orange-blossom |
+| brunch/ot-1499647.webp | Romina's Ristorante Italiano | https://www.opentable.com/restaurant/profile/1499647 |
+| brunch/ot-1563076.webp | Caffé Milano | https://www.opentable.com/restaurant/profile/1563076 |
+| brunch/palace-restaurant-bar-miami-beach.webp | Palace Bar & Restaurant | https://www.opentable.com/r/palace-restaurant-bar-miami-beach |
+| brunch/pelican-italian-restaurant-in-miami-beach.webp | Pelican | https://www.opentable.com/r/pelican-italian-restaurant-in-miami-beach |
+| brunch/prime-112.webp | Prime 112 | https://www.opentable.com/prime-112 |
+| brunch/prime-italian.webp | Prime Italian | https://www.opentable.com/prime-italian |
+| brunch/rakija-lounge-miami-beach.webp | Rakija Lounge | https://www.opentable.com/r/rakija-lounge-miami-beach |
+| brunch/santorini-by-georgios-miami-beach.webp | Santorini By Georgios | https://www.opentable.com/r/santorini-by-georgios-miami-beach |
+| brunch/sola-miami-beach.webp | Sola | https://www.opentable.com/r/sola-miami-beach |
+| brunch/taco-taco-miami-beach.webp | Taco Taco | https://www.opentable.com/r/taco-taco-miami-beach |
+| brunch/tapelia.webp | Tapelia | https://www.opentable.com/tapelia |
+| brunch/thats-amore-italian-restaurant-and-pizzeria-miam.webp | That's Amore | https://www.opentable.com/r/thats-amore-italian-restaurant-and-pizzeria-miami-beach |
+| brunch/the-restaurant-at-the-goodtime-hotel-miami-beach.webp | The Restaurant at the goodtime hotel | https://www.opentable.com/r/the-restaurant-at-the-goodtime-hotel-miami-beach |
+| brunch/the-social-club-surfcomber-south-beach.webp | The Social Club at the Surfcomber | https://www.opentable.com/the-social-club-surfcomber-south-beach |
+| brunch/veranda-faena-hotel-miami-beach.webp | Los Fuegos at the Faena Hotel | https://www.opentable.com/veranda-faena-hotel-miami-beach |
+| brunch/via-emilia-9-miami-beach.webp | Via Emilia 9 | https://www.opentable.com/r/via-emilia-9-miami-beach |
+| brunch/wilde-on-the-porch-miami-beach.webp | Wilde On the Porch | https://www.opentable.com/r/wilde-on-the-porch-miami-beach |
 | marriott/3030-ocean.webp | Marriott Harbor Beach | https://www.marriott.com/en-us/hotels/fllsb-fort-lauderdale-marriott-harbor-beach-resort-and-spa/photos/ |
 | marriott/beach-family.webp | Marriott Harbor Beach | https://www.marriott.com/en-us/hotels/fllsb-fort-lauderdale-marriott-harbor-beach-resort-and-spa/photos/ |
 | marriott/beach-from-above.webp | Marriott Harbor Beach | https://www.marriott.com/en-us/hotels/fllsb-fort-lauderdale-marriott-harbor-beach-resort-and-spa/photos/ |
